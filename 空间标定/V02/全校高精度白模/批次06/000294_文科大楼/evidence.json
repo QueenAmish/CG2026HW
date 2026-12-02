@@ -1,0 +1,685 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000294",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000294",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000294-R001",
+  "identity": "文科大楼，广州校区南校园275栋",
+  "collected_at": "2026-12-02",
+  "release_decisions": {
+    "source_geometry_frozen": true,
+    "true_base_H_m": null,
+    "true_height_m": null,
+    "active_display_profile": null,
+    "used_exterior_scans": false
+  },
+  "records": [
+    {
+      "id": "WK-OSM",
+      "title": "冻结 OSM 275 主建筑和周边",
+      "publisher": "OpenStreetMap contributors / Spatial Calibration V01",
+      "url": "https://www.openstreetmap.org/relation/4005806",
+      "kind": "frozen_geometry",
+      "era": "V01 frozen",
+      "observations": "R001 的单个 Polygon 有两处矩形内孔。南东方向相邻中文堂 000070，近处三条道路中心线。",
+      "limits": "开源底图，具体尺寸、屋面层数和历史需另外查证。"
+    },
+    {
+      "id": "WK-GBA",
+      "title": "冻结 GBA 高度参考",
+      "publisher": "GlobalBuildingAtlas / V01",
+      "url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+      "kind": "remote_height_model",
+      "era": "V01 frozen",
+      "observations": "匹配证据 SYSU-SC-DRAFT-HEIGHT-000312，估高30.852m。旧显示顶48.77783755186156m。",
+      "limits": "不是实测高度，不能区分 A8、A6、A2 或小机房。"
+    },
+    {
+      "id": "WK-NUM",
+      "title": "校方无线楼栋编号",
+      "publisher": "中山大学网络与信息中心",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "kind": "official_identification",
+      "era": "至2024-03",
+      "observations": "275栋文科楼与274栋中文堂各有记录。",
+      "limits": "不能确定外廊与楼层。"
+    },
+    {
+      "id": "WK-NEIGHBOR",
+      "title": "2019校方楼栋同列通知",
+      "publisher": "中山大学总务处经数学学院发布",
+      "url": "https://math.sysu.edu.cn/article/1952",
+      "kind": "official_identification",
+      "era": "2019",
+      "observations": "同一文件列275栋文科楼和274栋中文堂。",
+      "limits": "仅作校名及实体区分。"
+    },
+    {
+      "id": "WK-MAP",
+      "title": "校方考试路线地图第1页",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/20230120151915070145.pdf#page=1",
+      "kind": "official_campus_map",
+      "era": "2023",
+      "observations": "文科大楼 275、Liberal Arts Building。一教、三教与南门相对位置可核。",
+      "limits": "导览图的箭头不用于估计门洞和门槛位置。",
+      "sha256": "e484f818ed51fc779bfcc1d17fa43d1265404ecabd29875a125bb82881fda034"
+    },
+    {
+      "id": "WK-CAD",
+      "title": "逸仙路南段第三施工段道路维修交通围蔽图",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/485",
+      "kind": "official_engineering_location_drawing",
+      "era": "2022",
+      "observations": "校图第1页可看全方位平面。文科大楼标签旁有275、1996、A8、A6、A2及A。画出东西院，西院低层圆头侵入、东北弯角和南侧短阶，中文大楼在东侧校道外。",
+      "limits": "既有建筑平面工程底图，标高、分层平面与竣工外墙归属未明确，1996只作图面记录。",
+      "sha256": "aa7314d84348d8aa08101a79120f0dc8ac93fe0d607d8dc620c1d00f52512a3b"
+    },
+    {
+      "id": "WK-ROOF",
+      "title": "Esri World Imagery z19 校区屋面",
+      "publisher": "Esri World Imagery",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "kind": "public_remote_imagery",
+      "era": "具体影像日期待查",
+      "observations": "实际浏览275及274卫星图片。两院开口可辨，屋面南/北带分区、高低影、独立校道与树遮。",
+      "limits": "影像投影错位需保留，不能从瓦片推断真外墙或厘米级尺寸。原图不随包。",
+      "tiles": [
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227555/427138",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227556/427138",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227557/427138",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227555/427139",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227556/427139",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227557/427139",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227555/427140",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227556/427140",
+        "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227557/427140"
+      ]
+    },
+    {
+      "id": "WK-OLD",
+      "title": "校报文科楼历史情况",
+      "publisher": "中山大学报",
+      "url": "https://xiaobao.sysu.edu.cn/index.aspx?conid=1428",
+      "kind": "original_university_newspaper",
+      "era": "2014-02",
+      "observations": "曾作人文科学学院楼。早期资料记一层公共课堂，其中108有多媒体。二楼以上有办公、各系图书资料。",
+      "limits": "校报明确时点，历史统计不可当作当前房表。"
+    },
+    {
+      "id": "WK-L1-WORK",
+      "title": "文科楼首层修缮评审结果目录",
+      "publisher": "中山大学政府采购与招投标管理中心",
+      "url": "https://bidding.sysu.edu.cn/gg/jg?page=36",
+      "kind": "official_public_procurement",
+      "era": "2024",
+      "observations": "中大招（工）[2024]018号，见首层105、106、109等房间用于哲学社会科学重点实验室修缮。",
+      "limits": "能从公开索引核项目号；附件平面未取得，未确定当前逐房布局或设备。"
+    },
+    {
+      "id": "WK-L1-MEDIA",
+      "title": "公共课室借用流程",
+      "publisher": "中山大学药学院与教务部",
+      "url": "https://yxysz.sysu.edu.cn/sites/default/files/2024-02/%E5%80%9F%E7%94%A8%E5%85%AC%E5%85%B1%E8%AF%BE%E5%AE%A4%E5%8A%9E%E7%90%86%E6%B5%81%E7%A8%8B.pdf#page=2",
+      "kind": "official_room_instructions",
+      "era": "校部署历史手册",
+      "observations": "文科楼108课室北侧多媒体值班，教师讲台和普通教室配多媒体。",
+      "limits": "无外墙、楼梯或座位平面。",
+      "sha256": "50c0f26f4da6875426f8b64656130a0af0ced8a44494a17435fe341bea2a05a1"
+    },
+    {
+      "id": "WK-L1-111",
+      "title": "其时办公调整的文科楼111",
+      "publisher": "中山大学教务部与材料科学与工程学院",
+      "url": "https://mse.sysu.edu.cn/article/869",
+      "kind": "official_room_reference",
+      "era": "2016",
+      "observations": "111有教务办公使用记录。",
+      "limits": "2016记录不能证明现在同一用途。"
+    },
+    {
+      "id": "WK-CAP24",
+      "title": "马克思主义学院公共用房收费分表第4页",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2024-09/20240920181357787699.pdf#page=4",
+      "kind": "official_room_capacity",
+      "era": "2024-09",
+      "observations": "目视扫描公示表。223=60, 225=135, 310=35, 307=30。",
+      "limits": "列明的同一房号225与2026公布不同，表述容量时间差，不判定实际新增椅子数。",
+      "sha256": "81776592370232299cbb57c4f675aff796f60d8263ee58cbe36e59b8404238be"
+    },
+    {
+      "id": "WK-CAP26",
+      "title": "校公共用房表第4页文科楼组",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2026-01/%E9%99%84%E4%BB%B61.%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%85%AC%E5%85%B1%E7%94%A8%E6%88%BF%E5%85%B1%E4%BA%AB%E5%85%B1%E7%94%A8%E6%94%B6%E8%B4%B9%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB%E8%A1%A8.pdf#page=4",
+      "kind": "official_room_capacity",
+      "era": "2026",
+      "observations": "独读取文科楼四行。223课室60、225讲学厅169、310讲学厅35、307讲学厅30。",
+      "limits": "独立于中文堂组。座位数为公布容量，座位实际分布及布场可变。",
+      "sha256": "cbb57d46f48482de2e2c28590270ecf8b3a4b856c8322396896884de6c76fead"
+    },
+    {
+      "id": "WK-P225-R",
+      "title": "225厅校内合影、讲台近景",
+      "publisher": "中山大学新闻网",
+      "url": "https://www.sysu.edu.cn/news/info/1901/1403071.htm",
+      "kind": "official_same_room_photo",
+      "era": "2026-06",
+      "observations": "两张分别看听众座场与主持牌。前横桌、带背座椅、大厅后壁字、扬声器。",
+      "limits": "官网页另有无关校园选图；仅选择同厅两图。",
+      "viewed_photos": [
+        {
+          "url": "https://www.sysu.edu.cn/__local/C/8E/1A/45D3B2EBF724759EE7688F527C6_D3E56628_18E9FC.png",
+          "dimensions_of_review_copy": [
+            1170,
+            783
+          ],
+          "review_copy_sha256": "5c2226b5353d1fe87f43c30fbf2b72645bcc474cfb8872eb4c662bb171a4bb58",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://www.sysu.edu.cn/__local/6/2D/A9/2005E5A27E059DE7618BD51A721_003A8BCC_12A184.png",
+          "dimensions_of_review_copy": [
+            1184,
+            790
+          ],
+          "review_copy_sha256": "ede0d323de7d130adc3cd249b58ae126a1f75c81c37f720f22e9f295dc4607d6",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-P225-F",
+      "title": "225讲学厅正反机位、2026联学",
+      "publisher": "中山大学系统科学与工程学院",
+      "url": "https://ssse.sysu.edu.cn/article/1511",
+      "kind": "official_same_room_photo",
+      "era": "2026-05",
+      "observations": "椭圆顶槽下大屏、木浅台、右门、独立讲台与音箱及相反的听众席。",
+      "limits": "连线截图包含外校，不用于室内建模。精确舞台进深和座次需测。",
+      "viewed_photos": [
+        {
+          "url": "https://ssse.sysu.edu.cn/sites/default/files/inline-images/465fa76411614d95bbfa36e756c5a396.jpg",
+          "dimensions_of_review_copy": [
+            1080,
+            720
+          ],
+          "review_copy_sha256": "93e81ea17fd6de0e68c526e016f96cc82ca53956473ff70e47eff6e8a4b774da",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://ssse.sysu.edu.cn/sites/default/files/inline-images/93aded4502cd030aca672b898027522a_0.jpg",
+          "dimensions_of_review_copy": [
+            1080,
+            608
+          ],
+          "review_copy_sha256": "6ca7aa9599fadb4fe2ba436b3945c4d4b954d977ef9da0d98a6ab8320bb4092d",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://ssse.sysu.edu.cn/sites/default/files/inline-images/e5ad585b2b50cc0a934c70b5fef4a2a3.jpg",
+          "dimensions_of_review_copy": [
+            1080,
+            608
+          ],
+          "review_copy_sha256": "bcc4d3867830f2da562078027c1061f8a2a885164dd3199fc7e7a45a2b58cdb1",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://ssse.sysu.edu.cn/sites/default/files/inline-images/57c795a50f2f567fd6fe81e2181c77cd.jpg",
+          "dimensions_of_review_copy": [
+            1080,
+            608
+          ],
+          "review_copy_sha256": "855da828193fb52cafa0426c227b4e510645f2bc66a645baa52c9d4bb7a8ee60",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://ssse.sysu.edu.cn/sites/default/files/inline-images/12e03219d0290624008db87638867d19.jpg",
+          "dimensions_of_review_copy": [
+            807,
+            454
+          ],
+          "review_copy_sha256": "e81ce0125ba6ffb5913d60db993e44e1f541a7ec9d281d69347e5d03071e7d0c",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-P225-T",
+      "title": "2019校总务部225会议报道",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/231",
+      "kind": "official_same_room_photo",
+      "era": "2019",
+      "observations": "正式房号及会务用途。对应公开图须按文字分辨同厅与另外教学地点。",
+      "limits": "年份差异，容量与装饰需结合两期现状。"
+    },
+    {
+      "id": "WK-P307-22",
+      "title": "307三角度会议实拍",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/syxyyw/xyyw/1400413.htm",
+      "kind": "official_same_room_photo",
+      "era": "2022-03",
+      "observations": "同一长桌、带木框椅、靠墙玻璃门书柜、窗边屏、板墙字及角挂音响。",
+      "limits": "图中每次临时桌面用品不同，家具摆位不作为测量。",
+      "viewed_photos": [
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2022-04/20220415202212426547.png",
+          "dimensions_of_review_copy": [
+            800,
+            480
+          ],
+          "review_copy_sha256": "ad9bfe1ac058bd2fb32ba642e72c0b8b0cac1e59f2cee5df159b86458107a50d",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2022-04/20220415202247161622.png",
+          "dimensions_of_review_copy": [
+            903,
+            678
+          ],
+          "review_copy_sha256": "b54e6b1e1699a132712e00d42dad3614f0f199439627cb07e0408027362c0e2d",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2022-04/20220415202350425866.png",
+          "dimensions_of_review_copy": [
+            632,
+            440
+          ],
+          "review_copy_sha256": "4b35a3a8306ef184d4735199146f4890599a9f2c1e329a6e4ae41ca0fe149ff5",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-P307-25",
+      "title": "307近期会议实拍",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/xsgz/xshd/1418631.htm",
+      "kind": "official_same_room_photo",
+      "era": "2025-04",
+      "observations": "同一靠墙木框玻璃柜、长桌、方向、窗和幕帘，大屏置靠窗端。",
+      "limits": "装饰字句、空调型号和房内真实尺寸仍待现场。",
+      "viewed_photos": [
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2025-04/20250409133519911786.png",
+          "dimensions_of_review_copy": [
+            1080,
+            720
+          ],
+          "review_copy_sha256": "cebb5aea602d01acf95c91d1b018b4c216cd0e771f01716f27f3bc29e8e61598",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2025-04/20250409133556068894.png",
+          "dimensions_of_review_copy": [
+            1080,
+            720
+          ],
+          "review_copy_sha256": "7680e105ef708788d5803440aba049805a62ceae10c47729e58754f3ae436ff4",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2025-04/20250409133638705925.png",
+          "dimensions_of_review_copy": [
+            1080,
+            720
+          ],
+          "review_copy_sha256": "d55ef591a0428ba50fb156fe4137164292a163f3ef554b10df2e56a9860e1cb0",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2025-04/20250409133722762050.png",
+          "dimensions_of_review_copy": [
+            1080,
+            720
+          ],
+          "review_copy_sha256": "33637dd869174c0c62174e5f8bc77588b24d870c69385ebf578f07dc418b58a9",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-P307-18",
+      "title": "307较早会议室照片",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/syxyyw/xyyw/75459.htm",
+      "kind": "official_same_room_photo",
+      "era": "2018-01",
+      "observations": "反方向能看一列临窗杆、窗帘和台窗外绿荫，墙上角音响。",
+      "limits": "室外窗外侧的具体立面无对应机位。",
+      "viewed_photos": [
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/uploads/2018/01/241443582968.jpg",
+          "dimensions_of_review_copy": [
+            800,
+            600
+          ],
+          "review_copy_sha256": "fde8815bfeb8acdb08de23304365e640f27579b2790abd5ed900768c20bacc79",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/uploads/2018/01/241445571156.jpg",
+          "dimensions_of_review_copy": [
+            800,
+            600
+          ],
+          "review_copy_sha256": "eb08bba4ba8d76d467e44d7647c4680edf7aa0f4c8266633064404dfe336085a",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/uploads/2018/01/241446483848.jpg",
+          "dimensions_of_review_copy": [
+            800,
+            600
+          ],
+          "review_copy_sha256": "1fe66a4e16adacd1ce2474d1dbbb71a20614b46f1fc5f2b0665eb8162ca6fd00",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-P310",
+      "title": "文科楼三楼310会议室",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/syxyyw/xyyw/1422124.htm",
+      "kind": "official_same_room_photo",
+      "era": "2026-09",
+      "observations": "明说三楼310，同房近景有整墙开放书架和左右短返、长桌、中心大屏、书架顶连续柔灯、活动座椅。",
+      "limits": "没有全正俯视，书架与桌椅拟合可用尺度。未把307的玻璃门柜用在310。",
+      "viewed_photos": [
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2026-10/20261003134200340335.png",
+          "dimensions_of_review_copy": [
+            1080,
+            810
+          ],
+          "review_copy_sha256": "e3edde2c1f464981a41998a7319c9f6b02ab77bf34ef3a4eeca2c6652c1c006d",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-P401",
+      "title": "401会议近景",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/syxyyw/xyyw/1417556.htm",
+      "kind": "official_same_room_photo",
+      "era": "2024-12",
+      "observations": "长桌、软包椅背、浅分缝墙面。",
+      "limits": "两张近照看不到房间完整边界。",
+      "viewed_photos": [
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2024-12/20241208134659346890.png",
+          "dimensions_of_review_copy": [
+            1017,
+            678
+          ],
+          "review_copy_sha256": "0193b25319f3555339796c02bb9ed174577bd47c709d2ac693e558897ef6a58c",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2024-12/20241208134745694982.png",
+          "dimensions_of_review_copy": [
+            1023,
+            682
+          ],
+          "review_copy_sha256": "049a9f4021865afdd03ebf0ac96375557a8d39da67e8acf3df68d4005abcd64c",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-L4-421",
+      "title": "四楼421用房记录",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/xkrc/rcdw/js/1399047.htm",
+      "kind": "official_room_reference",
+      "era": "2024",
+      "observations": "南校园文科大楼421为办公用房。",
+      "limits": "只保存公开房号与用途。"
+    },
+    {
+      "id": "WK-P501",
+      "title": "501教工之家启用活动",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/syxyyw/xyyw/1422305.htm",
+      "kind": "official_same_room_photo",
+      "era": "2026-11",
+      "observations": "501工会用房实拍有沙发、浅色分缝板、圆桌边、木地面、角置扬声器。",
+      "limits": "只留合影所见环境，图库的参赛图为别处，不复制人脸或影像。",
+      "viewed_photos": [
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2026-11/20261128144032847409.png",
+          "dimensions_of_review_copy": [
+            1080,
+            810
+          ],
+          "review_copy_sha256": "6ec8a1fd35edac6336728d98158efd9adacb7272458e40d0558f97f52d811cb6",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-L5-531",
+      "title": "531第一会议室分会场",
+      "publisher": "2017网络人类学研讨会公开会务",
+      "url": "https://www.sohu.com/a/210691121_455313",
+      "kind": "conference_schedule",
+      "era": "2017",
+      "observations": "本次 811 开幕，531作为第一会议室。",
+      "limits": "按历史会务记录配可调整空间，不假设现行编号或布置永不变化。"
+    },
+    {
+      "id": "WK-P624",
+      "title": "624讲学厅2019实拍",
+      "publisher": "中山大学新闻网与粤港澳发展研究院",
+      "url": "https://www.sysu.edu.cn/news/info/2161/534521.htm",
+      "kind": "official_same_room_photo",
+      "era": "2019-06",
+      "observations": "明确624房号。矩形吊顶线环、吊投影、较小黑色座椅及临时讲台。",
+      "limits": "照片的舞台布景与座次为活动特定；可变布置。",
+      "viewed_photos": [
+        {
+          "url": "https://www.sysu.edu.cn/__local/3/A3/ED/85CD6D28D0028F4360268216AB3_1DE7CAED_572F3.png?e=.png",
+          "dimensions_of_review_copy": [
+            580,
+            387
+          ],
+          "review_copy_sha256": "9ef1e66a02c5aa304eef644dba974f46d10069cd90b6b36ef7e20d8ed46e528c",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://www.sysu.edu.cn/__local/F/59/CB/119CA6447BC015CC78823D5D03C_0C76C621_5722B.png?e=.png",
+          "dimensions_of_review_copy": [
+            580,
+            387
+          ],
+          "review_copy_sha256": "714e4ccc47c54d0deb635b55733e41b4bcd76b58c4e69d40f5cb1c61dcfafd43",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://www.sysu.edu.cn/__local/E/43/15/4ABC3E4E26F7B3A051BD34F17B4_0B93FF02_53CDE.png?e=.png",
+          "dimensions_of_review_copy": [
+            580,
+            387
+          ],
+          "review_copy_sha256": "92faf28743b4b28765f08f88c0885ee73fc5570d43f4a55a31cf1aa4617b3535",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://www.sysu.edu.cn/__local/C/B1/3B/46A336A3F22941931CF42A41DFD_7660EBD9_5EA67.png?e=.png",
+          "dimensions_of_review_copy": [
+            580,
+            387
+          ],
+          "review_copy_sha256": "a9f6deed1c9b1ec100de6109bbb29d63a7820d2f8d4199fba7b224663cd1c2c7",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://www.sysu.edu.cn/__local/D/7B/32/E17CAF6A4CB6A2DB9221EC76FE9_5D866AE5_50225.png?e=.png",
+          "dimensions_of_review_copy": [
+            580,
+            387
+          ],
+          "review_copy_sha256": "7e8e5e5a9409cca248a4eb3ebc1877e09cfac984ae59a3cde9cbb6e768b67918",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-P624-EXCLUSION",
+      "title": "2026年的研究院跨厅活动",
+      "publisher": "中山大学港澳珠江三角洲研究中心",
+      "url": "https://hkmac.sysu.edu.cn/article/1043",
+      "kind": "official_same_building_photo",
+      "era": "2026-06",
+      "observations": "实际室内大屏、椭圆吊顶和背墙与225有明显共用形制，2019 624的矩形吊顶不同。",
+      "limits": "文章只写文科楼没有明确房号，不能用来推称624现貌。",
+      "viewed_photos": [
+        {
+          "url": "https://hkmac.sysu.edu.cn/sites/default/files/inline-images/2_59.jpg",
+          "dimensions_of_review_copy": [
+            1200,
+            800
+          ],
+          "review_copy_sha256": "e6df00bf9cc25c40728bfde15f6e2098fac2cee0b6edc5f968b40022c86b40fb",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://hkmac.sysu.edu.cn/sites/default/files/inline-images/3_45.jpg",
+          "dimensions_of_review_copy": [
+            1200,
+            800
+          ],
+          "review_copy_sha256": "ab3e977485b65a0d10f4edd2a3ccd3202cece11c25401534c936ff06526f2339",
+          "rights": "public view, redistribution not verified"
+        },
+        {
+          "url": "https://hkmac.sysu.edu.cn/sites/default/files/inline-images/11_14.jpg",
+          "dimensions_of_review_copy": [
+            1200,
+            800
+          ],
+          "review_copy_sha256": "694bf1599e188ed5c6061a3cd66b32121097f39c3ed3a291d9bef0d8cfbe7792",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-L7-708",
+      "title": "七楼与708用房",
+      "publisher": "中山大学粤港澳发展研究院",
+      "url": "https://ygafz.sysu.edu.cn/sites/default/files/2025-03/%E5%A4%8D%E8%AF%95%E5%AE%89%E6%8E%92.pdf#page=1",
+      "kind": "official_room_reference",
+      "era": "校方存档",
+      "observations": "研究生招生发布七楼、708。",
+      "limits": "不知最新平面分隔及办公家具。"
+    },
+    {
+      "id": "WK-L7-715",
+      "title": "715政治学工作坊",
+      "publisher": "中山大学政治与公共事务管理学院",
+      "url": "https://sog.sysu.edu.cn/article/1121",
+      "kind": "official_room_reference",
+      "era": "2014-05",
+      "observations": "南校园文科楼715确有主题学术讲座。",
+      "limits": "仅作为功能证据，未找到可看的同室原图。"
+    },
+    {
+      "id": "WK-L6-L8",
+      "title": "六楼与八楼教学名师交流分会场",
+      "publisher": "中山大学教务部",
+      "url": "https://jwb.sysu.edu.cn/search?page=183",
+      "kind": "official_floor_and_rooms",
+      "era": "校方存档",
+      "observations": "逐号确认6楼624、8楼811、2楼225，印证工程图里A8高带。",
+      "limits": "未列完整房间平面与层高。"
+    },
+    {
+      "id": "WK-L8-811",
+      "title": "811学术研究会议分场",
+      "publisher": "中山大学社会学与人类学学院",
+      "url": "https://ssa.sysu.edu.cn/article/91",
+      "kind": "official_room_reference",
+      "era": "校方存档",
+      "observations": "811为中大文科楼研讨会场。",
+      "limits": "同室陈列和容量未有可验证照片。"
+    },
+    {
+      "id": "WK-L8-RESEARCH",
+      "title": "八楼马哲所会议室活动",
+      "publisher": "中山大学马克思主义哲学与中国现代化研究所",
+      "url": "https://mphilosophy.sysu.edu.cn/event/397",
+      "kind": "official_floor_and_rooms",
+      "era": "2013-01",
+      "observations": "八楼马哲所会议室和其公开研讨主题。",
+      "limits": "不能断定与811是同一间，模型保留不同用途的显示房。"
+    },
+    {
+      "id": "WK-FAKE-FACADE",
+      "title": "网文错标永芳堂的照片排除记录",
+      "publisher": "新浪旅游（图作者不明）",
+      "url": "https://travel.sina.com.cn/china/2014-01-28/1641246255_3.shtml?from=wap",
+      "kind": "rejected_image",
+      "era": "2014",
+      "observations": "页内号称文科大楼的照片实际是可读牌匾且方向匹配的永芳堂，不用于275。",
+      "limits": "配文传说不能证明建筑历次开门或门的具体形制。",
+      "viewed_photos": [
+        {
+          "url": "http://i2.sinaimg.cn/travel/2014/0128/U7398P704DT20140128163851.jpg",
+          "dimensions_of_review_copy": [
+            526,
+            379
+          ],
+          "review_copy_sha256": "d76c822406008803b4117b539196bd152f33f01d432c75bc2dd7a1439a7a4d4b",
+          "rights": "public view, redistribution not verified"
+        }
+      ]
+    },
+    {
+      "id": "WK-DEM",
+      "title": "冻结南校园显示高程地形裁片",
+      "publisher": "Spatial Calibration V01 与校园初步体量",
+      "url": "terrain_input.json.gz",
+      "kind": "frozen_display_terrain",
+      "era": "V01 及后续显示地形快照",
+      "observations": "绝对高程语义 EGM2008 显示。保留现有三角形，恢复门前局部自然坡，不改变冻存节点。",
+      "limits": "独立显示地形，现地地坪和基底未实测。",
+      "sha256": "320636e4c3307d2f8fc5736f1d66edbe59a15e56daccaa683603579061323ba8"
+    },
+    {
+      "id": "WK-OBLIQUE",
+      "title": "中山大学校园公开全景之北侧斜视",
+      "publisher": "中国教育在线·掌上高考与中山大学案例",
+      "url": "https://www.720yun.com/t/05vktqp9rdl?scene_id=74100127",
+      "kind": "public_registered_oblique_photos",
+      "era": "全景公开时段，采集年月待查",
+      "observations": "对准在怀士堂以南、校园轴线以东的双楼，场景左侧274独立，右侧275。275北立面可读连续窗廊的浅色水平带与红砖端墩，端墩垂直至檐口，窗中有深浅分格。两层退台、低平顶及若干小体和浅山形檐在上下视角都可读。",
+      "limits": "公开浏览正常查看。图像缩放重拍有样本模糊与树遮，无法为南面、西入口和首层窗提供准确尺寸，许可与尺寸待补。只交采样角、源 URL、审核副本 SHA。",
+      "viewed_viewpoints": [
+        {
+          "hlookat": -12,
+          "vlookat": 14,
+          "requested_fov": 18,
+          "browser_capture_sha256": "2b7de6cab628566e49f72867c738a9c652104aef480a1feab193c9c224ef86a4"
+        },
+        {
+          "hlookat": -20,
+          "vlookat": 15,
+          "requested_fov": 26,
+          "browser_capture_sha256": "e655904071c5175bff6037c24a5e4548f2d9af7ad9afba47b47df17a0ced87a0"
+        },
+        {
+          "hlookat": -16,
+          "vlookat": 8,
+          "requested_fov": 15,
+          "browser_capture_sha256": "6b4b2323959c60f7264ffbb1fbbb809fadaee478826b6ce7418e23ec04063878"
+        }
+      ]
+    }
+  ]
+}

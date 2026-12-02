@@ -1,0 +1,39 @@
+{
+  "sampling": {
+    "required_osm_source_ids": [
+      "way/301319540",
+      "relation/4003088",
+      "way/952731576",
+      "way/301183606",
+      "way/1554041545"
+    ],
+    "gba_representatives": ["low_height", "middle_height", "high_height", "lowest_iou"],
+    "maximum_parts": 12
+  },
+  "default_display_base_m": 0.0,
+  "display_base_by_part_id": {},
+  "mode_by_part_id": {},
+  "alternate_evidence_by_part_id": {},
+  "separate_preview_osm_source_ids": ["way/301183606"],
+  "vertical_status": "preview_local_base_without_surveyed_ground",
+  "checks": {
+    "minimum_area_tolerance_m2": 0.0000001,
+    "relative_tolerance": 0.000000001,
+    "blender_world_tolerance_m": 0.001
+  },
+  "render": {
+    "tile_width_px": 736,
+    "tile_height_px": 560,
+    "pad_scale": 1.20,
+    "ortho_oblique_direction": [1.0, -1.45, 1.28],
+    "colors": {
+      "gba_candidate": [0.31, 0.55, 0.70, 1.0],
+      "floor_inference": [0.76, 0.57, 0.34, 1.0],
+      "campus_prior": [0.51, 0.57, 0.62, 1.0],
+      "type_prior": [0.45, 0.57, 0.49, 1.0],
+      "placeholder": [0.62, 0.55, 0.68, 1.0],
+      "alternate_candidate": [0.39, 0.55, 0.43, 1.0],
+      "flat_footprint": [0.33, 0.39, 0.45, 1.0]
+    }
+  }
+}

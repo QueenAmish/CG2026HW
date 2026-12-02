@@ -1,0 +1,263 @@
+{
+  "B1_1_binding": {
+    "snapshot_ordinal": 286,
+    "osm_source_id": "relation/4003088",
+    "entity_id": "SYSU-SC-DRAFT-BLDG-000286",
+    "part_id": "SYSU-SC-DRAFT-PART-000286",
+    "osm_source_record_id": "SRC/osm_v01/relation/4003088",
+    "selected_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000300",
+    "selection_status": "reference_match",
+    "selected_gba_source_id": "osm/4003088",
+    "baseline_estimated_height_m": 37.081
+  },
+  "height_evidence": {
+    "evidence_id": "SYSU-SC-DRAFT-HEIGHT-000300",
+    "entity_id": null,
+    "part_id": "SYSU-SC-DRAFT-PART-000286",
+    "source_record_id": "SRC/gba_v01/osm/4003088",
+    "height_type": "model_estimated_height",
+    "height_value_m": 37.081,
+    "floor_count": null,
+    "evidence_scope": "target",
+    "component_label": null,
+    "measurement_reference": "gba_relative_lod1_height",
+    "vertical_datum": null,
+    "observation_date": null,
+    "source_date": null,
+    "uncertainty_m": null,
+    "confidence": "frozen_reference_match",
+    "geometry_match_iou": 0.9999999999216858,
+    "iou_crs": "OGC:CRS84",
+    "geometry_revision_id": "SYSU-SC-DRAFT-GEOM-000286-R001",
+    "review_status": "pending",
+    "reviewer": null,
+    "notes": "来源产品的 LoD1 参考估高，保留冻结配对，待人审。",
+    "details_json": "{}",
+    "record_layer": "height_evidence",
+    "current_geometry_revision_id": "SYSU-SC-DRAFT-GEOM-000286-R001",
+    "current_geometry_review_status": "pending",
+    "grouping_status": "individual",
+    "membership_confirmed": 0,
+    "geometry_applicability": "current",
+    "evidence_class": "current_candidate",
+    "generation_state": "pending_height_review"
+  },
+  "GBA_raw_properties": {
+    "gba_id": "4003088",
+    "footprint_origin": "osm",
+    "estimated_height_m": 37.081,
+    "model_variance": 36.4366,
+    "height_method": "GlobalBuildingAtlas remote-sensing estimate",
+    "inside_osm_campus": true
+  },
+  "GBA_source_record": {
+    "source_record_id": "SRC/gba_v01/osm/4003088",
+    "dataset_id": "gba_v01",
+    "external_key": "osm/4003088",
+    "locator": "#/features/292",
+    "source_date": null,
+    "properties_json": "{\"estimated_height_m\":37.081,\"footprint_origin\":\"osm\",\"gba_id\":\"4003088\",\"height_method\":\"GlobalBuildingAtlas remote-sensing estimate\",\"inside_osm_campus\":true,\"model_variance\":36.4366}",
+    "title": "GlobalBuildingAtlas LoD1 楼高估算",
+    "source_kind": "height_model",
+    "version_label": "V01 固定提取",
+    "reference_epoch": null,
+    "local_path": "资料/南校园_空间标定补充数据.zip",
+    "sha256": "1f4f9916425a12b09da6e9b49ed7311897a4471e330c1e7edf73c9193d769b1f",
+    "archive_member": "south-campus-gba-lod1-height-estimates.geojson",
+    "member_sha256": "2c3a24ddea5324a1561aee9115b05c9c2b28964db5aa9393b6b992d29781e0c5",
+    "source_url": "https://data.source.coop/tge-labs/globalbuildingatlas-lod1/e110_n25_e115_n20.parquet",
+    "original_crs": "OGC:CRS84，经度在前",
+    "license_note": "CC BY-NC 4.0（LoD1 高度产品），轮廓来源另见原发布许可"
+  },
+  "GBA_geometry_check": {
+    "a_area_m2": 3669.662551127628,
+    "b_area_m2": 3669.6625512000232,
+    "intersection_m2": 3669.662551042009,
+    "iou": 0.9999999999326523,
+    "symmetric_difference_m2": 2.4714481355729047e-07,
+    "hausdorff_boundary_m": 1.5834195665939995e-09,
+    "centroid_shift_m": 8.149072527885437e-10,
+    "a": {
+      "polygon_type": "Polygon",
+      "components": 1,
+      "inner_rings": 1,
+      "boundary_vertices": 30
+    },
+    "b": {
+      "polygon_type": "Polygon",
+      "components": 1,
+      "inner_rings": 1,
+      "boundary_vertices": 30
+    }
+  },
+  "GBA_variance_rank_leq": 271,
+  "GBA_variance_sample_count": 288,
+  "B2_grade": "B",
+  "B2_warnings": [
+    "原模型方差偏高",
+    "每层折算值偏离常见区间"
+  ],
+  "B2_floor_ratio_m": 7.416200000000001,
+  "secondary_vectors": {
+    "cmab_v7": [
+      {
+        "dataset": "cmab_v7",
+        "source_key": "109819",
+        "height_m": 10.624635044477229,
+        "target_cover": 0.6338385141410497,
+        "source_cover": 0.5956306210472768,
+        "iou": 0.4431481309997939,
+        "meets_geometry_screen": false
+      },
+      {
+        "dataset": "cmab_v7",
+        "source_key": "109818",
+        "height_m": 11.333085154428385,
+        "target_cover": 0.03361421105987953,
+        "source_cover": 0.17306583632718742,
+        "iou": 0.028962446216270588,
+        "meets_geometry_screen": false
+      }
+    ],
+    "globfp_2264": [
+      {
+        "dataset": "globfp_2264",
+        "source_key": "2264/fid/1600083",
+        "height_m": 28.524692000000012,
+        "target_cover": 0.248670148783578,
+        "source_cover": 0.894560960540892,
+        "iou": 0.2415891807323288,
+        "meets_geometry_screen": false
+      },
+      {
+        "dataset": "globfp_2264",
+        "source_key": "2264/fid/1600079",
+        "height_m": 23.128092,
+        "target_cover": 0.2330048289025128,
+        "source_cover": 0.723190347796206,
+        "iou": 0.21392578269457524,
+        "meets_geometry_screen": false
+      },
+      {
+        "dataset": "globfp_2264",
+        "source_key": "2264/fid/1594728",
+        "height_m": 29.960192000000003,
+        "target_cover": 0.1372568654555355,
+        "source_cover": 0.9115623863775639,
+        "iou": 0.13545312631939033,
+        "meets_geometry_screen": false
+      },
+      {
+        "dataset": "globfp_2264",
+        "source_key": "2264/fid/1594722",
+        "height_m": 18.38579200000001,
+        "target_cover": 0.11141489810150354,
+        "source_cover": 0.8484272609159024,
+        "iou": 0.10924052763297024,
+        "meets_geometry_screen": false
+      },
+      {
+        "dataset": "globfp_2264",
+        "source_key": "2264/fid/1594741",
+        "height_m": 28.362392,
+        "target_cover": 0.06058254115347333,
+        "source_cover": 0.7389586800387583,
+        "iou": 0.05931317257888466,
+        "meets_geometry_screen": false
+      },
+      {
+        "dataset": "globfp_2264",
+        "source_key": "2264/fid/1600082",
+        "height_m": 13.103492,
+        "target_cover": 0.033523907824080525,
+        "source_cover": 0.9295592594295037,
+        "iou": 0.033438959615150116,
+        "meets_geometry_screen": false
+      }
+    ]
+  },
+  "secondary_vector_union_coverage_ratio": {
+    "cmab_v7": 0.6674527252009291,
+    "globfp_2264": 0.824247988176572
+  },
+  "cnbh": {
+    "status": "neighborhood_context_2020",
+    "effective_pixel_count": 59,
+    "effective_area_ratio": 0.9933709339828527,
+    "weighted_median_m": 27.038238525390625,
+    "range_m": [
+      23.88338851928711,
+      31.37835693359375
+    ],
+    "sha256": "550e8efa6eeebb5e07ef3a953de546e1582677e0abd2c6d91fa704b1a6ddb70f"
+  },
+  "registered_neighbors_within_50m": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000285",
+      "osm_source_id": "way/1554041547",
+      "name": "东北区398号小体块",
+      "distance_m": 25.55863253833013,
+      "overlap_m2": 0.0
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000048",
+      "osm_source_id": "way/301102118",
+      "name": "南校园建筑 048",
+      "distance_m": 42.57412909083852,
+      "overlap_m2": 0.0
+    }
+  ],
+  "other_gba_features_positive_overlap": [],
+  "footprint": {
+    "polygon_type": "Polygon",
+    "components": 1,
+    "inner_rings": 1,
+    "boundary_vertices": 30
+  },
+  "courtyard_area_m2": 1317.6252633104186,
+  "diagnostic_low_alternative_m": 17.895625,
+  "alternative_basis": {
+    "part_id": "SYSU-SC-DRAFT-PART-000286",
+    "entity_id": "SYSU-SC-DRAFT-BLDG-000286",
+    "name": "叶保定堂",
+    "osm_source_id": "relation/4003088",
+    "floors": 5,
+    "height_m": 37.081,
+    "use_class": "campus_unspecified",
+    "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000300",
+    "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000299",
+    "prediction_m": 17.895625,
+    "residual_m": 19.185375000000004,
+    "pooled_prediction_m": 17.895625,
+    "used_separate_slope": false
+  },
+  "official_floor_guide": {
+    "url": "https://graduate.sysu.edu.cn/sites/default/files/2019-01/%E5%8D%97%E6%A0%A1%E5%9B%AD%E9%BB%84%E4%BC%A0%E7%BB%8F%E5%A0%82%EF%BC%88%E9%BB%84%E9%93%AD%E8%A1%8D%E5%A0%82%E3%80%81%E6%9E%97%E6%8A%A4%E5%A0%82%EF%BC%89%E8%80%83%E5%9C%BA%E5%88%86%E5%B8%83%E5%9B%BE.pdf",
+    "observed_sha256": "1bd5398153a074b759eeab1bcd1068e912f71e8f7d6b7e181f56c2285c1f26ea",
+    "reviewed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scope": "课室示意图；二楼及以上的叶葆定堂与三座邻堂分区，四五楼图未描画叶葆定堂区域。"
+  },
+  "campus_outline_diagnostic": {
+    "map_url": "https://www.sysu.edu.cn/images/map-south-2024-10.jpg",
+    "overview_sha256": "99eb011406e31bbefd8d84666a40a35d5dab03246f0e0b4fe1ef80794454c1d3",
+    "global_affine_control_rms_pixels": 14.02543031638303,
+    "global_control_count": 9,
+    "nearby_landmark": "588 中大学人馆，way/301102119",
+    "local_translation_px": [
+      -33.34826406822981,
+      24.100843932911914
+    ],
+    "landmark_symbol_centroid_px": [
+      1522.855172413793,
+      335.5156272927366
+    ],
+    "scope": "independent local shift for visual identification; not a building survey"
+  },
+  "decision_for_review": "37.081米保留为高值隔离预览。围合源面的整体最大值与394栋单体的适用范围待核。"
+}

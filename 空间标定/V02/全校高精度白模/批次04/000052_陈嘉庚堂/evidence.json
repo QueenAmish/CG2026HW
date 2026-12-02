@@ -1,0 +1,390 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000052",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000052",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000052-R001",
+  "phase": "evidence_before_build_authorization",
+  "campus_aliases": [
+    "陈嘉庚堂",
+    "陈嘉庚纪念堂",
+    "岭南大学附小礼堂",
+    "Tan Kah Kee Hall"
+  ],
+  "campus_no": "341",
+  "historic_no": "45",
+  "records": [
+    {
+      "id": "CJK-01",
+      "title": "陈嘉庚堂冻结建筑输入 R001",
+      "publisher": "南校园重建 V01 与 B1.1",
+      "url": "campus_input.json",
+      "kind": "frozen_gis",
+      "era": "冻结发布",
+      "observations": "相邻道路、近楼、地理控制与 OSM 主轮廓。中心为 V01 局部 XY 194.670,196.778。",
+      "limits": "冻结面当前无逐边现场测量依据。GBA 8.536 m 是相对体量估计。",
+      "sha256": "b6552977c39788f8e2653ad660fbcb2013feb0c8b8400057780feee103fa1a1f",
+      "source_way": "way/301102122",
+      "area_m2": 203.9539645522825
+    },
+    {
+      "id": "CJK-02",
+      "title": "原校园近场显示地形",
+      "publisher": "南校园重建 V02 校园地形",
+      "url": "terrain_input.json.gz",
+      "kind": "frozen_display_surface",
+      "era": "封存裁片",
+      "observations": "采用既有 516 顶点、916 面，只读插值得到坡面样本；垂直记录 EGM2008 / EPSG:3855 显示口径。",
+      "limits": "现有三角网是显示地形的冻结裁片，现场标高与铺装台阶各自未测。",
+      "sha256": "19208c8a38cfb4ee4d7cf02a1d1f59c94018d5a4d3d781cb8bbab9776be9b256"
+    },
+    {
+      "id": "CJK-03",
+      "title": "红楼谱之一：康乐园早期建筑群中的公共建筑",
+      "publisher": "中山大学新闻网与所列历史资料提供方",
+      "url": "https://www.sysu.edu.cn/news/info/1961/247001.htm",
+      "kind": "official_history_and_historical_photo",
+      "era": "发布图册；历史照片摄年未单列",
+      "observations": "岭南大学附小礼堂，原编号45，现东北区 341，1918 年小埃德蒙兹设计、1919 年 6 月落成。八座小学校舍和方亭中七楼排成斜列，341 是西向礼堂。旧照片的西南转角可见上层屋脊、南端山边、两层瓦檐、拱、低层窗。",
+      "limits": "画面页标 1919 指建筑年代，单张摄年和原内部平面均待核。",
+      "images": [
+        {
+          "raw_url": "https://www.sysu.edu.cn/__local/0/F5/47/2E5AA50115F3D3ED995B92ABEF7_627507FE_1BA89.jpg",
+          "observation": "历史西南角；绿瓦黑白，右方山边露出三角，烟囱出露。",
+          "view_direction": "SW",
+          "original_dimensions_px": [
+            900,
+            600
+          ],
+          "original_sha256": "75e040e850b084077cdff6743975ca2513ed60a68c3b73adac10eb2925c9b7a7",
+          "image_read": true,
+          "handling": "reference_link_only"
+        },
+        {
+          "raw_url": "https://www.sysu.edu.cn/__local/2/80/C0/E89E94A3E0045EEDF57A7CB893A_96D83480_1A858.jpg",
+          "observation": "附小群历史外观、侧面及集体活动环境。群照不用于补本楼逐角几何。",
+          "view_direction": "campus_group",
+          "original_dimensions_px": [
+            900,
+            600
+          ],
+          "original_sha256": "a89a280c652e47f7fabb2cc2502aa5336e0b5df38a2943d4d118263cee00afb6",
+          "image_read": true,
+          "handling": "reference_link_only"
+        }
+      ]
+    },
+    {
+      "id": "CJK-04",
+      "title": "堂前绿树已成荫——记陈嘉庚堂",
+      "publisher": "中山大学校报；肖惠文",
+      "url": "https://xiaobao.sysu.edu.cn/phone/content.aspx?id=341",
+      "kind": "official_building_record",
+      "era": "校报第295期，图存2013-06",
+      "observations": "位于东北区341号，坐东朝西、地面两层另有地下室。附小礼堂后作历史系阅览室及近岸海洋研究中心，花岗岩阶。正面图可见匾台、门洞和下沉开口。",
+      "limits": "原稿未给层高、门窗编号或图纸。文保月份与学校红楼谱口径不同，史学阅览室叙述约1982前后。",
+      "images": [
+        {
+          "raw_url": "https://xiaobao.sysu.edu.cn/digidata/2013-6-9/14342607614.JPG",
+          "observation": "门廊绿荫下的西正立与道路。",
+          "view_direction": "W",
+          "original_dimensions_px": [
+            567,
+            318
+          ],
+          "original_sha256": "25b4be9aaf135a4a6691e557d4b018336beea2ea09f13288cc78eb5494a37325",
+          "image_read": true,
+          "handling": "reference_link_only"
+        }
+      ]
+    },
+    {
+      "id": "CJK-05",
+      "title": "永远的身影——陈嘉庚堂台阶上的追忆",
+      "publisher": "中山大学校报；刘志伟",
+      "url": "https://xiaobao.sysu.edu.cn/phone/content.aspx?id=5054",
+      "kind": "eyewitness_renovation_and_photo_set",
+      "era": "亲历1970年代；2024-02数字档入库",
+      "observations": "红砖阶换花岗岩直接目击，1970年代楼作历史系学生阅览；拍到堂前平台、圆拱、西上窗、低层窗和青瓦屋檐，匾额单图。",
+      "limits": "今照原摄日不明。讲述者看到重修门外，不提供新旧室内实测。黑白旧照与校方红楼谱为同照。",
+      "images": [
+        {
+          "raw_url": "https://xiaobao.sysu.edu.cn/digidata/2024-2-29/242883220830.JPG",
+          "observation": "无遮挡程度较好的西正面，两檐、五个下层开间位置、三上窗、烟囱和矮墙可读。",
+          "view_direction": "W",
+          "original_dimensions_px": [
+            600,
+            403
+          ],
+          "original_sha256": "cea0a4b1ef2ac58d32326e28bd739cf8c026e403d16b14c69d5cf668e1aedaa2",
+          "image_read": true,
+          "handling": "reference_link_only"
+        },
+        {
+          "raw_url": "https://xiaobao.sysu.edu.cn/digidata/2024-2-29/242883220831.JPG",
+          "observation": "同校方红楼谱历史旧照，保留复刊作者和图源。",
+          "view_direction": "SW historical duplicate",
+          "original_dimensions_px": [
+            600,
+            400
+          ],
+          "original_sha256": "f8a13a73aeb08490c90797da7dabd1040136536901f05fbe02d354cbae96e702",
+          "image_read": true,
+          "handling": "reference_link_only"
+        },
+        {
+          "raw_url": "https://xiaobao.sysu.edu.cn/digidata/2024-2-29/242883220833.JPG",
+          "observation": "云石匾正面，六字右起与左侧签题。",
+          "view_direction": "W plaque",
+          "original_dimensions_px": [
+            1000,
+            297
+          ],
+          "original_sha256": "0399ae8c7a939ee57f4c2276464b2946d557015be29e39fd16855dcd54125725",
+          "image_read": true,
+          "handling": "reference_link_only"
+        }
+      ]
+    },
+    {
+      "id": "CJK-06",
+      "title": "广州市地名保护目录（第二批）",
+      "publisher": "广州市政府门户",
+      "url": "https://www.gz.gov.cn/hdjlpt/yjzj/api/attachments/view/9aa713af00026436dd79d055fb057496#page=36",
+      "kind": "municipal_public_catalogue_pdf",
+      "era": "第二批目录 PDF",
+      "observations": "实读印刷35页，陈嘉庚堂占地约195.8、建筑面积约391.7平方米，红砖与绿琉瓦。东、北邻松园路，南接图书馆，西至逸仙路。",
+      "limits": "未标面积法定分类、是否包含B1、各墙工程编号。方位是区域描述，路名不直接写回临近 OSM 无名段。",
+      "pdf_printed_page": 35,
+      "pdf_page": 36,
+      "sha256": "90c7f4b51a333cdcdee0b3167a41394ad02cbf55d969fdd57d760cf9a98e6b39",
+      "area_occupied_m2_approx": 195.8,
+      "area_gross_m2_approx": 391.7
+    },
+    {
+      "id": "CJK-07",
+      "title": "海珠区老旧管网（污水）更新改造工程考古调查工作报告",
+      "publisher": "广州市文化广电旅游局公开附档",
+      "url": "https://wglj.gz.gov.cn/attachment/7/7782/7782827/10150161.pdf#page=20",
+      "kind": "government_archaeology_reference",
+      "era": "报告编制期间",
+      "observations": "康乐园早期建筑群，原附小群列入省文保；2002年7月口径。马岗顶和邻区起伏为整体地理语境。",
+      "limits": "无本栋测绘与楼层结构信息。校报另见月份口径。",
+      "pdf_page": 20,
+      "sha256": "e6b9ae1b12d094509119c946afe7328d1062106d1e17ceac71573d0ae45913b3"
+    },
+    {
+      "id": "CJK-08",
+      "title": "Tan Kah Kee Hall of Lingnan University 01 2016-05",
+      "publisher": "猫猫的日记本 / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tan_Kah_Kee_Hall_of_Lingnan_University_01_2016-05.jpg",
+      "kind": "open_current_exterior_photo",
+      "era": "2016-05-02 17:08:06",
+      "observations": "西南实照，辨腰檐、主檐、木格外开启窗、墙角灰缝、固定勒脚、低层格窗、门前台基和三灯装饰灯杆。",
+      "limits": "主要露西南角，南后段与东墙在浓荫中。建筑时代与拍照时间不同。",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "raw_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tan_Kah_Kee_Hall_of_Lingnan_University_01_2016-05.jpg",
+      "sha256": "0266243a82a1ef1f9e5c40200d53770f058ca83a95dafcb5b80a4f2538f3d93d",
+      "original_dimensions_px": [
+        3568,
+        2368
+      ],
+      "archived_path": "参考开放图/Tan_Kah_Kee_Hall_of_Lingnan_University_01_2016-05.jpg",
+      "image_read": true
+    },
+    {
+      "id": "CJK-09",
+      "title": "历史可能就是这么擦肩而过",
+      "publisher": "厦门大学校友总会；单明",
+      "url": "https://alumni.xmu.edu.cn/info/1025/24961.htm",
+      "kind": "inter_university_memorial_event_and_photos",
+      "era": "2017 发布，纪述 2011 暨校庆",
+      "observations": "真实西正面和门、台基近景。照片显示341牌、红砖拱门、植台、低层格窗、台阶出入及木格窗。描述三层的视觉口径，与校报两层另带B1相容。",
+      "limits": "个人活动记录，未说明活动在具体内部哪间。不以之作为室内照片或容量证明。",
+      "images": [
+        {
+          "raw_url": "https://alumni.xmu.edu.cn/virtual_attach_file.vsb?afc=5oRVCfUm-YM8rknQRV2U4WkU4U4L7QqVMlCPnRQkMmLPM4N0gihFp2hmCIa0LSysUYyPMSyanm9PLRN8UNLaU4nfMzUiMm67UmrkMNUDMmfFM4GYL4VRolWFLNr7oz9Jqjfjo4OeoDVO6IiJqz-aLmL0qIbtpYyPLR-ig4-8ozCPgtA8pUpcc&oid=1982110548&tid=1025&nid=24961&e=.jpg",
+          "observation": "西门、宽窄窗列、石匾前的道路两种铺装和近旁灯体。",
+          "view_direction": "W",
+          "original_dimensions_px": [
+            1280,
+            958
+          ],
+          "original_sha256": "9dff08acb70b26b75a083fce906b0c245439d8259792011dcc54b560710fc5b0",
+          "image_read": true,
+          "handling": "reference_link_only"
+        },
+        {
+          "raw_url": "https://alumni.xmu.edu.cn/virtual_attach_file.vsb?afc=5nmVC7MmG8L4NbLQlLZLlCsnlM7Uz6q7MzTfLNlPMzVkLzL0gihFp2hmCIa0U1yYMYysUSyDnmLZnlM2ozGYoRrfLmrRnlUsMmCsU4viU4VFLNlYMzGbn7QFLmffnRLJqjfjo4OeoDVO6IiJqz-aLmL0qIbtpYyPLR-ig4-8ozCPgtA8pUpcc&oid=1982110548&tid=1025&nid=24961&e=.jpg",
+          "observation": "主拱门、海洋中心牌一角、341门牌、六字石匾和盆景影。",
+          "view_direction": "W detail",
+          "original_dimensions_px": [
+            958,
+            1280
+          ],
+          "original_sha256": "2014ca82b14ffdafdc3fde3cd37eaf15c6c712fe4b501422ba04e8ede6f9a4fe",
+          "image_read": true,
+          "handling": "reference_link_only"
+        }
+      ]
+    },
+    {
+      "id": "CJK-10",
+      "title": "我的两位校主",
+      "publisher": "广州南方学院外国语学院",
+      "url": "https://wy.nfu.edu.cn/info/1221/10371.htm",
+      "kind": "published_interuniversity_reference",
+      "era": "2024 校庆专栏，照片摄日待核",
+      "observations": "回访附小礼堂并叙述名称来源。照片相近的正西视角支持外拱主门和对称窗列，门前矮匾台及台阶。",
+      "limits": "与早期校报图构图、枝叶近似，独立机位不重复计数。",
+      "images": [
+        {
+          "raw_url": "https://wy.nfu.edu.cn/__local/6/E0/C2/4DB14944DB10284FB5E6D6526CD_7A09A91B_A0EDA.png?e=.png",
+          "observation": "与校报同类西正面，图中右边门前树挡檐。",
+          "view_direction": "W possible reuse",
+          "original_dimensions_px": [
+            851,
+            477
+          ],
+          "original_sha256": "035aba6f0982ce9ff9d1c7d065f3fd8853bf6e75f1f45d542eeb52f14561eb5b",
+          "image_read": true,
+          "handling": "reference_link_only"
+        }
+      ]
+    },
+    {
+      "id": "CJK-11",
+      "title": "佐史·研书·彰善：中大建筑匾额",
+      "publisher": "中山大学新闻网专题报道",
+      "url": "https://www.sysu.edu.cn/news/info/1971/247101.htm",
+      "kind": "official_plaque_and_photocard",
+      "era": "当前石匾版本，专题发布时间见原页",
+      "observations": "商承祚秦隶体六字，白云石阴刻，位置为西正门前的小墙。专题组图现状远景显示附小群道路及侧阶，原件独立铭文图。校方记录中心使用。",
+      "limits": "旧群体照片多为相邻附小楼，使用时单独查同栋。没有原施工墨样。",
+      "images": [
+        {
+          "raw_url": "https://www.sysu.edu.cn/__local/1/5E/F4/D63F4C56B9DD33F934C4EC38722_94F96A64_15B0C.jpg",
+          "observation": "铭文特写、西门环境照和附小群旧景合页。",
+          "view_direction": "W plaque and context",
+          "original_dimensions_px": [
+            900,
+            600
+          ],
+          "original_sha256": "253e8d6d1bab210bed36411ded260de773dad4e8617334a1d1dd82e5f676465f",
+          "image_read": true,
+          "handling": "reference_link_only"
+        }
+      ]
+    },
+    {
+      "id": "CJK-12",
+      "title": "我那现今还在的小学",
+      "publisher": "文汇报；王则柯",
+      "url": "https://www.whb.cn/zhuzhan/bihui/20160626/61295.html",
+      "kind": "eyewitness_archival_use",
+      "era": "2016 发布，回忆1952后时期",
+      "observations": "马岗顶坡下的附小建筑、微型礼堂及亲历的地下室自然课。曾经从南端一栋回望同道三栋。",
+      "limits": "网站配图目前 HTTP404；此条使用亲历文字，不把相邻宿舍内部挪作本楼。",
+      "image_status": "article_link_currently_404"
+    },
+    {
+      "id": "CJK-13",
+      "title": "海洋〔2020〕15号设施管理单位登记",
+      "publisher": "中山大学海洋科学学院",
+      "url": "https://marine.sysu.edu.cn/sites/default/files/inline-files/%E6%B5%B7%E6%B4%8B%E3%80%942020%E3%80%9515%E5%8F%B7%20%E6%B5%B7%E6%B4%8B%E7%A7%91%E5%AD%A6%E5%AD%A6%E9%99%A2%E5%85%B3%E4%BA%8E%E5%8D%B0%E5%8F%91%E3%80%8A%E8%90%BD%E5%AE%9E%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E8%B4%A3%E4%BB%BB%E5%88%B6%E5%AE%9E%E6%96%BD%E7%BB%86%E5%88%99%E3%80%8B%E7%9A%84%E9%80%9A%E7%9F%A5%20.pdf#page=16",
+      "kind": "official_operational_affiliation_pdf",
+      "era": "2020号文件",
+      "observations": "附件一登记近岸海洋科学与技术研究中心海洋湍流混合与泥沙输移团队有广州校区南校园341栋场所。",
+      "limits": "机构位置证据。无逐房用途、设施照片或当前实时布置，不参与真实实验技术细节。",
+      "page": 16,
+      "sha256": "75f86bf19168b14794dba39b0a1015420ee749fc44f40ab46c7ae0cda9342adf"
+    },
+    {
+      "id": "CJK-14",
+      "title": "南校园部分区域2024年8月8-9日停电的通知",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/node/660",
+      "kind": "official_address_crosscheck",
+      "era": "2024-08",
+      "observations": "341陈嘉庚堂与图书馆、342、344、346同段地址校验。",
+      "limits": "无门窗、科研用房、场地或高程信息。"
+    },
+    {
+      "id": "CJK-15",
+      "title": "World Imagery 局部近屋面目视对照",
+      "publisher": "Esri World Imagery",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "kind": "visual_geo_crosscheck_only",
+      "era": "影像拍摄日未识别",
+      "observations": "读取 18/19 级局部影像，与冻结图书馆、弯道及附小邻楼对照，确认建筑主体东西纵深和西正门侧近道路的身份。",
+      "limits": "树冠遮东墙、后坡，影像不足以判定完整屋顶。未引入GIS资料层、未从航片声称量测高度。",
+      "tile_study": {
+        "tile_urls": [
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227548/427139",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227549/427139",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227550/427139",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227548/427140",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227549/427140",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227550/427140",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227548/427141",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227549/427141",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227550/427141"
+        ],
+        "location_utm": [
+          735004.5384190148,
+          2556586.1946327644
+        ],
+        "tile_zoom": 19,
+        "provider": "Esri World Imagery",
+        "raster_capture_date_not_identified": true
+      },
+      "handling": "retain source link only"
+    },
+    {
+      "id": "CJK-16",
+      "title": "中山大学2024年南校园西区道路维修工程施工范围示意图",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2024-07/%E6%96%BD%E5%B7%A5%E8%8C%83%E5%9B%B4%E7%A4%BA%E6%84%8F%E5%9B%BE.pdf",
+      "kind": "excluded_context_engineering_sheet",
+      "era": "2024示意图",
+      "observations": "实际看整页，西区范围未覆盖东北341。",
+      "limits": "没有用于本栋外廓、道路标高或门槛。项目保留此阴性查询。",
+      "pdf_page": 1,
+      "sha256": "d9ae88b6708816734ce991ade94107c692da560b41a352a80e4b38dfd805e9d5"
+    },
+    {
+      "id": "CJK-17",
+      "title": "Lingnan University 历年出版物",
+      "publisher": "Yale University Divinity Library 旧档转存",
+      "url": "https://divinity-adhoc.library.yale.edu/UnitedBoard/Lingnan_University/Box%20187/RG011-187-3311.pdf#page=16",
+      "kind": "excluded_other_building_archival_photo",
+      "era": "岭南大学中晚期",
+      "observations": "实读PDF第16页 Primary School Administration Building 左图，有1948落成描述。外形和年代对应另一附小楼，不能为1919礼堂补图。",
+      "limits": "本栋旧称礼堂。文献内的附小行政楼和学生阅览图各有身份。",
+      "pdf_page": 16,
+      "sha256": "2fb28efb4b10b3f88ed170c0fd441abcb7c133b9930a08d8f70068dc8286d7e9"
+    },
+    {
+      "id": "CJK-18",
+      "title": "岭南人：自强不息纪念刊第107期",
+      "publisher": "岭南大学校友会",
+      "url": "https://luaa.hk/news/lnn_107.pdf#page=31",
+      "kind": "school_group_archival_context",
+      "era": "刊物旧照转引",
+      "observations": "实读PDF第31页小学楼群旧照片，附小和不同风格房屋共存的历史语境。",
+      "limits": "低像素群图不足以给分辨本栋的主脊、后墙和礼堂地面；独立楼栋不从组图臆认。",
+      "pdf_page": 31,
+      "sha256": "2147ae29ce24277a5c0362a387c29cc57dc0f32f143eb3726abe5081ef7c0594"
+    }
+  ],
+  "missing": [
+    "东面逐洞、独立正北成组近照、后侧屋顶实景",
+    "修缮详图和原建筑立剖",
+    "礼堂实际座位数和舞台尺寸、各层室内图",
+    "绝对基底和屋脊测高、现有办公房分配"
+  ],
+  "frozen_input_sha256": {
+    "campus_input.json": "b6552977c39788f8e2653ad660fbcb2013feb0c8b8400057780feee103fa1a1f",
+    "terrain_input.json.gz": "19208c8a38cfb4ee4d7cf02a1d1f59c94018d5a4d3d781cb8bbab9776be9b256"
+  }
+}

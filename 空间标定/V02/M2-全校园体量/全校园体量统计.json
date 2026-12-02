@@ -1,0 +1,249 @@
+{
+  "project_scope": "中山大学广州校区南校园 · 全校园体量",
+  "utm_origin": {
+    "longitude": 113.2925,
+    "latitude": 23.0996,
+    "easting_m": 734809.8384190148,
+    "northing_m": 2556389.1946327644,
+    "reference_height_m": 0.0,
+    "kind": "固定计算原点"
+  },
+  "vertical_reference": "EGM2008",
+  "active_display_profile": null,
+  "scope_area_m2": 1205251.2966037604,
+  "registered_volume_preview_count": 296,
+  "isolated_source_alternatives": 2,
+  "missing_footprints": [
+    {
+      "issue_id": "B1/science-2/missing-footprint",
+      "part_id": "SYSU-SC-DRAFT-PART-000297",
+      "local_xyz": [
+        -225.07328792172484,
+        -553.1410171487369,
+        11.492685886010632
+      ],
+      "status": "address_locator_preview_only"
+    }
+  ],
+  "mesh_ground_area_m2": 1205251.2966037518,
+  "display_footprint_overlap_m2": 1.1641532182693481e-10,
+  "registered_building_grade_modes": {
+    "balanced_platform": 83,
+    "conforming_bottom": 213
+  },
+  "site_grade_reason_counts": {
+    "local_cut_fill_balance": 83,
+    "use_conforming_base_to_preserve_neighbourhood": 143,
+    "height_span_requires_conforming_base": 58,
+    "avoid_high_cut_fill": 12
+  },
+  "aggregate_site_max_cut_m": 0.8452610051070804,
+  "aggregate_site_max_fill_m": 0.7382154801309123,
+  "aggregate_site_cut_m3": 5059.747365836395,
+  "aggregate_site_fill_m3": 5059.747365836373,
+  "terrain_interpolation": {
+    "native_shape": [
+      45,
+      63
+    ],
+    "display_shape": [
+      177,
+      249
+    ],
+    "native_centre_error_m": 1.7763568394002505e-15,
+    "cell_corner_envelope_overshoot_m": 1.7763568394002505e-15,
+    "subdivision": 4,
+    "method": "PCHIP across original pixel centres, X then Y, triangulated after UTM projection",
+    "display_cell_span_m": [
+      7.115,
+      7.6925
+    ],
+    "native_ref_node_count": 2835
+  },
+  "terrain_display_vertex_count": 78623,
+  "terrain_display_triangle_count": 154468,
+  "surface_map": [
+    {
+      "material": "水平水面试显",
+      "area_m2": 7866.053979199787,
+      "triangles": 586
+    },
+    {
+      "material": "参考岸线",
+      "area_m2": 853.8745296963186,
+      "triangles": 724
+    },
+    {
+      "material": "车行道",
+      "area_m2": 39157.33274398396,
+      "triangles": 8488
+    },
+    {
+      "material": "步行与场地",
+      "area_m2": 32905.86519518177,
+      "triangles": 14759
+    },
+    {
+      "material": "步行与场地",
+      "area_m2": 1280.9839373689358,
+      "triangles": 103
+    },
+    {
+      "material": "运动场",
+      "area_m2": 60084.13285788561,
+      "triangles": 3402
+    },
+    {
+      "material": "草坪和绿地",
+      "area_m2": 45139.8387299036,
+      "triangles": 2794
+    },
+    {
+      "material": "背景地表",
+      "area_m2": 1017963.2146305412,
+      "triangles": 123612
+    }
+  ],
+  "source_road_count": 171,
+  "road_mode_counts": {
+    "area_boundary_reference": 2,
+    "at_grade_preview": 165,
+    "bridge_preview": 1,
+    "underground_reference": 2,
+    "stepped_way_plan_preview": 1
+  },
+  "procedural_path_extensions": 1,
+  "source_open_area_count": 28,
+  "water_modes": [
+    {
+      "source_id": "way/262345157",
+      "name": "园东湖",
+      "source_dem_z_range_m": [
+        15.161547288748991,
+        16.959388335813543
+      ],
+      "status": "flat_water_preview",
+      "display_water_z_m": 16.060467812281267,
+      "area_m2": 5105.493235901605,
+      "bank_band_width_m": 5.5,
+      "maximum_water_zone_adjustment_m": 0.7927633262357041
+    },
+    {
+      "source_id": "way/291549766",
+      "name": "未命名水面",
+      "source_dem_z_range_m": [
+        0.47999998927116394,
+        8.373981169107795
+      ],
+      "status": "reference_shoreline",
+      "display_water_z_m": null,
+      "area_m2": 4917.10190010036
+    },
+    {
+      "source_id": "way/300917761",
+      "name": "园西湖",
+      "source_dem_z_range_m": [
+        12.894103026501375,
+        14.367630445035374
+      ],
+      "status": "flat_water_preview",
+      "display_water_z_m": 13.630866735768375,
+      "area_m2": 5532.814401825043,
+      "bank_band_width_m": 4.5679349974553975,
+      "maximum_water_zone_adjustment_m": 0.6885616547348086
+    },
+    {
+      "source_id": "way/300957326",
+      "name": "松园湖",
+      "source_dem_z_range_m": [
+        7.79383733478876,
+        10.799383428123813
+      ],
+      "status": "reference_shoreline",
+      "display_water_z_m": null,
+      "area_m2": 3009.409799717824
+    },
+    {
+      "source_id": "way/301035486",
+      "name": "未命名水面",
+      "source_dem_z_range_m": [
+        13.796655963115132,
+        15.029458625319592
+      ],
+      "status": "flat_water_preview",
+      "display_water_z_m": 14.413057294217362,
+      "area_m2": 271.31352122795437,
+      "bank_band_width_m": 3.821688252833825,
+      "maximum_water_zone_adjustment_m": 0.48273548120764836
+    },
+    {
+      "source_id": "way/301035487",
+      "name": "未命名水面",
+      "source_dem_z_range_m": [
+        3.27830397943074,
+        6.6963787361857445
+      ],
+      "status": "reference_shoreline",
+      "display_water_z_m": null,
+      "area_m2": 2111.0567885888827
+    }
+  ],
+  "vegetation_summary": {
+    "mapped_individual_tree_count_in_v01": 0,
+    "mapped_tree_row_paths": [
+      {
+        "osm_id": "way/1554041548",
+        "path_index": 0,
+        "coordinates_local_xy": [
+          [
+            196.50363454432227,
+            607.4270931030624
+          ],
+          [
+            184.10156519466545,
+            539.7274876208976
+          ]
+        ],
+        "mapped_axis_length_m": 68.82621525693862,
+        "procedural_points": 12
+      }
+    ],
+    "canopy_based_procedural_count": 3200,
+    "source_role": "native CHM and land cover guide point generation; no surveyed trunk locations",
+    "display_tree_proxy_count": 3212
+  },
+  "height_method_counts": {
+    "campus_prior": 62,
+    "gba_candidate": 214,
+    "floor_inference": 15,
+    "placeholder": 4,
+    "B2.1 lower courtyard-volume sensitivity": 1
+  },
+  "max_analytical_building_contact_error_m": 3.552713678800501e-15,
+  "display_footprint_clipping_decisions": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000279",
+      "source_area_m2": 1811.7607929680912,
+      "display_area_m2": 896.0922776656946,
+      "display_geometry_rule": "clip shared plan area from the secondary preview only",
+      "priority_overlapping_parts": [
+        {
+          "part_id": "SYSU-SC-DRAFT-PART-000062",
+          "area_m2": 915.6685153023972
+        }
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000085",
+      "source_area_m2": 271.1671544623679,
+      "display_area_m2": 211.68433083724608,
+      "display_geometry_rule": "clip shared plan area from the secondary preview only",
+      "priority_overlapping_parts": [
+        {
+          "part_id": "SYSU-SC-DRAFT-PART-000281",
+          "area_m2": 59.482823625121746
+        }
+      ]
+    }
+  ]
+}

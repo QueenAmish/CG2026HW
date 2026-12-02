@@ -1,0 +1,280 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000135",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000135-R001",
+  "model_sha256": "ee8a848c474f816a107e2ded449424b269ab0a8ac128f85d6e2c5001a3bd3f76",
+  "frozen_inputs_verified": {
+    "campus_input.json": "17009ce8fd1ea119417878ca32c6db698bc6cf01250b9f24736ae25726ba479b",
+    "terrain_input.json.gz": "242eb952b4a302e3db6993ed08bb28dac4bf7fb7fcc69724a60681137ab1cdf4",
+    "building_registry_b1_1_draft.sqlite": "6f995f546840affc4418d0faef3d54d9fb704fcd388469d01e07a129e083e49b",
+    "osm_gba_matches_v01.json": "9c77822053899f3626dbf9c296481c9081318f50645e2cea5320f3c1212df354"
+  },
+  "main_visual_count": 11,
+  "official_visual_count": 32,
+  "artifacts": {
+    "audit_reopen.py": {
+      "sha256": "3ae50f565ccf00faf92e7dd58221edc8fec7487d4053e3df25429fd11e06734c",
+      "bytes": 14634
+    },
+    "build_geometry.py": {
+      "sha256": "87a983d70e7ad9a80ad410d3f74e1a53985a2165e401d59114f8a3fa1fb5c1bc",
+      "bytes": 4550
+    },
+    "build_model.py": {
+      "sha256": "c0781923161e2d7d2b7e878753ddeb3e79a16e9dc1ffffdb4b86e3d5c29f2105",
+      "bytes": 18276
+    },
+    "campus_input.json": {
+      "sha256": "17009ce8fd1ea119417878ca32c6db698bc6cf01250b9f24736ae25726ba479b",
+      "bytes": 7283
+    },
+    "draw_built_site.py": {
+      "sha256": "d82ebcc983c28b277f09f84d49e503f7a69c0ba831578462c332a9625abc0d54",
+      "bytes": 4408
+    },
+    "evidence.json": {
+      "sha256": "4062901291adf584a41f06762bfceaca61f66d349fbd7acfe1a62843cc1d3010",
+      "bytes": 27930
+    },
+    "lq_common.py": {
+      "sha256": "415b80e9d0efc6aefbab166f2b8f5a7a13279ea124253d44b4f03235b3ff1ef8",
+      "bytes": 11843
+    },
+    "lq_rooms.py": {
+      "sha256": "f9e1234887847dc167906d72aa69300fa47572e7316df9e1fae706e6af3ec69b",
+      "bytes": 27446
+    },
+    "lq_shell.py": {
+      "sha256": "d2f9e886c5d4c09cdebe061f92067d42370d97a06c0e4d0b12654c90376249c5",
+      "bytes": 17970
+    },
+    "lq_site.py": {
+      "sha256": "dc4b31453243234ed376ba1880942d1d01c670929014021b9b3f16c002000d55",
+      "bytes": 15027
+    },
+    "lq_theatre.py": {
+      "sha256": "65c05a29e5d35880eb14c1ccd7e498da74c69bf00ebf9c118e3519b7bb8e4b22",
+      "bytes": 21336
+    },
+    "model.blend": {
+      "sha256": "ee8a848c474f816a107e2ded449424b269ab0a8ac128f85d6e2c5001a3bd3f76",
+      "bytes": 6139485
+    },
+    "model.json": {
+      "sha256": "512cf02b9553a64518295b12ff2609c0c5c9f0da8b1b58be135ccf1b2a039f07",
+      "bytes": 487974
+    },
+    "model_meshes.json.gz": {
+      "sha256": "b129521b45e5e7f25595fd031757dc9cca9abb4a053e93d5f3293a692a36edd9",
+      "bytes": 1692798
+    },
+    "research_spatial.py": {
+      "sha256": "7184fb210d451fdf8396f29fdce1fd8821c4d93cc0e15cc5e006228945cd8faf",
+      "bytes": 22180
+    },
+    "seal_manifest.py": {
+      "sha256": "b9a7b0f190292baa7e5accd0bf3bbee344db32b3a7165c0fe92b8ca37ee3ee39",
+      "bytes": 3279
+    },
+    "terrain_input.json.gz": {
+      "sha256": "242eb952b4a302e3db6993ed08bb28dac4bf7fb7fcc69724a60681137ab1cdf4",
+      "bytes": 19650
+    },
+    "trace_plaque.py": {
+      "sha256": "58efa877c03612c06be1270ec5ac5d0d9c08708513827aedfe66d01024e68843",
+      "bytes": 1960
+    },
+    "visual/backstage.png": {
+      "sha256": "b7b4a8ab30fd0cc1afef09951bfc0064cca424e2be7cb58f9bfbcd54861e98b1",
+      "bytes": 1327894
+    },
+    "visual/balcony_holes.png": {
+      "sha256": "26cd53e17256e6db89a3c897a8791516e6036219587e22032708537352cf0b52",
+      "bytes": 1948706
+    },
+    "visual/balcony_overview.png": {
+      "sha256": "5349d7c432cf3ab9c2f2c8b4b1af361cd65f3f72f7d3887f30a697d7ea1036d1",
+      "bytes": 1778732
+    },
+    "visual/chair_detail.png": {
+      "sha256": "87007cc0814a4b6cf201a013b7f9af9ae77cf171f444aca0ba55a29d1d242b0f",
+      "bytes": 1750999
+    },
+    "visual/conference1.png": {
+      "sha256": "7efda3eb46ba84a1c3f584b74d17a4b9622bd05b7bcd6384dd19ce3d684c1f07",
+      "bytes": 1487811
+    },
+    "visual/conference2.png": {
+      "sha256": "18b44159c42e2789d0a17e6ef1891be651889a190a37d02882d129702b704683",
+      "bytes": 1751389
+    },
+    "visual/east.png": {
+      "sha256": "357020554a4602037c872cf7aef994a3b07b0823d69c8e2c15da4bdde77dab61",
+      "bytes": 1514545
+    },
+    "visual/east_entry.png": {
+      "sha256": "bb7df9808b9fcc92c772f550203842619c42921a20a675a7febd5e21b5db2b31",
+      "bytes": 1908914
+    },
+    "visual/eave_vent.png": {
+      "sha256": "e60999d05eed4f329e561a2ecb7783e1adaa1bb958cc5f0e50cce14af67d9fd1",
+      "bytes": 1216537
+    },
+    "visual/exterior.png": {
+      "sha256": "3157b35f8019ae734265ad2d4a490f842c539862c798dcdcc77a1737771fc506",
+      "bytes": 1867164
+    },
+    "visual/floor_L1.png": {
+      "sha256": "f2a114ad966a75f67cb4345d7de35c77ea5ce432acfd279137824c8aba30dc94",
+      "bytes": 2000931
+    },
+    "visual/floor_L2.png": {
+      "sha256": "861bab527afabf42bfc449376b8b0bbcedadebc19b3deda1d4bf242b528f22ef",
+      "bytes": 1710825
+    },
+    "visual/floor_TECH.png": {
+      "sha256": "b4a4cccbe9ba5d26efa913e0586a67de752a5c54a13e52e0d00204b69f205581",
+      "bytes": 1140719
+    },
+    "visual/front_plaque.png": {
+      "sha256": "37aefdf71d0b98c215eb165f00ef0867b087d444fc9a0a00ad5e37a4374e3eba",
+      "bytes": 1211581
+    },
+    "visual/interior.png": {
+      "sha256": "f3b19b330bce9e2104cf368b328bc3b482b5ceed736e07e71e765911e19c724e",
+      "bytes": 1867194
+    },
+    "visual/lobby.png": {
+      "sha256": "df58d8caa373b575246882cba58e9fc00bb98397cf3658f853c4d8c7f7e31131",
+      "bytes": 1361032
+    },
+    "visual/lobby_memorial.png": {
+      "sha256": "ffd2784cd78d115bcfeb38dcd7c39183001835d4ce5f0c6d937d55b70689b893",
+      "bytes": 1351879
+    },
+    "visual/lobby_stairs.png": {
+      "sha256": "c3a0cc059e97b0c5a4715b3e5467c6267d7232310a3015f9821cc3a28fa275ba",
+      "bytes": 1557171
+    },
+    "visual/north.png": {
+      "sha256": "091021848a14a2f00f402440aface87d9c493e6d9c82d94893321b27aebf8898",
+      "bytes": 1446346
+    },
+    "visual/north_gallery.png": {
+      "sha256": "b57592cdeccf4314bb806866bb0c5fd3be984abdcb6b10210b58c0deec5c70af",
+      "bytes": 1545933
+    },
+    "visual/north_wc.png": {
+      "sha256": "27eec17a072a2b7e11f7ae080e52bba2074465e2dfc553e6d99f66ba1396b90e",
+      "bytes": 1318597
+    },
+    "visual/roof.png": {
+      "sha256": "94628b6d193d3cef89544b5b8f726f04733c8d986fdc8283fbfbdb43aefde79c",
+      "bytes": 1958623
+    },
+    "visual/section.png": {
+      "sha256": "708daa27ca39497433a1f4800765c80b0431c9a6ccf4551493170ec46c2eb0b6",
+      "bytes": 1719578
+    },
+    "visual/service_join.png": {
+      "sha256": "f9f3962155c2899e8eeba5fab8e6a369e01d8b012200364f602cb8f565a1dac4",
+      "bytes": 1310118
+    },
+    "visual/south.png": {
+      "sha256": "2818d9cccc599d8955dd88f36376ab391469d89cbaa5cbde055ab8e3f0c1a035",
+      "bytes": 1441528
+    },
+    "visual/south_gallery.png": {
+      "sha256": "e78857ca5f1f0593dc49b0f68417be5fed0d99924874351214943f5ef29b3c67",
+      "bytes": 1557072
+    },
+    "visual/stage_equipment.png": {
+      "sha256": "e27cada47d94158197a99c4e71611d3d432557cf62130c3ce470f4ba6173183e",
+      "bytes": 1808990
+    },
+    "visual/stage_reverse.png": {
+      "sha256": "0883aa293329f1ea18ff09f7cc9b892ad583ea9e899333b7a137a390d44b675f",
+      "bytes": 2097731
+    },
+    "visual/technical.png": {
+      "sha256": "6fab0359652064276054940fefda4f252806fb3ac8ab00cafbf135e63f44bcb7",
+      "bytes": 1457874
+    },
+    "visual/wall_site.png": {
+      "sha256": "c8fbfb482ce09c298ec61585a24bde99a8f20da2058afd9f5385f2c6f61bfc38",
+      "bytes": 1772204
+    },
+    "visual/west.png": {
+      "sha256": "7ce9de28ca807e19b0147234952d24def832b128f773cbd54018ea7ef4f51bd1",
+      "bytes": 1414005
+    },
+    "visual/west_entry.png": {
+      "sha256": "7a00523ea1dddbee20a29d5681ae419dd45ce174052a3a1b214f9a0d931ea35f",
+      "bytes": 1537995
+    },
+    "主审回读.json": {
+      "sha256": "7f126318b6bd27a21b0bdc98409226a28ccb3c3596c186b9839f6248fdebdb4f",
+      "bytes": 977
+    },
+    "几何与通行专项回读.json": {
+      "sha256": "17f8a6f1947b8445c26ec26e03fe174b5c509d6973fde3ff41d953989f6f590e",
+      "bytes": 302477
+    },
+    "分层空间草图.png": {
+      "sha256": "b2d90573b7a3ca7d6328e32b9f6a32da0cbb3f8909357450035ac710bc22ad73",
+      "bytes": 160399
+    },
+    "取证计算.json": {
+      "sha256": "8f6f004407667501d18be22a18eaffbda926ebbbd6c6c4668070a515e08de520",
+      "bytes": 42984
+    },
+    "场地接合剖面.png": {
+      "sha256": "1b474befe67c6c6295353f19f168edd2cd95eada60c5d263e2b1642550b35d42",
+      "bytes": 195019
+    },
+    "场地接合检查.json": {
+      "sha256": "313f40ea0209adbe044a868b07e6e3fac9226026e800cc4c6061932c3a736daa",
+      "bytes": 1972
+    },
+    "复核座席来源.py": {
+      "sha256": "c7cdeb809243ad8444f48221a2187ac18383e0815908c2866b5b4118ae278894",
+      "bytes": 5487
+    },
+    "平面及高程对照.png": {
+      "sha256": "4cbaa3341bff34bd399d78cb5bf93d0f85b8c5eac4fc5d5b4df421bc2e670b29",
+      "bytes": 278961
+    },
+    "模型交付记录.md": {
+      "sha256": "f253a414b71dc52007a0fc5d54c3e1b2be0eb33ddccbb9e0da8d846e746d4347",
+      "bytes": 7403
+    },
+    "牌匾描边.json": {
+      "sha256": "13599dc041d14523b08950d781c0800061ce5884378ef8bf1ab675d1e3107cd5",
+      "bytes": 58445
+    },
+    "礼堂容量来源复核.json": {
+      "sha256": "58c76128526069d5fe4a76c8ff2b420016ef5eeb2be88acfd84940fb38a1f34a",
+      "bytes": 16654
+    },
+    "空间方案.json": {
+      "sha256": "29c5f40f366f7713e0505ccca42905bce10647de00b4d6747c9f0f24c97c6a3f",
+      "bytes": 11457
+    },
+    "自检.json": {
+      "sha256": "7f126318b6bd27a21b0bdc98409226a28ccb3c3596c186b9839f6248fdebdb4f",
+      "bytes": 977
+    },
+    "证据源登记.py": {
+      "sha256": "f7efa640d5d4d089f3214d7592bab2e2b1fe46d85e5e8bc779ebb2114dea05b7",
+      "bytes": 19115
+    },
+    "资料与建模依据.md": {
+      "sha256": "c5bf1bf727af59deda7db2b8610ecc73d016bfe14b962360eded1a71f9843ad7",
+      "bytes": 13848
+    },
+    "验收中性灯.sl": {
+      "sha256": "26866832cbc8e51c394d42b9f1f8ccfafd2a99d6cca2c4013bb90e0b63a71b0e",
+      "bytes": 996
+    }
+  },
+  "source_archive_policy": "Original documents and private research photos remain under 取证暂存."
+}

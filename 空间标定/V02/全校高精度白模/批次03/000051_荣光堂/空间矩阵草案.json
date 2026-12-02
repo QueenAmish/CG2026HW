@@ -1,0 +1,75 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000051",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000051-R001",
+  "status": "pre_build_review",
+  "historical_guest_count": {
+    "value": 33,
+    "scope": "2001 年接待改造后 L2–L4 客房总数；同一数量见校友会和较晚校方住宿指引",
+    "evidence_ids": ["RG-FOUND", "RG-ALUMNI-GUEST", "RG-MSE"],
+    "proposed_partition": [11, 11, 11],
+    "partition_state": "inferred"
+  },
+  "levels": [
+    {
+      "id": "B1",
+      "function_evidence": ["RG-ALUMNI-B1", "RG-CE", "RG-NW26"],
+      "display_z_m": 10.43,
+      "proposal": [
+        {"space": "地下旧宿舍／后勤体验区", "program_state": "historical_use", "fixtures": ["宿舍式床和配套矮柜", "带门衣柜", "壁灯和通风端"]},
+        {"space": "布草与物料仓储", "program_state": "historical_use_and_inferred_layout", "fixtures": ["双面布草架", "清洁车", "存放箱与工作台"]},
+        {"space": "维护和清洁设备间", "program_state": "inferred", "fixtures": ["维护工具台", "墙排水槽", "通风和管线示意"]}
+      ],
+      "circulation": "从中央内梯到历史地下层；可见北侧地脚格栅按实拍做实体凹龛。内部下探与实测地下范围待核。"
+    },
+    {
+      "id": "L1",
+      "entry_landing_display_z_m": 12.57,
+      "display_z_m": 13.12,
+      "function_evidence": ["RG-GATE21", "RG-NW26", "RG-FOUND", "RG-ALUMNI-GUEST", "RG-ALUMNI-B1", "RG-INTERVIEW", "RG-RENT"],
+      "proposal": [
+        {"space": "北拱口、入口缓台与接待", "program_state": "observed_shape_and_inferred_layout", "fixtures": ["砖券实洞", "可切换开合花格铁门", "二次木门楣", "球壁灯", "接待家具", "玻璃拱棚实柱与软垫等待区"]},
+        {"space": "西侧大堂吧", "program_state": "current_use_location_documented", "building_area_source_m2": 48.87, "fixtures": ["咖啡工作台", "咖啡机", "磨豆机", "洗涤台", "矮冷柜", "小圆桌和靠背椅"]},
+        {"space": "西侧餐叙空间", "program_state": "historic_public_function_and_inferred_present_layout", "fixtures": ["窗边桌椅", "备餐柜", "架高翻盖餐炉", "移置式服务台"]},
+        {"space": "访谈会议室", "program_state": "documented_use_and_selected_visible_details", "fixtures": ["圆形会议桌", "软椅", "横线脚墙板", "浅框画", "窗口装饰容器"]},
+        {"space": "校友展示与文史角", "program_state": "documented_artifacts_inferred_corner_position", "fixtures": ["钟荣光半身像与独立铭文台", "相框和玻璃展示板", "低木护墙", "休息座椅"]},
+        {"space": "后场轻食准备、保洁和公共洗手间", "program_state": "inferred", "fixtures": ["工作台面", "按角色分开的清洗设施", "垃圾分类和收货架", "洁具、镜台、清洁间"] }
+      ],
+      "circulation": "北外槛一道，再进入浅前室。照片可以看到室内向上的阶段，白模用独立水平缓台及内部楼梯接到室内首层与客房各层。"
+    },
+    {
+      "id": "L2",
+      "display_z_m": 16.83,
+      "function_evidence": ["RG-FOUND", "RG-ALUMNI-GUEST"],
+      "program_state": "guest_use_documented_layout_inferred",
+      "candidate_guest_rooms": {"standard_single": 5, "large_double": 2, "twin": 4},
+      "additional_fitout": ["客房布草柜", "清洁车储位", "主楼梯平台", "等候短凳"]
+    },
+    {
+      "id": "L3",
+      "display_z_m": 20.20,
+      "function_evidence": ["RG-FOUND", "RG-ALUMNI-GUEST"],
+      "program_state": "guest_use_documented_layout_inferred",
+      "candidate_guest_rooms": {"standard_single": 5, "large_double": 2, "twin": 4},
+      "additional_fitout": ["走廊柜和墙框", "房务小工作台", "楼梯间实体栏杆"]
+    },
+    {
+      "id": "L4",
+      "display_z_m": 23.54,
+      "function_evidence": ["RG-FOUND", "RG-ALUMNI-GUEST", "RG-WGB"],
+      "program_state": "guest_use_documented_layout_inferred",
+      "candidate_guest_rooms": {"standard_single": 5, "large_double": 2, "twin": 4},
+      "additional_fitout": ["共同服务储物", "带门的屋面检修前室", "房务托架"]
+    }
+  ],
+  "guest_fixture_variants": {
+    "all": ["有厚度的床座、床垫、枕被和床头板", "能从门口到达的窗和床侧", "桌、椅、桌面灯与电话", "电视柜与柜内小冰箱", "衣柜及独立卫浴设施", "小化妆或工作台与镜子"],
+    "standard_single": ["一张 1.1 m 宽显示床", "紧凑桌及墙侧储物"],
+    "large_double": ["一张 1.65–1.8 m 宽显示床", "双侧床边设施", "房型照片的高床背和格柜"],
+    "twin": ["两张各约 1.0–1.1 m 宽显示床", "中间床头柜", "实体衣柜及卫生间分区"]
+  },
+  "separate_optional_records": [
+    {"element": "2021 庭前双狮", "state": "historical_photo_verified_current_state_unresolved", "evidence_ids": ["RG-NORTH21"]},
+    {"element": "东立面室外铁阳台", "state": "documented_existence_exact_level_unresolved", "evidence_ids": ["RG-FOUND"]},
+    {"element": "歇山屋顶与两组老虎窗", "state": "documented_feature_partial_geometry_observed", "evidence_ids": ["RG-WGB", "RG-FOUND", "RG-AIR"]}
+  ]
+}

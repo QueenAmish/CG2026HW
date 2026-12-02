@@ -1,0 +1,384 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000270",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000270",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000270-R001",
+  "phase": "evidence_before_build_approval",
+  "canonical_title": "贺丹青堂",
+  "campus_no": 478,
+  "records": [
+    {
+      "id": "HDQ-01",
+      "title": "冻结 OSM、校园试显体量与空间基准",
+      "publisher": "中山大学南校园重建数据档",
+      "url": "campus_input.json",
+      "kind": "frozen_spatial_inputs",
+      "era": "V01/V02",
+      "observations": "稳定 270、way/301470904、原地面矩形和相邻块。",
+      "limits": "矩形简化，GBA 估高17.715m未测。",
+      "sha256": "61d9e553db2b797ee63bafcbdc19d70b513095fc4002048c571328ed0d44cb23"
+    },
+    {
+      "id": "HDQ-02",
+      "title": "封存地形裁片",
+      "publisher": "中山大学南校园重建数据档",
+      "url": "terrain_input.json.gz",
+      "kind": "frozen_terrain",
+      "era": "V01/V02",
+      "observations": "裁片直接读回 381 个顶点、640 个三角面，保留 EGM2008 显示高程口径。",
+      "limits": "非现场高程测图。",
+      "sha256": "061f4c0deede24785eea4c5b42cdd071e5676f25c3460c81329ad878fd2fd79e"
+    },
+    {
+      "id": "HDQ-03",
+      "title": "马文辉堂雕塑修订封存地面和首层",
+      "publisher": "中山大学南校园重建组",
+      "url": "邻475保存场地与底板读回.json.gz",
+      "kind": "saved_neighbor_geometry_readonly",
+      "era": "已交第三批",
+      "observations": "锁定475保存模型SHA，提取首层板网、东坡和完整独立场地。所有世界顶点真实回读。",
+      "limits": "邻栋空间适用性仍按 475 发布报告，以只读方式复用其网格。",
+      "sealed_neighbor_sha256": "9516ac827ed11db2db95a77acfe82bb1ba950a59dbbe866db07bbf61a36fb83d",
+      "derived_sha256": "a55ee693667468f8c0981c002e2a6ef8fa739bfe839119baf20e081d91673608"
+    },
+    {
+      "id": "HDQ-04",
+      "title": "逸仙路南段交通围蔽图第1页",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/485",
+      "kind": "primary_engineering_plan",
+      "era": "2022发布",
+      "observations": "工程图贺丹青楼478、绿字2003，A6北高翼与A2南低翼轮廓，东南处圆角及联接进退可读。模型拟采用同世界图尺。",
+      "limits": "施工围蔽图，法定测绘与竣工尺寸口径未知。",
+      "pdf_sha256": "aa7314d84348d8aa08101a79120f0dc8ac93fe0d607d8dc620c1d00f52512a3b",
+      "page": 1,
+      "registration": "沿已封存475相似配准，RMS 0.3901 m"
+    },
+    {
+      "id": "HDQ-05",
+      "title": "474南侧停车场围蔽图",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/node/372",
+      "kind": "engineering_slope_route_reference",
+      "era": "2021",
+      "observations": "图实看。施工时从475、478东侧保留师生路线，478入口在东侧转入A2。图标有17.68、15.80。",
+      "limits": "施工期间预留1 m仅是临时通行，未采作真实道路宽；标高基准未公布。",
+      "pdf_attachment_url": "https://zwc.sysu.edu.cn/sites/default/files/2021-06/%E9%99%84%E4%BB%B6%EF%BC%9A%E5%8D%97%E6%A0%A1%E5%9B%AD474%E6%A0%8B%E4%B8%AD%E5%B1%B1%E6%A5%BC%E5%8D%97%E4%BE%A7%E7%94%9F%E6%80%81%E5%81%9C%E8%BD%A6%E5%9C%BA%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E5%9B%B4%E8%94%BD%E5%B9%B3%E9%9D%A2%E5%9B%BE.pdf",
+      "pdf_sha256": "781cbbccac8eedb44341985dfd394a55203a8ae98819c215ec7473b68cc1996c"
+    },
+    {
+      "id": "HDQ-06",
+      "title": "云上游生科院第三站",
+      "publisher": "中山大学生命科学学院内容；搜狐转载",
+      "url": "https://www.sohu.com/a/532886210_121124292",
+      "kind": "official_tour_reprinted_images",
+      "era": "2022",
+      "observations": "金庸题名、实拍东入口、A2白砖前厅、雨棚斜拉杆、A6五组弧窗、屋顶近端框架和门边两列牌。",
+      "limits": "该站一张手绘和一张照片，手绘不用作实拍。",
+      "images": [
+        {
+          "url": "https://p1.itc.cn/q_70/images03/20220326/aecec10abef14b78ae5115ca605f2e71.png",
+          "original_sha256": "fd2229d68d4b902ec549953e3086672ba8211ba6ebfe96acf2f7f6a09c870a02",
+          "original_px": [
+            1079,
+            655
+          ],
+          "observations": "东面真照片，附生态与进化学院标识。",
+          "status": "visually_inspected",
+          "reuse": "reference_links_only"
+        },
+        {
+          "url": "https://p7.itc.cn/q_70/images03/20220326/8f61fd06e0524f0d9748c8d3139f3d1e.jpeg",
+          "original_sha256": "537e44755f33f84071479b7e5d9fa3ef5da0a3ed1b44d2e1f4ba8216fc5a2dc1",
+          "original_px": [
+            1080,
+            759
+          ],
+          "observations": "手绘入口，支持动线形态，非实拍。",
+          "status": "visually_inspected",
+          "reuse": "reference_links_only"
+        }
+      ]
+    },
+    {
+      "id": "HDQ-07",
+      "title": "馆方视频及相邻天空图",
+      "publisher": "中山大学生物博物馆及生态学院",
+      "url": "https://sklbc.sysu.edu.cn/article/102",
+      "kind": "adjacent_building_official_public_film",
+      "era": "2020视频、2025航照上传",
+      "observations": "00:34机位能清楚区分475和后方478，高翼窗列、下贴矮翼以及两者间暗缝。Wasee空中747051 f也可见478。",
+      "limits": "镜头主题为475，其内部与弧蓝玻璃不作为本楼素材。",
+      "still_sha256": "47b1c395fe1aec4d441a9c281f9eea86e3e58755fc0c0093599c0bf5141cf205",
+      "still_size_px": [
+        1080,
+        720
+      ],
+      "alternate_2025": "https://bwgxsg.sysu.edu.cn/zh-hans/article/379",
+      "wasee": "https://683ukyfsn.wasee.com/wt/683ukyfsn?def_sid=747051"
+    },
+    {
+      "id": "HDQ-08",
+      "title": "场地与校园路线指南第26页",
+      "publisher": "2016校内会议会务组",
+      "url": "https://static.igem.org/mediawiki/2016/a/a2/2016_SYSU-CCiC_%E6%89%8B%E5%86%8C.pdf#page=26",
+      "kind": "public_alumni_path_picture",
+      "era": "2016",
+      "observations": "路线明确475右侧小坡，左见478。彩图区别两栋牌和弧形。",
+      "limits": "附录仅用于建筑身份和路径，未据其明细补科研内部。",
+      "page": 26,
+      "sha256": "7744f2f18dffecb603851fc2733520ce4f9d9e73f579586a4445ef5307cec199"
+    },
+    {
+      "id": "HDQ-09",
+      "title": "共享用房现场使用表第4页",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2026-01/%E9%99%84%E4%BB%B61.%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%85%AC%E5%85%B1%E7%94%A8%E6%88%BF%E5%85%B1%E4%BA%AB%E5%85%B1%E7%94%A8%E6%94%B6%E8%B4%B9%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB%E8%A1%A8.pdf#page=4",
+      "kind": "official_capacity",
+      "era": "2026",
+      "observations": "101 讲学厅250、103 会议室40，同楼同号。",
+      "limits": "此为容量口径，无排椅、台深和坐标数据。",
+      "page": 4,
+      "pdf_sha256": "cbb57d46f48482de2e2c28590270ecf8b3a4b856c8322396896884de6c76fead",
+      "room_101": 250,
+      "room_103": 40
+    },
+    {
+      "id": "HDQ-10",
+      "title": "2026博士考核地址",
+      "publisher": "中山大学生命科学学院",
+      "url": "https://lifesciences.sysu.edu.cn/sites/default/files/2025-12/%E9%99%84%E4%BB%B61%EF%BC%9A2026%E5%B9%B4%E2%80%9C%E7%94%B3%E8%AF%B7-%E8%80%83%E6%A0%B8%E2%80%9D%E5%88%B6%E5%8D%9A%E5%A3%AB%E8%80%83%E7%94%9F%E8%80%83%E6%A0%B8%E9%9D%A2%E8%AF%95%E5%AE%89%E6%8E%92%E8%A1%A8_0.pdf#page=1",
+      "kind": "public_room_number_crosscheck",
+      "era": "2025末发布2026事项",
+      "observations": "103有多场考核使用，可以证实现役会议用途。",
+      "limits": "无形体，无座位数。",
+      "sha256": "99c3479b4a0f1d5e9e6410026818caa98eab01d71e2cea9c07b147d731230b09"
+    },
+    {
+      "id": "HDQ-11",
+      "title": "培训开班图",
+      "publisher": "中山大学新闻网；科学研究院",
+      "url": "https://www.sysu.edu.cn/news/info/2161/503581.htm",
+      "kind": "primary_interior_photo",
+      "era": "2020-11",
+      "observations": "同栋讲学厅从后往前全景。降座坡、弧吊顶、投影吊挂、屏幕、两侧门、座椅布罩、音响和左右围板真实。",
+      "limits": "没有首尾行列的精确数量，不把活动横幅固定为礼堂固有。",
+      "images": [
+        {
+          "url": "https://www.sysu.edu.cn/__local/C/0D/98/5E474315EE871659443434FD765_553A28B8_1E1D2.jpg?e=.jpg",
+          "original_sha256": "415390c93cfcf88fe991f7ff48b644edb4d4bdcf3ee2e1a193bb0b29caa74205",
+          "original_px": [
+            788,
+            591
+          ],
+          "observations": "101正向长轴。",
+          "status": "visually_inspected",
+          "reuse": "reference_links_only"
+        }
+      ]
+    },
+    {
+      "id": "HDQ-12",
+      "title": "首届青工学术论坛现场",
+      "publisher": "中山大学工会",
+      "url": "https://zdgh.sysu.edu.cn/node/4586",
+      "kind": "primary_auditorium_closeups",
+      "era": "2016",
+      "observations": "照片1、4、6印证台口、校徽讲台、旗幕、活动屏幕和后台过渡。",
+      "limits": "活动装饰的年代属性独立。",
+      "images": [
+        {
+          "url": "https://zdgh.sysu.edu.cn/zdgh-prod/sites/default/files/upload/images/content/2016-10/20161008170757990244.jpg",
+          "original_sha256": "a9137bb88f15e8673f3af48a0543795e2a028d885a435326e2baed5976651339",
+          "original_px": [
+            1200,
+            800
+          ],
+          "observations": "讲台和正投影。",
+          "status": "visually_inspected",
+          "reuse": "reference_links_only"
+        },
+        {
+          "url": "https://zdgh.sysu.edu.cn/zdgh-prod/sites/default/files/upload/images/content/2016-10/20161008171014566516.jpg",
+          "original_sha256": "67400feb2a6769be4ea26daafb4a340324c3535337f1833a387ee5698aceb186",
+          "original_px": [
+            1200,
+            800
+          ],
+          "observations": "主席台宽度、舞台脚和前排。",
+          "status": "visually_inspected",
+          "reuse": "reference_links_only"
+        },
+        {
+          "url": "https://zdgh.sysu.edu.cn/zdgh-prod/sites/default/files/upload/images/content/2016-10/20161008171201940721.jpg",
+          "original_sha256": "67d79c2bfabeb84713d74a4c627736a472ffb6eebd1dea84c24f2f085281556c",
+          "original_px": [
+            1200,
+            800
+          ],
+          "observations": "前部人员可作尺度线索。",
+          "status": "visually_inspected",
+          "reuse": "reference_links_only"
+        }
+      ]
+    },
+    {
+      "id": "HDQ-13",
+      "title": "第三届中山大学青工论坛现场",
+      "publisher": "中山大学工会",
+      "url": "https://zdgh.sysu.edu.cn/article/2962",
+      "kind": "primary_auditorium_closeups",
+      "era": "2018",
+      "observations": "照片组独立确认上一次讲台、木台唇、投影和屏风形态。",
+      "limits": "原图视角偏近，座席布局与建筑顶净另核。",
+      "images": [
+        {
+          "url": "https://zdgh.sysu.edu.cn/zdgh-prod/sites/default/files/upload/images/content/2018-10/20181018090831974460.jpg",
+          "original_sha256": "9ee007209ab722c54ab6241170079cfb5f68544cb5f87d3b31bf87ebab027101",
+          "original_px": [
+            600,
+            385
+          ],
+          "observations": "讲学厅台口。",
+          "status": "visually_inspected",
+          "reuse": "reference_links_only"
+        },
+        {
+          "url": "https://zdgh.sysu.edu.cn/zdgh-prod/sites/default/files/upload/images/content/2018-10/20181018091122250576.jpg",
+          "original_sha256": "a0fdedd69ea1758d693865610347fe585a02773ec7ba15d58b061364f0f58c58",
+          "original_px": [
+            400,
+            282
+          ],
+          "observations": "校徽演讲台斜面和边口。",
+          "status": "visually_inspected",
+          "reuse": "reference_links_only"
+        },
+        {
+          "url": "https://zdgh.sysu.edu.cn/zdgh-prod/sites/default/files/upload/images/content/2018-10/20181018092841927639.jpg",
+          "original_sha256": "62dd25912dde8d6e6f53a34d8d9d571403b3624d2604a2fc69e47019dd71b108",
+          "original_px": [
+            400,
+            351
+          ],
+          "observations": "同栋会务活动。",
+          "status": "visually_inspected",
+          "reuse": "reference_links_only"
+        }
+      ]
+    },
+    {
+      "id": "HDQ-14",
+      "title": "校园无线楼号、考点图",
+      "publisher": "中山大学网络与信息中心",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "kind": "official_naming",
+      "era": "公开校网和地图",
+      "observations": "478栋贺丹青堂。独立两坐标记录配合工程图互证。",
+      "limits": "接入信息与内部分房无关。",
+      "map_pdf": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf",
+      "map_pdf_sha256": "76c11ca99b450d4916d754eeef6661a9731bfea96324456f9a197203ac0f1ed9"
+    },
+    {
+      "id": "HDQ-15",
+      "title": "2018停电转载校方通知",
+      "publisher": "中山大学生命科学学院",
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/2828",
+      "kind": "alias_context",
+      "era": "2018",
+      "observations": "同一个478在旧表为贺丹清堂，475另称马文辉堂。",
+      "limits": "异写记录不更改主名。"
+    },
+    {
+      "id": "HDQ-16",
+      "title": "中大建实验楼穗企业家捐600万",
+      "publisher": "南方都市报同期报道；新浪转载",
+      "url": "https://news.sina.com.cn/c/2003-11-09/09351084500s.shtml",
+      "kind": "contemporaneous_opening_report",
+      "era": "2003-11-09",
+      "observations": "生物技术实验楼落成启用。贺丹青捐资，建筑面积近4000m²。",
+      "limits": "同期报道中的面积为约数，没有测绘计算书。"
+    },
+    {
+      "id": "HDQ-17",
+      "title": "学院搬迁工作纪实（一）",
+      "publisher": "中山大学生命科学学院",
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/1421",
+      "kind": "historical_scientific_building_uses",
+      "era": "2018",
+      "observations": "部分研究团队分批迁入贺丹青堂。",
+      "limits": "没有平面或器材摆位，不把既有人员位置转成新事实。"
+    },
+    {
+      "id": "HDQ-18",
+      "title": "一楼大堂与讲学厅使用记录",
+      "publisher": "中山大学科学研究院与生命科学学院",
+      "url": "https://research.sysu.edu.cn/node/984",
+      "kind": "official_ground_floor_adjacency_examples",
+      "era": "2017、2021",
+      "observations": "官方指向一楼大堂；第一层另有讲学厅和会务室场地。",
+      "limits": "没有门与楼梯位置。",
+      "lecture_floor": "https://lifesciences.sysu.edu.cn/zh-hans/node/2643",
+      "meeting": "https://lifesciences.sysu.edu.cn/zh-hans/event/2229"
+    },
+    {
+      "id": "HDQ-19",
+      "title": "楼层数量高层文档",
+      "publisher": "中山大学院系公开档案",
+      "url": "https://szmed.sysu.edu.cn/sites/default/files/2022-11/%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E5%AD%A6%E9%99%A2%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%EF%BC%88%2020190328%EF%BC%89.pdf#page=7",
+      "kind": "archival_upper_floor_confirmation",
+      "era": "2019",
+      "observations": "页7记录高层存在，与A6和立面相符。",
+      "limits": "仅作为层级用途旁证，实验内部布置和未公开房间仍待勘验。"
+    },
+    {
+      "id": "HDQ-20",
+      "title": "屋顶相对边界的影像抽查",
+      "publisher": "Esri World Imagery",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "kind": "satellite_visual_check",
+      "era": "实拍年份未识别",
+      "observations": "读源影像Z19，顶面A6/A2分高低，北/西位置相对树冠和475可核。",
+      "limits": "没有用瓦片代替实际房梁高度。源图仅保存来源链接，未导入冻结数据或公开版本。",
+      "tile_metadata": {
+        "origin_world": [
+          734655.8384190148,
+          2556046.6946327644
+        ],
+        "zoom": 19,
+        "source_tiles": [
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227556/427134",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227557/427134",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227558/427134",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227556/427135",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227557/427135",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227558/427135",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227556/427136",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227557/427136",
+          "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227558/427136"
+        ],
+        "capture_date_unknown": true
+      }
+    },
+    {
+      "id": "HDQ-21",
+      "title": "中大图志·金石可镂 岁月留痕",
+      "publisher": "中山大学新闻网",
+      "url": "https://www.sysu.edu.cn/news/info/2161/637151.htm",
+      "kind": "official_completion_history",
+      "era": "2014 校史图志回顾",
+      "observations": "明确 2003 年 11 月 8 日落成，作为生命科学学院生物技术实验楼。说明楼宇捐建来历。",
+      "limits": "未列楼层尺度与场地标高，布局继续按施工图和公开情景核对。"
+    }
+  ],
+  "input_sha256": {
+    "campus_input.json": "61d9e553db2b797ee63bafcbdc19d70b513095fc4002048c571328ed0d44cb23",
+    "terrain_input.json.gz": "061f4c0deede24785eea4c5b42cdd071e5676f25c3460c81329ad878fd2fd79e",
+    "邻475保存场地与底板读回.json.gz": "a55ee693667468f8c0981c002e2a6ef8fa739bfe839119baf20e081d91673608"
+  },
+  "known_limits": [
+    "北、西面完整门窗与背面实拍",
+    "正式竣工与楼梯图、绝对标高",
+    "103室内、各层真实房号设施",
+    "101座椅分区和走道精确测绘"
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000052",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000052",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000052-R001",
+  "candidate_revision": "CJK341-AREA-PHOTO-STUDY-01",
+  "state": "design_study_unapproved",
+  "campus_building_no": "341",
+  "historic_building_no": "45",
+  "crs": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "center_v01_xy_m": [
+    194.67026401695037,
+    196.77822084172183
+  ],
+  "center_utm_xy_m": [
+    735004.5086830318,
+    2556585.972853606
+  ],
+  "center_lonlat": [
+    113.29442961433246,
+    23.101348522068257
+  ],
+  "basis_u_east": [
+    0.989706963586284,
+    -0.1431087915846475
+  ],
+  "basis_v_north": [
+    0.1431087915846475,
+    0.989706963586284
+  ],
+  "west_outward_grid_heading_degrees": 278.22777879678745,
+  "frozen_wall_proxy": {
+    "area_m2": 203.9539645522825,
+    "bounds_dimensions_m": [
+      18.347143703599592,
+      11.132753469305497
+    ],
+    "source": "way/301102122"
+  },
+  "documented_area_reference": {
+    "occupied_m2_approx": 195.8,
+    "total_m2_approx": 391.7,
+    "source_id": "CJK-06",
+    "measurement_definition_available": false
+  },
+  "registered_wall_candidate": {
+    "dimensions_u_v_m": [
+      17.963430542931416,
+      10.899922458132421
+    ],
+    "area_m2": 195.79999999999995,
+    "vs_frozen_iou": 0.9600205636101163,
+    "revision_method": "same center and averaged opposing edge directions, reference occupied area proportional fit",
+    "v01_ring": [
+      [
+        185.00106050215663,
+        192.66971868089658
+      ],
+      [
+        202.7795928003944,
+        190.0989938431829
+      ],
+      [
+        204.3394675317441,
+        200.8867230025471
+      ],
+      [
+        186.56093523350634,
+        203.45744784026076
+      ],
+      [
+        185.00106050215663,
+        192.66971868089658
+      ]
+    ],
+    "max_boundary_difference_m": 0.223265885276459
+  },
+  "terrain_reference": {
+    "type": "frozen_campus_display_terrain_context",
+    "input_points": 516,
+    "input_triangles": 916,
+    "analysis_kind": "linear reads of existing triangles for grading; no interpolation precision upgrade",
+    "points": {
+      "road_west_center": {
+        "building_local_uv_m": [
+          -13.773635886539843,
+          0
+        ],
+        "v01_xy_m": [
+          181.03840066613995,
+          198.7493492291715
+        ],
+        "display_terrain_z_m": 18.158319502572976
+      },
+      "foot_of_south_preview_stair": {
+        "building_local_uv_m": [
+          -11.981715271465708,
+          -1.96
+        ],
+        "v01_xy_m": [
+          182.53138374556673,
+          196.55308398670348
+        ],
+        "display_terrain_z_m": 18.177838852157088
+      },
+      "foot_of_north_preview_stair": {
+        "building_local_uv_m": [
+          -11.981715271465708,
+          1.96
+        ],
+        "v01_xy_m": [
+          183.09237020857856,
+          200.43273528396173
+        ],
+        "display_terrain_z_m": 18.119773437822687
+      },
+      "entry_axis_wall": {
+        "building_local_uv_m": [
+          -8.981715271465708,
+          0
+        ],
+        "v01_xy_m": [
+          185.7809978678315,
+          198.06358326057867
+        ],
+        "display_terrain_z_m": 18.133421144076088
+      },
+      "northwest_wall": {
+        "building_local_uv_m": [
+          -8.981715271465708,
+          5.4499612290662105
+        ],
+        "v01_xy_m": [
+          186.56093523350634,
+          203.45744784026076
+        ],
+        "display_terrain_z_m": 18.07244309682406
+      },
+      "southwest_wall": {
+        "building_local_uv_m": [
+          -8.981715271465708,
+          -5.4499612290662105
+        ],
+        "v01_xy_m": [
+          185.00106050215663,
+          192.66971868089658
+        ],
+        "display_terrain_z_m": 18.23096085855225
+      },
+      "northeast_wall": {
+        "building_local_uv_m": [
+          8.981715271465708,
+          5.4499612290662105
+        ],
+        "v01_xy_m": [
+          204.3394675317441,
+          200.8867230025471
+        ],
+        "display_terrain_z_m": 18.50420396148109
+      },
+      "southeast_wall": {
+        "building_local_uv_m": [
+          8.981715271465708,
+          -5.4499612290662105
+        ],
+        "v01_xy_m": [
+          202.7795928003944,
+          190.0989938431829
+        ],
+        "display_terrain_z_m": 18.51541965651891
+      },
+      "back_axis_wall": {
+        "building_local_uv_m": [
+          8.981715271465708,
+          0
+        ],
+        "v01_xy_m": [
+          203.55953016606924,
+          195.492858422865
+        ],
+        "display_terrain_z_m": 18.461987935935255
+      },
+      "under_building_center": {
+        "building_local_uv_m": [
+          0,
+          0
+        ],
+        "v01_xy_m": [
+          194.67026401695037,
+          196.77822084172183
+        ],
+        "display_terrain_z_m": 18.116393877269914
+      }
+    }
+  },
+  "near_neighbors": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000039",
+      "name": "南校园建筑 039",
+      "candidate_edge_gap_m": 16.47796835404807
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000042",
+      "name": "南校园建筑 042",
+      "candidate_edge_gap_m": 15.757673247221112
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000288",
+      "name": "南校园图书馆",
+      "candidate_edge_gap_m": 13.525068316528396
+    }
+  ],
+  "closest_frozen_road": {
+    "osm_id": "way/301016537",
+    "distance_to_wall_candidate_m": 3.9577669758894984,
+    "center_axis_u_m": -13.773635886539843,
+    "elevation_display_z_m": 18.158319502572976
+  },
+  "west_landing_study": {
+    "projection_m2": 8.288000000000066,
+    "v01_ring": [
+      [
+        182.98868276560756,
+        196.85070388904484
+      ],
+      [
+        185.55202380129606,
+        196.4800521188406
+      ],
+      [
+        186.00997193436692,
+        199.64711440231673
+      ],
+      [
+        183.44663089867845,
+        200.01776617252096
+      ],
+      [
+        182.98868276560756,
+        196.85070388904484
+      ]
+    ],
+    "known": "front granite entry steps and marked plaque in photographed lobby",
+    "unverified": "upper flights and riser count partially occluded; side arrival is design candidate"
+  },
+  "proposed_floor_Z_display_m": {
+    "B1": 17.09,
+    "L1": 19.53,
+    "L2": 22.32
+  },
+  "roof_Z_display_m": {
+    "lower_eaves_z": 22.11,
+    "upper_eaves_z": 24.57,
+    "upper_ridge_z": 26.61,
+    "chimney_preview_z": 26.91
+  },
+  "proposed_stair_riser_m": [
+    0.1743,
+    0.1744
+  ],
+  "nominal_frozen_preview_roof_Z_m": 26.731291600283242,
+  "true_height_m": null,
+  "true_base_H_m": null,
+  "frozen_input_sha256": {
+    "campus_input.json": "b6552977c39788f8e2653ad660fbcb2013feb0c8b8400057780feee103fa1a1f",
+    "terrain_input.json.gz": "19208c8a38cfb4ee4d7cf02a1d1f59c94018d5a4d3d781cb8bbab9776be9b256"
+  },
+  "room_scenario": "present-era coastal field-research setting based on 2020 use; room assignments inferred",
+  "room_static_study": {
+    "B1": {
+      "extent": [
+        -8.65,
+        -5.14,
+        8.65,
+        5.14
+      ],
+      "names": [
+        [
+          "B1-LAB",
+          "低层台架与仪器准备",
+          [
+            -8.54,
+            -1.42,
+            2.8,
+            4.99
+          ],
+          "海洋传感器样机、通用工作台、记录册、周转箱"
+        ],
+        [
+          "B1-STORE",
+          "干燥储藏",
+          [
+            -8.54,
+            -4.99,
+            1.35,
+            -1.42
+          ],
+          "货架、周转箱、工具柜"
+        ],
+        [
+          "B1-RECORD",
+          "资料与工具间",
+          [
+            1.35,
+            -4.99,
+            4.4,
+            -1.42
+          ],
+          "资料柜、部件工作台、清洁设施"
+        ],
+        [
+          "B1-STAIR",
+          "楼梯及平台",
+          [
+            4.4,
+            1.64,
+            8.54,
+            4.99
+          ],
+          "折返楼梯、扶手、独立上下平台"
+        ],
+        [
+          "B1-SERVICE",
+          "辅助间",
+          [
+            4.4,
+            -4.99,
+            8.54,
+            -1.42
+          ],
+          "设备柜、保洁储藏、机械通风末端"
+        ]
+      ],
+      "route": [
+        [
+          -5.0,
+          0.0
+        ],
+        [
+          2.95,
+          0.0
+        ],
+        [
+          5.23,
+          0.0
+        ],
+        [
+          5.23,
+          1.98
+        ]
+      ]
+    },
+    "L1": {
+      "extent": [
+        -8.65,
+        -5.14,
+        8.65,
+        5.14
+      ],
+      "names": [
+        [
+          "L1-FOYER",
+          "西入口与门厅",
+          [
+            -8.54,
+            -1.64,
+            -5.09,
+            1.64
+          ],
+          "双扇木门、历史与建筑说明板、换鞋或等候座"
+        ],
+        [
+          "L1-ARCHIVE",
+          "史料阅览",
+          [
+            -8.54,
+            1.64,
+            -5.09,
+            4.99
+          ],
+          "书架、阅览桌、目录抽屉、旧阅读用途线索"
+        ],
+        [
+          "L1-COLLAB",
+          "接待与会务",
+          [
+            -8.54,
+            -4.99,
+            -5.09,
+            -1.64
+          ],
+          "工作桌、接待椅、装订架"
+        ],
+        [
+          "L1-HALL",
+          "会议和分享厅",
+          [
+            -5.09,
+            -4.99,
+            4.4,
+            2.12
+          ],
+          "移动桌椅、低台、屏幕、讲台、显示模型。附小礼堂年代备选陈设独立"
+        ],
+        [
+          "L1-OPEN",
+          "北侧过道展架",
+          [
+            -5.09,
+            2.12,
+            4.4,
+            4.99
+          ],
+          "连续门廊、展板、轻陈设，预留主通行净宽"
+        ],
+        [
+          "L1-STAIR",
+          "楼梯及平台",
+          [
+            4.4,
+            1.64,
+            8.54,
+            4.99
+          ],
+          "实体折返梯、墙扶手、踏步收口"
+        ],
+        [
+          "L1-SERVICE",
+          "后勤及设备",
+          [
+            4.4,
+            -4.99,
+            8.54,
+            -1.42
+          ],
+          "文件柜、配线柜、清洁与设备设施"
+        ]
+      ],
+      "route": [
+        [
+          -8.72,
+          0.0
+        ],
+        [
+          -6.63,
+          0.0
+        ],
+        [
+          -3.89,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          3.49,
+          0.0
+        ],
+        [
+          5.23,
+          0.0
+        ],
+        [
+          5.23,
+          1.98
+        ]
+      ]
+    },
+    "L2": {
+      "extent": [
+        -7.64,
+        -3.73,
+        8.5,
+        3.73
+      ],
+      "names": [
+        [
+          "L2-WEST",
+          "集中办公与阅图",
+          [
+            -7.49,
+            -3.58,
+            -1.29,
+            1.22
+          ],
+          "连续案台、电脑模型、椅背、可编辑柜体"
+        ],
+        [
+          "L2-DATA",
+          "模型处理与记录",
+          [
+            -1.29,
+            -3.58,
+            3.6,
+            1.22
+          ],
+          "数据工作站、图架、电器柜和资料柜"
+        ],
+        [
+          "L2-MEETING",
+          "小组讨论",
+          [
+            -7.49,
+            1.22,
+            -2.17,
+            3.58
+          ],
+          "8–10 席桌椅、便携白板、侧边书橱"
+        ],
+        [
+          "L2-STAIR",
+          "楼梯口",
+          [
+            4.4,
+            1.64,
+            8.35,
+            3.58
+          ],
+          "楼梯平台、联排扶手、护边、顶面洞口"
+        ],
+        [
+          "L2-STORE",
+          "器材、文印与高柜",
+          [
+            3.6,
+            -3.58,
+            8.35,
+            1.22
+          ],
+          "文印桌、收纳柜、设备支承"
+        ]
+      ],
+      "route": [
+        [
+          -6.1,
+          1.42
+        ],
+        [
+          -2.03,
+          2.64
+        ],
+        [
+          1.95,
+          2.64
+        ],
+        [
+          4.13,
+          2.64
+        ],
+        [
+          5.23,
+          1.98
+        ]
+      ]
+    }
+  },
+  "historic_seats_study": {
+    "spaces_contact_id": "L1-HALL",
+    "rows": 6,
+    "pattern_per_row": [
+      4,
+      4
+    ],
+    "candidate_chairs": 48,
+    "main_aisle_m": 1.18,
+    "pitch_m": 0.91,
+    "low_stage_display_m": 0.18,
+    "historic_capacity_verified": false,
+    "normal_render_default": false,
+    "design_only": "Separate historical visualization furniture and low dais, based on primary-school assembly function."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "proto_id": "SYSU-SC-B3-B1",
+  "region_id": "B3A-01",
+  "status": "isolated_prototype_pending_human_acceptance",
+  "horizontal_crs": "EPSG:32649",
+  "vertical_datum": "EGM2008",
+  "vertical_crs": "EPSG:3855",
+  "h0_display_m": 0.0,
+  "terrain_context_m": 42.0,
+  "building": {
+    "part_id": "SYSU-SC-DRAFT-PART-000128",
+    "geometry_revision": "SYSU-SC-DRAFT-GEOM-000128-R001",
+    "base_status": "perimeter_dem_preview_pending_review",
+    "base_precision_decimals": 2
+  },
+  "unresolved_parts": ["SYSU-SC-DRAFT-PART-000279", "SYSU-SC-DRAFT-PART-000062"],
+  "roads": [
+    {"way_id": "way/301016542", "width_m": 5.0, "expected_highway": "residential"},
+    {"way_id": "way/301016481", "width_m": 3.5, "expected_highway": "service"},
+    {"way_id": "way/301016547", "width_m": 3.5, "expected_highway": "service"}
+  ],
+  "road_max_station_spacing_m": 5.0,
+  "lake_id": "way/262345157",
+  "shoreline_symbol_width_m": 1.4,
+  "square_id": "way/262345156",
+  "sections": [
+    {"id": "S1", "name": "建筑—道路", "a_xy": [400, 96], "b_xy": [630, 96]},
+    {"id": "S2", "name": "道路—湖岸", "a_xy": [532, -171], "b_xy": [532, -42]},
+    {"id": "S3", "name": "广场—地形", "a_xy": [565, -13], "b_xy": [665, -13]}
+  ],
+  "section_dem_corridor_m_each_side": 16.0,
+  "readback_tolerance_m": 0.001
+}

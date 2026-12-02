@@ -1,0 +1,2792 @@
+{
+  "part_count": 296,
+  "missing_footprints": [
+    {
+      "issue_id": "B1/science-2/missing-footprint",
+      "part_id": "SYSU-SC-DRAFT-PART-000297",
+      "local_xyz": [
+        -225.07328792172484,
+        -553.1410171487369,
+        11.492685886010632
+      ],
+      "status": "address_locator_preview_only"
+    }
+  ],
+  "frozen_inputs_sha256": {
+    "空间标定/V02/M2-全校园体量/校内空间数据.json": "c139e9b79a892e76b98ff579430db40c4d589ebb754d5189f21005cc3f067947",
+    "空间标定/V02/M2-全校园体量/体量来源与接地.json": "da54bf8e7df377b7c590b3cdeac011bdd49590bc28e64b82897e6832ab2c5415",
+    "空间标定/V02/M2-全校园体量/校园场景数据.json.gz": "f7b387b6360950aa311e2fb961c7c57610c5cbb7a3a2fb26024a7b09198f57f7",
+    "空间标定/V02/M2-全校园体量/输入输出哈希清单.json": "4ae1e580620336cd77340c59faf5829f66e32c58b8d4ed18f912ad3a411fb713",
+    "空间标定/V02/M2-B3-B1/terrain_surface.py": "e8b4536290568c45d28ec28420fe7622c5e9201adcf52365c16d3cf0eaad66b0",
+    "空间标定/V02/M2-B1/building_registry_b1_1_draft.sqlite": "6f995f546840affc4418d0faef3d54d9fb704fcd388469d01e07a129e083e49b"
+  },
+  "parts": [
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000001",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000001-R001",
+      "osm_id": "way/262345161",
+      "part_id": "SYSU-SC-DRAFT-PART-000001",
+      "name": "英东体育馆",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000002",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000002-R001",
+      "osm_id": "way/300917764",
+      "part_id": "SYSU-SC-DRAFT-PART-000002",
+      "name": "善衡堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "02",
+      "owner": "martin",
+      "directory": "批次02/000002_善衡堂",
+      "review_file": "批次02/000002_善衡堂/模型交付记录.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000003",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000003-R001",
+      "osm_id": "way/300957327",
+      "part_id": "SYSU-SC-DRAFT-PART-000003",
+      "name": "格兰堂",
+      "baseline": "frozen_massing",
+      "state": "existing_white_model",
+      "directory": "../格兰堂立面接地与船模复核"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000004",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000004-R001",
+      "osm_id": "way/300957332",
+      "part_id": "SYSU-SC-DRAFT-PART-000004",
+      "name": "马丁堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "01",
+      "owner": "martin",
+      "directory": "批次01/000004_马丁堂",
+      "review_file": "批次01/000004_马丁堂/模型交付记录.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000005",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000005-R001",
+      "osm_id": "way/300957333",
+      "part_id": "SYSU-SC-DRAFT-PART-000005",
+      "name": "南校园建筑 005",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000006",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000006-R001",
+      "osm_id": "way/300957334",
+      "part_id": "SYSU-SC-DRAFT-PART-000006",
+      "name": "物理科学与工程技术学院",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000007",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000007-R001",
+      "osm_id": "way/300957335",
+      "part_id": "SYSU-SC-DRAFT-PART-000007",
+      "name": "南校园建筑 007",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000008",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000008-R001",
+      "osm_id": "way/300957336",
+      "part_id": "SYSU-SC-DRAFT-PART-000008",
+      "name": "激光光学大楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000009",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000009-R001",
+      "osm_id": "way/300957337",
+      "part_id": "SYSU-SC-DRAFT-PART-000009",
+      "name": "陆佑堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "02",
+      "owner": "huai",
+      "directory": "批次02/000009_陆佑堂",
+      "review_file": "批次02/000009_陆佑堂/模型交付与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000010",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000010-R001",
+      "osm_id": "way/300957338",
+      "part_id": "SYSU-SC-DRAFT-PART-000010",
+      "name": "伍舜德图书馆",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "01",
+      "owner": "root",
+      "directory": "批次01/000010_伍舜德图书馆",
+      "review_file": "批次01/000010_伍舜德图书馆/建模与验收.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000011",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000011-R001",
+      "osm_id": "way/300957339",
+      "part_id": "SYSU-SC-DRAFT-PART-000011",
+      "name": "伍沾德堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "05",
+      "owner": "huai",
+      "directory": "批次05/000011_伍沾德堂",
+      "review_file": "批次05/000011_伍沾德堂/模型交付与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000012",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000012-R001",
+      "osm_id": "way/300957340",
+      "part_id": "SYSU-SC-DRAFT-PART-000012",
+      "name": "哲生堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "04",
+      "owner": "huai",
+      "directory": "批次04/000012_哲生堂",
+      "review_file": "批次04/000012_哲生堂/模型交付与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000013",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000013-R001",
+      "osm_id": "way/300957341",
+      "part_id": "SYSU-SC-DRAFT-PART-000013",
+      "name": "572",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000014",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000014-R001",
+      "osm_id": "way/300957342",
+      "part_id": "SYSU-SC-DRAFT-PART-000014",
+      "name": "南校园建筑 014",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000015",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000015-R001",
+      "osm_id": "way/300957343",
+      "part_id": "SYSU-SC-DRAFT-PART-000015",
+      "name": "南校园建筑 015",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000016",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000016-R001",
+      "osm_id": "way/300957344",
+      "part_id": "SYSU-SC-DRAFT-PART-000016",
+      "name": "南校园建筑 016",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000017",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000017-R001",
+      "osm_id": "way/300957345",
+      "part_id": "SYSU-SC-DRAFT-PART-000017",
+      "name": "南校园建筑 017",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000018",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000018-R001",
+      "osm_id": "way/300957346",
+      "part_id": "SYSU-SC-DRAFT-PART-000018",
+      "name": "南校园建筑 018",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000019",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000019-R001",
+      "osm_id": "way/300957347",
+      "part_id": "SYSU-SC-DRAFT-PART-000019",
+      "name": "南校园建筑 019",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000020",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000020-R001",
+      "osm_id": "way/300957348",
+      "part_id": "SYSU-SC-DRAFT-PART-000020",
+      "name": "南校园建筑 020",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000021",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000021-R001",
+      "osm_id": "way/300957349",
+      "part_id": "SYSU-SC-DRAFT-PART-000021",
+      "name": "南校园建筑 021",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000022",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000022-R001",
+      "osm_id": "way/300957350",
+      "part_id": "SYSU-SC-DRAFT-PART-000022",
+      "name": "南校园建筑 022",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000023",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000023-R001",
+      "osm_id": "way/300957351",
+      "part_id": "SYSU-SC-DRAFT-PART-000023",
+      "name": "南校园建筑 023",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000024",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000024-R001",
+      "osm_id": "way/300957353",
+      "part_id": "SYSU-SC-DRAFT-PART-000024",
+      "name": "南校园建筑 024",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000025",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000025-R001",
+      "osm_id": "way/300957355",
+      "part_id": "SYSU-SC-DRAFT-PART-000025",
+      "name": "南校园建筑 025",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000026",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000026-R001",
+      "osm_id": "way/300957356",
+      "part_id": "SYSU-SC-DRAFT-PART-000026",
+      "name": "南校园建筑 026",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000027",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000027-R001",
+      "osm_id": "way/300957357",
+      "part_id": "SYSU-SC-DRAFT-PART-000027",
+      "name": "南校园建筑 027",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000028",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000028-R001",
+      "osm_id": "way/300957358",
+      "part_id": "SYSU-SC-DRAFT-PART-000028",
+      "name": "南校园建筑 028",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000029",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000029-R001",
+      "osm_id": "way/300957359",
+      "part_id": "SYSU-SC-DRAFT-PART-000029",
+      "name": "南校园建筑 029",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000030",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000030-R001",
+      "osm_id": "way/300957360",
+      "part_id": "SYSU-SC-DRAFT-PART-000030",
+      "name": "南校园建筑 030",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000031",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000031-R001",
+      "osm_id": "way/300957361",
+      "part_id": "SYSU-SC-DRAFT-PART-000031",
+      "name": "南校园建筑 031",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000032",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000032-R001",
+      "osm_id": "way/300957362",
+      "part_id": "SYSU-SC-DRAFT-PART-000032",
+      "name": "南校园建筑 032",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000033",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000033-R001",
+      "osm_id": "way/300957363",
+      "part_id": "SYSU-SC-DRAFT-PART-000033",
+      "name": "南校园建筑 033",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000034",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000034-R001",
+      "osm_id": "way/300957364",
+      "part_id": "SYSU-SC-DRAFT-PART-000034",
+      "name": "南校园建筑 034",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000035",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000035-R001",
+      "osm_id": "way/300957368",
+      "part_id": "SYSU-SC-DRAFT-PART-000035",
+      "name": "南校园建筑 035",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000036",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000036-R001",
+      "osm_id": "way/300957375",
+      "part_id": "SYSU-SC-DRAFT-PART-000036",
+      "name": "南校园建筑 036",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000037",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000037-R001",
+      "osm_id": "way/301056119",
+      "part_id": "SYSU-SC-DRAFT-PART-000037",
+      "name": "丰盛堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "06",
+      "owner": "/root/huai",
+      "directory": "批次06/000037_丰盛堂",
+      "review_file": "批次06/000037_丰盛堂/模型交付与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000038",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000038-R001",
+      "osm_id": "way/301056120",
+      "part_id": "SYSU-SC-DRAFT-PART-000038",
+      "name": "岭南堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "03",
+      "owner": "root",
+      "directory": "批次03/000038_岭南堂",
+      "review_file": "批次03/000038_岭南堂/模型交付与复验.md",
+      "active_model_directory": "批次03雕塑修订/000038_岭南堂",
+      "active_asset_review": "批次03雕塑修订/第三批雕塑修订交接.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000039",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000039-R001",
+      "osm_id": "way/301102109",
+      "part_id": "SYSU-SC-DRAFT-PART-000039",
+      "name": "南校园建筑 039",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000040",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000040-R001",
+      "osm_id": "way/301102110",
+      "part_id": "SYSU-SC-DRAFT-PART-000040",
+      "name": "中山大学出版社",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000041",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000041-R001",
+      "osm_id": "way/301102111",
+      "part_id": "SYSU-SC-DRAFT-PART-000041",
+      "name": "南校园建筑 041",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000042",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000042-R001",
+      "osm_id": "way/301102112",
+      "part_id": "SYSU-SC-DRAFT-PART-000042",
+      "name": "南校园建筑 042",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000043",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000043-R001",
+      "osm_id": "way/301102113",
+      "part_id": "SYSU-SC-DRAFT-PART-000043",
+      "name": "数学楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000044",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000044-R001",
+      "osm_id": "way/301102114",
+      "part_id": "SYSU-SC-DRAFT-PART-000044",
+      "name": "南校园建筑 044",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000045",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000045-R001",
+      "osm_id": "way/301102115",
+      "part_id": "SYSU-SC-DRAFT-PART-000045",
+      "name": "南校园建筑 045",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000046",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000046-R001",
+      "osm_id": "way/301102116",
+      "part_id": "SYSU-SC-DRAFT-PART-000046",
+      "name": "南校园建筑 046",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000047",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000047-R001",
+      "osm_id": "way/301102117",
+      "part_id": "SYSU-SC-DRAFT-PART-000047",
+      "name": "南草坪咖啡厅",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000048",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000048-R001",
+      "osm_id": "way/301102118",
+      "part_id": "SYSU-SC-DRAFT-PART-000048",
+      "name": "南校园建筑 048",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000049",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000049-R001",
+      "osm_id": "way/301102119",
+      "part_id": "SYSU-SC-DRAFT-PART-000049",
+      "name": "中大学人馆",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000050",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000050-R001",
+      "osm_id": "way/301102120",
+      "part_id": "SYSU-SC-DRAFT-PART-000050",
+      "name": "第二教学楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000051",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000051-R001",
+      "osm_id": "way/301102121",
+      "part_id": "SYSU-SC-DRAFT-PART-000051",
+      "name": "荣光堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "03",
+      "owner": "martin",
+      "directory": "批次03/000051_荣光堂",
+      "review_file": "批次03/000051_荣光堂/模型交付记录.md",
+      "active_model_directory": "批次03雕塑修订/000051_荣光堂",
+      "active_asset_review": "批次03雕塑修订/第三批雕塑修订交接.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000052",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000052-R001",
+      "osm_id": "way/301102122",
+      "part_id": "SYSU-SC-DRAFT-PART-000052",
+      "name": "陈嘉庚堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "04",
+      "owner": "blackstone",
+      "directory": "批次04/000052_陈嘉庚堂",
+      "review_file": "批次04/000052_陈嘉庚堂/建模与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000053",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000053-R001",
+      "osm_id": "way/301183597",
+      "part_id": "SYSU-SC-DRAFT-PART-000053",
+      "name": "南校园建筑 053",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000054",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000054-R001",
+      "osm_id": "way/301183598",
+      "part_id": "SYSU-SC-DRAFT-PART-000054",
+      "name": "南校园建筑 054",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000055",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000055-R001",
+      "osm_id": "way/301183599",
+      "part_id": "SYSU-SC-DRAFT-PART-000055",
+      "name": "南校园建筑 055",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000056",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000056-R001",
+      "osm_id": "way/301183600",
+      "part_id": "SYSU-SC-DRAFT-PART-000056",
+      "name": "南校园建筑 056",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000057",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000057-R001",
+      "osm_id": "way/301183601",
+      "part_id": "SYSU-SC-DRAFT-PART-000057",
+      "name": "南校园建筑 057",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000058",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000058-R001",
+      "osm_id": "way/301183602",
+      "part_id": "SYSU-SC-DRAFT-PART-000058",
+      "name": "南校园建筑 058",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000059",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000059-R001",
+      "osm_id": "way/301183603",
+      "part_id": "SYSU-SC-DRAFT-PART-000059",
+      "name": "南校园建筑 059",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000060",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000060-R001",
+      "osm_id": "way/301183604",
+      "part_id": "SYSU-SC-DRAFT-PART-000060",
+      "name": "南校园建筑 060",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000061",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000061-R001",
+      "osm_id": "way/301183605",
+      "part_id": "SYSU-SC-DRAFT-PART-000061",
+      "name": "南校园建筑 061",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000279",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000062-R001",
+      "osm_id": "way/301183606",
+      "part_id": "SYSU-SC-DRAFT-PART-000062",
+      "name": "109 栋学五饭堂与宿舍",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000063",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000063-R001",
+      "osm_id": "way/301183607",
+      "part_id": "SYSU-SC-DRAFT-PART-000063",
+      "name": "南校园建筑 063",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000064",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000064-R001",
+      "osm_id": "way/301183608",
+      "part_id": "SYSU-SC-DRAFT-PART-000064",
+      "name": "南校园建筑 064",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000065",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000065-R001",
+      "osm_id": "way/301183612",
+      "part_id": "SYSU-SC-DRAFT-PART-000065",
+      "name": "东区173",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000066",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000066-R001",
+      "osm_id": "way/301183613",
+      "part_id": "SYSU-SC-DRAFT-PART-000066",
+      "name": "东区180",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000067",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000067-R001",
+      "osm_id": "way/301184027",
+      "part_id": "SYSU-SC-DRAFT-PART-000067",
+      "name": "政治与公共管理学院",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000068",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000068-R001",
+      "osm_id": "way/301184028",
+      "part_id": "SYSU-SC-DRAFT-PART-000068",
+      "name": "爪哇堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "03",
+      "owner": "huai",
+      "directory": "批次03/000068_爪哇堂",
+      "review_file": "批次03/000068_爪哇堂/模型交付与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000069",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000069-R001",
+      "osm_id": "way/301184029",
+      "part_id": "SYSU-SC-DRAFT-PART-000069",
+      "name": "南校园建筑 069",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000070",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000070-R001",
+      "osm_id": "way/301319400",
+      "part_id": "SYSU-SC-DRAFT-PART-000070",
+      "name": "中文堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "05",
+      "owner": "root",
+      "directory": "批次05/000070_中文堂",
+      "review_file": "批次05/000070_中文堂/模型交付与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000071",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000071-R001",
+      "osm_id": "way/301319421",
+      "part_id": "SYSU-SC-DRAFT-PART-000071",
+      "name": "哲学楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000072",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000072-R001",
+      "osm_id": "way/301319434",
+      "part_id": "SYSU-SC-DRAFT-PART-000072",
+      "name": "学生饭堂",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000073",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000073-R001",
+      "osm_id": "way/301319439",
+      "part_id": "SYSU-SC-DRAFT-PART-000073",
+      "name": "南校园建筑 073",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000074",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000074-R001",
+      "osm_id": "way/301319441",
+      "part_id": "SYSU-SC-DRAFT-PART-000074",
+      "name": "高等继续教育学院",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000075",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000075-R001",
+      "osm_id": "way/301319442",
+      "part_id": "SYSU-SC-DRAFT-PART-000075",
+      "name": "532",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000076",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000076-R001",
+      "osm_id": "way/301319448",
+      "part_id": "SYSU-SC-DRAFT-PART-000076",
+      "name": "533",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000077",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000077-R001",
+      "osm_id": "way/301319450",
+      "part_id": "SYSU-SC-DRAFT-PART-000077",
+      "name": "南校园建筑 077",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000078",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000078-R001",
+      "osm_id": "way/301319452",
+      "part_id": "SYSU-SC-DRAFT-PART-000078",
+      "name": "南校园建筑 078",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000079",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000079-R001",
+      "osm_id": "way/301319454",
+      "part_id": "SYSU-SC-DRAFT-PART-000079",
+      "name": "南校园建筑 079",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000080",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000080-R001",
+      "osm_id": "way/301319457",
+      "part_id": "SYSU-SC-DRAFT-PART-000080",
+      "name": "南校园建筑 080",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000081",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000081-R001",
+      "osm_id": "way/301319459",
+      "part_id": "SYSU-SC-DRAFT-PART-000081",
+      "name": "南校园建筑 081",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000082",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000082-R001",
+      "osm_id": "way/301319463",
+      "part_id": "SYSU-SC-DRAFT-PART-000082",
+      "name": "南校园建筑 082",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000083",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000083-R001",
+      "osm_id": "way/301319465",
+      "part_id": "SYSU-SC-DRAFT-PART-000083",
+      "name": "英东田径场南缘西段",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000084",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000084-R001",
+      "osm_id": "way/301319466",
+      "part_id": "SYSU-SC-DRAFT-PART-000084",
+      "name": "南校园建筑 084",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000085",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000085-R001",
+      "osm_id": "way/301319468",
+      "part_id": "SYSU-SC-DRAFT-PART-000085",
+      "name": "南校园建筑 085",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000086",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000086-R001",
+      "osm_id": "way/301319469",
+      "part_id": "SYSU-SC-DRAFT-PART-000086",
+      "name": "南校园建筑 086",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000087",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000087-R001",
+      "osm_id": "way/301319470",
+      "part_id": "SYSU-SC-DRAFT-PART-000087",
+      "name": "南校园建筑 087",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000088",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000088-R001",
+      "osm_id": "way/301319472",
+      "part_id": "SYSU-SC-DRAFT-PART-000088",
+      "name": "南校园建筑 088",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000089",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000089-R001",
+      "osm_id": "way/301319473",
+      "part_id": "SYSU-SC-DRAFT-PART-000089",
+      "name": "南校园建筑 089",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000090",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000090-R001",
+      "osm_id": "way/301319475",
+      "part_id": "SYSU-SC-DRAFT-PART-000090",
+      "name": "南校园建筑 090",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000091",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000091-R001",
+      "osm_id": "way/301319477",
+      "part_id": "SYSU-SC-DRAFT-PART-000091",
+      "name": "黑石屋",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "01",
+      "owner": "blackstone",
+      "directory": "批次01/000091_黑石屋",
+      "review_file": "批次01/000091_黑石屋/建模与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000092",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000092-R001",
+      "osm_id": "way/301319479",
+      "part_id": "SYSU-SC-DRAFT-PART-000092",
+      "name": "英东田径场南缘东段",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000093",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000093-R001",
+      "osm_id": "way/301319481",
+      "part_id": "SYSU-SC-DRAFT-PART-000093",
+      "name": "南校园建筑 093",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000094",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000094-R001",
+      "osm_id": "way/301319483",
+      "part_id": "SYSU-SC-DRAFT-PART-000094",
+      "name": "外国语学院",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000095",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000095-R001",
+      "osm_id": "way/301319484",
+      "part_id": "SYSU-SC-DRAFT-PART-000095",
+      "name": "南校园建筑 095",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000096",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000096-R001",
+      "osm_id": "way/301319489",
+      "part_id": "SYSU-SC-DRAFT-PART-000096",
+      "name": "校工会",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000097",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000097-R001",
+      "osm_id": "way/301319492",
+      "part_id": "SYSU-SC-DRAFT-PART-000097",
+      "name": "南校园建筑 097",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000098",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000098-R001",
+      "osm_id": "way/301319493",
+      "part_id": "SYSU-SC-DRAFT-PART-000098",
+      "name": "法学院",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000099",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000099-R001",
+      "osm_id": "way/301319495",
+      "part_id": "SYSU-SC-DRAFT-PART-000099",
+      "name": "南校园建筑 099",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000100",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000100-R001",
+      "osm_id": "way/301319496",
+      "part_id": "SYSU-SC-DRAFT-PART-000100",
+      "name": "南校园建筑 100",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000101",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000101-R001",
+      "osm_id": "way/301319498",
+      "part_id": "SYSU-SC-DRAFT-PART-000101",
+      "name": "南校园建筑 101",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000102",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000102-R001",
+      "osm_id": "way/301319499",
+      "part_id": "SYSU-SC-DRAFT-PART-000102",
+      "name": "中大科技园一期",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000103",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000103-R001",
+      "osm_id": "way/301319501",
+      "part_id": "SYSU-SC-DRAFT-PART-000103",
+      "name": "南校园建筑 103",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000104",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000104-R001",
+      "osm_id": "way/301319502",
+      "part_id": "SYSU-SC-DRAFT-PART-000104",
+      "name": "南校园建筑 104",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000105",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000105-R001",
+      "osm_id": "way/301319504",
+      "part_id": "SYSU-SC-DRAFT-PART-000105",
+      "name": "南校园建筑 105",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000106",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000106-R001",
+      "osm_id": "way/301319506",
+      "part_id": "SYSU-SC-DRAFT-PART-000106",
+      "name": "张弼士堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "04",
+      "owner": "root",
+      "directory": "批次04/000106_张弼士堂",
+      "review_file": "批次04/000106_张弼士堂/模型交付与复验.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000107",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000107-R001",
+      "osm_id": "way/301319508",
+      "part_id": "SYSU-SC-DRAFT-PART-000107",
+      "name": "南校园建筑 107",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000108",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000108-R001",
+      "osm_id": "way/301319509",
+      "part_id": "SYSU-SC-DRAFT-PART-000108",
+      "name": "南校园建筑 108",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000109",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000109-R001",
+      "osm_id": "way/301319511",
+      "part_id": "SYSU-SC-DRAFT-PART-000109",
+      "name": "南校园建筑 109",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000110",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000110-R001",
+      "osm_id": "way/301319512",
+      "part_id": "SYSU-SC-DRAFT-PART-000110",
+      "name": "南校园建筑 110",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000111",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000111-R001",
+      "osm_id": "way/301319514",
+      "part_id": "SYSU-SC-DRAFT-PART-000111",
+      "name": "南校园建筑 111",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000112",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000112-R001",
+      "osm_id": "way/301319515",
+      "part_id": "SYSU-SC-DRAFT-PART-000112",
+      "name": "南校园建筑 112",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000113",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000113-R001",
+      "osm_id": "way/301319517",
+      "part_id": "SYSU-SC-DRAFT-PART-000113",
+      "name": "中大科技园二期",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000114",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000114-R001",
+      "osm_id": "way/301319518",
+      "part_id": "SYSU-SC-DRAFT-PART-000114",
+      "name": "广寒宫",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "04",
+      "owner": "martin",
+      "directory": "批次04/000114_广寒宫",
+      "review_file": "批次04/000114_广寒宫/模型交付记录.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000115",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000115-R001",
+      "osm_id": "way/301319519",
+      "part_id": "SYSU-SC-DRAFT-PART-000115",
+      "name": "南校园建筑 115",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000116",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000116-R001",
+      "osm_id": "way/301319521",
+      "part_id": "SYSU-SC-DRAFT-PART-000116",
+      "name": "南校园建筑 116",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000117",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000117-R001",
+      "osm_id": "way/301319522",
+      "part_id": "SYSU-SC-DRAFT-PART-000117",
+      "name": "南校园建筑 117",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000118",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000118-R001",
+      "osm_id": "way/301319523",
+      "part_id": "SYSU-SC-DRAFT-PART-000118",
+      "name": "南校园建筑 118",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000119",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000119-R001",
+      "osm_id": "way/301319524",
+      "part_id": "SYSU-SC-DRAFT-PART-000119",
+      "name": "南校园建筑 119",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000120",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000120-R001",
+      "osm_id": "way/301319525",
+      "part_id": "SYSU-SC-DRAFT-PART-000120",
+      "name": "英东田径场南缘中段",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000121",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000121-R001",
+      "osm_id": "way/301319527",
+      "part_id": "SYSU-SC-DRAFT-PART-000121",
+      "name": "南校园建筑 121",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000122",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000122-R001",
+      "osm_id": "way/301319528",
+      "part_id": "SYSU-SC-DRAFT-PART-000122",
+      "name": "冼为坚堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "06",
+      "owner": "/root",
+      "directory": "批次06/000122_冼为坚堂",
+      "review_file": "批次06/000122_冼为坚堂/模型交付与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000123",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000123-R001",
+      "osm_id": "way/301319530",
+      "part_id": "SYSU-SC-DRAFT-PART-000123",
+      "name": "南校园建筑 123",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000124",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000124-R001",
+      "osm_id": "way/301319531",
+      "part_id": "SYSU-SC-DRAFT-PART-000124",
+      "name": "南校园建筑 124",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000125",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000125-R001",
+      "osm_id": "way/301319534",
+      "part_id": "SYSU-SC-DRAFT-PART-000125",
+      "name": "南校园建筑 125",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000126",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000126-R001",
+      "osm_id": "way/301319536",
+      "part_id": "SYSU-SC-DRAFT-PART-000126",
+      "name": "南校园建筑 126",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000127",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000127-R001",
+      "osm_id": "way/301319537",
+      "part_id": "SYSU-SC-DRAFT-PART-000127",
+      "name": "中大培训公寓",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000128",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000128-R001",
+      "osm_id": "way/301319539",
+      "part_id": "SYSU-SC-DRAFT-PART-000128",
+      "name": "南校园建筑 128",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000129",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000129-R001",
+      "osm_id": "way/301319540",
+      "part_id": "SYSU-SC-DRAFT-PART-000129",
+      "name": "怀士堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "01",
+      "owner": "huai",
+      "directory": "批次01/000129_怀士堂",
+      "review_file": "批次01/000129_怀士堂/制作说明.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000130",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000130-R001",
+      "osm_id": "way/301319545",
+      "part_id": "SYSU-SC-DRAFT-PART-000130",
+      "name": "东区168",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000131",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000131-R001",
+      "osm_id": "way/301319548",
+      "part_id": "SYSU-SC-DRAFT-PART-000131",
+      "name": "南校园建筑 131",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000132",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000132-R001",
+      "osm_id": "way/301319550",
+      "part_id": "SYSU-SC-DRAFT-PART-000132",
+      "name": "南校园建筑 132",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000133",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000133-R001",
+      "osm_id": "way/301319552",
+      "part_id": "SYSU-SC-DRAFT-PART-000133",
+      "name": "南校园建筑 133",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000134",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000134-R001",
+      "osm_id": "way/301319554",
+      "part_id": "SYSU-SC-DRAFT-PART-000134",
+      "name": "南校园建筑 134",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000135",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000135-R001",
+      "osm_id": "way/301319556",
+      "part_id": "SYSU-SC-DRAFT-PART-000135",
+      "name": "梁銶琚堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "05",
+      "owner": "martin",
+      "directory": "批次05/000135_梁銶琚堂",
+      "review_file": "批次05/000135_梁銶琚堂/模型交付记录.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000136",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000136-R001",
+      "osm_id": "way/301319558",
+      "part_id": "SYSU-SC-DRAFT-PART-000136",
+      "name": "永芳堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "02",
+      "owner": "root",
+      "directory": "批次02/000136_永芳堂",
+      "review_file": "批次02/000136_永芳堂/模型交付与复验.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000137",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000137-R001",
+      "osm_id": "way/301319562",
+      "part_id": "SYSU-SC-DRAFT-PART-000137",
+      "name": "研究生宿舍",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000138",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000138-R001",
+      "osm_id": "way/301319563",
+      "part_id": "SYSU-SC-DRAFT-PART-000138",
+      "name": "计算中心",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000139",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000139-R001",
+      "osm_id": "way/301319566",
+      "part_id": "SYSU-SC-DRAFT-PART-000139",
+      "name": "陈寅恪故居",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "02",
+      "owner": "blackstone",
+      "directory": "批次02/000139_陈寅恪故居",
+      "review_file": "批次02/000139_陈寅恪故居/建模与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000140",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000140-R001",
+      "osm_id": "way/301426268",
+      "part_id": "SYSU-SC-DRAFT-PART-000140",
+      "name": "生命科学学院",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000141",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000141-R001",
+      "osm_id": "way/301426269",
+      "part_id": "SYSU-SC-DRAFT-PART-000141",
+      "name": "曾宪梓堂北院",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000142",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000142-R001",
+      "osm_id": "way/301426270",
+      "part_id": "SYSU-SC-DRAFT-PART-000142",
+      "name": "南校园建筑 142",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000143",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000143-R001",
+      "osm_id": "way/301426275",
+      "part_id": "SYSU-SC-DRAFT-PART-000143",
+      "name": "南校园建筑 143",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000144",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000144-R001",
+      "osm_id": "way/301426276",
+      "part_id": "SYSU-SC-DRAFT-PART-000144",
+      "name": "南校园建筑 144",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000145",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000145-R001",
+      "osm_id": "way/301426277",
+      "part_id": "SYSU-SC-DRAFT-PART-000145",
+      "name": "南校园建筑 145",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000146",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000146-R001",
+      "osm_id": "way/301426278",
+      "part_id": "SYSU-SC-DRAFT-PART-000146",
+      "name": "南校园建筑 146",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000147",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000147-R001",
+      "osm_id": "way/301426279",
+      "part_id": "SYSU-SC-DRAFT-PART-000147",
+      "name": "南校园建筑 147",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000148",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000148-R001",
+      "osm_id": "way/301426280",
+      "part_id": "SYSU-SC-DRAFT-PART-000148",
+      "name": "南校园建筑 148",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000149",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000149-R001",
+      "osm_id": "way/301426281",
+      "part_id": "SYSU-SC-DRAFT-PART-000149",
+      "name": "南校园建筑 149",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000150",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000150-R001",
+      "osm_id": "way/301426282",
+      "part_id": "SYSU-SC-DRAFT-PART-000150",
+      "name": "南校园建筑 150",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000151",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000151-R001",
+      "osm_id": "way/301426283",
+      "part_id": "SYSU-SC-DRAFT-PART-000151",
+      "name": "南校园建筑 151",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000152",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000152-R001",
+      "osm_id": "way/301426284",
+      "part_id": "SYSU-SC-DRAFT-PART-000152",
+      "name": "南校园建筑 152",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000153",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000153-R001",
+      "osm_id": "way/301426285",
+      "part_id": "SYSU-SC-DRAFT-PART-000153",
+      "name": "南校园建筑 153",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000154",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000154-R001",
+      "osm_id": "way/301426286",
+      "part_id": "SYSU-SC-DRAFT-PART-000154",
+      "name": "南校园建筑 154",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000155",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000155-R001",
+      "osm_id": "way/301426287",
+      "part_id": "SYSU-SC-DRAFT-PART-000155",
+      "name": "南校园建筑 155",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000156",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000156-R001",
+      "osm_id": "way/301426289",
+      "part_id": "SYSU-SC-DRAFT-PART-000156",
+      "name": "南校园建筑 156",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000157",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000157-R001",
+      "osm_id": "way/301426290",
+      "part_id": "SYSU-SC-DRAFT-PART-000157",
+      "name": "南校园建筑 157",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000158",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000158-R001",
+      "osm_id": "way/301426291",
+      "part_id": "SYSU-SC-DRAFT-PART-000158",
+      "name": "南校园建筑 158",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000159",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000159-R001",
+      "osm_id": "way/301426292",
+      "part_id": "SYSU-SC-DRAFT-PART-000159",
+      "name": "南校园建筑 159",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000160",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000160-R001",
+      "osm_id": "way/301426293",
+      "part_id": "SYSU-SC-DRAFT-PART-000160",
+      "name": "南校园建筑 160",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000161",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000161-R001",
+      "osm_id": "way/301426294",
+      "part_id": "SYSU-SC-DRAFT-PART-000161",
+      "name": "南校园建筑 161",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000162",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000162-R001",
+      "osm_id": "way/301426296",
+      "part_id": "SYSU-SC-DRAFT-PART-000162",
+      "name": "南校园建筑 162",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000163",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000163-R001",
+      "osm_id": "way/301426297",
+      "part_id": "SYSU-SC-DRAFT-PART-000163",
+      "name": "南校园建筑 163",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000164",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000164-R001",
+      "osm_id": "way/301426298",
+      "part_id": "SYSU-SC-DRAFT-PART-000164",
+      "name": "南校园建筑 164",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000165",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000165-R001",
+      "osm_id": "way/301426299",
+      "part_id": "SYSU-SC-DRAFT-PART-000165",
+      "name": "南校园建筑 165",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000166",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000166-R001",
+      "osm_id": "way/301426300",
+      "part_id": "SYSU-SC-DRAFT-PART-000166",
+      "name": "南校园建筑 166",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000167",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000167-R001",
+      "osm_id": "way/301426301",
+      "part_id": "SYSU-SC-DRAFT-PART-000167",
+      "name": "南校园建筑 167",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000168",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000168-R001",
+      "osm_id": "way/301426302",
+      "part_id": "SYSU-SC-DRAFT-PART-000168",
+      "name": "南校园建筑 168",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000169",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000169-R001",
+      "osm_id": "way/301426303",
+      "part_id": "SYSU-SC-DRAFT-PART-000169",
+      "name": "南校园建筑 169",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000170",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000170-R001",
+      "osm_id": "way/301426304",
+      "part_id": "SYSU-SC-DRAFT-PART-000170",
+      "name": "南校园建筑 170",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000171",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000171-R001",
+      "osm_id": "way/301426305",
+      "part_id": "SYSU-SC-DRAFT-PART-000171",
+      "name": "南校园建筑 171",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000172",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000172-R001",
+      "osm_id": "way/301426306",
+      "part_id": "SYSU-SC-DRAFT-PART-000172",
+      "name": "南校园建筑 172",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000173",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000173-R001",
+      "osm_id": "way/301426307",
+      "part_id": "SYSU-SC-DRAFT-PART-000173",
+      "name": "曾宪梓堂南院",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000174",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000174-R001",
+      "osm_id": "way/301426308",
+      "part_id": "SYSU-SC-DRAFT-PART-000174",
+      "name": "南校园建筑 174",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000175",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000175-R001",
+      "osm_id": "way/301426309",
+      "part_id": "SYSU-SC-DRAFT-PART-000175",
+      "name": "南校园建筑 175",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000176",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000176-R001",
+      "osm_id": "way/301426310",
+      "part_id": "SYSU-SC-DRAFT-PART-000176",
+      "name": "南校园建筑 176",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000177",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000177-R001",
+      "osm_id": "way/301426311",
+      "part_id": "SYSU-SC-DRAFT-PART-000177",
+      "name": "南校园建筑 177",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000178",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000178-R001",
+      "osm_id": "way/301426312",
+      "part_id": "SYSU-SC-DRAFT-PART-000178",
+      "name": "南校园建筑 178",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000179",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000179-R001",
+      "osm_id": "way/301426313",
+      "part_id": "SYSU-SC-DRAFT-PART-000179",
+      "name": "南校园建筑 179",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000180",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000180-R001",
+      "osm_id": "way/301426314",
+      "part_id": "SYSU-SC-DRAFT-PART-000180",
+      "name": "南校园建筑 180",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000181",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000181-R001",
+      "osm_id": "way/301426315",
+      "part_id": "SYSU-SC-DRAFT-PART-000181",
+      "name": "南校园建筑 181",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000182",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000182-R001",
+      "osm_id": "way/301426316",
+      "part_id": "SYSU-SC-DRAFT-PART-000182",
+      "name": "南校园建筑 182",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000183",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000183-R001",
+      "osm_id": "way/301426317",
+      "part_id": "SYSU-SC-DRAFT-PART-000183",
+      "name": "南校园建筑 183",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000184",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000184-R001",
+      "osm_id": "way/301426318",
+      "part_id": "SYSU-SC-DRAFT-PART-000184",
+      "name": "南校园建筑 184",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000185",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000185-R001",
+      "osm_id": "way/301426319",
+      "part_id": "SYSU-SC-DRAFT-PART-000185",
+      "name": "南校园建筑 185",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000186",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000186-R001",
+      "osm_id": "way/301426320",
+      "part_id": "SYSU-SC-DRAFT-PART-000186",
+      "name": "南校园建筑 186",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000187",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000187-R001",
+      "osm_id": "way/301426321",
+      "part_id": "SYSU-SC-DRAFT-PART-000187",
+      "name": "南校园建筑 187",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000188",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000188-R001",
+      "osm_id": "way/301426322",
+      "part_id": "SYSU-SC-DRAFT-PART-000188",
+      "name": "南校园建筑 188",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000189",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000189-R001",
+      "osm_id": "way/301426323",
+      "part_id": "SYSU-SC-DRAFT-PART-000189",
+      "name": "南校园建筑 189",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000190",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000190-R001",
+      "osm_id": "way/301426324",
+      "part_id": "SYSU-SC-DRAFT-PART-000190",
+      "name": "南校园建筑 190",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000191",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000191-R001",
+      "osm_id": "way/301426325",
+      "part_id": "SYSU-SC-DRAFT-PART-000191",
+      "name": "南校园建筑 191",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000192",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000192-R001",
+      "osm_id": "way/301426326",
+      "part_id": "SYSU-SC-DRAFT-PART-000192",
+      "name": "南校园建筑 192",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000193",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000193-R001",
+      "osm_id": "way/301426327",
+      "part_id": "SYSU-SC-DRAFT-PART-000193",
+      "name": "南校园建筑 193",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000194",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000194-R001",
+      "osm_id": "way/301426328",
+      "part_id": "SYSU-SC-DRAFT-PART-000194",
+      "name": "南校园建筑 194",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000195",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000195-R001",
+      "osm_id": "way/301426329",
+      "part_id": "SYSU-SC-DRAFT-PART-000195",
+      "name": "南校园建筑 195",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000196",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000196-R001",
+      "osm_id": "way/301426330",
+      "part_id": "SYSU-SC-DRAFT-PART-000196",
+      "name": "南校园建筑 196",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000197",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000197-R001",
+      "osm_id": "way/301426331",
+      "part_id": "SYSU-SC-DRAFT-PART-000197",
+      "name": "南校园建筑 197",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000198",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000198-R001",
+      "osm_id": "way/301426332",
+      "part_id": "SYSU-SC-DRAFT-PART-000198",
+      "name": "南校园建筑 198",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000199",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000199-R001",
+      "osm_id": "way/301426333",
+      "part_id": "SYSU-SC-DRAFT-PART-000199",
+      "name": "南校园建筑 199",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000200",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000200-R001",
+      "osm_id": "way/301426334",
+      "part_id": "SYSU-SC-DRAFT-PART-000200",
+      "name": "南校园建筑 200",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000201",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000201-R001",
+      "osm_id": "way/301426335",
+      "part_id": "SYSU-SC-DRAFT-PART-000201",
+      "name": "南校园建筑 201",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000202",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000202-R001",
+      "osm_id": "way/301426733",
+      "part_id": "SYSU-SC-DRAFT-PART-000202",
+      "name": "南校园建筑 202",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000203",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000203-R001",
+      "osm_id": "way/301426734",
+      "part_id": "SYSU-SC-DRAFT-PART-000203",
+      "name": "南校园建筑 203",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000204",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000204-R001",
+      "osm_id": "way/301426735",
+      "part_id": "SYSU-SC-DRAFT-PART-000204",
+      "name": "南校园建筑 204",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000205",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000205-R001",
+      "osm_id": "way/301426736",
+      "part_id": "SYSU-SC-DRAFT-PART-000205",
+      "name": "南校园建筑 205",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000206",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000206-R001",
+      "osm_id": "way/301426737",
+      "part_id": "SYSU-SC-DRAFT-PART-000206",
+      "name": "南校园建筑 206",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000207",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000207-R001",
+      "osm_id": "way/301426738",
+      "part_id": "SYSU-SC-DRAFT-PART-000207",
+      "name": "南校园建筑 207",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000208",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000208-R001",
+      "osm_id": "way/301426739",
+      "part_id": "SYSU-SC-DRAFT-PART-000208",
+      "name": "南校园建筑 208",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000209",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000209-R001",
+      "osm_id": "way/301426740",
+      "part_id": "SYSU-SC-DRAFT-PART-000209",
+      "name": "南校园建筑 209",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000210",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000210-R001",
+      "osm_id": "way/301426741",
+      "part_id": "SYSU-SC-DRAFT-PART-000210",
+      "name": "南校园建筑 210",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000211",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000211-R001",
+      "osm_id": "way/301426742",
+      "part_id": "SYSU-SC-DRAFT-PART-000211",
+      "name": "南校园建筑 211",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000212",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000212-R001",
+      "osm_id": "way/301426743",
+      "part_id": "SYSU-SC-DRAFT-PART-000212",
+      "name": "南校园建筑 212",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000213",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000213-R001",
+      "osm_id": "way/301426744",
+      "part_id": "SYSU-SC-DRAFT-PART-000213",
+      "name": "南校园建筑 213",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000214",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000214-R001",
+      "osm_id": "way/301426745",
+      "part_id": "SYSU-SC-DRAFT-PART-000214",
+      "name": "南校园建筑 214",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000215",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000215-R001",
+      "osm_id": "way/301426746",
+      "part_id": "SYSU-SC-DRAFT-PART-000215",
+      "name": "南校园建筑 215",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000216",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000216-R001",
+      "osm_id": "way/301426747",
+      "part_id": "SYSU-SC-DRAFT-PART-000216",
+      "name": "南校园建筑 216",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000217",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000217-R001",
+      "osm_id": "way/301426748",
+      "part_id": "SYSU-SC-DRAFT-PART-000217",
+      "name": "南校园建筑 217",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000218",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000218-R001",
+      "osm_id": "way/301470851",
+      "part_id": "SYSU-SC-DRAFT-PART-000218",
+      "name": "康乐园餐厅",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000219",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000219-R001",
+      "osm_id": "way/301470852",
+      "part_id": "SYSU-SC-DRAFT-PART-000219",
+      "name": "南校园建筑 219",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000220",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000220-R001",
+      "osm_id": "way/301470853",
+      "part_id": "SYSU-SC-DRAFT-PART-000220",
+      "name": "中山楼",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "06",
+      "owner": "/root/martin",
+      "directory": "批次06/000220_中山楼",
+      "review_file": "批次06/000220_中山楼/模型交付记录.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000221",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000221-R001",
+      "osm_id": "way/301470854",
+      "part_id": "SYSU-SC-DRAFT-PART-000221",
+      "name": "南校园建筑 221",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000222",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000222-R001",
+      "osm_id": "way/301470855",
+      "part_id": "SYSU-SC-DRAFT-PART-000222",
+      "name": "南校园建筑 222",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000223",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000223-R001",
+      "osm_id": "way/301470856",
+      "part_id": "SYSU-SC-DRAFT-PART-000223",
+      "name": "南校园建筑 223",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000224",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000224-R001",
+      "osm_id": "way/301470857",
+      "part_id": "SYSU-SC-DRAFT-PART-000224",
+      "name": "南校园建筑 224",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000225",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000225-R001",
+      "osm_id": "way/301470858",
+      "part_id": "SYSU-SC-DRAFT-PART-000225",
+      "name": "南校园建筑 225",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000226",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000226-R001",
+      "osm_id": "way/301470859",
+      "part_id": "SYSU-SC-DRAFT-PART-000226",
+      "name": "南校园建筑 226",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000227",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000227-R001",
+      "osm_id": "way/301470860",
+      "part_id": "SYSU-SC-DRAFT-PART-000227",
+      "name": "南校园建筑 227",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000228",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000228-R001",
+      "osm_id": "way/301470861",
+      "part_id": "SYSU-SC-DRAFT-PART-000228",
+      "name": "南校园建筑 228",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000229",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000229-R001",
+      "osm_id": "way/301470862",
+      "part_id": "SYSU-SC-DRAFT-PART-000229",
+      "name": "南校园建筑 229",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000230",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000230-R001",
+      "osm_id": "way/301470863",
+      "part_id": "SYSU-SC-DRAFT-PART-000230",
+      "name": "南校园建筑 230",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000231",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000231-R001",
+      "osm_id": "way/301470864",
+      "part_id": "SYSU-SC-DRAFT-PART-000231",
+      "name": "南校园建筑 231",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000232",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000232-R001",
+      "osm_id": "way/301470865",
+      "part_id": "SYSU-SC-DRAFT-PART-000232",
+      "name": "南校园建筑 232",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000233",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000233-R001",
+      "osm_id": "way/301470866",
+      "part_id": "SYSU-SC-DRAFT-PART-000233",
+      "name": "南校园建筑 233",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000234",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000234-R001",
+      "osm_id": "way/301470867",
+      "part_id": "SYSU-SC-DRAFT-PART-000234",
+      "name": "南校园建筑 234",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000235",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000235-R001",
+      "osm_id": "way/301470868",
+      "part_id": "SYSU-SC-DRAFT-PART-000235",
+      "name": "南校园建筑 235",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000236",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000236-R001",
+      "osm_id": "way/301470869",
+      "part_id": "SYSU-SC-DRAFT-PART-000236",
+      "name": "南校园建筑 236",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000237",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000237-R001",
+      "osm_id": "way/301470870",
+      "part_id": "SYSU-SC-DRAFT-PART-000237",
+      "name": "南校园建筑 237",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000238",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000238-R001",
+      "osm_id": "way/301470871",
+      "part_id": "SYSU-SC-DRAFT-PART-000238",
+      "name": "南校园建筑 238",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000239",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000239-R001",
+      "osm_id": "way/301470872",
+      "part_id": "SYSU-SC-DRAFT-PART-000239",
+      "name": "南校园建筑 239",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000240",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000240-R001",
+      "osm_id": "way/301470873",
+      "part_id": "SYSU-SC-DRAFT-PART-000240",
+      "name": "南校园建筑 240",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000241",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000241-R001",
+      "osm_id": "way/301470874",
+      "part_id": "SYSU-SC-DRAFT-PART-000241",
+      "name": "南校园建筑 241",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000242",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000242-R001",
+      "osm_id": "way/301470875",
+      "part_id": "SYSU-SC-DRAFT-PART-000242",
+      "name": "南校园建筑 242",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000243",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000243-R001",
+      "osm_id": "way/301470876",
+      "part_id": "SYSU-SC-DRAFT-PART-000243",
+      "name": "南校园建筑 243",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000244",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000244-R001",
+      "osm_id": "way/301470877",
+      "part_id": "SYSU-SC-DRAFT-PART-000244",
+      "name": "南校园建筑 244",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000245",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000245-R001",
+      "osm_id": "way/301470878",
+      "part_id": "SYSU-SC-DRAFT-PART-000245",
+      "name": "南校园建筑 245",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000246",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000246-R001",
+      "osm_id": "way/301470879",
+      "part_id": "SYSU-SC-DRAFT-PART-000246",
+      "name": "南校园建筑 246",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000247",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000247-R001",
+      "osm_id": "way/301470880",
+      "part_id": "SYSU-SC-DRAFT-PART-000247",
+      "name": "南校园建筑 247",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000248",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000248-R001",
+      "osm_id": "way/301470881",
+      "part_id": "SYSU-SC-DRAFT-PART-000248",
+      "name": "南校园建筑 248",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000249",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000249-R001",
+      "osm_id": "way/301470882",
+      "part_id": "SYSU-SC-DRAFT-PART-000249",
+      "name": "南校园建筑 249",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000250",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000250-R001",
+      "osm_id": "way/301470883",
+      "part_id": "SYSU-SC-DRAFT-PART-000250",
+      "name": "南校园建筑 250",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000251",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000251-R001",
+      "osm_id": "way/301470884",
+      "part_id": "SYSU-SC-DRAFT-PART-000251",
+      "name": "南校园建筑 251",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000252",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000252-R001",
+      "osm_id": "way/301470885",
+      "part_id": "SYSU-SC-DRAFT-PART-000252",
+      "name": "南校园建筑 252",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000253",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000253-R001",
+      "osm_id": "way/301470886",
+      "part_id": "SYSU-SC-DRAFT-PART-000253",
+      "name": "南校园建筑 253",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000254",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000254-R001",
+      "osm_id": "way/301470887",
+      "part_id": "SYSU-SC-DRAFT-PART-000254",
+      "name": "南校园建筑 254",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000255",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000255-R001",
+      "osm_id": "way/301470888",
+      "part_id": "SYSU-SC-DRAFT-PART-000255",
+      "name": "南校园建筑 255",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000256",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000256-R001",
+      "osm_id": "way/301470889",
+      "part_id": "SYSU-SC-DRAFT-PART-000256",
+      "name": "南校园建筑 256",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000257",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000257-R001",
+      "osm_id": "way/301470890",
+      "part_id": "SYSU-SC-DRAFT-PART-000257",
+      "name": "南校园建筑 257",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000258",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000258-R001",
+      "osm_id": "way/301470891",
+      "part_id": "SYSU-SC-DRAFT-PART-000258",
+      "name": "南校园建筑 258",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000259",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000259-R001",
+      "osm_id": "way/301470892",
+      "part_id": "SYSU-SC-DRAFT-PART-000259",
+      "name": "南校园建筑 259",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000260",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000260-R001",
+      "osm_id": "way/301470893",
+      "part_id": "SYSU-SC-DRAFT-PART-000260",
+      "name": "南校园建筑 260",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000261",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000261-R001",
+      "osm_id": "way/301470894",
+      "part_id": "SYSU-SC-DRAFT-PART-000261",
+      "name": "南校园建筑 261",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000262",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000262-R001",
+      "osm_id": "way/301470895",
+      "part_id": "SYSU-SC-DRAFT-PART-000262",
+      "name": "南校园建筑 262",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000263",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000263-R001",
+      "osm_id": "way/301470896",
+      "part_id": "SYSU-SC-DRAFT-PART-000263",
+      "name": "南校园建筑 263",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000264",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000264-R001",
+      "osm_id": "way/301470897",
+      "part_id": "SYSU-SC-DRAFT-PART-000264",
+      "name": "南校园建筑 264",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000265",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000265-R001",
+      "osm_id": "way/301470898",
+      "part_id": "SYSU-SC-DRAFT-PART-000265",
+      "name": "南校园建筑 265",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000266",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000266-R001",
+      "osm_id": "way/301470899",
+      "part_id": "SYSU-SC-DRAFT-PART-000266",
+      "name": "老年人活动中心",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000267",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000267-R001",
+      "osm_id": "way/301470900",
+      "part_id": "SYSU-SC-DRAFT-PART-000267",
+      "name": "教工活动中心",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000268",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000268-R001",
+      "osm_id": "way/301470901",
+      "part_id": "SYSU-SC-DRAFT-PART-000268",
+      "name": "新数学楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000269",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000269-R001",
+      "osm_id": "way/301470902",
+      "part_id": "SYSU-SC-DRAFT-PART-000269",
+      "name": "测试大楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000270",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000270-R001",
+      "osm_id": "way/301470904",
+      "part_id": "SYSU-SC-DRAFT-PART-000270",
+      "name": "贺丹青堂",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "05",
+      "owner": "blackstone",
+      "directory": "批次05/000270_贺丹青堂",
+      "review_file": "批次05/000270_贺丹青堂/建模与复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000271",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000271-R001",
+      "osm_id": "way/301470905",
+      "part_id": "SYSU-SC-DRAFT-PART-000271",
+      "name": "马文辉堂（生物博物馆）",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "03",
+      "owner": "blackstone",
+      "directory": "批次03/000271_马文辉堂（生物博物馆）",
+      "review_file": "批次03/000271_马文辉堂（生物博物馆）/建模与复核.md",
+      "active_model_directory": "批次03雕塑修订/000271_马文辉堂（生物博物馆）",
+      "active_asset_review": "批次03雕塑修订/第三批雕塑修订交接.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000272",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000272-R001",
+      "osm_id": "way/302260817",
+      "part_id": "SYSU-SC-DRAFT-PART-000272",
+      "name": "研究生饭堂",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000273",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000273-R001",
+      "osm_id": "way/406768509",
+      "part_id": "SYSU-SC-DRAFT-PART-000273",
+      "name": "紫荆园",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000274",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000274-R001",
+      "osm_id": "way/638998132",
+      "part_id": "SYSU-SC-DRAFT-PART-000274",
+      "name": "校友之家",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000275",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000275-R001",
+      "osm_id": "way/742063709",
+      "part_id": "SYSU-SC-DRAFT-PART-000275",
+      "name": "南校园建筑 275",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000276",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000276-R001",
+      "osm_id": "way/863183906",
+      "part_id": "SYSU-SC-DRAFT-PART-000276",
+      "name": "岭南学院",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000277",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000277-R001",
+      "osm_id": "way/947167402",
+      "part_id": "SYSU-SC-DRAFT-PART-000277",
+      "name": "新体育馆",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000278",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000278-R001",
+      "osm_id": "way/947167551",
+      "part_id": "SYSU-SC-DRAFT-PART-000278",
+      "name": "松涛园",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000279",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000279-R001",
+      "osm_id": "way/952731576",
+      "part_id": "SYSU-SC-DRAFT-PART-000279",
+      "name": "109 栋学五饭堂与宿舍",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000280",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000280-R001",
+      "osm_id": "way/952731604",
+      "part_id": "SYSU-SC-DRAFT-PART-000280",
+      "name": "五月餐厅",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000281",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000281-R001",
+      "osm_id": "way/977869352",
+      "part_id": "SYSU-SC-DRAFT-PART-000281",
+      "name": "南校园建筑 281",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000282",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000282-R001",
+      "osm_id": "way/1415928029",
+      "part_id": "SYSU-SC-DRAFT-PART-000282",
+      "name": "162栋",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000283",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000283-R001",
+      "osm_id": "way/1415928030",
+      "part_id": "SYSU-SC-DRAFT-PART-000283",
+      "name": "161栋",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000284",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000284-R001",
+      "osm_id": "way/1554041545",
+      "part_id": "SYSU-SC-DRAFT-PART-000284",
+      "name": "408栋生命科学楼1号楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000285",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000285-R001",
+      "osm_id": "way/1554041547",
+      "part_id": "SYSU-SC-DRAFT-PART-000285",
+      "name": "东北区398号小体块",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000286",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000286-R001",
+      "osm_id": "relation/4003088",
+      "part_id": "SYSU-SC-DRAFT-PART-000286",
+      "name": "北门东侧围合院楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000287",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000287-R001",
+      "osm_id": "relation/4003339",
+      "part_id": "SYSU-SC-DRAFT-PART-000287",
+      "name": "善思堂",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000288",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000288-R001",
+      "osm_id": "relation/4003340",
+      "part_id": "SYSU-SC-DRAFT-PART-000288",
+      "name": "南校园图书馆",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000289",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000289-R001",
+      "osm_id": "relation/4003341",
+      "part_id": "SYSU-SC-DRAFT-PART-000289",
+      "name": "地环大楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000290",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000290-R001",
+      "osm_id": "relation/4003342",
+      "part_id": "SYSU-SC-DRAFT-PART-000290",
+      "name": "春晖园",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000291",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000291-R001",
+      "osm_id": "relation/4003907",
+      "part_id": "SYSU-SC-DRAFT-PART-000291",
+      "name": "第一教学楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000292",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000292-R001",
+      "osm_id": "relation/4005804",
+      "part_id": "SYSU-SC-DRAFT-PART-000292",
+      "name": "第三教学楼",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000293",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000293-R001",
+      "osm_id": "relation/4005805",
+      "part_id": "SYSU-SC-DRAFT-PART-000293",
+      "name": "南校园建筑 293",
+      "baseline": "frozen_massing",
+      "state": "identity_to_check"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000294",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000294-R001",
+      "osm_id": "relation/4005806",
+      "part_id": "SYSU-SC-DRAFT-PART-000294",
+      "name": "文科大楼",
+      "baseline": "frozen_massing",
+      "state": "accepted_white_model",
+      "batch": "06",
+      "owner": "/root/blackstone",
+      "directory": "批次06/000294_文科大楼",
+      "review_file": "批次06/000294_文科大楼/白模交付与技术复核.md"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000295",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000295-R001",
+      "osm_id": "relation/4005807",
+      "part_id": "SYSU-SC-DRAFT-PART-000295",
+      "name": "熊德龙学生活动中心",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    },
+    {
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000296",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000296-R001",
+      "osm_id": "relation/4005809",
+      "part_id": "SYSU-SC-DRAFT-PART-000296",
+      "name": "逸夫文化艺术中心",
+      "baseline": "frozen_massing",
+      "state": "queued"
+    }
+  ]
+}

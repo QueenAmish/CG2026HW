@@ -1,0 +1,151 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000114",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000114",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000114-R001",
+  "osm_id": "way/301319518",
+  "role": "preview_massing_unapproved_source_height",
+  "nominal_relative_display_height_m": 9.35,
+  "height_display_method": "gba_candidate",
+  "height_evidence_ids": [
+    "SYSU-SC-DRAFT-HEIGHT-000123"
+  ],
+  "source_record_ids": [
+    "SRC/gba_v01/osm/301319518",
+    "SRC/osm_v01/way/301319518"
+  ],
+  "true_base_H_m": null,
+  "true_height_m": null,
+  "profile_approved": false,
+  "base_mode": "balanced_platform",
+  "original_outline_shown_in_main": true,
+  "alternate_reference": false,
+  "display_ground_contact_range_m": [
+    16.655526650743628,
+    16.655526650743635
+  ],
+  "display_roof_z_m": 26.005526650743633,
+  "display_outline_area_m2": 645.9288872545654,
+  "contact_plan_area_error_m2": 4.547473508864641e-13,
+  "analytical_contact_max_error_m": 3.552713678800501e-15,
+  "name": "广寒宫",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "frozen_plan": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          484.51796870783437,
+          -213.08802345162258
+        ],
+        [
+          526.3501059662085,
+          -212.1526665412821
+        ],
+        [
+          526.6954281968065,
+          -227.58035809313878
+        ],
+        [
+          484.8634219520027,
+          -228.526788524352
+        ],
+        [
+          484.51796870783437,
+          -213.08802345162258
+        ]
+      ]
+    ]
+  },
+  "frozen_plan_area_m2": 645.9288872545654,
+  "frozen_source_ids": [
+    "SRC/gba_v01/osm/301319518",
+    "SRC/osm_v01/way/301319518",
+    "SYSU-SC-DRAFT-GEOM-000114-R001",
+    "V01/校园显示地形"
+  ],
+  "context_terrain": "terrain_input.json.gz",
+  "nearby_buildings": [],
+  "nearby_roads": [
+    {
+      "osm_id": "way/301016451",
+      "name": null,
+      "geometry_local": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            613.9210255066864,
+            -211.69360328512266
+          ],
+          [
+            549.1369787321892,
+            -214.96259401738644
+          ]
+        ]
+      }
+    },
+    {
+      "osm_id": "way/301016519",
+      "name": null,
+      "geometry_local": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            548.784754817374,
+            -156.127253358718
+          ],
+          [
+            548.8456074727001,
+            -190.5932501796633
+          ],
+          [
+            549.1369787321892,
+            -214.96259401738644
+          ],
+          [
+            549.5934894453967,
+            -253.0784495989792
+          ],
+          [
+            553.1962816340383,
+            -267.09214124828577
+          ],
+          [
+            563.6593202472432,
+            -276.77671808516607
+          ]
+        ]
+      }
+    },
+    {
+      "osm_id": "way/638998129",
+      "name": null,
+      "geometry_local": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            498.8962348494679,
+            -147.8941591209732
+          ],
+          [
+            500.76602782181,
+            -204.83323707105592
+          ]
+        ]
+      }
+    }
+  ]
+}

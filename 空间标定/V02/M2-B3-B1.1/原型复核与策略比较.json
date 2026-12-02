@@ -1,0 +1,850 @@
+{
+  "input_archive_review": {
+    "archive": "M2-B3-B1_园东湖亲新广场_交付包.zip",
+    "archive_sha256": "a2bf6b2d23e98e3b2499c8456d24430dd7464daeb24edb6aeafb3c67097fd164",
+    "archive_entries": 76,
+    "entry_checksums_verified": 74,
+    "blender_reopened_from_extracted_copy": "5.2.3 LTS",
+    "objects_reopened": 53,
+    "original_matches_current_prototype": true
+  },
+  "selection_decision": {
+    "decision_id": "SYSU-SC-B3-PILOT-AREA-001",
+    "decision_status": "human_confirmed",
+    "decision_date": "2026-12-01",
+    "decision_source": "用户在 M2-B3-B1.1 项目决策中正式确认",
+    "selected_region_id": "B3A-01",
+    "selected_region_name": "园东湖—亲新广场",
+    "scope_reference": "M2-B3-A/gis/B3A-01.geojson",
+    "statistics_reference": "M2-B3-A/候选区域指标.json",
+    "scope_summary": {
+      "approximate_east_north_span_m": [
+        468,
+        366
+      ],
+      "approximate_area_ha": 16.5,
+      "registered_building_parts": 37,
+      "road_centerline_way_count": 24,
+      "water_id": "way/262345157",
+      "square_id": "way/262345156",
+      "geometry_checked_part_ids": [
+        "SYSU-SC-DRAFT-PART-000128",
+        "SYSU-SC-DRAFT-PART-000062",
+        "SYSU-SC-DRAFT-PART-000279"
+      ]
+    },
+    "active_display_profile": null,
+    "active_display_profile_status": "unapproved"
+  },
+  "prototype_check": {
+    "part_id": "SYSU-SC-DRAFT-PART-000128",
+    "geometry_revision": "SYSU-SC-DRAFT-GEOM-000128-R001",
+    "footprint_area_m2": 314.8533657761694,
+    "footprint_bounds_local_m": [
+      433.3059557459783,
+      88.35611532861367,
+      464.5884258192964,
+      107.1869509103708
+    ],
+    "building_readback_floor_vertex_count": 9,
+    "building_readback_floor_z_min_max_m": [
+      14.319999694824219,
+      14.319999694824219
+    ],
+    "display_base_z_m": 14.32,
+    "display_top_z_m": 17.834,
+    "grid_ground_spacing_at_site_ew_ns_m": [
+      28.46541762692086,
+      30.771346063106197
+    ],
+    "raw_pixel_centers_inside_footprint": 0,
+    "raw_pixels_touching_outline_area": [
+      {
+        "row": 19,
+        "col": 46,
+        "H_EGM2008_m": 14.260000228881836,
+        "center_xy_local_m": [
+          425.265553952544,
+          112.55191802885383
+        ],
+        "pixel_corners_local_xy_m": [
+          [
+            410.79255117836874,
+            127.71175906714052
+          ],
+          [
+            439.25441365735605,
+            128.15962338028476
+          ],
+          [
+            439.7385856511537,
+            97.39208870567381
+          ],
+          [
+            411.276664486737,
+            96.94422855880111
+          ]
+        ],
+        "center_inside_footprint": false,
+        "center_distance_to_outline_m": 17.292241869795834,
+        "overlap_area_m2": 0.9488201210318875,
+        "overlap_pct_of_footprint": 0.30135301831469313
+      },
+      {
+        "row": 19,
+        "col": 47,
+        "H_EGM2008_m": 14.210000038146973,
+        "center_xy_local_m": [
+          453.7274477016181,
+          112.99980740295723
+        ],
+        "pixel_corners_local_xy_m": [
+          [
+            439.25441365735605,
+            128.15962338028476
+          ],
+          [
+            467.7162799909711,
+            128.60754198255017
+          ],
+          [
+            468.20051067043096,
+            97.84000313933939
+          ],
+          [
+            439.7385856511537,
+            97.39208870567381
+          ]
+        ],
+        "center_inside_footprint": false,
+        "center_distance_to_outline_m": 7.125773308020434,
+        "overlap_area_m2": 151.95096627891564,
+        "overlap_pct_of_footprint": 48.2608676913234
+      },
+      {
+        "row": 20,
+        "col": 46,
+        "H_EGM2008_m": 14.420000076293945,
+        "center_xy_local_m": [
+          425.7496938451659,
+          81.78438589163125
+        ],
+        "pixel_corners_local_xy_m": [
+          [
+            411.276664486737,
+            96.94422855880111
+          ],
+          [
+            439.7385856511537,
+            97.39208870567381
+          ],
+          [
+            440.22275212768,
+            66.62455493910238
+          ],
+          [
+            411.7607722785324,
+            66.17669895943254
+          ]
+        ],
+        "center_inside_footprint": false,
+        "center_distance_to_outline_m": 12.378387918096205,
+        "overlap_area_m2": 37.66849956702373,
+        "overlap_pct_of_footprint": 11.963823055905467
+      },
+      {
+        "row": 20,
+        "col": 47,
+        "H_EGM2008_m": 13.699999809265137,
+        "center_xy_local_m": [
+          454.2116462793201,
+          82.23227109806612
+        ],
+        "pixel_corners_local_xy_m": [
+          [
+            439.7385856511537,
+            97.39208870567381
+          ],
+          [
+            468.20051067043096,
+            97.84000313933939
+          ],
+          [
+            468.68473583168816,
+            67.0724652055651
+          ],
+          [
+            440.22275212768,
+            66.62455493910238
+          ]
+        ],
+        "center_inside_footprint": false,
+        "center_distance_to_outline_m": 6.88883179835596,
+        "overlap_area_m2": 124.28507980919828,
+        "overlap_pct_of_footprint": 39.47395623445648
+      }
+    ],
+    "sampling": {
+      "inner": {
+        "radius_m": 35.0,
+        "centers_in_exterior_ring": 6,
+        "excluded_flags_may_overlap": {
+          "invalid": 0,
+          "outside_campus_cell": 0,
+          "building_cell": 4,
+          "water_cell": 0
+        },
+        "valid_native_pixels": 2,
+        "quadrants_occupied": 2,
+        "valid_indices_row_col_0_based": [
+          [
+            19,
+            48
+          ],
+          [
+            20,
+            48
+          ]
+        ],
+        "sample_egm2008_m": {
+          "min": 14.1899995803833,
+          "p10": 14.20199966430664,
+          "q1": 14.21999979019165,
+          "median": 14.25,
+          "q3": 14.28000020980835,
+          "p90": 14.29800033569336,
+          "max": 14.3100004196167,
+          "iqr": 0.06000041961669922,
+          "range": 0.12000083923339844
+        },
+        "failed_checks": [
+          "too_few_pixels",
+          "too_few_quadrants"
+        ],
+        "valid_source_pixels": [
+          {
+            "row": 19,
+            "col": 48,
+            "E_m": 735292.0277643193,
+            "N_m": 2556502.6423838288,
+            "H_EGM2008_m": 14.1899995803833,
+            "quadrant": "NE"
+          },
+          {
+            "row": 20,
+            "col": 48,
+            "E_m": 735292.5120215822,
+            "N_m": 2556471.874843356,
+            "H_EGM2008_m": 14.3100004196167,
+            "quadrant": "SE"
+          }
+        ],
+        "quadrants": [
+          "NE",
+          "SE"
+        ]
+      },
+      "outer": {
+        "radius_m": 60.0,
+        "centers_in_exterior_ring": 18,
+        "excluded_flags_may_overlap": {
+          "invalid": 0,
+          "outside_campus_cell": 0,
+          "building_cell": 4,
+          "water_cell": 0
+        },
+        "valid_native_pixels": 14,
+        "quadrants_occupied": 4,
+        "valid_indices_row_col_0_based": [
+          [
+            18,
+            45
+          ],
+          [
+            18,
+            46
+          ],
+          [
+            18,
+            47
+          ],
+          [
+            18,
+            48
+          ],
+          [
+            19,
+            45
+          ],
+          [
+            19,
+            48
+          ],
+          [
+            19,
+            49
+          ],
+          [
+            20,
+            45
+          ],
+          [
+            20,
+            48
+          ],
+          [
+            20,
+            49
+          ],
+          [
+            21,
+            45
+          ],
+          [
+            21,
+            46
+          ],
+          [
+            21,
+            47
+          ],
+          [
+            21,
+            48
+          ]
+        ],
+        "sample_egm2008_m": {
+          "min": 13.609999656677246,
+          "p10": 14.069000339508056,
+          "q1": 14.182500123977661,
+          "median": 14.320000171661377,
+          "q3": 14.542500257492065,
+          "p90": 14.830000019073486,
+          "max": 15.829999923706055,
+          "iqr": 0.3600001335144043,
+          "range": 2.2200002670288086
+        },
+        "failed_checks": [],
+        "valid_source_pixels": [
+          {
+            "row": 18,
+            "col": 45,
+            "E_m": 735206.1579963478,
+            "N_m": 2556532.0662445854,
+            "H_EGM2008_m": 14.229999542236328,
+            "quadrant": "NW"
+          },
+          {
+            "row": 18,
+            "col": 46,
+            "E_m": 735234.6198275577,
+            "N_m": 2556532.514083838,
+            "H_EGM2008_m": 13.609999656677246,
+            "quadrant": "NW"
+          },
+          {
+            "row": 18,
+            "col": 47,
+            "E_m": 735263.0816626209,
+            "N_m": 2556532.96197738,
+            "H_EGM2008_m": 14.09000015258789,
+            "quadrant": "NE"
+          },
+          {
+            "row": 18,
+            "col": 48,
+            "E_m": 735291.543501538,
+            "N_m": 2556533.4099252094,
+            "H_EGM2008_m": 14.0600004196167,
+            "quadrant": "NE"
+          },
+          {
+            "row": 19,
+            "col": 45,
+            "E_m": 735206.6420830715,
+            "N_m": 2556501.298715707,
+            "H_EGM2008_m": 14.329999923706055,
+            "quadrant": "NW"
+          },
+          {
+            "row": 19,
+            "col": 48,
+            "E_m": 735292.0277643193,
+            "N_m": 2556502.6423838288,
+            "H_EGM2008_m": 14.1899995803833,
+            "quadrant": "NE"
+          },
+          {
+            "row": 19,
+            "col": 49,
+            "E_m": 735320.4896657792,
+            "N_m": 2556503.090381779,
+            "H_EGM2008_m": 14.180000305175781,
+            "quadrant": "NE"
+          },
+          {
+            "row": 20,
+            "col": 45,
+            "E_m": 735207.1261642792,
+            "N_m": 2556470.531187736,
+            "H_EGM2008_m": 14.920000076293945,
+            "quadrant": "SW"
+          },
+          {
+            "row": 20,
+            "col": 48,
+            "E_m": 735292.5120215822,
+            "N_m": 2556471.874843356,
+            "H_EGM2008_m": 14.3100004196167,
+            "quadrant": "SE"
+          },
+          {
+            "row": 20,
+            "col": 49,
+            "E_m": 735320.9739817274,
+            "N_m": 2556472.3228371385,
+            "H_EGM2008_m": 14.619999885559082,
+            "quadrant": "SE"
+          },
+          {
+            "row": 21,
+            "col": 45,
+            "E_m": 735207.6102399703,
+            "N_m": 2556439.7636606735,
+            "H_EGM2008_m": 15.829999923706055,
+            "quadrant": "SW"
+          },
+          {
+            "row": 21,
+            "col": 46,
+            "E_m": 735236.0722472356,
+            "N_m": 2556440.2114874264,
+            "H_EGM2008_m": 14.520000457763672,
+            "quadrant": "SW"
+          },
+          {
+            "row": 21,
+            "col": 47,
+            "E_m": 735264.5342583542,
+            "N_m": 2556440.6593684666,
+            "H_EGM2008_m": 14.550000190734863,
+            "quadrant": "SE"
+          },
+          {
+            "row": 21,
+            "col": 48,
+            "E_m": 735292.9962733268,
+            "N_m": 2556441.107303793,
+            "H_EGM2008_m": 14.510000228881836,
+            "quadrant": "SE"
+          }
+        ],
+        "quadrants": [
+          "NE",
+          "NW",
+          "SE",
+          "SW"
+        ]
+      },
+      "absolute_median_difference_m": 0.07000017166137695,
+      "cross_radius_blockers": [],
+      "passing_radius_m": 60.0,
+      "status": "diagnostic_only"
+    },
+    "surface_contact": {
+      "perimeter_point_count": 99,
+      "perimeter_min_terrain_z_m": 13.807677846976356,
+      "perimeter_max_terrain_z_m": 14.246378934366382,
+      "footprint_min_terrain_z_m": 13.807677846976356,
+      "footprint_max_terrain_z_m": 14.246378934366383,
+      "maximum_local_gap_base_minus_terrain_m": 0.5123221530236446,
+      "maximum_local_burial_terrain_minus_base_m": 0.0,
+      "perimeter_z_residual_signed_base_minus_ground_m": [
+        0.0736210656336187,
+        0.5123221530236446
+      ],
+      "lowest_ground_on_boundary_xyz_m": [
+        451.05656539509073,
+        88.35611532861367,
+        13.807677846976356
+      ],
+      "highest_ground_on_boundary_xyz_m": [
+        464.2576991700303,
+        101.96991482056926,
+        14.246378934366382
+      ],
+      "ground_variation_checked_at_all_footprint_facet_intersection_vertices": true,
+      "base_adjusted_to_eliminate_residual": false,
+      "status": "provisional_contact_review"
+    },
+    "slope_indicators": {
+      "perimeter_plane_slope_percent": 1.0245908155481032,
+      "perimeter_plane_slope_deg": 0.5870267534072025,
+      "perimeter_plane_fit_rmse_m": 0.3109852108937299,
+      "perimeter_plane_fit_r2": 0.5987240919863277,
+      "interpolated_facets_under_footprint_slope_percent_min_max": [
+        0.39625497212033167,
+        2.7090871823135614
+      ],
+      "status": "terrain_indicator_only"
+    },
+    "interpolation_comparison": {
+      "test_points": 356,
+      "interior_grid_interval_m": 1.0,
+      "surfaces": {
+        "frozen_NW_SE": {
+          "ground_z_min_max_m": [
+            13.807677846976356,
+            14.246378934366383
+          ],
+          "flat_underside_clearance_min_max_m": [
+            0.07362106563361692,
+            0.5123221530236446
+          ],
+          "max_sampled_difference_from_frozen_surface_m": 0.0,
+          "extrema_basis": "exact_triangle_footprint_intersection"
+        },
+        "other_diagonal_NE_SW": {
+          "ground_z_min_max_m": [
+            13.876550061933917,
+            14.356102886636585
+          ],
+          "flat_underside_clearance_min_max_m": [
+            -0.03610288663658423,
+            0.4434499380660828
+          ],
+          "max_sampled_difference_from_frozen_surface_m": 0.3268562763261045,
+          "extrema_basis": "exact_triangle_footprint_intersection"
+        },
+        "native_bilinear": {
+          "ground_z_min_max_m": [
+            13.865222531399949,
+            14.231750030907326
+          ],
+          "flat_underside_clearance_min_max_m": [
+            0.08824996909267391,
+            0.4547774686000512
+          ],
+          "max_sampled_difference_from_frozen_surface_m": 0.1672918226188962,
+          "extrema_basis": "sampling_grid_and_facet_vertices"
+        }
+      }
+    }
+  },
+  "study": {
+    "A": {
+      "body_xy_and_z_preserved": true,
+      "foundation_vertices": 30,
+      "foundation_faces": 41,
+      "support_area_m2": 314.8533657761694,
+      "foundation_display_volume_m3": 95.8079362934603,
+      "foundation_thickness_min_max_m": [
+        0.07362106563361692,
+        0.5123221530236446
+      ],
+      "effective_support_clearance_m": 0.0,
+      "effective_support_burial_m": 0.0,
+      "foundation_top_interface_z_m": 14.32,
+      "kernel_seconds": 0.00033350000012433156
+    },
+    "B": {
+      "underface_z_min_max_m": [
+        13.807677846976356,
+        14.246378934366383
+      ],
+      "relative_roof_minus_underface_min_max_m": [
+        3.5876210656336163,
+        4.026322153023644
+      ],
+      "diagnostic_body_vertices": 30,
+      "diagnostic_body_faces": 41,
+      "roof_z_preserved": true,
+      "effective_support_clearance_m": 0.0,
+      "effective_support_burial_m": 0.0,
+      "kernel_seconds": 0.00010900000052060932
+    },
+    "C": {
+      "flat_pad_area_m2": 551.9333682071485,
+      "transition_area_m2": 330.1162250989894,
+      "influence_area_m2": 882.0495933061379,
+      "pad_display_z_m": 14.32,
+      "cut_m3_of_display_model": 0.0,
+      "fill_m3_of_display_model": 191.64534374195438,
+      "extreme_display_z_delta_over_platform_and_transition_m": [
+        0.0,
+        0.5538165899130849
+      ],
+      "max_transition_outer_seam_error_m": 1.7763568394002505e-15,
+      "max_transition_inner_seam_error_m": 0.0,
+      "xy_partition_area_error_m2": 0.0,
+      "retaining_wall_status": "no_geometry_in_trial",
+      "entrance_and_step_status": "explicit_empty_interface",
+      "transition_mesh_vertices": 156,
+      "transition_mesh_faces": 234,
+      "transition_face_grades_percent_display_only": {
+        "area_weighted_median": 4.294002146412716,
+        "area_weighted_p95": 18.23941836850195,
+        "maximum": 29.89476217367919
+      },
+      "body_xy_and_z_preserved": true,
+      "flat_pad_vertices": 39,
+      "flat_pad_faces": 37,
+      "outside_faces": 75,
+      "neighbor_checks": [
+        {
+          "kind": "open_space",
+          "id": "relation/4006663",
+          "boundary_distance_to_display_area_m": 1.6707049885141723,
+          "source_plan_intersects_display_area": false
+        },
+        {
+          "kind": "road",
+          "id": "way/301016510",
+          "boundary_distance_to_display_area_m": 6.123910566287449,
+          "source_plan_intersects_display_area": false
+        }
+      ],
+      "effective_support_clearance_m": 0.0,
+      "effective_support_burial_m": 0.0,
+      "kernel_seconds": 0.09194690000003902
+    }
+  },
+  "37_part_summary": {
+    "parts": 37,
+    "passing_parts": 6,
+    "held_parts": 31,
+    "with_no_valid_35m_pixel": 14,
+    "with_no_valid_60m_pixel": 10,
+    "with_fewer_than_5_valid_60m_pixels": 20,
+    "cross_boundary_parts": 9,
+    "active_display_base_records": 0
+  },
+  "section": {
+    "section_xy": [
+      [
+        428.0,
+        96.0
+      ],
+      [
+        470.0,
+        96.0
+      ]
+    ],
+    "distance_m": 42.0,
+    "footprint_s_interval_m": [
+      6.116090858719019,
+      30.585914027150867
+    ],
+    "terrain_curve": [
+      [
+        0.0,
+        14.28370827649724
+      ],
+      [
+        13.067629370576753,
+        13.954288191311663
+      ],
+      [
+        25.994979117983462,
+        13.928212585926529
+      ],
+      [
+        41.95718389628905,
+        14.266068963990332
+      ],
+      [
+        42.0,
+        14.26604151168842
+      ]
+    ],
+    "platform_curve": [
+      [
+        3.574278624501517,
+        14.32
+      ],
+      [
+        6.089937917996281,
+        14.32
+      ],
+      [
+        7.6902111196146725,
+        14.32
+      ],
+      [
+        13.038283421468407,
+        14.320000000000002
+      ],
+      [
+        13.067629370576812,
+        14.319999999999999
+      ],
+      [
+        15.945663854483314,
+        14.32
+      ],
+      [
+        17.828126444220402,
+        14.32
+      ],
+      [
+        17.982118970884414,
+        14.32
+      ],
+      [
+        25.994979117983462,
+        14.32
+      ],
+      [
+        32.18724503090169,
+        14.32
+      ],
+      [
+        32.73076121651019,
+        14.32
+      ],
+      [
+        34.435404701443645,
+        14.319999999999999
+      ],
+      [
+        37.07824888037549,
+        14.32
+      ],
+      [
+        37.41219066369723,
+        14.32
+      ],
+      [
+        37.65357207543508,
+        14.32
+      ]
+    ],
+    "transition_curve": [
+      [
+        0.5241039434404797,
+        14.270496211722657
+      ],
+      [
+        1.0898871461953945,
+        14.275091693954035
+      ],
+      [
+        1.540828837127492,
+        14.269587927855374
+      ],
+      [
+        2.136515550016668,
+        14.284268954972957
+      ],
+      [
+        2.5575537308145044,
+        14.285976305916193
+      ],
+      [
+        3.1831439538379414,
+        14.31193074220796
+      ],
+      [
+        3.574278624501517,
+        14.32
+      ],
+      [
+        37.65357207543508,
+        14.32
+      ],
+      [
+        38.63925361538247,
+        14.28169220970844
+      ],
+      [
+        38.708937484995026,
+        14.2785737751484
+      ],
+      [
+        38.73685020254891,
+        14.27749447077747
+      ],
+      [
+        38.98907695499333,
+        14.271400577722709
+      ],
+      [
+        39.73593508447658,
+        14.252284515398777
+      ],
+      [
+        39.84930208972003,
+        14.251771415964889
+      ],
+      [
+        40.75268155215912,
+        14.240574440833344
+      ]
+    ],
+    "unaltered_c_terrain_curve": [
+      [
+        0.0,
+        14.28370827649724
+      ],
+      [
+        0.5241039434404797,
+        14.270496211722659
+      ],
+      [
+        40.75268155215912,
+        14.240574440833344
+      ],
+      [
+        41.95718389628905,
+        14.266068963990334
+      ],
+      [
+        42.0,
+        14.266041511688417
+      ]
+    ]
+  },
+  "input_fingerprints_before_and_after": {
+    "空间标定/V01/中大南校园_坐标标定_V01.blend": "0fbb86652e36823180f700113a203f6d7e5b02b12854a827bd030c40cc95562d",
+    "空间标定/V01/坐标基准与校验_V01.json": "62d604f0548581ae75761d6bdefd5359b93f730d7512a96b6fb71dd08a54e6a2",
+    "空间标定/V01/坐标标定预览_V01.png": "12215588d3f677a206d5b7e6d226e42f20bb57f774ebec1e591d4e97041ac233",
+    "空间标定/V02/M2审查/161、162和408栋竣工高度专项查证.md": "d1fce3e4fcc83542ef7f21313bef0cc199d19dc10e5abf7905544389d7b08ab3",
+    "空间标定/V02/M2审查/8项未知楼高补查.md": "014247d149b18e570addd0aa1010fa74f6b60f6f230e6ed36c72bc71e0900f63",
+    "空间标定/V02/M2审查/M2建筑高度候选数据复核.md": "2911016706183fc9a2e3ca70213d163a89081ffee988a4e0008cf6fb09c6f6bc",
+    "空间标定/V02/M2审查/audit_m2.py": "8726265ae8a47fe6b0f1e7f4df73052004ca73dca0280cdae9bad4dd1c2642a7",
+    "空间标定/V02/M2审查/m2_building_height_evidence_v02.json": "bbd47fa752eb3ed83bedfd30b86ea24798490c5cb59c7b6770307548c581e779",
+    "空间标定/V02/M2审查/m2_v01_input_audit.json": "132dc7d3738d5f3be22eefb8280fa9db70d7dedf607fcedf3eb2b5534703af0a",
+    "空间标定/V02/M2审查/osm_gba_matches_v01.json": "9c77822053899f3626dbf9c296481c9081318f50645e2cea5320f3c1212df354",
+    "空间标定/V02/M2审查/中大南校园 M2 工程审查与技术方案.md": "17e52ac952bc1195a7f375d36ead8b43c6ae7250f4956fe94af97d9d21ad283c",
+    "空间标定/blender_calibration.py": "819d2fcd3c7957174e78ab8cbaea9af898e7aa6c169738afe2e696c58c2f2050",
+    "空间标定/plot_calibration.py": "11577457c04fe4d09b8b0894b5b9126325d3d2ff4c3df2e96c8dc728286bae09",
+    "空间标定/prepare_calibration.py": "3bf827fa4990e6efc1b35de5506105325507eefcb9f74667bcb888f89ed5b4fe",
+    "空间标定/中大南校园 Spatial Calibration V01 技术报告.md": "b4838208a7043bcc47f9bfbd57b21db7e231d351b4dae25ddae2230cc0585a8e",
+    "空间标定/中大南校园 Spatial Calibration V01 阶段交接.md": "fc93aa25416d9b17a2a68cdd4a93d6d1f8fd2c4bc6b88b0986ead603e75c5246",
+    "资料/南校园_OSM快照_2026-11-30.json.gz": "e7b7cb874daa715261d132af3e2f6da3801f61e20bfc803f4b4276d81183faa9",
+    "资料/南校园_空间标定补充数据.zip": "1f4f9916425a12b09da6e9b49ed7311897a4471e330c1e7edf73c9193d769b1f",
+    "空间标定/V02/M2-B1/building_registry_b1_1_draft.sqlite": "6f995f546840affc4418d0faef3d54d9fb704fcd388469d01e07a129e083e49b",
+    "空间标定/V02/M2-B2/results/display_preview.json": "a9bc97bf19d09d1b51fa368b573d0a631c93c3aa5e5c2536232843396bac01b2",
+    "空间标定/V02/M2-B2/results/height_audit.json": "bb94d986015f8a91b81532831ec718670f0e89fe89b9b9fc53aee22b1f5e90cb",
+    "空间标定/V02/M2-B2/results/scene/mesh_payload.json": "258dc0aa04ec3d506de6b9a13bb874dec8d273e4cfbb424821c50bfbbbac2be2",
+    "空间标定/V02/M2-B2/results/scene/B2_建筑样本.blend": "918e973778dc152dac55a81cefddae019416087239533ff04da47c688ef6b93b",
+    "空间标定/V02/M2-B2.1复核/几何误差详情.json": "80ccbf2244de330e9a40117758598a9cc048d4107300eeca79c14a20bcb194a7",
+    "空间标定/V02/M2-B2.1复核/只读校验.json": "7e3892d5f4c4305ad6aa48f0c4e87eb294c3fe38affb4e717dda4ddd9f4bd7f3",
+    "空间标定/V02/M2-B2/geometry_mesh.py": "9756086ab1dc7b25474816040f32473c54a2ef853892cc60312e4b3c7e22f7f9",
+    "空间标定/V02/M2-B2/geometry_parameters.json": "6a4d260433902bef76aa1111209f6935ae3c045c8684cdb010d65b181b17dc72",
+    "空间标定/V02/M2-B2/results/validation_report.json": "dbadd86634d124e8e34aa4cc8a64a2104145e9940ee4e4238a1b447c3ddc402b",
+    "空间标定/V02/M2-B3-A/gis/B3A-01.geojson": "1a131be0fdbfc566f81c5d3d66e31d4f31265b67316aa5cf060dba2e9f83ea78",
+    "空间标定/V02/M2-B3-A/只读输入校验.json": "10d9f809392e6e90724cdd6d192233c76d2ab5f84af2034efa4683db3e576a19",
+    "空间标定/V02/M2-B3-A/候选区配置.json": "367cc87c840a5182cdd395dd22d5ef02b6248bbc5eda2f10e5d5ba4366cac17a",
+    "空间标定/V02/M2-B3-A/垂直采样诊断.json": "af70993b3efb18fd23e263ff997b8baefab87037d62e6275f377040d46b6bf58",
+    "空间标定/V02/M2-B3-A/显示集成参数草案.json": "b9797f6e9e4f326587efa2641257f7eed7db4d5b98f2fc9a0eac0fd05bb5045d",
+    "空间标定/V02/M2-B3-A/analyze_candidates.py": "6c887dc4c359a813ec0c09b7163b550b8d895da886885ecc54a63b17fe76d0b8",
+    "空间标定/V02/M2-B3-A/raster_diagnostics.py": "d1f2e048d620e5286a7ad0df31e232de4091d47db8d24eeebc9b765c1e953816",
+    "空间标定/V02/M2-B3-B1_园东湖亲新广场_交付包.zip": "a2bf6b2d23e98e3b2499c8456d24430dd7464daeb24edb6aeafb3c67097fd164",
+    "空间标定/V02/M2-B3-B1/基底试显配置.json": "2cbf67841eba52ac2927cf71ff2b2a4824741499d2adc59ffcfc5e33f226757f",
+    "空间标定/V02/M2-B3-B1/高程采样及异常.json": "d02982b9c61631fc4dc2e138c28ae3cfc185e1f0eeadb31de1e88f578c00c8e4",
+    "空间标定/V02/M2-B3-B1/Blender回读校验.json": "818832720f7e023fa10ec2c54e196cf9badc42bf65010f238e58a7494b312aeb",
+    "空间标定/V02/M2-B3-B1/原型自动化验收.json": "64ef7f96553b6e805deaa8e113b499a79acd2d017f715daf19f5d22e49c30338",
+    "空间标定/V02/M2-B3-B1/B3-B1_园东湖亲新广场_垂直原型.blend": "332f6c2c272171a95cf15fdff507592e98429c237358f206ba0e4a323ce8d6c7"
+  }
+}

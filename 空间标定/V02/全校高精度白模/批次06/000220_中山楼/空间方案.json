@@ -1,0 +1,92 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000220",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000220",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000220-R001",
+  "campus_number": 474,
+  "display_name": "中山楼",
+  "period_of_primary_representation": "2021–2026 public photos and matching recent campus works",
+  "design_status": "approved_for_independent_white_model_preview",
+  "active_display_profile": null,
+  "allowed_to_build": true,
+  "major_wall_outline": "keep_exact_R001; portal and eaves are separate structures",
+  "phase_geometric_boundary": "not established; north and south remain geometric wings, no placement of official phase numbers from room labels alone",
+  "wall_form": {
+    "plan": "three connected wall volumes with a west-facing open courtyard, pale display masonry and separate brick and stone profiles",
+    "north_wing_bounds_in_v_m": [21.22, 32.47],
+    "south_wing_bounds_in_v_m": [-28.55, -9.62],
+    "east_spine_u_approx_m": [7.75, 25.18],
+    "keep_west_courtyard_reentrant_corners": true,
+    "east_top_end_body": "two asymmetric-source upper corner cap structures, reference orthophoto for chamfers, ground outline unchanged at this phase",
+    "clocktower_base_preview_uv_m": [16.95, -1.96, 25.38, 6.05],
+    "east_entrance_pediment_bay_preview_uv_m": [25.12, -7.62, 29.78, 11.62]
+  },
+  "vertical_preview_z_m": {
+    "L1": 17.58,
+    "L2": 21.19,
+    "L3": 24.62,
+    "L4": 28.03,
+    "L5": 31.42,
+    "L6": 34.81,
+    "L7": 38.10,
+    "roof_north_flat_candidate": 41.22,
+    "roof_south_flat_candidate": 41.41,
+    "roof_east_parapet_candidate": 41.35,
+    "center_portrait_glazing_and_base_pediment_candidate": 26.18,
+    "clocktower_shaft_top_candidate": 52.70,
+    "clocktower_cap_and_dome_candidate": 56.58
+  },
+  "roof_topology": {
+    "roof_east_evidence_ids": ["ZS-DRONE-CURRENT", "ZS-ORTHO25", "ZS-VR21", "ZS-FRONT23"],
+    "roof_west_evidence_ids": ["ZS-VR-NW", "ZS-ORTHO25"],
+    "attached_architectural_features": ["main clock shaft with distinct two upper caps", "small blue-steel form shallow dome", "recessed roof access rooms", "north and south folded-end roof caps", "light drafted balcony balustrades and stepped edge cornices", "current roof deck and parapet line"],
+    "historic_only_features": ["white smooth facade", "large dark green continuous former lower glazing", "old roof-end domes as seen in 2013 image"],
+    "tower_role": "visual silhouette plus inferred enclosed maintenance access; public floors remain separately counted"
+  },
+  "approaches": {
+    "east": {
+      "source_ids": ["ZS-NOV26", "ZS-FRONT23", "ZS-DRONE-CURRENT", "ZS-ORTHO25"],
+      "has_direct_entrance_photo": true,
+      "axis_center_v_m": 1.98,
+      "estimated_width_of_triple_arch_front_m": [18.1, 21.5],
+      "route_approach_foot_u_m": 33.1,
+      "upper_portico_level_candidate_m": 17.58,
+      "candidate_step_count": 7,
+      "design_notes": "separate center wide steps, shallow side sections and stone edging beside garden beds; walk the stone apron from lower V01 field to threshold cleanly without straightening the main road"
+    },
+    "north": {
+      "source_ids": ["ZS-ROADS24", "ZS-ORTHO25"],
+      "drawn_stairs": "broad rectangular stair mark on the north wing facing the road",
+      "structural_relation": "different from three-arch east portico",
+      "top_candidate_z_m": 17.58,
+      "use_and_door_exact_location": "inferred, preserve candidacy, CAD map's outside step geometry retained for design"
+    },
+    "south": {
+      "source_ids": ["ZS-L1-CAD21", "ZS-ECO21", "ZS-ORTHO25"],
+      "drawn_stairs": "short perpendicular step and an intermediate landing next to the main row of outer office windows",
+      "top_candidate_z_m": 17.58,
+      "program": "administration plus pedestrian/service approach. ecological parking bays stay a separate hardscape unit"
+    },
+    "west": {
+      "source_ids": ["ZS-ORTHO25", "ZS-ROADS24", "ZS-VR-NW"],
+      "program": "open courtyard with retainable west apron rather than closing the entrance with new walls",
+      "existing_door_status": "no verified separate west doorway; roof or visual branches kept as replaceable as needed",
+      "conserve_open_width_m": 30.84
+    }
+  },
+  "floors": [
+    {"level": "L1", "known_program": ["中山楼二期大学服务中心", "南翼筑造底图可见办公室群、两处楼梯与卫生间", "行政公共门厅"], "evidence_ids": ["ZS-USC21", "ZS-USC25", "ZS-L1-CAD21", "ZS-NOV26"], "display_program": ["三拱内公共门厅", "电子大屏与实体柜台", "独立自助办事区", "阅读和等候区", "南翼开放型办公组与成排私密办公室", "储物和独立卫生间"], "physical_fixtures": ["弧壳太空舱长座与单座", "阅览书刊架", "自助打印和校园卡终端", "柜台排队边界", "显示屏", "工位及文件柜", "卫生洁具", "内外楼梯"], "scope": "functional location and one southern schematic verified; exact phase split and unshown rooms inferred"},
+    {"level": "L2", "known_program": ["二楼集中核算", "二期二楼对外业务"], "evidence_ids": ["ZS-GUIDE25", "ZS-PROC-DOC22"], "display_program": ["综合财务办事区", "接待候办", "成排办公单间", "会谈间", "机房和备品间"], "physical_fixtures": ["咨询窗口和工作台", "长桌", "组合柜", "排椅", "普通打印复印设备"], "scope": "floor function documented, room plan inferred"},
+    {"level": "L3", "known_program": ["科研管理三楼", "二期三楼电梯旁文体和阅读空间"], "evidence_ids": ["ZS-RESEARCH", "ZS-STAFF24", "ZS-PHASE2-EARLY"], "display_program": ["科研项目办公", "共享工作台", "会议会谈", "电梯侧文化与阅读角"], "physical_fixtures": ["办公桌、侧柜及会议屏", "储物柜、阅读层架、休闲椅"], "scope": "official actual floor labels retained in evidence, approximate room alignment"},
+    {"level": "L4", "known_program": ["机关职工小家", "二期四楼电梯侧共享空间", "公共会议活动"], "evidence_ids": ["ZS-STAFF24", "ZS-INTERNATIONAL14"], "display_program": ["多功能职工角", "办公单间", "会谈组与候访厅"], "physical_fixtures": ["活动家具", "健身器械和休息座", "长会议桌、中央屏、长窗帘"], "scope": "program documented, colorless furniture details photo-guided"},
+    {"level": "L5", "known_program": ["人事及审计办公"], "evidence_ids": ["ZS-PERSONNEL", "ZS-AUDIT"], "display_program": ["数个轻隔墙办公群", "项目讨论空间", "公共休憩和储藏区"], "physical_fixtures": ["会议台和可调整椅", "办公桌、档案柜", "备品推车和打印站"], "scope": "official office destinations known, room boundaries and specific fixtures proposed"},
+    {"level": "L6", "known_program": ["六楼会议室", "一期六楼有行政用房"], "evidence_ids": ["ZS-AUDIT6", "ZS-PHASE1-L6"], "display_program": ["六楼会议", "两边小组办公", "会议服务间", "可走楼梯和过道"], "physical_fixtures": ["按照片比例的会议桌与座椅", "投影或会议屏", "吊灯、窗饰", "文件柜、脚撑"], "scope": "in-room appearance verified for conference room only; count and plan provisional"},
+    {"level": "L7", "known_program": ["二期至少七楼", "宣传编辑办公室", "七楼会议用途"], "evidence_ids": ["ZS-MEDIA7", "ZS-STAIR25"], "display_program": ["编辑与办公室", "小会议区", "清洁和茶水", "独立维护界面"], "physical_fixtures": ["扎实的编辑台和屏架", "轻型设备台", "保洁柜、窗台和顶部实体设备"], "scope": "floor known; exact L7 perimeter, tower access and placement provisional"}
+  ],
+  "garage": {
+    "function_exists_in_official_notice": true,
+    "evidence_id": "ZS-GARAGE24",
+    "confirmed_depth_or_extent": null,
+    "design_choice_for_review": "show supported access and context in normal model; any enclosed parking level candidate separately grouped pending drawing identification"
+  },
+  "sculpture": {"confirmed_standalone_sculpture": false, "photos_show": "校徽、牌匾及拱券装饰，按建筑细部制作", "submit_to_tripo": false}
+}

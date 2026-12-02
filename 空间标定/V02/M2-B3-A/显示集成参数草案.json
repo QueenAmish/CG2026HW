@@ -1,0 +1,37 @@
+{
+  "status": "draft_for_human_review",
+  "horizontal_crs": "EPSG:32649",
+  "vertical_datum": "EGM2008",
+  "vertical_crs": "EPSG:3855",
+  "h0_display_m": 0.0,
+  "context_halo_m": 100.0,
+  "base_sampling": {
+    "inner_radius_m": 35.0,
+    "outer_radius_m": 60.0,
+    "min_valid_native_pixels": 5,
+    "min_inner_support_if_using_outer": 2,
+    "min_quadrants": 3,
+    "max_iqr_m": 2.0,
+    "max_range_m": 5.0,
+    "max_inner_outer_median_difference_m": 1.5
+  },
+  "road_preview": {
+    "max_sample_interval_m": 5.0,
+    "width_by_osm_highway_m": {
+      "footway": 1.8,
+      "path": 1.8,
+      "pedestrian": 3.0,
+      "cycleway": 2.4,
+      "service": 3.5,
+      "residential": 5.0,
+      "living_street": 5.0,
+      "unclassified": 5.0,
+      "tertiary": 6.0
+    },
+    "special_way_default": "reference_only_pending_profile"
+  },
+  "water_unknown_default": "outline_only",
+  "canopy_preview_thresholds_m": [2, 5],
+  "blender_world_readback_tolerance_m": 0.001,
+  "active_display_profile": null
+}

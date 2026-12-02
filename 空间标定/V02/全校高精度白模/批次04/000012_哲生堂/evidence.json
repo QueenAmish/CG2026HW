@@ -1,0 +1,873 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000012",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000012",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000012-R001",
+  "public_name": "哲生堂",
+  "building_number": 571,
+  "frozen_osm": "way/300957340",
+  "collected_at": "2026-12-02",
+  "evidence_state": "ready_for_owner_review",
+  "records": [
+    {
+      "id": "ZS-01",
+      "title": "冻结建筑轮廓及周边显示地形",
+      "publisher": "中山大学南校园 V02 工程",
+      "url": "campus_input.json",
+      "kind": "frozen_project_input",
+      "era": "冻结 V01 / B1.1 R001 与 V02 既有试显",
+      "observations": "000012 对应 way/300957340、实体 000012；用固定 UTM 49N 原点，地形显示 H0=0。旧 18.122 m 来源为 campus_prior。",
+      "limits": "R001 的投影边界范围按屋檐近似理解。输入未给建筑基底或高峰实测，TIN 不是门槛或路面的测量。",
+      "licensing": "项目内部冻结资料，OSM 来源遵循 ODbL；地形沿用项目输入许可",
+      "inspected_assets": [
+        {
+          "url": "campus_input.json",
+          "sha256": "6cff9b0c4ee21d45589e15c86c1e1e7e2cd71add764b998a665ce62647bb07d2"
+        },
+        {
+          "url": "terrain_input.json.gz",
+          "sha256": "15e0a33ab746e36edca85f561af119501481353557f8b3eacd4b3d7043b5499d"
+        }
+      ]
+    },
+    {
+      "id": "ZS-02",
+      "title": "红楼谱之一：康乐园早期建筑群中的公共建筑",
+      "publisher": "中山大学新闻网",
+      "url": "https://www.sysu.edu.cn/news/info/1961/247001.htm",
+      "kind": "official_historic_source",
+      "era": "发布于 2015；图片册第 19 页标 1931",
+      "observations": "原 12 号、现西北区 571，Chit Sang Hall，原岭南大学工学院。1929 年 12 月奠基、1930 年墨菲设计口径、1931 年 8 月落成。",
+      "limits": "历史图不能直接代表现状内装修。其他作者对设计分工另有记载（ZS-25）。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://www.sysu.edu.cn/__local/B/62/43/CA87364AC45638E54681BD7E42F_D5669667_17252.jpg",
+          "pixels": [
+            900,
+            600
+          ],
+          "sha256": "7aa5bc5e428c5c73e2817a0d978bd5aa5959814fbdae8a55b48819b05da411ad",
+          "selector": "图集第19张，单檐歇山、大跨度长面和右侧短面"
+        }
+      ]
+    },
+    {
+      "id": "ZS-03",
+      "title": "学院红楼（三）哲生堂",
+      "publisher": "中山大学物理学院",
+      "url": "https://phys.sysu.edu.cn/about/building",
+      "kind": "official_building_images",
+      "era": "图文无拍摄日期；正文写科研平台将建成",
+      "observations": "确认571，南北各八根贯穿二三层的圆柱，二楼外廊镶通花砖，二三层之间为另一道浮雕/瓷片带，歇山单檐，北檐下秦隶波形木匾。",
+      "limits": "多数照片树遮挡；12.jpg 与2023近景可见口部处理不同；18、19含装修表达，需对2021实拍；历史人兽文字与现行图片造型须分开。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/12.jpg",
+          "pixels": [
+            688,
+            516
+          ],
+          "sha256": "8b878593b272aa20367d120c2fc9ab358f034768374b62b6e74e65d392b20e6e",
+          "selector": "低位横匾、门上口和二三层瓷片纹样"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/13.jpg",
+          "pixels": [
+            388,
+            229
+          ],
+          "sha256": "49a1e81b8439ded39a53ad789e9da44d6ee97a62475791e784eafab50d6f436d",
+          "selector": "同一1931档案照再刊，长面和右短面"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/14.jpg",
+          "pixels": [
+            750,
+            242
+          ],
+          "sha256": "b2bc9ea269b2e42a82077575dcbd6a9e08d7f86f8f4d54e16c819798998ccddd",
+          "selector": "戗脊走兽端侧近照"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/15.jpg",
+          "pixels": [
+            865,
+            487
+          ],
+          "sha256": "a98bc7c3769ff6fcef0e2f157d61c18b63bca5201372a8b78091c831925c1862",
+          "selector": "带低位黑底匾的长面正视，树遮檐部"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/16.jpg",
+          "pixels": [
+            865,
+            487
+          ],
+          "sha256": "1b049fdf9c9de9ff7511ce92006e5ae2ecb860e852bfaaa557bda6ebeeba1253",
+          "selector": "短面在左与长面组合、石托、外廊"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/17.jpg",
+          "pixels": [
+            865,
+            487
+          ],
+          "sha256": "2bf28dadbf5cf9d7b73b0244481bb74926c21f365df178b634e5d2cd20849896",
+          "selector": "北檐下1982年商承祚波框木匾与椽头"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/18.jpg",
+          "pixels": [
+            865,
+            487
+          ],
+          "sha256": "ca065bcfa9cccd1149654e989f1feb6f8a9c3cd9b5677e27b4c9bf1a0d7b71fe",
+          "selector": "斜顶交流空间，隔栅、地毯、书墙及休息区设计"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/19.jpg",
+          "pixels": [
+            865,
+            487
+          ],
+          "sha256": "c572ecbdf22ca09b820a14904e60bf4926cfa1243e01c19bd5553763d5d09e61",
+          "selector": "长桌、圈椅、书格和斜天花的装修表达"
+        }
+      ]
+    },
+    {
+      "id": "ZS-04",
+      "title": "中西合璧的哲生堂",
+      "publisher": "中山大学数字报",
+      "url": "https://xiaobao.sysu.edu.cn/index.aspx?conid=507",
+      "kind": "official_school_paper",
+      "era": "2013-12-27",
+      "observations": "坐南向北。上层巨柱、下红砖丁顺砌法，屋檐有垂铃。图2近看骑乘者圆帽、坐姿、鸟尾羽和钟铃。",
+      "limits": "2013使用者记载属当期；与学院戗脊兽序为同栋同造型，未能确认照片是同一个角上的同一件实物。背面以及同类件现状存留数待核。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2013-12-27/1448733623.JPG",
+          "pixels": [
+            567,
+            395
+          ],
+          "sha256": "aa0352371ddc17c4a7521fbe6cfad35bc92753c487dd1fdbff32c93ed7a9e741",
+          "selector": "长面草地前的斜视，屋脊、柱、上窗跨度"
+        },
+        {
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2013-12-27/1448733624.JPG",
+          "pixels": [
+            567,
+            507
+          ],
+          "sha256": "02853aacf6bda82afd4fe766d6eb7c417241a3ca821cbae70ac41bd4ec13b06b",
+          "selector": "檐角近照，领兽、次兽和檐底悬铃"
+        }
+      ]
+    },
+    {
+      "id": "ZS-05",
+      "title": "岭南大学的创建过程及建筑形态之评析 · 图13 哲生堂立面图",
+      "publisher": "董黎，《南方建筑》2008年第3期；图13由汤国华提供",
+      "url": "https://www.sunyat-sen.org/html/jdxsmrsjk/zrgyjzs005.pdf#page=6",
+      "kind": "published_elevation_unscaled",
+      "era": "期刊纸面第39页，PDF第6页；制图原始年份未标",
+      "observations": "真实发布的哲生堂长立面，九窗格（两端窄格及加宽中央开间）、八柱控制线、首层中央门、长脊与山面折线在图上直接量读。",
+      "limits": "刊印图未标朝向、比例和标高。图14是陆佑堂侧立面，未用于571的硬尺寸。图13比例用本项目卫星檐长定尺。",
+      "licensing": "期刊及图样权利另有保留。只交独立测读数和图源链接",
+      "inspected_assets": [
+        {
+          "url": "https://www.sunyat-sen.org/html/jdxsmrsjk/zrgyjzs005.pdf",
+          "selector": "第6页图13；235dpi，原图裁阅矩形185,1185,795,1490",
+          "sha256": "e30e1b494b33a0ea7f861ada0046aeefc4642c1b0b6765ee07f285aa89288123"
+        }
+      ]
+    },
+    {
+      "id": "ZS-06",
+      "title": "红楼翠影",
+      "publisher": "中山大学档案馆",
+      "url": "https://archives.sysu.edu.cn/article/171",
+      "kind": "archive_exhibition",
+      "era": "展板含1931图、后期校园照片，单照拍摄年未标",
+      "observations": "展板第11页下半哲生堂。左上屋顶和端墙，左下长面入口，右下长面墙脚。交流所、工学院及1948年前后顶层博物馆是历史使用口径。",
+      "limits": "11页上半是565陆祐堂。展板相片小且部分缺日期，陈设仅采用近期现地证据。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://archives.sysu.edu.cn/sites/default/files/inline-images/%E7%BA%A2%E6%A5%BC%E7%BF%A0%E5%BD%B1%E5%B1%95%E8%A7%88%E7%BB%88%E7%A8%BF_%E9%A1%B5%E9%9D%A2_11_0.jpg",
+          "selector": "整张展板第11页，下半四幅",
+          "sha256": "b6fb87e078d87333883999932cdd58078e13c0df896263ecf246e6f448ec8962",
+          "pixels": [
+            600,
+            1200
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ZS-07",
+      "title": "World Imagery · 571及相邻建筑瓦片",
+      "publisher": "Esri World Imagery",
+      "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "kind": "imagery_overlay_nonmetric",
+      "era": "2026-12-02读取，当前瓦片本身采集日期未核定",
+      "observations": "第19级瓦片内571为连续长条歇山屋面，西侧572为独立凹形体；用四个外端与两处主脊像素求得檐长47.08、深19.76、脊长33.68 m。",
+      "limits": "瓦片采样约0.274 m/px。树覆和配准误差显著，屋面视觉中心相对R001偏西约3.12 m、偏北约2.00 m，保留不明确的视差/配准误差。建筑中心仍取冻结几何。",
+      "licensing": "Esri 影像及底图合作方条款适用，交付图自行绘制，引用像素测读而不分发瓦片",
+      "inspected_assets": [
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227547/427139",
+          "selector": "第19级影像，研究用"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227549/427139",
+          "selector": "第19级影像，研究用"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227547/427138",
+          "selector": "第19级影像，研究用"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227548/427139",
+          "selector": "第19级影像，研究用"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227549/427138",
+          "selector": "第19级影像，研究用"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227548/427138",
+          "selector": "第19级影像，研究用"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227547/427140",
+          "selector": "第19级影像，研究用"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227548/427140",
+          "selector": "第19级影像，研究用"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227549/427140",
+          "selector": "第19级影像，研究用"
+        }
+      ]
+    },
+    {
+      "id": "ZS-08",
+      "title": "中山大学考点官方地图与楼宇清单",
+      "publisher": "中山大学马克思主义学院／校园导引",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf#page=1",
+      "kind": "official_site_identity",
+      "era": "地图公开文件，2025目录",
+      "observations": "图例571哲生堂。伍舜德图书馆在北侧，确认逸仙路西侧目标与现场通行方向。",
+      "limits": "示意地图，范围与尺寸仍按 R001 和图像读数。地图中的北西关系只作定向。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf",
+          "selector": "第1页图例",
+          "sha256": "76c11ca99b450d4916d754eeef6661a9731bfea96324456f9a197203ac0f1ed9"
+        }
+      ]
+    },
+    {
+      "id": "ZS-09",
+      "title": "转发总务处关于南校园9月22号中区楼栋停电通知",
+      "publisher": "中山大学总务处／生命科学学院",
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/2828",
+      "kind": "official_neighbor_identity",
+      "era": "2018-09-18",
+      "observations": "同一条分线路列出572栋、571栋哲生堂、565栋陆佑堂三者。",
+      "limits": "共用电路分区信息没有建筑平面；空间关系需与冻结图比对。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": []
+    },
+    {
+      "id": "ZS-10",
+      "title": "公共科研平台与学院介绍配图",
+      "publisher": "中山大学物理学院；科学网院校资料",
+      "url": "https://phys.sysu.edu.cn/research-platform",
+      "kind": "official_current_use",
+      "era": "2019-09首栋启用，文中有2024-07共享平台安排",
+      "observations": "哲生堂现为科研公共平台之一，与550、551、558分别列出。平台首栋571照片显示转角及其长向窗格。",
+      "limits": "全院设备统计不直接归到571。补充照片正面木匾及窗分格较清楚，实际拍摄日未知。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/sb-01.jpg",
+          "pixels": [
+            278,
+            189
+          ],
+          "sha256": "fececdccbbe7d605dc34edad417fbdf020c02a4a507a073d101536e0478431ff",
+          "selector": "平台简介第1图571短面与长面"
+        },
+        {
+          "url": "https://talent.sciencenet.cn/upload/2022/20220226142606983.jpg",
+          "pixels": [
+            692,
+            460
+          ],
+          "sha256": "c43b148159603901bffbeab892b431f2f4bc6c0a50cec43f6101172cae2b7b2d",
+          "selector": "科学网2022院校资料第2张建筑图，北檐匾下方为玻璃窗列，方位从匾确认"
+        }
+      ]
+    },
+    {
+      "id": "ZS-11",
+      "title": "发现全新高温超导体后，中大教授王猛有两个新目标",
+      "publisher": "南方+／南方网",
+      "url": "https://news.southcn.com/node_54a44f01a2/497ae573de.shtml",
+      "kind": "dated_photo_news",
+      "era": "2023-07-14",
+      "observations": "571门牌和科研平台双标牌位于拱门两侧；低横匾、带几何格和卷云板的双扇门、浅石套、实台阶和侧石件清楚。另有手套箱和大体量实验装置实照。",
+      "limits": "门近照本身无罗盘和上层檐匾。与现状正面图同类构件交叉验证；照片未逐张给实验室房号。末图散裂中子源设备位于别处。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://pic.nfapp.southcn.com/nfplus/ossfs/pic/xy/202307/13/b2046ae29b92477aa3b68fadb94050b3_batchwm.jpg",
+          "pixels": [
+            2787,
+            1554
+          ],
+          "sha256": "18f70d9bf39db1519e1fc05764915ab46a7d87fd3a333cf13f03fb09fcd8b3dd",
+          "selector": "首图，门牌571、门槛与侧石构件"
+        },
+        {
+          "url": "https://pic.nfapp.southcn.com/nfplus/ossfs/pic/xy/202307/13/4bfbd86b9c104d0192641520a653c1c2_batchwm.jpg",
+          "pixels": [
+            6000,
+            4000
+          ],
+          "sha256": "18dbac4c2d77895026ca49c2329047f6a8b00e21fd6252ec6801b056b72911a2",
+          "selector": "文内受访者身后的手套箱"
+        },
+        {
+          "url": "https://pic.nfapp.southcn.com/nfplus/ossfs/pic/xy/202307/13/c1c13e04f339427fbc8cc6fba77a6f1e_batchwm.jpg",
+          "pixels": [
+            6000,
+            4000
+          ],
+          "sha256": "e532a075a6b9a1c68252e4627be1855b269e1685ccf35de05b2f347cad17ce3c",
+          "selector": "大装置外壳与控制电脑"
+        }
+      ]
+    },
+    {
+      "id": "ZS-12",
+      "title": "Introduction of SYSU Applied Antineutrino Physics",
+      "publisher": "中山大学物理学院作者／Indico",
+      "url": "https://indico.global/event/12241/contributions/108549/attachments/49877/95787/Introduction_of_SYSU__Applied_Antineutrino_Physics_2019.pdf#page=7",
+      "kind": "historic_oblique_aerial",
+      "era": "2019",
+      "observations": "第7页由南向北航拍。用逸仙路与物理楼群相对位置确认目标在画幅后方#571，近侧的浅色平屋面另属其他楼。",
+      "limits": "红字不是精确轮廓标注。可看南屋坡、脊和大致接地，树木遮住南面低层和部分拐角。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://indico.global/event/12241/contributions/108549/attachments/49877/95787/Introduction_of_SYSU__Applied_Antineutrino_Physics_2019.pdf",
+          "selector": "第7页",
+          "sha256": "bd543cd3cb9743e7e0cf4b3b68fb7b64b9e5f6210048da301324d70377dfb3c0"
+        }
+      ]
+    },
+    {
+      "id": "ZS-13",
+      "title": "中山大学广州南校园哲生堂，历史照片及图画对照",
+      "publisher": "Yale Divinity Library／岭南大学图书馆／Built Heritage／香港岭南同学会",
+      "url": "https://divinity-adhoc.library.yale.edu/UnitedBoard/Lingnan_University/Box%20187/RG011-187-3309.pdf",
+      "kind": "collection_crosscheck",
+      "era": "1930年代材料；同学会扫描未知原照片日期",
+      "observations": "Yale第48页的三楼群明确地理次序，工程楼在右远处；岭南大学馆藏Engineering Hall图与档案屋顶、柱廊相合；Built Heritage图4左与校方1931图同底本。",
+      "limits": "Yale第47页右页中两张的文字次序与楼形特征不可靠，左图的双层通栏和山花与565更符。该页不用于571窗口和朝向定尺。画作为图像证据，树遮挡，不能量尺寸。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://divinity-adhoc.library.yale.edu/UnitedBoard/Lingnan_University/Box%20187/RG011-187-3309.pdf",
+          "selector": "第47/48页",
+          "sha256": "88c8785a043dc627a768a283ce5ec4f12c0a24611f85b369f797dda0d9ca7065"
+        },
+        {
+          "url": "https://commons.ln.edu.hk/sztowai_1/1016/preview.jpg",
+          "pixels": [
+            400,
+            311
+          ],
+          "sha256": "c203074cc47a815ab7eed78d10c1dd93497562c371997478422b3c0546768dd3",
+          "selector": "司徒惠 Engineering Hall，岭南馆藏第15幅"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1186/s43238-020-00015-5#Fig4",
+          "selector": "图4最左，历史屋顶",
+          "sha256": "adfbe2c5d1bebd2d00a2f20185d8f07c8bb0156daaa95115b2f84360becf69ea",
+          "pixels": [
+            1946,
+            342
+          ]
+        },
+        {
+          "url": "https://luaa.hk/news/lnn_089.pdf#page=26",
+          "selector": "第26页版心第24页第二行右侧",
+          "sha256": "d49e5fb20c71d4a3ffb029b047e4c3047e038e1fe8a52f4ca8e19eaef4da7860"
+        }
+      ]
+    },
+    {
+      "id": "ZS-14",
+      "title": "深入调研，推进一流学科建设",
+      "publisher": "中山大学党委机关委员会",
+      "url": "https://jgdw.sysu.edu.cn/node/1350",
+      "kind": "official_lab_visit_photo",
+      "era": "2022-03-30调研，04-07发布",
+      "observations": "实际参观571科研大平台。位于两组教学设备照片与蓝光示范教室图片之间的大型金属真空仪器是可用空间参考。",
+      "limits": "三栋混排。组照、前两组基础教学实验、蓝光演示及后续会议室各自不能简单归为哲生堂。报道未标重点仪器所在房号。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://jgdw.sysu.edu.cn/sites/default/files/inline-images/%E5%9B%BE%E7%89%876_16.png",
+          "selector": "调研中第4图，现场实验空间",
+          "sha256": "76e4a9369f9879010f95b5a46542485dcd46949636327652a29b0f18af52a198",
+          "pixels": [
+            1000,
+            463
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ZS-15",
+      "title": "纳米探针红外光诱导共振分析系统",
+      "publisher": "中山大学物理学院／广东省磁电物性分析与器件重点实验室",
+      "url": "https://phys.sysu.edu.cn/lampad/article/637",
+      "kind": "official_equipment_room_photo",
+      "era": "平台近期档案（2026页面）",
+      "observations": "器材公开登记地点为哲生堂101。实拍可见白色双屏工位、黑色开放托架、卧式仪器罩与外露支承。",
+      "limits": "照片只覆盖局部。设备文档与房号可用，房间在平面中的精确位置、尺寸和设备定位仍为白模策划。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/lampad/sites/default/files/inline-images/%E7%BA%B3%E7%B1%B3%E6%8E%A2%E9%92%88%E7%BA%A2%E5%A4%96%E5%85%89%E8%AF%B1%E5%AF%BC%E5%85%B1%E6%8C%AF%E5%88%86%E6%9E%90%E7%B3%BB%E7%BB%9F%28%E5%8E%8B%E7%BC%A9%29_1.jpg",
+          "pixels": [
+            4608,
+            3456
+          ],
+          "sha256": "a777e05538d4271aef592ded8636e1a9f065cdc56e42f1b78e75702ab87aaabb",
+          "selector": "页面主器材图片"
+        }
+      ]
+    },
+    {
+      "id": "ZS-16",
+      "title": "电子束直写系统",
+      "publisher": "中山大学物理学院／广东省磁电物性分析与器件重点实验室",
+      "url": "https://phys.sysu.edu.cn/lampad/article/654",
+      "kind": "official_equipment_room_photo",
+      "era": "平台近期档案（2026页面）",
+      "observations": "器材公开登记地点为哲生堂103。实拍可见台架、立底四方柜和竖筒、双显示器、并列白控制柜。",
+      "limits": "照片只覆盖局部。设备文档与房号可用，房间在平面中的精确位置、尺寸和设备定位仍为白模策划。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/lampad/sites/default/files/inline-images/%E7%94%B5%E5%AD%90%E6%9D%9F%E7%9B%B4%E5%86%99%E7%B3%BB%E7%BB%9F-1%E3%80%90%E5%93%B2103%E3%80%91%E5%AE%98%E7%BD%91%E5%9B%BE.jpg",
+          "pixels": [
+            1333,
+            1000
+          ],
+          "sha256": "bbd492f446cb12f604c72902dcc6a55e91c32ed6985a8f7fa408e538dd1be09a",
+          "selector": "页面主器材图片"
+        }
+      ]
+    },
+    {
+      "id": "ZS-17",
+      "title": "一体式飞秒光学参量放大器",
+      "publisher": "中山大学物理学院／广东省磁电物性分析与器件重点实验室",
+      "url": "https://phys.sysu.edu.cn/article/1747",
+      "kind": "official_equipment_room_photo",
+      "era": "平台近期档案（2026页面）",
+      "observations": "器材公开登记地点为哲生堂104。实拍可见带孔光学台及防振腿、电源壳、光路支架外轮廓。",
+      "limits": "照片只覆盖局部。设备文档与房号可用，房间在平面中的精确位置、尺寸和设备定位仍为白模策划。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/2020102678.jpg",
+          "pixels": [
+            1100,
+            825
+          ],
+          "sha256": "c8629123f1469535dc5adedd619adf8025376fd32f9738b75d9620f1d0d69740",
+          "selector": "页面主器材图片"
+        }
+      ]
+    },
+    {
+      "id": "ZS-18",
+      "title": "激光分子束外延系统",
+      "publisher": "中山大学物理学院／广东省磁电物性分析与器件重点实验室",
+      "url": "https://phys.sysu.edu.cn/lampad/article/650",
+      "kind": "official_equipment_room_photo",
+      "era": "平台近期档案（2026页面）",
+      "observations": "器材公开登记地点为哲生堂109。实拍可见空心管、法兰、控制柜、底架与前后各运行台。",
+      "limits": "照片只覆盖局部。设备文档与房号可用，房间在平面中的精确位置、尺寸和设备定位仍为白模策划。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/lampad/sites/default/files/inline-images/%E6%BF%80%E5%85%89%E5%88%86%E5%AD%90%E6%9D%9F%E5%A4%96%E5%BB%B6%E7%B3%BB%E7%BB%9F.jpg",
+          "pixels": [
+            1599,
+            1200
+          ],
+          "sha256": "fabdf14a183872465d6daeb9a719845e9886ef7af7299e48bf83342d6bd80c4f",
+          "selector": "页面主器材图片"
+        }
+      ]
+    },
+    {
+      "id": "ZS-19",
+      "title": "磁学测量系统",
+      "publisher": "中山大学物理学院／广东省磁电物性分析与器件重点实验室",
+      "url": "https://phys.sysu.edu.cn/lampad/article/658",
+      "kind": "official_equipment_room_photo",
+      "era": "平台近期档案（2026页面）",
+      "observations": "器材公开登记地点为哲生堂114。实拍可见落地双侧深色立柱、下部圆弧罩、侧边显示工位。",
+      "limits": "照片只覆盖局部。设备文档与房号可用，房间在平面中的精确位置、尺寸和设备定位仍为白模策划。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/lampad/sites/default/files/inline-images/%E7%A3%81%E5%AD%A6%E6%B5%8B%E9%87%8F%E7%B3%BB%E7%BB%9F.jpg",
+          "pixels": [
+            956,
+            982
+          ],
+          "sha256": "9157f3513de685c382a88f5a3cc105c6de8fab5febadd117747991ac1667eade",
+          "selector": "页面主器材图片"
+        }
+      ]
+    },
+    {
+      "id": "ZS-20",
+      "title": "劳厄单晶定向仪",
+      "publisher": "中山大学物理学院／广东省磁电物性分析与器件重点实验室",
+      "url": "https://phys.sysu.edu.cn/lampad/article/678",
+      "kind": "official_equipment_room_photo",
+      "era": "平台近期档案（2026页面）",
+      "observations": "器材公开登记地点为哲生堂209。实拍可见有玻璃前板的白箱带警示小灯，黑台面下一组开扇，窗外砖柱。",
+      "limits": "照片只覆盖局部。设备文档与房号可用，房间在平面中的精确位置、尺寸和设备定位仍为白模策划。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/lampad/sites/default/files/inline-images/%E5%8A%B3%E5%8E%84%E5%8D%95%E6%99%B6%E8%A1%8D%E5%B0%84%E4%BB%AA%28%E5%8E%8B%E7%BC%A9%29.jpg",
+          "pixels": [
+            4096,
+            3072
+          ],
+          "sha256": "dc5cb8d8d553ffd3f0200864a96e6a6a6f5c0e71646f40f41f5f39a2105cb139",
+          "selector": "页面主器材图片"
+        }
+      ]
+    },
+    {
+      "id": "ZS-21",
+      "title": "台式X射线衍射仪",
+      "publisher": "中山大学物理学院／广东省磁电物性分析与器件重点实验室",
+      "url": "https://phys.sysu.edu.cn/lampad/article/679",
+      "kind": "official_equipment_room_photo",
+      "era": "平台近期档案（2026页面）",
+      "observations": "器材公开登记地点为哲生堂209。实拍可见黑/灰台式箱、小色标、显示器、并列柜和凳。",
+      "limits": "照片只覆盖局部。设备文档与房号可用，房间在平面中的精确位置、尺寸和设备定位仍为白模策划。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/lampad/sites/default/files/inline-images/%E5%8F%B0%E5%BC%8FX%E5%B0%84%E7%BA%BF%E8%A1%8D%E5%B0%84%E4%BB%AA%28%E5%8E%8B%E7%BC%A9%29.jpg",
+          "pixels": [
+            4096,
+            3072
+          ],
+          "sha256": "79a455077577454fb455299e42f8e0db77d5cc9a2cc4a6f4e1c0fd9b4f689d05",
+          "selector": "页面主器材图片"
+        }
+      ]
+    },
+    {
+      "id": "ZS-22",
+      "title": "电子学实验室",
+      "publisher": "中山大学物理学院／广东省磁电物性分析与器件重点实验室",
+      "url": "https://phys.sysu.edu.cn/article/1751",
+      "kind": "official_equipment_room_photo",
+      "era": "平台近期档案（2026页面）",
+      "observations": "器材公开登记地点为哲生堂305。实拍可见19英寸框架设备机柜可见控制面板、桌下抽屉、实验台和外窗。",
+      "limits": "照片只覆盖局部。设备文档与房号可用，房间在平面中的精确位置、尺寸和设备定位仍为白模策划。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/202009597.jpg",
+          "pixels": [
+            1100,
+            1466
+          ],
+          "sha256": "749581da1d69e6319622428d331e0e8b3b2fd056334eecd04f86cbaec04deafc",
+          "selector": "页面主器材图片"
+        }
+      ]
+    },
+    {
+      "id": "ZS-23",
+      "title": "哲生堂三楼307学术报告厅",
+      "publisher": "中山大学物理学院、学院超材料光学团队及羊城晚报",
+      "url": "https://phys.sysu.edu.cn/event/1142",
+      "kind": "confirmed_room_with_multiple_photos",
+      "era": "2021活动实拍、2025赛事、2026学术活动反复使用",
+      "observations": "2021固定讲台、细杆话筒、滚筒下拉屏、吸声板波形窄嵌条、门帘和灯带与2025实景吻合。另一方向看见有台阶的固定剧院椅、扶手、穿孔背板和侧帘。",
+      "limits": "未见完整房间平面、座位数和朝向资料。2025有单场通知称四楼报告厅，不覆盖307明确房号，也不能推定四楼另有同样的阶梯座。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/metaphotonics/sites/default/files/upload/annual_meeting_1.jpg",
+          "pixels": [
+            1200,
+            801
+          ],
+          "sha256": "84aacd8b2118ff150e1de7c97bf34f1882a751b1d676c69d9ea883c182897d87",
+          "selector": "物理学院超材料光学团队2020年总结会，照片实际2021-01"
+        },
+        {
+          "url": "https://edu.ycwb.com/pic/2025-06/09/53459770_32315be2-967e-4cae-b84d-793751eadc21copy.jpg",
+          "pixels": [
+            1087,
+            725
+          ],
+          "sha256": "31a369764101cb9699ce32176cd8ed81a2bddf4478f82ea733033908a6b8fd3e",
+          "selector": "2025-06-09物理课堂报道座席方向"
+        },
+        {
+          "url": "https://edu.ycwb.com/pic/2025-06/09/53459770_ed41a6c8-06d9-4454-b0f3-4bc13bd10688copy.jpg",
+          "pixels": [
+            1080,
+            720
+          ],
+          "sha256": "fafd354995ee0cdc80549a8be1142f3a3e83f748abd19ca7dbb098a8b3b56254",
+          "selector": "同一报道舞台左角、讲台"
+        },
+        {
+          "url": "https://edu.ycwb.com/pic/2025-06/09/53459770_ed81b5cb-eb83-4e72-9959-1a3eb1f26f2dcopy.jpg",
+          "pixels": [
+            1080,
+            719
+          ],
+          "sha256": "1aaed45fdf8bf4728471346b3752b333f90b853175a871e3c9ba8c7f81f6b58c",
+          "selector": "同一报道正舞台"
+        }
+      ]
+    },
+    {
+      "id": "ZS-24",
+      "title": "哲生堂四楼会议、小家及405学术交流厅",
+      "publisher": "中山大学系统科学与工程学院、工会、物理学院；学术会务主办方",
+      "url": "https://ssse.sysu.edu.cn/article/361",
+      "kind": "confirmed_attic_use",
+      "era": "2019年以来会务与图像；2021斜顶实拍",
+      "observations": "实拍和学院18/19装修表达共享斜顶、结构斜梁、书架、长桌、圈椅。后侧照片另见台盆、储物及沙发。有405学术交流厅和四楼休息室的公开资料。",
+      "limits": "阁楼只有一部分厅室有图。交流厅、工会小家和405可能多名同处，门牌位置无图。建立一组可走会议阅读厅与独立补全的茶水/等候区，不复制多间规模相同的会议厅。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://135editor.cdn.bcebos.com/files/users/850/8506689/202106/ubN5XdOx_dBm6.jpg",
+          "pixels": [
+            1269,
+            846
+          ],
+          "sha256": "67dd0a5f397e7534758b639f9ea3edbd8d98f0da55cb8c33de27cdb684ff0d1b",
+          "selector": "四楼会议室书架视角"
+        },
+        {
+          "url": "https://135editor.cdn.bcebos.com/files/users/850/8506689/202106/kvZKORKC_KVmG.jpg",
+          "pixels": [
+            1270,
+            847
+          ],
+          "sha256": "186ca8e109c31598dab48d734f70e5d348dceaabf97f04e56dfd0ecc2b2b0a6c",
+          "selector": "四楼会议室长桌及斜屋面"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/18.jpg",
+          "pixels": [
+            865,
+            487
+          ],
+          "sha256": "ca065bcfa9cccd1149654e989f1feb6f8a9c3cd9b5677e27b4c9bf1a0d7b71fe",
+          "selector": "学院装修表达1"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/19.jpg",
+          "pixels": [
+            865,
+            487
+          ],
+          "sha256": "c572ecbdf22ca09b820a14904e60bf4926cfa1243e01c19bd5553763d5d09e61",
+          "selector": "学院装修表达2"
+        }
+      ]
+    },
+    {
+      "id": "ZS-25",
+      "title": "黄美清女士及家人一行到访我院",
+      "publisher": "中山大学孙逸仙纪念医院",
+      "url": "https://www.gzsys.org.cn/article/6646",
+      "kind": "official_architect_attribution_context",
+      "era": "2014同期访问报道",
+      "observations": "医院回顾黄玉瑜设计作中包括哲生堂。期刊ZS-05同时记载工学院图纸由黄玉瑜绘制，校档案ZS-02记墨菲设计。",
+      "limits": "主持、施工制图或设计归属口径不同。两组记载均保留，白模采用已公开的建筑形态。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": []
+    },
+    {
+      "id": "ZS-26",
+      "title": "相约久久 · 中山大学校园风光哲生堂",
+      "publisher": "相约久久旅游网站",
+      "url": "https://www.meet99.com/jingdian-zhongshandaxue-27692.html",
+      "kind": "tourism_photo_old_use_context",
+      "era": "拍摄日未标，页面仍记信息学院",
+      "observations": "240像素旧长面，证实草地、中央开口及屋脊大体相对关系。",
+      "limits": "时态滞后，对今时使用、窗数和拍摄方位不给独立确认。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://i.meet99.cn/image/1b/cc/e00477ece734ce61fc27859e2fc7.jpg",
+          "selector": "旅游图第31张",
+          "sha256": "b1a3e0504837a6c17d85a842ba48e1f13c81a4efbf355a2a05ba615fb3dc22ce",
+          "pixels": [
+            242,
+            150
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ZS-27",
+      "title": "2026 年秋季实验室安全及消防教育活动",
+      "publisher": "中山大学物理学院／广东省磁电物性分析与器件重点实验室",
+      "url": "https://phys.sysu.edu.cn/lampad/article/758",
+      "kind": "official_site_use_context",
+      "era": "2026-10-23活动",
+      "observations": "三楼讲学厅与北侧空旷场地在同一官方活动同时使用。入口外广场的开敞性得到当期文字支持。",
+      "limits": "活动通知不提供北场地外轮廓、坡度或消防验收图。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": []
+    },
+    {
+      "id": "ZS-28",
+      "title": "人工智能多学科平台",
+      "publisher": "中山大学物理学院",
+      "url": "https://phys.sysu.edu.cn/article/1743",
+      "kind": "official_equipment_room",
+      "era": "2026院级仪器页面",
+      "observations": "仪器放置地点为571栋哲生堂一楼111室，本轮将用封闭机柜、终端和工作间展示设备体量。",
+      "limits": "设备当前数量、房间坐标和真实平面未知。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": []
+    },
+    {
+      "id": "ZS-29",
+      "title": "哲生堂四楼与同期三楼报告厅的会务",
+      "publisher": "中国科学院高能所会务平台／中山大学／中山大学工会",
+      "url": "https://indico.ihep.ac.cn/event/21371/?print=1&view=standard_numbered",
+      "kind": "official_floor_and_venue_crosscheck",
+      "era": "2019、2024与2025",
+      "observations": "2024同日不同场次使用571三楼报告厅及四楼休息区。2024学院通知多次指定405交流厅。工会校方活动记录明确写四楼工会小家。",
+      "limits": "会务没有提供场内尺寸，与学院个别四楼报告厅单条文案并存。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": [
+        {
+          "url": "https://phys.sysu.edu.cn/event/1089",
+          "selector": "2024年7月12日405学术交流厅"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/event/1092",
+          "selector": "2024年7月3日405学术交流厅"
+        },
+        {
+          "url": "https://zdgh.sysu.edu.cn/article/619",
+          "selector": "2019四楼工会小家"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/event/1194",
+          "selector": "2025单条称四楼报告厅"
+        },
+        {
+          "url": "https://phys.sysu.edu.cn/event/1384",
+          "selector": "2026三楼报告厅"
+        }
+      ]
+    },
+    {
+      "id": "ZS-30",
+      "title": "光学浮区炉升级选件采购涉房号",
+      "publisher": "中山大学采购信息第三方公开转引",
+      "url": "https://www.yfbzb.com/inviteBid/detail/20261125_651109417.html",
+      "kind": "procurement_location_candidate",
+      "era": "2026-11-25公开索引",
+      "observations": "索引给出哲生堂113为送货地点。南方网ZS-11有同楼研究团队与浮区装置实拍，可作外观参考。",
+      "limits": "送货与摆放不是同一事实，113作为有依据的暂拟空间功能，等待原发公告或平面。",
+      "licensing": "公开可核对，未发现图像开放再发布授权，随交付仅提供出处",
+      "inspected_assets": []
+    },
+    {
+      "id": "ZS-31",
+      "title": "1931年岭南大学哲生堂（档案图）",
+      "publisher": "Wikimedia Commons；原列中山大学影像档案",
+      "url": "https://commons.wikimedia.org/wiki/File:Chit_Sang_Hall,_Lingnan_University.jpg",
+      "kind": "historic_image_license_reference",
+      "era": "图注1931",
+      "observations": "与校方图集同一造型和视角，存可核历史原图索引。",
+      "limits": "列中国公有领域状态，文件页标注美国状态待完善，此次未再分发。未知作者。",
+      "licensing": "Commons PD-China，跨法域状态未核完，交付只链接",
+      "inspected_assets": []
+    },
+    {
+      "id": "ZS-32",
+      "title": "领兽_校报实拍.glb",
+      "publisher": "项目主审使用 Tripo 私有图生 v3.1",
+      "url": "https://xiaobao.sysu.edu.cn/digidata/2013-12-27/1448733624.JPG",
+      "kind": "generated_photo_based_geometry",
+      "era": "2026-12-02重建试显",
+      "observations": "圆帽、坐姿和翘鸟尾羽有原物照片。裁除误带斜瓦，实配实体陶座。照片角位未能确认究竟是哪一端。",
+      "limits": "原照物证用于形态。缩放、未见侧、底面和其余屋角均为模型推定，未代表实测或授权复制。",
+      "licensing": "源图按照片出处核对，生成文件为项目内参考与派生几何。原照片没有随场景分发。",
+      "inspected_assets": [
+        {
+          "url": "Tripo原始/领兽_校报实拍.glb",
+          "sha256": "467dbcd3737db6af633297bbd99802ac75408fa29277a511827c133f7f7d6bc6",
+          "photo_source_id": "ZS-04",
+          "photo_mask_sha256": "8eaa73b1ccc0ff8f950b5a2e15ac52af95280c0137302036b6e3cc779dd7a40c",
+          "generation_job": "69b541ce-98f9-4d91-bcf8-76eb148e2bc4",
+          "texture_status": "untextured_mesh"
+        }
+      ]
+    },
+    {
+      "id": "ZS-33",
+      "title": "尾兽_物理学院实拍.glb",
+      "publisher": "项目主审使用 Tripo 私有图生 v3.1",
+      "url": "https://phys.sysu.edu.cn/sites/default/files/inline-images/14.jpg",
+      "kind": "generated_photo_based_geometry",
+      "era": "2026-12-02重建试显",
+      "observations": "张口、嘴部与翘尾及高浮雕有清楚一侧。用同侧修复破损嘴边，背面为陈设级对称与曲面补全，底座过渡按模型戗脊采样。",
+      "limits": "原照物证用于形态。缩放、未见侧、底面和其余屋角均为模型推定，未代表实测或授权复制。",
+      "licensing": "源图按照片出处核对，生成文件为项目内参考与派生几何。原照片没有随场景分发。",
+      "inspected_assets": [
+        {
+          "url": "Tripo原始/尾兽_物理学院实拍.glb",
+          "sha256": "5b53f777ad07b32416d4f99cd66e807ba25c9f2eba57f34164db531b271bbb92",
+          "photo_source_id": "ZS-03",
+          "photo_mask_sha256": "d78173bbc58c2e079a697c37dbb594439b1972491d9a64a84c6df4dd6e019d0b",
+          "generation_job": "7590f198-3434-407c-9562-7a9cfb75896c",
+          "texture_status": "untextured_mesh"
+        }
+      ]
+    }
+  ]
+}

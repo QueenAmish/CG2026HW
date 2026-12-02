@@ -1,0 +1,682 @@
+{
+  "status": "passed",
+  "blender": "5.2.3 LTS",
+  "scenes": [
+    "B3-B1 · 园东湖—亲新广场",
+    "000128 · 接合诊断"
+  ],
+  "objects": [
+    {
+      "stable_id": "DEM/FABDEM/native",
+      "collection": "Terrain_Reference",
+      "type": "MESH",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.048335202038288e-05,
+      "vertices": 315,
+      "faces": 560,
+      "native_H_roundtrip_exact": true
+    },
+    {
+      "stable_id": "DEM/FABDEM/refined",
+      "collection": "Terrain_Display",
+      "type": "MESH",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0484108719974756e-05,
+      "vertices": 1189,
+      "faces": 2240,
+      "max_z_error_from_stored_native_mapping_m": 9.536743199589637e-07,
+      "max_xy_error_from_stored_native_mapping_m": 3.0484108719974756e-05
+    },
+    {
+      "stable_id": "DEM/FABDEM/inlay-ground",
+      "collection": "Terrain_Display",
+      "type": "MESH",
+      "default_visible": true,
+      "max_world_xyz_error_m": 3.048335202038288e-05,
+      "vertices": 1045,
+      "faces": 1215,
+      "max_z_error_from_stored_native_mapping_m": 1.6274460712395467e-06,
+      "max_xy_error_from_stored_native_mapping_m": 4.998955432711227e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000128",
+      "collection": "Buildings_Preview",
+      "type": "MESH",
+      "default_visible": true,
+      "max_world_xyz_error_m": 9.424402378499508e-06,
+      "vertices": 18,
+      "faces": 23
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000001",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.4896612015036226e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000022",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0498718842864037e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000023",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.852547913789749e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000024",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.9764953069388866e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000025",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.98615789233736e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000026",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0083931051194668e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000027",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0451958650701272e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000029",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.9217940777925833e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000030",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0413561034947634e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000031",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0478976327685814e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000059",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.914608921855688e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000062",
+      "collection": "Buildings_Unresolved",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0287832487374544e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000063",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.050274347060622e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000064",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.93367775157094e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000073",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0257226853791508e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000074",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0361523386090994e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000084",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.5164492651820183e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000085",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0359776928889914e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000086",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.51083804666996e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000090",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.1418526753459446e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000095",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.4803255908191204e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000097",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.513523358198654e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000107",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.2259784398338525e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000110",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.4132073147266055e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000117",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0461266419479216e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000118",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.5151593856899126e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000119",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.310079824179411e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000121",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.035611007362604e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000126",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 1.5220562261220039e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000127",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.9441075071190426e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000133",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.7911623760701332e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000138",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.9919829557911726e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000279",
+      "collection": "Buildings_Unresolved",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.9590280178126704e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000280",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0126500291771663e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000281",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.9185387688812625e-05
+    },
+    {
+      "stable_id": "SYSU-SC-DRAFT-PART-000295",
+      "collection": "Buildings_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0292430892586708e-05
+    },
+    {
+      "stable_id": "way/301016542/centerline",
+      "collection": "Roads_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0465507165899908e-05
+    },
+    {
+      "stable_id": "way/301016542/surface",
+      "collection": "Roads_Display",
+      "type": "MESH",
+      "default_visible": true,
+      "max_world_xyz_error_m": 3.0303944527076965e-05,
+      "vertices": 232,
+      "faces": 258,
+      "max_z_error_from_stored_native_mapping_m": 1.491366678152417e-06,
+      "max_xy_error_from_stored_native_mapping_m": 4.998955432711227e-05
+    },
+    {
+      "stable_id": "way/301016481/centerline",
+      "collection": "Roads_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.8806932618863357e-05
+    },
+    {
+      "stable_id": "way/301016481/surface",
+      "collection": "Roads_Display",
+      "type": "MESH",
+      "default_visible": true,
+      "max_world_xyz_error_m": 3.0510060810229334e-05,
+      "vertices": 206,
+      "faces": 224,
+      "max_z_error_from_stored_native_mapping_m": 1.4958486787008951e-06,
+      "max_xy_error_from_stored_native_mapping_m": 4.262792879217159e-05
+    },
+    {
+      "stable_id": "way/301016547/centerline",
+      "collection": "Roads_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 2.5813467800617218e-05
+    },
+    {
+      "stable_id": "way/301016547/surface",
+      "collection": "Roads_Display",
+      "type": "MESH",
+      "default_visible": true,
+      "max_world_xyz_error_m": 2.9838385671610013e-05,
+      "vertices": 213,
+      "faces": 228,
+      "max_z_error_from_stored_native_mapping_m": 1.2406164344724857e-06,
+      "max_xy_error_from_stored_native_mapping_m": 4.0885519638322876e-05
+    },
+    {
+      "stable_id": "way/262345157/boundary",
+      "collection": "Water_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.0475668609142303e-05
+    },
+    {
+      "stable_id": "way/262345157/symbol",
+      "collection": "Water_Reference",
+      "type": "MESH",
+      "default_visible": true,
+      "max_world_xyz_error_m": 3.0439315310104575e-05,
+      "vertices": 151,
+      "faces": 151,
+      "max_z_error_from_stored_native_mapping_m": 1.3633359294829006e-06,
+      "max_xy_error_from_stored_native_mapping_m": 4.71051092745256e-05
+    },
+    {
+      "stable_id": "way/262345156/boundary",
+      "collection": "OpenSpace_Reference",
+      "type": "CURVE",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.043215519937803e-05
+    },
+    {
+      "stable_id": "way/262345156/surface",
+      "collection": "OpenSpace_Display",
+      "type": "MESH",
+      "default_visible": true,
+      "max_world_xyz_error_m": 2.6132052653338178e-05,
+      "vertices": 15,
+      "faces": 14,
+      "max_z_error_from_stored_native_mapping_m": 7.34829654902569e-07,
+      "max_xy_error_from_stored_native_mapping_m": 3.4142123809033365e-05
+    },
+    {
+      "stable_id": "DEM/FABDEM/core-full",
+      "collection": "Terrain_Display",
+      "type": "MESH",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.048335202038288e-05,
+      "vertices": 304,
+      "faces": 482,
+      "max_z_error_from_stored_native_mapping_m": 1.6274460712395467e-06,
+      "max_xy_error_from_stored_native_mapping_m": 4.602750448157167e-05
+    },
+    {
+      "stable_id": "VEG/WorldCover/native-reference",
+      "collection": "Vegetation_WorldCover",
+      "type": "MESH",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.048335202038288e-05,
+      "vertices": 304,
+      "faces": 482,
+      "max_z_error_from_stored_native_mapping_m": 1.6274460712395467e-06,
+      "max_xy_error_from_stored_native_mapping_m": 4.602750448157167e-05,
+      "packed_image_px": [
+        57,
+        41
+      ],
+      "max_uv_error": 2.966344092580897e-08
+    },
+    {
+      "stable_id": "VEG/Canopy/native-reference",
+      "collection": "Vegetation_Canopy",
+      "type": "MESH",
+      "default_visible": false,
+      "max_world_xyz_error_m": 3.048335202038288e-05,
+      "vertices": 304,
+      "faces": 482,
+      "max_z_error_from_stored_native_mapping_m": 1.6274460712395467e-06,
+      "max_xy_error_from_stored_native_mapping_m": 4.602750448157167e-05,
+      "packed_image_px": [
+        433,
+        342
+      ],
+      "max_uv_error": 2.966466727816197e-08
+    }
+  ],
+  "building": {
+    "stable_id": "SYSU-SC-DRAFT-PART-000128",
+    "z_base_m": 14.319999694824219,
+    "z_top_m": 17.833999633789062,
+    "height_m": 3.5139999389648438,
+    "vertices_world_xyz_m": [
+      [
+        433.30594635009766,
+        91.58884477615356,
+        14.319999694824219
+      ],
+      [
+        434.4670658111572,
+        97.91109812259674,
+        14.319999694824219
+      ],
+      [
+        443.8717064857483,
+        96.19781136512756,
+        14.319999694824219
+      ],
+      [
+        445.9022707939148,
+        107.18695163726807,
+        14.319999694824219
+      ],
+      [
+        451.0565563440323,
+        88.35611629486084,
+        14.319999694824219
+      ],
+      [
+        451.5756540298462,
+        91.18944454193115,
+        14.319999694824219
+      ],
+      [
+        460.36645793914795,
+        97.22184729576111,
+        14.319999694824219
+      ],
+      [
+        463.28564453125,
+        96.6805989742279,
+        14.319999694824219
+      ],
+      [
+        464.58841705322266,
+        103.769540309906,
+        14.319999694824219
+      ],
+      [
+        433.30594635009766,
+        91.58884477615356,
+        17.833999633789062
+      ],
+      [
+        434.4670658111572,
+        97.91109812259674,
+        17.833999633789062
+      ],
+      [
+        443.8717064857483,
+        96.19781136512756,
+        17.833999633789062
+      ],
+      [
+        445.9022707939148,
+        107.18695163726807,
+        17.833999633789062
+      ],
+      [
+        451.0565563440323,
+        88.35611629486084,
+        17.833999633789062
+      ],
+      [
+        451.5756540298462,
+        91.18944454193115,
+        17.833999633789062
+      ],
+      [
+        460.36645793914795,
+        97.22184729576111,
+        17.833999633789062
+      ],
+      [
+        463.28564453125,
+        96.6805989742279,
+        17.833999633789062
+      ],
+      [
+        464.58841705322266,
+        103.769540309906,
+        17.833999633789062
+      ]
+    ],
+    "faces": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        9,
+        11,
+        10
+      ],
+      [
+        2,
+        4,
+        0
+      ],
+      [
+        9,
+        13,
+        11
+      ],
+      [
+        5,
+        4,
+        2
+      ],
+      [
+        11,
+        13,
+        14
+      ],
+      [
+        6,
+        5,
+        2
+      ],
+      [
+        11,
+        14,
+        15
+      ],
+      [
+        3,
+        6,
+        2
+      ],
+      [
+        11,
+        15,
+        12
+      ],
+      [
+        8,
+        6,
+        3
+      ],
+      [
+        12,
+        15,
+        17
+      ],
+      [
+        8,
+        7,
+        6
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        0,
+        4,
+        13,
+        9
+      ],
+      [
+        4,
+        5,
+        14,
+        13
+      ],
+      [
+        5,
+        6,
+        15,
+        14
+      ],
+      [
+        6,
+        7,
+        16,
+        15
+      ],
+      [
+        7,
+        8,
+        17,
+        16
+      ],
+      [
+        8,
+        3,
+        12,
+        17
+      ],
+      [
+        3,
+        2,
+        11,
+        12
+      ],
+      [
+        2,
+        1,
+        10,
+        11
+      ],
+      [
+        1,
+        0,
+        9,
+        10
+      ]
+    ]
+  },
+  "surface_ray_checks": {
+    "interior_road_stations_tested": 213,
+    "max_road_station_height_difference_m": 2.288818359375e-05,
+    "shared_osm_junctions": [
+      {
+        "node_id": 3051268303,
+        "mesh_Z_m": 15.156295776367188,
+        "mesh_terrain_Z_m": 15.156303405761719,
+        "abs_difference_m": 7.62939453125e-06
+      },
+      {
+        "node_id": 3051268124,
+        "mesh_Z_m": 16.114768981933594,
+        "mesh_terrain_Z_m": 16.114761352539062,
+        "abs_difference_m": 7.62939453125e-06
+      }
+    ],
+    "max_building_contact_probe_difference_m": 7.253714636945574e-06
+  },
+  "readback_tolerance_m": 0.001,
+  "max_world_xyz_error_m": 3.0510060810229334e-05,
+  "max_mapping_z_error_m": 1.6274460712395467e-06
+}

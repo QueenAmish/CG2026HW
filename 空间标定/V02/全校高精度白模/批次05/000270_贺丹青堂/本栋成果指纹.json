@@ -1,0 +1,336 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000270",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000270",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000270-R001",
+  "display_geometry_revision": "HDQ478-2022-PHOTO-DIMENSION-01",
+  "status": "ready_for_parent_seal_review",
+  "frozen_input_sha256": {
+    "campus_input.json": "61d9e553db2b797ee63bafcbdc19d70b513095fc4002048c571328ed0d44cb23",
+    "terrain_input.json.gz": "061f4c0deede24785eea4c5b42cdd071e5676f25c3460c81329ad878fd2fd79e",
+    "邻475保存场地与底板读回.json.gz": "a55ee693667468f8c0981c002e2a6ef8fa739bfe839119baf20e081d91673608"
+  },
+  "source_475_optional_scene_sha256": "9516ac827ed11db2db95a77acfe82bb1ba950a59dbbe866db07bbf61a36fb83d",
+  "final_scene_sha256": "cb98393da378b0c027439569bf35c71a24a146e3dd6defec5e40e8662f6098c4",
+  "final_scene_saved_local": "2026-12-02T04:41:30",
+  "scene_statistics": {
+    "components": 983,
+    "levels": 6,
+    "rooms": 56,
+    "physical_room_fixtures": 644,
+    "path_stations": 6683,
+    "path_segments": 6591,
+    "path_clearance_rays": 39546,
+    "site_contact_checks": 7,
+    "required_views_verified": 14
+  },
+  "verification_summary": {
+    "release_visual_count": 37,
+    "seat_counts": [
+      250,
+      40
+    ],
+    "approach_unchanged_exterior_parts": true,
+    "closed_net_terrain_patches": true,
+    "standalone_rebuild_test_passed": true,
+    "local_display_grade_works": {
+      "cut_m3": 0.03786144083008578,
+      "fill_m3": 35.96723598679972,
+      "maximum_adjustment_m": 0.6491186519921577,
+      "scope": "Area-weighted owned display surface adjustment, independently triangulated with no duplicated old surface."
+    }
+  },
+  "files": {
+    "101讲学厅座席尺度策划.json": {
+      "sha256": "f04c38483b8ad8c4925864162b44dd1ca7230edafafcdb83e8e162c07beed6e0",
+      "bytes": 8478
+    },
+    "475邻界三维碰撞参考.json.gz": {
+      "sha256": "13e97ae2df4b6413e9ecfb7f2371b91383a3b9c8010ddafb1c77993c1f8904e6",
+      "bytes": 1589376
+    },
+    "478保存底板地面回读.json.gz": {
+      "sha256": "4fffd3f883617b8f5454052609fcf5c8ed7583e0f4d94384e9536bf0e0d97c4d",
+      "bytes": 79129
+    },
+    "audit_hdq478.py": {
+      "sha256": "5f7ba91cda8310dacc09bbf269b5102108e658c6eca875624be401ccb5e6422f",
+      "bytes": 13229
+    },
+    "build_hdq478.py": {
+      "sha256": "9eaa6c454e9bbc1fea0afbe89cc02b986042cebf65502609f40b860628a61576",
+      "bytes": 27361
+    },
+    "campus_input.json": {
+      "sha256": "61d9e553db2b797ee63bafcbdc19d70b513095fc4002048c571328ed0d44cb23",
+      "bytes": 5711
+    },
+    "evidence.json": {
+      "sha256": "48796683bdae6e2c2306c891985795cb9e0d290e07c2ab098287c9064424828f",
+      "bytes": 18943
+    },
+    "hdq_auditorium.py": {
+      "sha256": "8b57e87dbae397699398896633c60f425e8b9c0652ef70525804f4821fcd6e2c",
+      "bytes": 12238
+    },
+    "hdq_dimensions.py": {
+      "sha256": "c5ddc17d9393734368ca640916c35849c2ce0eb738fe132e6067a4b6a342f90e",
+      "bytes": 1121
+    },
+    "hdq_rooms.py": {
+      "sha256": "63e4a498874645435e41354e3db34214ce3f98916e8b2c53f73655c5e3f19270",
+      "bytes": 19249
+    },
+    "hdq_shell.py": {
+      "sha256": "bb8fe0dd8159af33d31e42c9cba95451e6dc821a821985063c8d3f81fd135e98",
+      "bytes": 20838
+    },
+    "metric_geometry.py": {
+      "sha256": "22c26e0a9b03a027abdf4bbb83952e5c87686d8f148ddae581d2c98c7a1e2fbd",
+      "bytes": 15074
+    },
+    "model.blend": {
+      "sha256": "cb98393da378b0c027439569bf35c71a24a146e3dd6defec5e40e8662f6098c4",
+      "bytes": 12997523
+    },
+    "model.json": {
+      "sha256": "13ee32b28ba6903d2bf9056289e146219d67dc709881d733c32635e740f51e41",
+      "bytes": 1011167
+    },
+    "terrain_input.json.gz": {
+      "sha256": "061f4c0deede24785eea4c5b42cdd071e5676f25c3460c81329ad878fd2fd79e",
+      "bytes": 13106
+    },
+    "visual/acoustic_ceiling.png": {
+      "sha256": "856e53eb16fadc84ab298ac2fc7789302f0da3345d02df3045f5ddd4d4e10c89",
+      "bytes": 1111518
+    },
+    "visual/east.png": {
+      "sha256": "5d9a5f1b4b48ca74cd4dab76c0d4a7705a139bd106b8ba813fbee66c494deff1",
+      "bytes": 1093095
+    },
+    "visual/east_entry.png": {
+      "sha256": "41812a46f59c5de2dad948e7395a51dbf25060a35cccbb42c4652dd29c3b895d",
+      "bytes": 1538250
+    },
+    "visual/exterior.png": {
+      "sha256": "9a5b78744894e37bb1f29d04fa7774181e986d6dd7f09d354a6e4ca508a447a6",
+      "bytes": 1779950
+    },
+    "visual/floor_L1.png": {
+      "sha256": "4859d25825c8681768c7dd100464fcc72561daf8e439381356fcdcda097ffcbc",
+      "bytes": 1120494
+    },
+    "visual/floor_L2.png": {
+      "sha256": "4e0a6fc65d4eee63b485b6717c5de4f2117f07df4ab02b10d87e9a276bf12931",
+      "bytes": 1013133
+    },
+    "visual/floor_L3.png": {
+      "sha256": "f41966cab25ec31c26f06c1f393949aa1c3d080c8c00d84431c1292ec9f5b022",
+      "bytes": 1013390
+    },
+    "visual/floor_L4.png": {
+      "sha256": "741063fc73b46aa73da4409d6fab307230a28b8b18cc27d874f0c4f0dbe3e5c8",
+      "bytes": 1013173
+    },
+    "visual/floor_L5.png": {
+      "sha256": "edc7673dbaf1eb3d0f98515a499dd4d09882ad2d50c6c79d8204a588d7d4d7b1",
+      "bytes": 1013678
+    },
+    "visual/floor_L6.png": {
+      "sha256": "4c6d7534bac10d6e767491162d7578cf26282b8f03d22072e06db0913584fdb8",
+      "bytes": 1008768
+    },
+    "visual/foyer.png": {
+      "sha256": "ba29ddff194f5ef5ae93e4005d29543ac597e724b66567ae811453455ec22c92",
+      "bytes": 1088601
+    },
+    "visual/hall_reverse.png": {
+      "sha256": "b9fddf6db260fbbd3f83f7be278710c253225834cb38500c5f8b2329b1519170",
+      "bytes": 1375282
+    },
+    "visual/interior.png": {
+      "sha256": "6ee659db1596171eec81a75a8143776789144ab655c63ab232b9f065a5824860",
+      "bytes": 1644294
+    },
+    "visual/interior_stair.png": {
+      "sha256": "a5120b45daa13b9e7ff060ce9410ba4f9d2424cdf3731abdaa7590b8ddc52dc4",
+      "bytes": 1229160
+    },
+    "visual/meeting_103.png": {
+      "sha256": "723e95dcce4fccc06a191f01777675180a177107c3d8a1eff157bad592ba2e6f",
+      "bytes": 1120123
+    },
+    "visual/neighbor_narrow_clearance.png": {
+      "sha256": "73f19caeca47e04e53ed49034e3aaa501b18f4940132b67cd6f6de62835c1f5c",
+      "bytes": 1314462
+    },
+    "visual/north.png": {
+      "sha256": "b1477ef0606717e1f76ebb40289b4a2fbf5d9e1cf8733f4531a52f4ec521b355",
+      "bytes": 1095419
+    },
+    "visual/opposite_corner.png": {
+      "sha256": "157ba0234f75156829aeb0510c88e03cf3c491222d336e6b2ec652da81072c73",
+      "bytes": 1610714
+    },
+    "visual/plaque.png": {
+      "sha256": "3fec4ff74bd4c72927e46dba70b722c4b0d491a934abd36a81a56f33ea1f02a1",
+      "bytes": 1509058
+    },
+    "visual/podium.png": {
+      "sha256": "9737f59e5da66dcad3b08c81ec2a9403e3a1c0ae5ed64842b081f5b94e6d07f5",
+      "bytes": 1145996
+    },
+    "visual/ramp_and_entry.png": {
+      "sha256": "7fdc3d9c70e1e7b57d7d706a1af40d4754e26560807a557353701c8aef485d51",
+      "bytes": 1493042
+    },
+    "visual/roof.png": {
+      "sha256": "f6a778b4e6ea8a27f47d21201c2e4b81738665390db43cd9fbbeb98f2f7ba2c7",
+      "bytes": 1033023
+    },
+    "visual/roof_oblique.png": {
+      "sha256": "93127f630aff550a4afc3e0e9fd0b86600485cb9dd54feac5ac61cb979f98e2a",
+      "bytes": 1456792
+    },
+    "visual/round_glazing.png": {
+      "sha256": "7bd239937a08c9c5dcc229d986d0a687077b2032b77ada04729b11753d841e8e",
+      "bytes": 1622953
+    },
+    "visual/section.png": {
+      "sha256": "f83c8371eababb2a1e7da03adaa2e01e6874047d3bd3e892196548bf5fb9b057",
+      "bytes": 1584414
+    },
+    "visual/section_hall.png": {
+      "sha256": "34b17ad4c4edafa00c3f16538f738de79ad8aaa28b39ab1d8a0bb8e026c6cf48",
+      "bytes": 1460664
+    },
+    "visual/sibling_gap.png": {
+      "sha256": "a8ab455dd4cf1fc941054b604d7d950b690d7a49e9ba04c11d382ddc11f05886",
+      "bytes": 1268131
+    },
+    "visual/south.png": {
+      "sha256": "f4cf2ecc8c78e4294e2e93008d6d7a577ab9c0add96cdf182f9d13effcae6a60",
+      "bytes": 1124198
+    },
+    "visual/upper_2.png": {
+      "sha256": "032ef0f038780a63621dbbd9ece37a6c26a636f015209100eeaf32f810cd9157",
+      "bytes": 1200355
+    },
+    "visual/upper_3.png": {
+      "sha256": "f3fe0517aed75b8694ca4b0f0182bb1601f641d9fb090879c87ff61eb5323592",
+      "bytes": 1219064
+    },
+    "visual/upper_4.png": {
+      "sha256": "d942f1d53d02cf8b812abecf145ab1b95af3670ca9aeb3278dbad1dc0362c96f",
+      "bytes": 1199912
+    },
+    "visual/upper_5.png": {
+      "sha256": "7365abb354de6055e0d480be094ad7362b886b1e5255ec7f62823115f2e84094",
+      "bytes": 1210622
+    },
+    "visual/upper_6.png": {
+      "sha256": "7536b00d5a4f323ab4c41ecff6e2b250363d14e842e6ab56c49ff23fbaf8e99f",
+      "bytes": 1219949
+    },
+    "visual/wall_site.png": {
+      "sha256": "fd70d8139fbf84094224fcf603b88d1cb60010a11ec112f283859a1f42f65429",
+      "bytes": 1341185
+    },
+    "visual/west.png": {
+      "sha256": "611a03ed8f7287455e77b0c5eac04f55000898362a1a779e8a4cf46b574598e8",
+      "bytes": 1062666
+    },
+    "visual/东路与入口实读剖面.png": {
+      "sha256": "131f733facdda5d00a1823baad90924a1519628e74f86a22bb930e35d6dc37db",
+      "bytes": 153093
+    },
+    "visual/入口坡面同机位对照.png": {
+      "sha256": "3e7df8a2d34e396df28a6903d7ff56f7f57f0e23f867506ca807f7874e9e730d",
+      "bytes": 639463
+    },
+    "两栋同坐标地面实读.json": {
+      "sha256": "ff62a5961b2807c94e37d57d1bc27c209f14f8d8cac990bb1170e0c7509ab256",
+      "bytes": 5670
+    },
+    "保存实读及邻界验证.json": {
+      "sha256": "194048e1e5abc625125fdbd6e77665770cc4b19f69e1ed923f56eb3c690b60ee",
+      "bytes": 183640
+    },
+    "六层功能交通策划.png": {
+      "sha256": "80be04304871a4a9e189370e8707cc21b76b3cee77e053a6798ea2808c10b9d9",
+      "bytes": 247096
+    },
+    "准备贺丹青堂空间构造.py": {
+      "sha256": "0bdc23527206657ab31b3daf0f7a262d4d09174e7f5c0bdd14db5460d8fc4b33",
+      "bytes": 11687
+    },
+    "准备题字轮廓.py": {
+      "sha256": "b718eef7f8eacf47a59bdd84bf433ed1c02da7cb7ff8f3159d4048da988e098b",
+      "bytes": 3353
+    },
+    "只读475接地几何.py": {
+      "sha256": "b5b29369aa8cc4e9ca866a8233901cdd78fd2422f71e48505d5c062338206e13",
+      "bytes": 2057
+    },
+    "只读475邻接围护.py": {
+      "sha256": "e9f16be652717d530d4e38d7e4049fe7f0c6aa42e9be0486b611d8783bb35929",
+      "bytes": 2068
+    },
+    "同坐标轮廓接地叠图.png": {
+      "sha256": "b1c5a1b017b7111c1ecaada7a30fce534683d27bec34b1768bf3fb7560e01bed",
+      "bytes": 287462
+    },
+    "同坐标配准参考.json": {
+      "sha256": "19a812dffea9b8a4da020adcbbf6a8ca4356f8d8c7793e52ff7015c67daafce3",
+      "bytes": 2327
+    },
+    "复核两栋场地投影与剖面.py": {
+      "sha256": "cb21a982fc6d2dfa1248f8bd14e6c4be9f6250e1fa2aa2a4dfb8713cc9d55f06",
+      "bytes": 7651
+    },
+    "实拍题字矢量轮廓.json": {
+      "sha256": "6a0debc340f21e2cc49c7d348e1875c53d575b3483cf209c5dab96c77c77fb39",
+      "bytes": 40060
+    },
+    "平面高程与功能策划.json": {
+      "sha256": "954b83bef343f1318604fb11872f29188d69319e07a45c26abe2b577717991d8",
+      "bytes": 242431
+    },
+    "建模与复核.md": {
+      "sha256": "3319c9e5d03f3663a1e5dd43e79403b140383a376da114cbf2d7ecab9651c10d",
+      "bytes": 6218
+    },
+    "测量475与478立面夹缝.py": {
+      "sha256": "c4078be1dc09ff13b6d99a74e68807a7cdd464aa962df015f7e0f0fd5d6c3456",
+      "bytes": 2560
+    },
+    "独立包离线重建自校.json": {
+      "sha256": "51f575957c3fa51b88956fef91cb8a25b878c87923541e56161ea2e850caa366",
+      "bytes": 758
+    },
+    "自检.json": {
+      "sha256": "636e8194b6cfaaaa99a09d74f0b1f05e5c4e67055e195191f3cb4828ecdb4476",
+      "bytes": 790
+    },
+    "读图与邻栋接地策划.py": {
+      "sha256": "cea33d6f5f40cf6ff54e70c484f5829542201c4746c28db4b900646674c7cb72",
+      "bytes": 18984
+    },
+    "贺丹青堂可复现网格底稿.json.gz": {
+      "sha256": "938e3803d3b61e44b0a87b5ad26d59a72b71766ceadc7ab528a6ea33b1b83aa3",
+      "bytes": 75073
+    },
+    "资料与建模依据.md": {
+      "sha256": "d457e866eb37c361eb99bea8d2c27d5aef73fa47b139822a36567a59a0e3def1",
+      "bytes": 10938
+    },
+    "邻475保存场地与底板读回.json.gz": {
+      "sha256": "a55ee693667468f8c0981c002e2a6ef8fa739bfe839119baf20e081d91673608",
+      "bytes": 295924
+    },
+    "邻缝保存面侧向测距.json": {
+      "sha256": "ccc8682aed976094d2de3f39b1bd0bfe18d25af734370d71fb45e632737ee90b",
+      "bytes": 33578
+    }
+  }
+}

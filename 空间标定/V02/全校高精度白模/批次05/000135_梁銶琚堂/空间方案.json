@@ -1,0 +1,116 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000135",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000135-R001",
+  "design_status": "editable_white_model_display_design",
+  "active_display_profile": null,
+  "origin_reference": "R001 centroid in the V01 local EPSG:32649 metre frame",
+  "azimuth_reference": "U is local east toward the main doors. V is local north. U follows the western long edge normal, not true east.",
+  "site": {
+    "east_approach_u_m": 35.72,
+    "east_approach_z_m": 17.200337770132037,
+    "east_landing_u_m": 31.02,
+    "east_landing_edges_u_m": [32.83, 33.85],
+    "east_step_count_preview": 10,
+    "east_stair_run_counts": [5, 5],
+    "earlier_east_study": {"east_approach_u_m": 34.0, "east_approach_z_m": 17.1901, "east_step_count_preview": 6, "foyer_z_m": 18.15, "status": "superseded_entry_study"},
+    "east_stair_width_preview_m": 31.4,
+    "foyer_z_m": 18.45,
+    "west_service_z_m": 16.04,
+    "west_ramp_start_u_m": -31.15,
+    "protected_hardscape": ["east avenue centreline", "west transverse lane", "north and south neighbours"],
+    "max_transition_scope_preview_m": 6.0
+  },
+  "vertical_preview_z_m": {
+    "L1_foyer": 18.45,
+    "L1_front_stalls": 16.58,
+    "L1_rear_stalls": 18.45,
+    "L1_stage": 17.48,
+    "L2_foyer": 22.72,
+    "L2_first_row": 23.02,
+    "L2_last_row": 25.275,
+    "L2_ceiling_under_clerestory": 27.9,
+    "east_roof": 30.85,
+    "auditorium_roof": 32.35,
+    "west_high_roof": 33.45,
+    "west_side_low_roof": 23.32
+  },
+  "exterior": {
+    "east": {
+      "source_ids": ["LQ-HZ69", "LQ-NEWS24", "LQ-CONF1-21", "LQ-DETAIL26", "LQ-PLAQUE14"],
+      "features": ["two wide glazed bands and central hall plaque", "projecting continuous canopy and square columns", "glass entrance under canopy", "wide straight stair and plaza joint", "east front internal flights at the ends visible behind the glazing"],
+      "upper_window_band_width_preview_m": 22.5
+    },
+    "north": {
+      "source_ids": ["LQ-HZ69", "LQ-HEALTH26"],
+      "features": ["vertical window bays between pilasters", "projecting stair landing with columns", "semi-open gallery and independent lower cover", "north-side public restroom on L1; exact door not captured"]
+    },
+    "west": {
+      "source_ids": ["LQ-HZ69", "LQ-NOPIT18"],
+      "features": ["shallow backstage body with lower service volumes and recesses", "higher plain body behind", "narrow ventilators and pale stone base", "sidewalk-level service jambs, final door arrangement inferred"]
+    },
+    "south": {
+      "source_ids": ["LQ-HZ69", "LQ-DETAIL26"],
+      "features": ["tall narrow rhythm with vertical strips", "paired window groups and high vents", "lower stone edge and a separate outside landing", "successive mass setbacks"]
+    },
+    "roof": {
+      "source_ids": ["LQ-HZ69", "LQ-NEWS24"],
+      "features": ["low parapet and paired fascia lines at the front", "a shallow pitched gable is visible on a side reference", "auditorium, front and service roof heights kept separate", "obscured roof drainage and exact ridge positions inferred"]
+    }
+  },
+  "auditorium": {
+    "official_overview_reported_count": 1433,
+    "official_per_floor_reported_sum": 1443,
+    "official_difference_count": 10,
+    "capacity_inconsistency_status": "official overview and floor subtotals disagree; physical model follows the two floor subtotals",
+    "evidence_ids": ["LQ-FACILITY26", "LQ-SEAT18", "LQ-ROUTE18", "LQ-CHAIR24", "LQ-STAGE24", "LQ-BALC24"],
+    "L1": {
+      "official_count": 981,
+      "historical_rows": 25,
+      "row_counts_preview": [30, 32, 34, 34, 36, 36, 40, 42, 43, 43, 43, 43, 43, 43, 43, 42, 42, 42, 41, 41, 41, 40, 39, 36, 32],
+      "row_u_preview_m": [-10.85, -9.88785714, -8.92571429, -7.96357143, -7.00142857, -6.03928571, -5.07714286, -4.115, -3.15285714, -2.19071429, -1.22857143, -0.26642857, 0.69571429, 1.65785714, 2.62, 4.9, 5.89666667, 6.89333333, 7.89, 8.88666667, 9.88333333, 10.88, 11.87666667, 12.87333333, 13.87],
+      "rear_concourse_u_preview_m": 17.5,
+      "cross_aisle_after_row": 15,
+      "section_v_bounds_preview_m": [[-13.95, -7.20], [-6.0, 6.0], [7.20, 13.95]]
+    },
+    "L2": {
+      "official_count": 462,
+      "historical_rows": 12,
+      "row_counts_preview": [42, 42, 42, 34, 34, 34, 34, 40, 40, 40, 40, 40],
+      "row_u_preview_m": [6.20, 7.11, 8.02, 8.93, 9.84, 10.75, 11.66, 12.57, 13.48, 14.39, 15.30, 16.21],
+      "rear_concourse_u_preview_m": 18.6,
+      "stair_relief_rows_preview": [4, 5, 6, 7],
+      "section_v_bounds_preview_m": [[-13.95, -7.2], [-6.0, 6.0], [7.2, 13.95]]
+    },
+    "seat_centres_pitch_preview_m": 0.54,
+    "seat_pan_width_preview_m": 0.48,
+    "seat_mesh": ["folding seat pan with seam", "separate padded back and shell", "anchored solid uprights and bases", "rounded solid arms", "blank recessed seat number plaque"],
+    "stage": {
+      "usable_u_preview_m": [-23.5, -13.2],
+      "usable_v_preview_m": [-10.0, 10.0],
+      "portal_width_preview_m": 16.6,
+      "main_led_size_documented_m": [10.0, 6.0],
+      "two_side_led_size_documented_m": [3.0, 1.68],
+      "banner_length_documented_m": 14.8,
+      "balcony_banner_length_documented_m": 26.0,
+      "orchestra_pit": "absent in documented theatre production",
+      "fixtures": ["solid floor and step nosings", "rolling lectern and table set", "four desktop microphones and four handheld microphones", "white-model main curtains, legs and valance", "three screens with solid frames", "light bars with actual can heads and suspension", "speaker clusters and monitor boxes", "stage wings and independent switches/racks", "no permanent event scenery"]
+    }
+  },
+  "spaces": [
+    {"id":"L1-FOYER","level":"L1","name":"东大堂","use":"foyer","extent_uv":[20.35,-17.8,29.3,14.65],"status":"documented_function_inferred_extent","evidence_ids":["LQ-HEALTH26","LQ-NEWS24","LQ-FOUNDER24"],"fixtures":["入口门五金与门槛","纪念像接口和可读堂记墙板","双侧服务柜与展台","等候椅","可替换活动展架"],"access":"东台阶、入口平台、玻璃门及绕过展台的两条主通路"},
+    {"id":"L1-AUD","level":"L1","name":"礼堂一层座席","use":"assembly","extent_uv":[-11.6,-14.8,19.3,15.0],"status":"documented_function_historical_rows_inferred_extent","evidence_ids":["LQ-SEAT18","LQ-FACILITY26","LQ-STAGE24"],"fixtures":["981 个有支脚的翻板扶手座椅","中间横走道","纵走道地灯","可辨台阶和边护栏"],"access":"上层入门至座区、跨第 15／16 排横走道、台前左右两路"},
+    {"id":"L1-STAGE","level":"L1","name":"浅镜框舞台","use":"stage","extent_uv":[-23.5,-10.0,-13.2,10.0],"status":"documented_equipment_inferred_extent","evidence_ids":["LQ-FACILITY26","LQ-STAGE24","LQ-NOPIT18","LQ-ROUTE18"],"fixtures":["3 块 LED","主幕和侧幕","吊杆和舞台灯","两侧音箱","讲台和麦克风","实际左右踏步"],"access":"左右台前楼梯和左右台后通路分别贯通"},
+    {"id":"L1-NORTH-WING","level":"L1","name":"舞台北侧翼区","use":"wing","extent_uv":[-24.0,10.6,-14.0,15.2],"status":"documented_function_inferred_extent","evidence_ids":["LQ-HEALTH26","LQ-ROUTE18"],"fixtures":["侧幕导轨","通讯台","挂衣架","设备柜"],"access":"舞台及北侧后场，保留表演通行"},
+    {"id":"L1-SOUTH-WING","level":"L1","name":"舞台南侧翼区","use":"wing","extent_uv":[-24.0,-15.2,-14.0,-10.6],"status":"documented_function_inferred_extent","evidence_ids":["LQ-HEALTH26","LQ-ROUTE18"],"fixtures":["道具车","工作台","化妆镜和椅","侧幕支架"],"access":"舞台及南侧后场，安排另一方向退场"},
+    {"id":"L1-NORTH-WC","level":"L1","name":"北侧公厕","use":"restroom","extent_uv":[20.5,14.8,25.3,19.0],"status":"documented_side_inferred_extent","evidence_ids":["LQ-HEALTH26"],"fixtures":["洗盆和台面","隔板和门","坐便器及小便器组合","隔断通风百叶"],"access":"北侧内走道或可见侧间入口，不穿过座席"},
+    {"id":"L1-BACK-N","level":"L1","name":"北后场化妆候场","use":"green_room","extent_uv":[-27.3,16.0,-17.0,20.4],"status":"inferred_program","evidence_ids":["LQ-HZ69","LQ-STAGE24"],"fixtures":["实体化妆桌和分段梳妆灯","衣柜衣架","试衣隔扇","沙发与休息桌"],"access":"靠舞台侧廊；外门形制未核"},
+    {"id":"L1-BACK-S","level":"L1","name":"南后场设备及排练","use":"store_rehearsal","extent_uv":[-26.7,-21.6,-18.9,-16.0],"status":"inferred_program","evidence_ids":["LQ-HZ69","LQ-STAGE24"],"fixtures":["设备架与轮式运载箱","排练镜和把杆","安全留空与清洁柜"],"access":"靠舞台侧廊，接西侧低位"},
+    {"id":"L1-BACK-X","level":"L1","name":"西侧后勤接收","use":"service","extent_uv":[-27.2,-13.9,-23.8,13.8],"status":"inferred_program","evidence_ids":["LQ-HZ69"],"fixtures":["工作台","轮式机箱","分隔储藏架","内外等级过渡"],"access":"西侧低位至后台，内部用短坡或真实阶梯到舞台"},
+    {"id":"L2-BALCONY","level":"L2","name":"礼堂二层楼座","use":"assembly","extent_uv":[5.35,-14.9,19.7,14.9],"status":"documented_function_historical_rows_inferred_extent","evidence_ids":["LQ-FACILITY26","LQ-SEAT18","LQ-STAGE24","LQ-BALC24"],"fixtures":["462 个有支脚的折叠座席","有厚度的分段台阶","左右梯井","扶手和前沿栏板"],"access":"两端主梯进二楼通道，接侧梯井、每段走道及各席入口"},
+    {"id":"L2-CIRC","level":"L2","name":"二层公共通道及两端楼梯","use":"circulation","extent_uv":[19.7,-15.5,23.3,16.5],"status":"documented_function_inferred_extent","evidence_ids":["LQ-HEALTH26","LQ-NEWS24","LQ-SEAT18"],"fixtures":["双侧实体扶手、压条和转角平台","应急标牌底座","与门扇相接的框与收边"],"access":"接两个会议室、楼座、前两侧通道"},
+    {"id":"L2-MEET1","level":"L2","name":"第一会议室","use":"meeting","extent_uv":[23.4,-17.8,29.15,-1.5],"status":"room_and_level_documented_position_inferred","evidence_ids":["LQ-HEALTH26","LQ-FACILITY26","LQ-CONF1-18","LQ-CONF1-20","LQ-CONF1-21"],"fixtures":["23 把内圈旋转会议椅和 26 把外围椅","4 把可移备用椅独立摆放","长条会议桌及外围长桌","会议平板、2 台 LED、20 个座麦及 1 个无线麦","吊装投影、窄边幕、真实下垂窗帘、矩形灯盘"],"access":"二层通道接桌边侧走路面，不穿家具"},
+    {"id":"L2-MEET2","level":"L2","name":"第二会议室","use":"meeting","extent_uv":[23.4,1.5,29.15,17.8],"status":"room_and_level_documented_position_inferred","evidence_ids":["LQ-HEALTH26","LQ-FACILITY26"],"fixtures":["20 把围桌椅、18 把靠墙椅","模块会议桌","投影机、幕和音箱","9 个座麦和 1 个无线麦","可走的外围净空"],"access":"二层通道接入，独立门洞和门扇"},
+    {"id":"L2-CTRL","level":"L2","name":"楼座后方音控灯控","use":"control","extent_uv":[19.8,-4.0,22.7,4.0],"status":"inferred_program","evidence_ids":["LQ-STAGE24","LQ-NOPIT18"],"fixtures":["带电源的调音台","推子和设备机架","可视窗口、监视器、办公椅"],"access":"靠非观众走位的侧门，单独净空"},
+    {"id":"TG","level":"TECH","name":"舞台局部技术维护带","use":"technical","extent_uv":[-25.0,11.0,-16.0,13.3],"status":"inferred_limited_service_level","evidence_ids":["LQ-NOPIT18","LQ-HZ69"],"fixtures":["局部实走检修平台和栏杆","灯具挂杆及线缆架","可更换遮挡隔板"],"access":"工作人员短梯，单独显示"}
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000220",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000220",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000220-R001",
+  "campus_number": 474,
+  "display_name": "中山楼",
+  "source_dissemination": "公开参考可读，未获得再分发许可，原图保留在本地取证。",
+  "records": [
+    {
+      "id": "ZS-R001",
+      "title": "冻结 R001 地形和平面输入",
+      "publisher": "校区 V01 与 V02 工程",
+      "url": "campus_input.json",
+      "kind": "frozen_v01_reference",
+      "era": "V01 至白模阶段",
+      "observations": [
+        "474／way/301470853／SYSU-SC-DRAFT-PART-000220，连续 C 形轮廓 2345.259 m²。",
+        "局部坐标为 EPSG:32649 米制同源平移，EGM2008 场景显示 H0=0。"
+      ],
+      "limits": [
+        "真实基底和整体高度字段为空；校园旧场景没有分解钟塔和翼体不同的屋顶。"
+      ],
+      "archive": [
+        {
+          "path": "campus_input.json",
+          "bytes": 6807,
+          "sha256": "ada160e553f28cffcd74bae7cd6841b0ffab50af366c8c36b04577add5e7f5c8",
+          "rights": "project frozen input"
+        },
+        {
+          "path": "terrain_input.json.gz",
+          "bytes": 26419,
+          "sha256": "c6052c287b64a117e2860a16bf0171d6e1c1539e03f43b56839b844559894943",
+          "rights": "project frozen input"
+        }
+      ]
+    },
+    {
+      "id": "ZS-GBA",
+      "title": "冻结 GBA 参考高度 000230",
+      "publisher": "GlobalBuildingAtlas 与工程冻结配对",
+      "url": "../../../M2审查/osm_gba_matches_v01.json",
+      "kind": "unapproved_remote_sensing_relative_height",
+      "era": "V01 参照",
+      "observations": [
+        "R001 对应 B1.1 条目 SYSU-SC-DRAFT-HEIGHT-000230，参考高度 23.319 m。",
+        "源 osm/301470853，IoU 0.9999999999288447，产品原始 variance 14.7225，pending / approved_for_blockout=false。"
+      ],
+      "limits": [
+        "源高度为整个 OSM 母形的一项估计，不能当作钟塔顶及各楼翼的米制实测值。"
+      ],
+      "archive": [
+        {
+          "path": "../../../M2审查/osm_gba_matches_v01.json",
+          "bytes": 217811,
+          "sha256": "9c77822053899f3626dbf9c296481c9081318f50645e2cea5320f3c1212df354",
+          "rights": "project frozen input"
+        },
+        {
+          "path": "../../../M2-B1/building_registry_b1_1_draft.sqlite",
+          "bytes": 1097728,
+          "sha256": "6f995f546840affc4418d0faef3d54d9fb704fcd388469d01e07a129e083e49b",
+          "rights": "project frozen input"
+        }
+      ]
+    },
+    {
+      "id": "ZS-ID",
+      "title": "校方楼号身份索引",
+      "publisher": "中山大学网络与信息中心、总务部",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "kind": "official_identity_crosscheck",
+      "era": "2020/2026",
+      "observations": [
+        "474 栋为中山楼。另列 486 张弼士堂、487 梁銶琚堂、488 学生宿舍。",
+        "2026 校方停水抢修通知把 474 中山楼与 488 分列，排除误用宿舍高 27.2 m、十二层等资料。"
+      ],
+      "limits": [
+        "用途分类和楼号获证。具体的内部一期、二期边界需图纸。"
+      ],
+      "corroboration": [
+        "https://zwc.sysu.edu.cn/article/835",
+        "https://sese.sysu.edu.cn/article/2900"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/校2025_校园考点图.pdf",
+          "bytes": 2175695,
+          "sha256": "76c11ca99b450d4916d754eeef6661a9731bfea96324456f9a197203ac0f1ed9",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-488-EXCLUDE",
+      "title": "488 宿舍修缮工程文物批复和中标公告",
+      "publisher": "广州市文物局、中国政府采购网",
+      "url": "https://wglj.gz.gov.cn/gkmlpt/content/10/10786/post_10786737.html",
+      "kind": "official_exclusion_neighbour_project",
+      "era": "2026",
+      "observations": [
+        "对象为 488 栋学生宿舍和与保护地带的关系，2026-10-29 公布中标。单独对应工程 part 000137。"
+      ],
+      "limits": [
+        "488 改造工程与 474 中山楼分开，不把施工、屋面及住用内容作为本栋设计来源。"
+      ],
+      "corroboration": [
+        "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202610/t20261029_27587415.htm"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/邻楼488批复.html",
+          "bytes": 42145,
+          "sha256": "2a0cc73131d6d2326d198e255f56dc60a41818df4887482138c565be871bb1fe",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-FOUNDATION13",
+      "title": "中山楼 2002 落成校史及前期斜航拍",
+      "publisher": "中山大学教育发展基金会",
+      "url": "https://edf-edaao.sysu.edu.cn/article/637",
+      "kind": "official_history_and_historic_aerial",
+      "era": "2013 发布，照片拍摄日期未明；追述 2002-11-09",
+      "observations": [
+        "曾宪梓先生捐资兴建，2002 年 11 月 9 日举行落成；办公用途。钟楼部分参考原中大钟楼。",
+        "照片辨认东立面、可见一翼外侧窗、旧白色墙身、较深色前部玻璃、两侧旧小顶及中塔。"
+      ],
+      "limits": [
+        "旧外观与 2021/2026 近期立面有差异，旧幕墙和橙色小亭顶保留对照。照片出版日期不能认作拆改日期。"
+      ],
+      "frames": [
+        {
+          "url": "https://edf-edaao.sysu.edu.cn/sites/default/files/inline-images/20131125160012210350.jpg",
+          "frame": "基金会637_01.jpg",
+          "native_size": [
+            600,
+            400
+          ],
+          "path": "取证暂存/资料影像/基金会637_01.jpg",
+          "bytes": 205507,
+          "sha256": "5e8c1027c67211e19171ce0fa433eb4d888fa96f48b8c61af4ce6ded0f5fce4e",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ],
+      "corroboration": [
+        "https://www.sysu.edu.cn/news/info/1971/247101.htm",
+        "https://ggw.sysu.edu.cn/wlyd/wl04/1124608.htm",
+        "https://news.sohu.com/80/24/news204232480.shtml"
+      ]
+    },
+    {
+      "id": "ZS-DRONE-CURRENT",
+      "title": "中山医学院官方相册的中山楼近正面航拍",
+      "publisher": "中山大学中山医学院",
+      "url": "https://zssom.sysu.edu.cn/Gallery",
+      "kind": "official_oblique_aerial_photo",
+      "era": "未标拍摄日期，外观与 2021/2026 当前形制相符",
+      "observations": [
+        "夕阳原图有现塔顶部小方亭及浅圆拱顶，中央塔身、初层裙门厅和两侧垂直窗场分别可辨。",
+        "用于带误差的立面比尺。测点像素坐标和按 R001 东立面长边反算的结果进取证计算.json。"
+      ],
+      "limits": [
+        "斜航拍有透视缩放，所得高度和塔宽按估计状态保存。"
+      ],
+      "frames": [
+        {
+          "url": "https://zssom.sysu.edu.cn/sites/default/files/inline-images/zssom04.jpg",
+          "frame": "医学院相册_15.jpg",
+          "native_size": [
+            1200,
+            900
+          ],
+          "path": "取证暂存/资料影像/医学院相册_15.jpg",
+          "bytes": 229469,
+          "sha256": "e38d0e6edfa21a3d953e9945b05d20eca2fe6229c927291c7f31be78758c200d",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-FRONT23",
+      "title": "迎新交通攻略的中山楼地面正立面",
+      "publisher": "中山大学供稿、中国教育在线",
+      "url": "https://fgw.sysu.edu.cn/zhuhai/article/2667",
+      "kind": "official_credited_front_photo",
+      "era": "2023 报道，原拍摄日未标",
+      "observations": [
+        "完好可辨东面三拱、近面的双层山墙门廊、中部高拱窗、两端折角主体、分层色带和阶梯／前场。",
+        "前场中心宽阶、两端接较低侧路，中间两个浅景观分隔带。"
+      ],
+      "limits": [
+        "低角度存在较强透视，入口外檐宽作另一路交叉估计。塔冠顶部有遮挡。"
+      ],
+      "frames": [
+        {
+          "url": "https://www.eol.cn/guangdong/gdgd/202308/W020230802509823978180.jpg",
+          "frame": "交通攻略_20.jpg",
+          "native_size": [
+            1000,
+            668
+          ],
+          "path": "取证暂存/资料影像/交通攻略_20.jpg",
+          "bytes": 410629,
+          "sha256": "1b06e50b7a4caa6024d830cc5284a4dd2141d186a0ee97e9a5d1bd6f98bb762e",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ],
+      "corroboration": [
+        "https://www.eol.cn/guangdong/gdgd/202308/t20230802_2455408.shtml"
+      ]
+    },
+    {
+      "id": "ZS-VR21",
+      "title": "校方云招生公开 360 度实景中山楼机位",
+      "publisher": "中山大学招生公开资料、中国教育在线与 720 云",
+      "url": "https://www.720yun.com/t/05vktqp9rdl?scene_id=74100117",
+      "kind": "official_public_panorama_browser_checked",
+      "era": "2021-06-14 发布；截取时为 2026-12-02",
+      "observations": [
+        "已在公开播放器点选正门机位 74100117，真实图可辨成组窗、夹在窗格的金属百叶、两柱间拱券、中轴门厅及广场铺地。",
+        "校园全貌 74100127 覆盖同区域，支持建筑与东侧场坪、北邻礼堂的关系。"
+      ],
+      "limits": [
+        "地面 360 度为同机位转动。背向或远处绿荫不能从该机位独立确认西立面细部。截图只用于核证。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/中大校园全景入口.html",
+          "bytes": 80632,
+          "sha256": "3f60e9e35351bb368e83915498226b019af21b0daf1cb9e4b574eed4a1da32e5",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "path": "取证暂存/.playwright-cli/page-2026-12-01T21-59-41-383Z.png",
+          "bytes": 3471904,
+          "sha256": "6c629d01a9af162e059a262ba3456c508824b22d203cebac2cf5d50869f931b0",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "path": "取证暂存/.playwright-cli/page-2026-12-01T21-58-23-140Z.png",
+          "bytes": 1498061,
+          "sha256": "7255c957cb37b6faa9ce29fee79090aa42618ff72bf33d10cbb140f19d005450",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ],
+      "corroboration": [
+        "https://psy.sysu.edu.cn/article/1027",
+        "https://www.720yun.com/t/05vktqp9rdl?scene_id=74100127"
+      ]
+    },
+    {
+      "id": "ZS-VR-NW",
+      "title": "西区体育场全景远望中山楼西北侧",
+      "publisher": "中山大学云招生公开资料、中国教育在线与 720 云",
+      "url": "https://www.720yun.com/t/05vktqp9rdl?scene_id=74100125",
+      "kind": "official_cross_view_behind_trees",
+      "era": "2021-06-14 发布；截取时为 2026-12-02",
+      "observations": [
+        "操场场地机位朝建筑方向看，474 钟塔背面上部及部分黄色翼体屋面出现在树冠上。",
+        "与校园全貌、正射片交叉确认西北方向的屋顶上轮廓。确认并非 488 宿舍。"
+      ],
+      "limits": [
+        "这一机位距楼较远，树叶遮住下部，不能从中复原后立面窗口和独立西门。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/.playwright-cli/page-2026-12-01T22-08-18-830Z.png",
+          "bytes": 2982078,
+          "sha256": "ab971410d1b7d786e615576667711bb4625547e394a3a1e832fc633958a4cfe0",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-NOV26",
+      "title": "2026 年中山楼门前广州日报实拍",
+      "publisher": "广州日报、花城+",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/11/19/50dc395dd0b44fd68138d9fb1548516f.html",
+      "kind": "press_photograph_on_site",
+      "era": "2026-11-19 发布",
+      "observations": [
+        "东部入口三拱中的两侧组及入口内方柱、白拱券、青灰侧石座、栏侧弧形石边、落地门玻璃及校徽、近地分段台阶。",
+        "窗内细格和红砖水平饰带是近期实景，2021 VR 呈同类外观。"
+      ],
+      "limits": [
+        "树遮挡各张照片的一部分。未含后院全面和钟塔完整计量。"
+      ],
+      "frames": [
+        {
+          "url": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/11/19/98ccc3e623c644788977d4d97ea8be71.jpg?x-oss-process=style/content",
+          "frame": "近日木棉_05.jpg",
+          "native_size": [
+            900,
+            1350
+          ],
+          "path": "取证暂存/资料影像/近日木棉_05.jpg",
+          "bytes": 714360,
+          "sha256": "620b9fb66b5633831212924832b7273ad23a2679ba2c73ee622be69eba753743",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/11/19/362e103ae4ef4a099ebe2437baa89f2e.jpg?x-oss-process=style/content",
+          "frame": "近日木棉_08.jpg",
+          "native_size": [
+            900,
+            600
+          ],
+          "path": "取证暂存/资料影像/近日木棉_08.jpg",
+          "bytes": 333710,
+          "sha256": "c68fdd3f4425202cb939020df148a11771c91e298d4851aaf71f2e378314aba9",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/11/19/9207f88d8b4e46fc9e9f2053a4aa099f.jpg?x-oss-process=style/content",
+          "frame": "近日木棉_09.jpg",
+          "native_size": [
+            900,
+            600
+          ],
+          "path": "取证暂存/资料影像/近日木棉_09.jpg",
+          "bytes": 398223,
+          "sha256": "de947d8b656be73b3f2fc3f2b1cb440e7308726456c0dde36f596bee9061a188",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/11/19/fc1004c933ea41bbaf9b110e1de05935.jpg?x-oss-process=style/content",
+          "frame": "近日木棉_11.jpg",
+          "native_size": [
+            900,
+            600
+          ],
+          "path": "取证暂存/资料影像/近日木棉_11.jpg",
+          "bytes": 381766,
+          "sha256": "65255de4c7749ad75f722157446ad074fc287d68b3b1d060b8e2cc211de7b90d",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-ORTHO25",
+      "title": "Esri World Imagery 2025-04-02 中山楼屋面",
+      "publisher": "Esri World Imagery / Vantor WV02",
+      "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "kind": "published_geographic_imagery_visual_reference",
+      "era": "2025-04-02 collection，2026.R01 发布",
+      "observations": [
+        "实读 Z19 局部影像。由可见屋面辨识东向连接带、南北翼、西开内院、折角端体和南／东外车场。",
+        "官方元数据 GSD 0.5 m、位置精度字段 8.47 m。屋面像素有高物侧移，维持已有 R001 地面边线。"
+      ],
+      "limits": [
+        "影像只用于形制核对，地理精度字段及像元大小各有口径；研发临时原图不作为新校园法定底图。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/Esri实景研究_z19.png",
+          "bytes": 972998,
+          "sha256": "a1ed350b69b56dcde8d96e3c16593b56aa5e724b23a578f4ce331bf80a6e323a",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "path": "取证暂存/Esri_Z19来源.json",
+          "bytes": 2817,
+          "sha256": "e8201582c889de959dbfb7b8b8c27b820a64466b49297cef15f9e536e6eac90c",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-ROADS24",
+      "title": "西区道路工程施工图阶段总平面",
+      "publisher": "中山大学总务部、道路工程设计单位",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2024-07/%E6%96%BD%E5%B7%A5%E8%8C%83%E5%9B%B4%E7%A4%BA%E6%84%8F%E5%9B%BE.pdf",
+      "kind": "official_ground_plan_with_linkages",
+      "era": "2024-03，2024 发布",
+      "observations": [
+        "图面分别标出 474、486、487、488、大榕路，474 北缘存在连续梯段和位于西侧的路段，东有车场方向。",
+        "记下北阶图素，经两基点拟合映射到 R001，连接台试显。"
+      ],
+      "limits": [
+        "本页是道路范围图，建筑轮廓保真性与表记时态未知。独立校核的角点偏差进取证计算.json。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/总务2024_西区道路施工.pdf",
+          "bytes": 2108895,
+          "sha256": "d9ae88b6708816734ce991ade94107c692da560b41a352a80e4b38dfd805e9d5",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-ECO21",
+      "title": "474 南侧生态停车场施工和绕行",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/372",
+      "kind": "official_site_work_notice",
+      "era": "2021-06 至 07",
+      "observations": [
+        "明确工程围场在中山楼南侧，绿化带设植草砖、贺丹青堂通道及道路范围。本文用图核南侧近场。"
+      ],
+      "limits": [
+        "施工围栏和过渡交通示意属于当年临时措施。旧态只保留证据。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/生态场372.html",
+          "bytes": 40722,
+          "sha256": "a3ecb936ec46d987ac56c6e9191486f8776467d937a9070a246492ff92d02cca",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "path": "取证暂存/总务2021_生态停车场围闭.pdf",
+          "bytes": 827342,
+          "sha256": "781cbbccac8eedb44341985dfd394a55203a8ae98819c215ec7473b68cc1996c",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-L1-CAD21",
+      "title": "生态停车工程附图中的南翼首层建筑详底",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2021-06/%E9%99%84%E4%BB%B6%EF%BC%9A%E5%8D%97%E6%A0%A1%E5%9B%AD474%E6%A0%8B%E4%B8%AD%E5%B1%B1%E6%A5%BC%E5%8D%97%E4%BE%A7%E7%94%9F%E6%80%81%E5%81%9C%E8%BD%A6%E5%9C%BA%E6%94%B9%E9%80%A0%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E5%9B%B4%E8%94%BD%E5%B9%B3%E9%9D%A2%E5%9B%BE.pdf",
+      "kind": "official_partial_ground_floor_architectural_plan",
+      "era": "2021-06 图面",
+      "observations": [
+        "顶部实际可见分隔墙、门扇旋向、靠南外墙的连续窗型、窗口号 C2231 等。近南侧有成排办公组、长廊工作台、卫生间和可见梯段。",
+        "图示标高 17.50、17.46、邻近室外 15.04、17.34 等按图保留；可画相对坡度。"
+      ],
+      "limits": [
+        "楼层底图有裁切。工程官网未发现完整室内竣工包及该标高的垂直高程基准，绝对值不能与 EGM2008 直接混用。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/总务2021_生态停车场围闭.pdf",
+          "bytes": 827342,
+          "sha256": "781cbbccac8eedb44341985dfd394a55203a8ae98819c215ec7473b68cc1996c",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-STAIR25",
+      "title": "一期电梯更换施工公告",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/765",
+      "kind": "official_circulation_writeup",
+      "era": "2025-07-30 至 2025-09-06",
+      "observations": [
+        "一期有两台电梯更换。施工期间可使用中山楼西侧电梯或楼梯。"
+      ],
+      "limits": [
+        "电梯和楼梯同时提供通行。电梯井精确位置、品牌及现状改造细部尚待原图。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/电梯765.html",
+          "bytes": 33190,
+          "sha256": "e9ece6470d4be4391c9710363dbcabc0457ef3de8c708e2719d7f31d42d094e1",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-USC21",
+      "title": "大学服务中心搬新址后的物件和大厅",
+      "publisher": "中山大学新闻网及数字报",
+      "url": "https://www.sysu.edu.cn/news/info/1201/77341.htm",
+      "kind": "official_service_lobby_photos",
+      "era": "2021",
+      "observations": [
+        "照片证实暖色饰面构造节奏、弧壳太空舱座椅、视线可穿的行列窗、阅览角、便民设备、多机位打印、一套大型主屏和弧形柜台。",
+        "按现有白模目标用实际厚度、座椅轮廓、屏框和浅浮雕，不引入贴图。"
+      ],
+      "limits": [
+        "同层用途和物件有来源，已知没有完整房间测图。某些配图为事件或网站界面，不能进正式模型。"
+      ],
+      "frames": [
+        {
+          "url": "https://www.sysu.edu.cn/__local/2/AD/AB/E4277A18274CDC257846C9487DB_A8C8761D_887B0.png?e=.png",
+          "frame": "服务大厅77_04.png",
+          "native_size": [
+            897,
+            504
+          ],
+          "path": "取证暂存/资料影像/服务大厅77_04.png",
+          "bytes": 559024,
+          "sha256": "c360d307c38faf730e40dee5e344c882e233c697ed7089719dc7ca1b81231219",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://www.sysu.edu.cn/__local/3/F8/51/CF191FE6C3C7966E176394FCF6F_B4A4550D_47E9D.png?e=.png",
+          "frame": "服务大厅77_05.png",
+          "native_size": [
+            614,
+            343
+          ],
+          "path": "取证暂存/资料影像/服务大厅77_05.png",
+          "bytes": 294557,
+          "sha256": "e3b5cddc477679c0d0bcf089375bd65cac69285f74c69eb035806fd0deef4908",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://www.sysu.edu.cn/__local/A/F2/21/FAFF7C6D97B34C881F057AAFB5E_3A44F05A_1120C.jpg?e=.jpg",
+          "frame": "服务大厅77_08.jpg",
+          "native_size": [
+            1080,
+            720
+          ],
+          "path": "取证暂存/资料影像/服务大厅77_08.jpg",
+          "bytes": 70156,
+          "sha256": "01fe0ad43ad38b32cae9c9bee7c1c5a3afe923e4c7d24c6591604af6a9a39d52",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2021-5-10/100421406818.JPG",
+          "frame": "服务大厅4397_14.jpg",
+          "native_size": [
+            600,
+            282
+          ],
+          "path": "取证暂存/资料影像/服务大厅4397_14.jpg",
+          "bytes": 28735,
+          "sha256": "521a285b41cf78b9589d38effaed2b5cce13aa894c6c12b49e46b68c95e845d8",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2021-5-10/100421406819.JPG",
+          "frame": "服务大厅4397_15.jpg",
+          "native_size": [
+            600,
+            450
+          ],
+          "path": "取证暂存/资料影像/服务大厅4397_15.jpg",
+          "bytes": 42741,
+          "sha256": "2728801f5543915d82021a9248ba597cc0855ca94f246fbfc0a745e8ac2baa9d",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2021-5-10/100421406823.JPG",
+          "frame": "服务大厅4397_19.jpg",
+          "native_size": [
+            600,
+            800
+          ],
+          "path": "取证暂存/资料影像/服务大厅4397_19.jpg",
+          "bytes": 67908,
+          "sha256": "c5739478a6a1119971b6aceff5a433d63d9631d46deabdfcda65435d1abd758a",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2021-5-10/100452481624.JPG",
+          "frame": "服务大厅4397_20.jpg",
+          "native_size": [
+            600,
+            400
+          ],
+          "path": "取证暂存/资料影像/服务大厅4397_20.jpg",
+          "bytes": 35025,
+          "sha256": "e19292d506a45379569a2f93115261a2944f4bac1ac58af93154f5b460e67765",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2021-5-10/100452481626.JPG",
+          "frame": "服务大厅4397_22.jpg",
+          "native_size": [
+            600,
+            400
+          ],
+          "path": "取证暂存/资料影像/服务大厅4397_22.jpg",
+          "bytes": 34179,
+          "sha256": "83b6c5cd6f667e76b0c2a5997918452150552c8700d116724cf8b1d17829eb2b",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ],
+      "corroboration": [
+        "https://xiaobao.sysu.edu.cn/index.aspx?conid=4397"
+      ]
+    },
+    {
+      "id": "ZS-USC25",
+      "title": "国际学生服务中心办理地点及自助区实景",
+      "publisher": "中山大学国际学生部门",
+      "url": "https://iso.sysu.edu.cn/docs/2025-08/20250813155929125376.pdf#page=47",
+      "kind": "official_access_destination",
+      "era": "2025",
+      "observations": [
+        "南校园大学服务中心在中山楼二期一层，独立操作区域和自助打印机受公开照片支持。"
+      ],
+      "limits": [
+        "办理地址确认楼层，尚不能把空间定位到几何北翼或南翼。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/校2025_国际生手册.pdf",
+          "bytes": 7606251,
+          "sha256": "16e86f8d746c044ad2950a65e73765ff8c38cf804352cbed20d2259f71b4a0b5",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-PHASE2-EARLY",
+      "title": "二期业务日期下限",
+      "publisher": "中山大学教务部/电子与信息工程学院",
+      "url": "https://jwb.sysu.edu.cn/jwb-prod/sites/default/files/2021-09/%E4%BA%A4%E6%8D%A2%E7%94%9F%E7%A6%BB%E6%A0%A1%E9%80%80%E5%AE%BF%E6%8C%87%E5%BC%95.pdf#page=2",
+      "kind": "official_historic_use_floor",
+      "era": "2017 指南、2018 通知",
+      "observations": [
+        "原指南载南校园服务地中山楼二期一楼，2018 科研公告载二期 305，支持二期于 2018 已有三楼功能。"
+      ],
+      "limits": [
+        "项目批复开工日期、整个扩建边界未知。"
+      ],
+      "corroboration": [
+        "https://seit.sysu.edu.cn/article/1551"
+      ]
+    },
+    {
+      "id": "ZS-GUIDE25",
+      "title": "中山楼二层财务对外服务",
+      "publisher": "中山大学国际学生部门",
+      "url": "https://iso.sysu.edu.cn/docs/2025-08/20250813155929125376.pdf#page=15",
+      "kind": "official_floored_public_office",
+      "era": "2025",
+      "observations": [
+        "集中核算服务 221 地址在南校园中山楼。楼层口径可进入功能表。"
+      ],
+      "limits": [
+        "房号指向咨询地点，没有可公开验证的空间对应，仅示意室内功能。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/校2025_国际生手册.pdf",
+          "bytes": 7606251,
+          "sha256": "16e86f8d746c044ad2950a65e73765ff8c38cf804352cbed20d2259f71b4a0b5",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-PROC-DOC22",
+      "title": "原学校采购书中的二期财务窗口地址",
+      "publisher": "中山大学",
+      "url": "https://qccdata.qichacha.com/tender/attach/0b2bdec4ebdea22767cf17a1c5c748ac.pdf#page=77",
+      "kind": "primary_issued_document_on_public_mirror",
+      "era": "约 2022",
+      "observations": [
+        "学校原文明确二期 2 楼综合受理窗口，交叉验证公开二层业务。"
+      ],
+      "limits": [
+        "尽取空间信息，没有公开转载文件内无关的账户、联系方式或窗口动线细节。"
+      ]
+    },
+    {
+      "id": "ZS-RESEARCH",
+      "title": "一期三层的科研管理办公",
+      "publisher": "中山大学科学研究院",
+      "url": "https://research.sysu.edu.cn/contact-us",
+      "kind": "official_department_address",
+      "era": "网页现行",
+      "observations": [
+        "科研院联系方式有一期 308 和其他三层服务用房，支持科研行政工作环境。"
+      ],
+      "limits": [
+        "房号资料不代表已知门洞坐标和完整各房界线。"
+      ]
+    },
+    {
+      "id": "ZS-STAFF24",
+      "title": "机关职工小家公开照片和楼层",
+      "publisher": "中山大学党委机关委员会",
+      "url": "https://jgdw.sysu.edu.cn/article/1751",
+      "kind": "official_staff_space_and_photos",
+      "era": "2024 报道，回溯2023",
+      "observations": [
+        "有 431 公共教职工空间，二期三、四楼电梯口旁有阅览、运动、文化使用。采用图片支持的不同椅形与健身设施。"
+      ],
+      "limits": [
+        "新闻包含多处其他活动照，只使用与此空间可区分的一张相关实景。不同年份设施状态保持来源。"
+      ],
+      "frames": [
+        {
+          "url": "https://jgdw.sysu.edu.cn/sites/default/files/inline-images/640%20%283%29_0.jpg",
+          "frame": "职工小家1751_06.jpg",
+          "native_size": [
+            922,
+            1000
+          ],
+          "path": "取证暂存/资料影像/职工小家1751_06.jpg",
+          "bytes": 552344,
+          "sha256": "ae85b154019a48b3e13d427b34e79b36bca28941dd035718c47cbeae2220b055",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-INTERNATIONAL14",
+      "title": "中山楼访客会见室历史用途",
+      "publisher": "中山大学英文网",
+      "url": "https://www.sysu.edu.cn/newsen/info/1691/48431.htm",
+      "kind": "official_historical_vip_room_reference",
+      "era": "2014",
+      "observations": [
+        "同楼历史有可接待国际访客的会谈空间。可作为通用会谈场景参考。"
+      ],
+      "limits": [
+        "没有已核现状房间门号、层位和家具布置图。后期会谈演示按现状办公类型设计。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/礼宾会谈2014.html",
+          "bytes": 37677,
+          "sha256": "e49a55b90838eadaae8ef35640f19a71407269563e94c0f06aed6832c0070f2e",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-PERSONNEL",
+      "title": "南校园中山楼一期 5 层办公用途",
+      "publisher": "中山大学人力资源管理处",
+      "url": "https://rcb.sysu.edu.cn/lxwm",
+      "kind": "official_office_address",
+      "era": "现行网页",
+      "observations": [
+        "公布一期五层业务地点，支持五层办公。"
+      ],
+      "limits": [
+        "办公室隔墙、人员名单、设备未经核，采用无个人信息的合理补足。"
+      ]
+    },
+    {
+      "id": "ZS-AUDIT",
+      "title": "二期五层审计办公用途",
+      "publisher": "中山大学审计处",
+      "url": "https://audit.sysu.edu.cn/about/duty",
+      "kind": "official_office_address",
+      "era": "现行网页",
+      "observations": [
+        "二期五层审计办公室地点确认。"
+      ],
+      "limits": [
+        "没有平面门洞和现状室内照片的对应。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/审计处.html",
+          "bytes": 19544,
+          "sha256": "958b150f02cc7ab024282e5b6cb4f331211f71e879de8ce845dce318216eaa3c",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ]
+    },
+    {
+      "id": "ZS-AUDIT6",
+      "title": "六层会议室的家具和设备照片",
+      "publisher": "中山大学审计处",
+      "url": "https://audit.sysu.edu.cn/article/386",
+      "kind": "official_photo_meeting_room",
+      "era": "2024-09",
+      "observations": [
+        "明确为中山楼六楼会议，室内长桌及会议设施照片可核。另一条同楼层业务会议公告支持空间用途。"
+      ],
+      "limits": [
+        "容量、固定房号、同时拍摄的桌椅接边及窗位置未经可靠测绘。"
+      ],
+      "frames": [
+        {
+          "url": "https://audit.sysu.edu.cn/sites/default/files/inline-images/image-20240913083025-1.png",
+          "frame": "审计六楼386_01.png",
+          "native_size": [
+            533,
+            318
+          ],
+          "path": "取证暂存/资料影像/审计六楼386_01.png",
+          "bytes": 257320,
+          "sha256": "cfa89fead943ece005e9458a08945011e0a27385d39aef3aedd1b19af9494a14",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ],
+      "corroboration": [
+        "https://audit.sysu.edu.cn/article/400"
+      ]
+    },
+    {
+      "id": "ZS-PHASE1-L6",
+      "title": "一期六楼办公室资料",
+      "publisher": "中山大学党委机关委员会",
+      "url": "https://jgdw.sysu.edu.cn/article/623",
+      "kind": "official_phase_floor_use",
+      "era": "2020",
+      "observations": [
+        "公告使用一期 606-2，记录一期存在至少六楼。"
+      ],
+      "limits": [
+        "不能由该门号定位楼翼或推断第七层是否覆盖一期。"
+      ]
+    },
+    {
+      "id": "ZS-MEDIA7",
+      "title": "二期七楼的新闻与行政会议",
+      "publisher": "中山大学校报、党委宣传部、工会",
+      "url": "https://xcb.sysu.edu.cn/lxwm/index.htm",
+      "kind": "official_upper_floor_use",
+      "era": "2021–现行资料",
+      "observations": [
+        "校报编辑部刊物底页有二期 719，宣传部公布中山楼七楼地址，历史工会资料有七楼会谈。"
+      ],
+      "limits": [
+        "楼层存在有证，现状房间布局、七层全平面和楼帽内部层位尚未完整取得。"
+      ],
+      "archive": [
+        {
+          "path": "取证暂存/校报2021_七楼标识.pdf",
+          "bytes": 3832130,
+          "sha256": "3f78c8a967e00341a90107e6b38c20aa348cc09bba09d5f13c074c70ec5279e4",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        },
+        {
+          "path": "取证暂存/七楼宣传部.html",
+          "bytes": 3298,
+          "sha256": "02d25b4dc41ceb0632fefa910b6b5836e93e5a159964c31fcb33f0b10f69dee5",
+          "rights": "公开参考可读，未获得再分发许可，原图保留在本地取证。"
+        }
+      ],
+      "corroboration": [
+        "https://zdgh.sysu.edu.cn/search?page=193"
+      ]
+    },
+    {
+      "id": "ZS-GARAGE24",
+      "title": "总务部现用车库记录",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/node/660",
+      "kind": "official_facility_confirmation",
+      "era": "2024-08",
+      "observations": [
+        "通知单列 474 中山楼车库，校方资料支持这一设施存在。"
+      ],
+      "limits": [
+        "地下或半地下范围、坡道口和竖向分隔还未确认。露天车场与车库各自登记。"
+      ]
+    }
+  ]
+}

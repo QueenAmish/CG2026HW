@@ -1,0 +1,2956 @@
+{
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000010",
+  "part_id": "SYSU-SC-DRAFT-PART-000010",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000010-R001",
+  "scene": "伍舜德图书馆 · 576栋",
+  "collection": "Campus_Model",
+  "levels": [
+    {
+      "id": "B1",
+      "floor_z_m": 8.97910282777196,
+      "state": "inferred",
+      "display_floor_area_m2": 1548.4187075295947
+    },
+    {
+      "id": "L1",
+      "floor_z_m": 12.099102827771961,
+      "state": "inferred",
+      "display_floor_area_m2": 1511.9779075295949
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 15.499102827771962,
+      "state": "inferred",
+      "display_floor_area_m2": 1305.0607075295948
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 18.68910282777196,
+      "state": "inferred",
+      "display_floor_area_m2": 1305.0607075295948
+    },
+    {
+      "id": "L4",
+      "floor_z_m": 21.87910282777196,
+      "state": "inferred",
+      "display_floor_area_m2": 1305.0607075295948
+    },
+    {
+      "id": "L5",
+      "floor_z_m": 25.109102827771963,
+      "state": "inferred",
+      "display_floor_area_m2": 1305.0607075295948
+    }
+  ],
+  "rooms": [
+    {
+      "id": "B1-W01",
+      "level": "B1",
+      "name": "设备维修间",
+      "use": "maintenance",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-W01/space_specific_contents/white",
+        "B1-W01/space_specific_contents/frame",
+        "B1-W01/space_specific_contents/stone"
+      ],
+      "door": [
+        9.05,
+        4.49,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        49.18689268253946,
+        357.8613282648787,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-W02",
+      "level": "B1",
+      "name": "南梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        12.75,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        50.81968099589323,
+        365.9583402028577,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-W03",
+      "level": "B1",
+      "name": "职工小家茶叙",
+      "use": "staff_lounge",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-W03/space_specific_contents/white",
+        "B1-W03/space_specific_contents/frame",
+        "B1-W03/space_specific_contents/stone"
+      ],
+      "door": [
+        9.05,
+        23.45,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        52.934794186315195,
+        376.4472055462446,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-W04",
+      "level": "B1",
+      "name": "北梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        33.65,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        54.95107031176417,
+        386.44593699508073,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-W05",
+      "level": "B1",
+      "name": "自由重量区",
+      "use": "gym",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-W05/space_specific_contents/stone",
+        "B1-W05/space_specific_contents/frame",
+        "B1-W05/space_specific_contents/glass",
+        "B1-W05/space_specific_contents/trim",
+        "B1-W05/space_specific_contents/shadow",
+        "B1-W05/space_specific_contents/white"
+      ],
+      "door": [
+        9.05,
+        40.91683440738471,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        56.38753548070544,
+        393.5693806933751,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-E01",
+      "level": "B1",
+      "name": "馆藏整理",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-E01/space_specific_contents/stone",
+        "B1-E01/space_specific_contents/trim",
+        "B1-E01/space_specific_contents/white",
+        "B1-E01/space_specific_contents/frame"
+      ],
+      "door": [
+        25.95,
+        5.19,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        74.62249523962863,
+        353.4462483721783,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-E02",
+      "level": "B1",
+      "name": "更衣存物",
+      "use": "changing",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-E02/space_specific_contents/stone",
+        "B1-E02/space_specific_contents/white",
+        "B1-E02/space_specific_contents/frame"
+      ],
+      "door": [
+        25.95,
+        13.18,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        76.201911537897,
+        361.2785880070999,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-E03",
+      "level": "B1",
+      "name": "职工休息厅",
+      "use": "staff_lounge",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-E03/space_specific_contents/white",
+        "B1-E03/space_specific_contents/frame",
+        "B1-E03/space_specific_contents/stone"
+      ],
+      "door": [
+        25.95,
+        22.46,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        78.03632746379567,
+        370.37547308996255,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-E04",
+      "level": "B1",
+      "name": "服务用房",
+      "use": "service",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-E04/space_specific_contents/white",
+        "B1-E04/space_specific_contents/frame",
+        "B1-E04/space_specific_contents/stone",
+        "B1-E04/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        32.004999999999995,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        79.92312703413003,
+        379.73212913693715,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-E05",
+      "level": "B1",
+      "name": "有氧与力量区",
+      "use": "gym",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-E05/space_specific_contents/stone",
+        "B1-E05/space_specific_contents/frame",
+        "B1-E05/space_specific_contents/glass",
+        "B1-E05/space_specific_contents/trim",
+        "B1-E05/space_specific_contents/shadow",
+        "B1-E05/space_specific_contents/white"
+      ],
+      "door": [
+        25.95,
+        39.991834407384715,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        81.50191757663241,
+        387.5613656433846,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-S01",
+      "level": "B1",
+      "name": "南侧机电",
+      "use": "service",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-S01/space_specific_contents/white",
+        "B1-S01/space_specific_contents/frame",
+        "B1-S01/space_specific_contents/stone",
+        "B1-S01/space_specific_contents/trim"
+      ],
+      "door": [
+        13.25,
+        10.65,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        57.74550087130527,
+        357.17700971976194,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-S02",
+      "level": "B1",
+      "name": "暂存资料",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-S02/space_specific_contents/stone",
+        "B1-S02/space_specific_contents/trim",
+        "B1-S02/space_specific_contents/white",
+        "B1-S02/space_specific_contents/frame"
+      ],
+      "door": [
+        21.7,
+        10.65,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        66.02876368921363,
+        355.50666332171846,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-N01",
+      "level": "B1",
+      "name": "有氧活动厅",
+      "use": "gym",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-N01/space_specific_contents/stone",
+        "B1-N01/space_specific_contents/frame",
+        "B1-N01/space_specific_contents/glass",
+        "B1-N01/space_specific_contents/trim",
+        "B1-N01/space_specific_contents/shadow",
+        "B1-N01/space_specific_contents/white"
+      ],
+      "door": [
+        13.25,
+        35.55,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        64.57253956387335,
+        391.0323560268563,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-N02",
+      "level": "B1",
+      "name": "北更衣间",
+      "use": "changing",
+      "state": "inferred",
+      "fixture_ids": [
+        "B1-N02/space_specific_contents/stone",
+        "B1-N02/space_specific_contents/white",
+        "B1-N02/space_specific_contents/frame"
+      ],
+      "door": [
+        21.7,
+        35.55,
+        8.97910282777196
+      ],
+      "center_xyz": [
+        72.85580238178171,
+        389.36200962881287,
+        8.97910282777196
+      ]
+    },
+    {
+      "id": "B1-P",
+      "level": "B1",
+      "name": "采光环廊及公共通道",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L1-W01",
+      "level": "L1",
+      "name": "西南静读区",
+      "use": "public_study",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-W01/space_specific_contents/white",
+        "L1-W01/space_specific_contents/frame",
+        "L1-W01/space_specific_contents/stone"
+      ],
+      "door": [
+        9.05,
+        4.49,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        49.18689268253946,
+        357.8613282648787,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-W02",
+      "level": "L1",
+      "name": "南梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        12.75,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        50.81968099589323,
+        365.9583402028577,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-W03",
+      "level": "L1",
+      "name": "一楼咨询与流通",
+      "use": "service",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-W03/space_specific_contents/white",
+        "L1-W03/space_specific_contents/frame",
+        "L1-W03/space_specific_contents/stone",
+        "L1-W03/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        23.45,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        52.934794186315195,
+        376.4472055462446,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-W04",
+      "level": "L1",
+      "name": "北梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        33.65,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        54.95107031176417,
+        386.44593699508073,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-W05",
+      "level": "L1",
+      "name": "西北研读厅",
+      "use": "public_study",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-W05/space_specific_contents/white",
+        "L1-W05/space_specific_contents/frame",
+        "L1-W05/space_specific_contents/stone"
+      ],
+      "door": [
+        9.05,
+        40.91683440738471,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        56.38753548070544,
+        393.5693806933751,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-E01",
+      "level": "L1",
+      "name": "东南公共自习大厅",
+      "use": "public_study",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-E01/space_specific_contents/white",
+        "L1-E01/space_specific_contents/frame",
+        "L1-E01/space_specific_contents/stone"
+      ],
+      "door": [
+        25.95,
+        5.19,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        74.62249523962863,
+        353.4462483721783,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-E02",
+      "level": "L1",
+      "name": "东窗报刊阅览",
+      "use": "reading",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-E02/space_specific_contents/white",
+        "L1-E02/space_specific_contents/frame",
+        "L1-E02/space_specific_contents/stone"
+      ],
+      "door": [
+        25.95,
+        13.18,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        76.201911537897,
+        361.2785880070999,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-E03",
+      "level": "L1",
+      "name": "三门前厅",
+      "use": "lobby",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-E03/space_specific_contents/stone",
+        "L1-E03/space_specific_contents/white",
+        "L1-E03/space_specific_contents/frame",
+        "L1-E03/space_specific_contents/glass"
+      ],
+      "door": [
+        25.95,
+        22.461834407384714,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        78.03632746379567,
+        370.37547308996255,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-E04",
+      "level": "L1",
+      "name": "东窗安静读室",
+      "use": "reading",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-E04/space_specific_contents/white",
+        "L1-E04/space_specific_contents/frame",
+        "L1-E04/space_specific_contents/stone",
+        "L1-E04/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        32.004999999999995,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        79.92312703413003,
+        379.73212913693715,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-E05",
+      "level": "L1",
+      "name": "公共阅览北厅",
+      "use": "public_study",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-E05/space_specific_contents/white",
+        "L1-E05/space_specific_contents/frame",
+        "L1-E05/space_specific_contents/stone"
+      ],
+      "door": [
+        25.95,
+        39.991834407384715,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        81.50191757663241,
+        387.5613656433846,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-S01",
+      "level": "L1",
+      "name": "新书库",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-S01/space_specific_contents/stone",
+        "L1-S01/space_specific_contents/trim",
+        "L1-S01/space_specific_contents/white",
+        "L1-S01/space_specific_contents/frame"
+      ],
+      "door": [
+        13.25,
+        10.65,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        57.74550087130527,
+        357.17700971976194,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-S02",
+      "level": "L1",
+      "name": "水房及清洁",
+      "use": "service",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-S02/space_specific_contents/white",
+        "L1-S02/space_specific_contents/frame",
+        "L1-S02/space_specific_contents/stone",
+        "L1-S02/space_specific_contents/trim"
+      ],
+      "door": [
+        21.7,
+        10.65,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        66.02876368921363,
+        355.50666332171846,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-N01",
+      "level": "L1",
+      "name": "综合自习厅",
+      "use": "public_study",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-N01/space_specific_contents/white",
+        "L1-N01/space_specific_contents/frame",
+        "L1-N01/space_specific_contents/stone"
+      ],
+      "door": [
+        13.25,
+        35.55,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        64.57253956387335,
+        391.0323560268563,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-N02",
+      "level": "L1",
+      "name": "协作小室",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-N02/space_specific_contents/white",
+        "L1-N02/space_specific_contents/frame",
+        "L1-N02/space_specific_contents/stone",
+        "L1-N02/space_specific_contents/trim"
+      ],
+      "door": [
+        21.7,
+        35.55,
+        12.099102827771961
+      ],
+      "center_xyz": [
+        72.85580238178171,
+        389.36200962881287,
+        12.099102827771961
+      ]
+    },
+    {
+      "id": "L1-P",
+      "level": "L1",
+      "name": "采光环廊及公共通道",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-W01",
+      "level": "L2",
+      "name": "202博士自习",
+      "use": "carrels",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-W01/space_specific_contents/white",
+        "L2-W01/space_specific_contents/frame",
+        "L2-W01/space_specific_contents/stone",
+        "L2-W01/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        4.49,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        49.18689268253946,
+        357.8613282648787,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-W02",
+      "level": "L2",
+      "name": "南梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        12.75,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        50.81968099589323,
+        365.9583402028577,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-W03",
+      "level": "L2",
+      "name": "研究讨论室",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-W03/space_specific_contents/white",
+        "L2-W03/space_specific_contents/frame",
+        "L2-W03/space_specific_contents/stone",
+        "L2-W03/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        23.45,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        52.934794186315195,
+        376.4472055462446,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-W04",
+      "level": "L2",
+      "name": "北梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        33.65,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        54.95107031176417,
+        386.44593699508073,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-W05",
+      "level": "L2",
+      "name": "西北科研资料",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-W05/space_specific_contents/stone",
+        "L2-W05/space_specific_contents/trim",
+        "L2-W05/space_specific_contents/white",
+        "L2-W05/space_specific_contents/frame"
+      ],
+      "door": [
+        9.05,
+        40.91683440738471,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        56.38753548070544,
+        393.5693806933751,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-E01",
+      "level": "L2",
+      "name": "213博士自习",
+      "use": "carrels",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-E01/space_specific_contents/white",
+        "L2-E01/space_specific_contents/frame",
+        "L2-E01/space_specific_contents/stone",
+        "L2-E01/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        5.19,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        74.62249523962863,
+        353.4462483721783,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-E02",
+      "level": "L2",
+      "name": "导师研修室",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-E02/space_specific_contents/white",
+        "L2-E02/space_specific_contents/frame",
+        "L2-E02/space_specific_contents/stone",
+        "L2-E02/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        13.18,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        76.201911537897,
+        361.2785880070999,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-E03",
+      "level": "L2",
+      "name": "博士生独立卡位",
+      "use": "carrels",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-E03/space_specific_contents/white",
+        "L2-E03/space_specific_contents/frame",
+        "L2-E03/space_specific_contents/stone",
+        "L2-E03/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        22.46,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        78.03632746379567,
+        370.37547308996255,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-E04",
+      "level": "L2",
+      "name": "小组研讨",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-E04/space_specific_contents/white",
+        "L2-E04/space_specific_contents/frame",
+        "L2-E04/space_specific_contents/stone",
+        "L2-E04/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        32.004999999999995,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        79.92312703413003,
+        379.73212913693715,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-E05",
+      "level": "L2",
+      "name": "科研阅览",
+      "use": "carrels",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-E05/space_specific_contents/white",
+        "L2-E05/space_specific_contents/frame",
+        "L2-E05/space_specific_contents/stone",
+        "L2-E05/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        39.991834407384715,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        81.50191757663241,
+        387.5613656433846,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-S01",
+      "level": "L2",
+      "name": "休息咖啡室",
+      "use": "coffee",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-S01/space_specific_contents/white",
+        "L2-S01/space_specific_contents/frame",
+        "L2-S01/space_specific_contents/stone",
+        "L2-S01/space_specific_contents/trim"
+      ],
+      "door": [
+        13.25,
+        10.65,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        57.74550087130527,
+        357.17700971976194,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-S02",
+      "level": "L2",
+      "name": "教学保障",
+      "use": "service",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-S02/space_specific_contents/white",
+        "L2-S02/space_specific_contents/frame",
+        "L2-S02/space_specific_contents/stone",
+        "L2-S02/space_specific_contents/trim"
+      ],
+      "door": [
+        21.7,
+        10.65,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        66.02876368921363,
+        355.50666332171846,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-N01",
+      "level": "L2",
+      "name": "开放科研书架",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-N01/space_specific_contents/stone",
+        "L2-N01/space_specific_contents/trim",
+        "L2-N01/space_specific_contents/white",
+        "L2-N01/space_specific_contents/frame"
+      ],
+      "door": [
+        13.25,
+        35.55,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        64.57253956387335,
+        391.0323560268563,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-N02",
+      "level": "L2",
+      "name": "联合讨论室",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-N02/space_specific_contents/white",
+        "L2-N02/space_specific_contents/frame",
+        "L2-N02/space_specific_contents/stone",
+        "L2-N02/space_specific_contents/trim"
+      ],
+      "door": [
+        21.7,
+        35.55,
+        15.499102827771962
+      ],
+      "center_xyz": [
+        72.85580238178171,
+        389.36200962881287,
+        15.499102827771962
+      ]
+    },
+    {
+      "id": "L2-P",
+      "level": "L2",
+      "name": "采光环廊及公共通道",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L3-W01",
+      "level": "L3",
+      "name": "拔尖班西南自习",
+      "use": "carrels",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-W01/space_specific_contents/white",
+        "L3-W01/space_specific_contents/frame",
+        "L3-W01/space_specific_contents/stone",
+        "L3-W01/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        4.49,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        49.18689268253946,
+        357.8613282648787,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-W02",
+      "level": "L3",
+      "name": "南梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        12.75,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        50.81968099589323,
+        365.9583402028577,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-W03",
+      "level": "L3",
+      "name": "经济学阅读带",
+      "use": "reading",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-W03/space_specific_contents/white",
+        "L3-W03/space_specific_contents/frame",
+        "L3-W03/space_specific_contents/stone",
+        "L3-W03/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        23.45,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        52.934794186315195,
+        376.4472055462446,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-W04",
+      "level": "L3",
+      "name": "北梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        33.65,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        54.95107031176417,
+        386.44593699508073,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-W05",
+      "level": "L3",
+      "name": "助教与办公",
+      "use": "office",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-W05/space_specific_contents/white",
+        "L3-W05/space_specific_contents/frame",
+        "L3-W05/space_specific_contents/stone",
+        "L3-W05/space_specific_contents/glass",
+        "L3-W05/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        40.91683440738471,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        56.38753548070544,
+        393.5693806933751,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-E01",
+      "level": "L3",
+      "name": "拔尖班东南自习",
+      "use": "public_study",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-E01/space_specific_contents/white",
+        "L3-E01/space_specific_contents/frame",
+        "L3-E01/space_specific_contents/stone"
+      ],
+      "door": [
+        25.95,
+        5.19,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        74.62249523962863,
+        353.4462483721783,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-E02",
+      "level": "L3",
+      "name": "拔尖班讨论室",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-E02/space_specific_contents/white",
+        "L3-E02/space_specific_contents/frame",
+        "L3-E02/space_specific_contents/stone",
+        "L3-E02/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        13.18,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        76.201911537897,
+        361.2785880070999,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-E03",
+      "level": "L3",
+      "name": "拔尖班独立卡位",
+      "use": "carrels",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-E03/space_specific_contents/white",
+        "L3-E03/space_specific_contents/frame",
+        "L3-E03/space_specific_contents/stone",
+        "L3-E03/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        22.46,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        78.03632746379567,
+        370.37547308996255,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-E04",
+      "level": "L3",
+      "name": "文献研习室",
+      "use": "reading",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-E04/space_specific_contents/white",
+        "L3-E04/space_specific_contents/frame",
+        "L3-E04/space_specific_contents/stone",
+        "L3-E04/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        32.004999999999995,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        79.92312703413003,
+        379.73212913693715,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-E05",
+      "level": "L3",
+      "name": "联组自习厅",
+      "use": "public_study",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-E05/space_specific_contents/white",
+        "L3-E05/space_specific_contents/frame",
+        "L3-E05/space_specific_contents/stone"
+      ],
+      "door": [
+        25.95,
+        39.991834407384715,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        81.50191757663241,
+        387.5613656433846,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-S01",
+      "level": "L3",
+      "name": "专题书柜",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-S01/space_specific_contents/stone",
+        "L3-S01/space_specific_contents/trim",
+        "L3-S01/space_specific_contents/white",
+        "L3-S01/space_specific_contents/frame"
+      ],
+      "door": [
+        13.25,
+        10.65,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        57.74550087130527,
+        357.17700971976194,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-S02",
+      "level": "L3",
+      "name": "清洁与饮水",
+      "use": "service",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-S02/space_specific_contents/white",
+        "L3-S02/space_specific_contents/frame",
+        "L3-S02/space_specific_contents/stone",
+        "L3-S02/space_specific_contents/trim"
+      ],
+      "door": [
+        21.7,
+        10.65,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        66.02876368921363,
+        355.50666332171846,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-N01",
+      "level": "L3",
+      "name": "课堂研讨",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-N01/space_specific_contents/white",
+        "L3-N01/space_specific_contents/frame",
+        "L3-N01/space_specific_contents/stone",
+        "L3-N01/space_specific_contents/trim"
+      ],
+      "door": [
+        13.25,
+        35.55,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        64.57253956387335,
+        391.0323560268563,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-N02",
+      "level": "L3",
+      "name": "北向协作桌",
+      "use": "public_study",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-N02/space_specific_contents/white",
+        "L3-N02/space_specific_contents/frame",
+        "L3-N02/space_specific_contents/stone"
+      ],
+      "door": [
+        21.7,
+        35.55,
+        18.68910282777196
+      ],
+      "center_xyz": [
+        72.85580238178171,
+        389.36200962881287,
+        18.68910282777196
+      ]
+    },
+    {
+      "id": "L3-P",
+      "level": "L3",
+      "name": "采光环廊及公共通道",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L4-W01",
+      "level": "L4",
+      "name": "硕士自习西区",
+      "use": "carrels",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-W01/space_specific_contents/white",
+        "L4-W01/space_specific_contents/frame",
+        "L4-W01/space_specific_contents/stone",
+        "L4-W01/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        4.49,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        49.18689268253946,
+        357.8613282648787,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-W02",
+      "level": "L4",
+      "name": "南梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        12.75,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        50.81968099589323,
+        365.9583402028577,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-W03",
+      "level": "L4",
+      "name": "经济管理书库",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-W03/space_specific_contents/stone",
+        "L4-W03/space_specific_contents/trim",
+        "L4-W03/space_specific_contents/white",
+        "L4-W03/space_specific_contents/frame"
+      ],
+      "door": [
+        9.05,
+        23.45,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        52.934794186315195,
+        376.4472055462446,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-W04",
+      "level": "L4",
+      "name": "北梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        33.65,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        54.95107031176417,
+        386.44593699508073,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-W05",
+      "level": "L4",
+      "name": "资料办公",
+      "use": "office",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-W05/space_specific_contents/white",
+        "L4-W05/space_specific_contents/frame",
+        "L4-W05/space_specific_contents/stone",
+        "L4-W05/space_specific_contents/glass",
+        "L4-W05/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        40.91683440738471,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        56.38753548070544,
+        393.5693806933751,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-E01",
+      "level": "L4",
+      "name": "硕士自习东区",
+      "use": "carrels",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-E01/space_specific_contents/white",
+        "L4-E01/space_specific_contents/frame",
+        "L4-E01/space_specific_contents/stone",
+        "L4-E01/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        5.19,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        74.62249523962863,
+        353.4462483721783,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-E02",
+      "level": "L4",
+      "name": "方案研讨室",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-E02/space_specific_contents/white",
+        "L4-E02/space_specific_contents/frame",
+        "L4-E02/space_specific_contents/stone",
+        "L4-E02/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        13.18,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        76.201911537897,
+        361.2785880070999,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-E03",
+      "level": "L4",
+      "name": "安静论文研读",
+      "use": "reading",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-E03/space_specific_contents/white",
+        "L4-E03/space_specific_contents/frame",
+        "L4-E03/space_specific_contents/stone",
+        "L4-E03/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        22.46,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        78.03632746379567,
+        370.37547308996255,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-E04",
+      "level": "L4",
+      "name": "案例小组教室",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-E04/space_specific_contents/white",
+        "L4-E04/space_specific_contents/frame",
+        "L4-E04/space_specific_contents/stone",
+        "L4-E04/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        32.004999999999995,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        79.92312703413003,
+        379.73212913693715,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-E05",
+      "level": "L4",
+      "name": "论文自习北区",
+      "use": "carrels",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-E05/space_specific_contents/white",
+        "L4-E05/space_specific_contents/frame",
+        "L4-E05/space_specific_contents/stone",
+        "L4-E05/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        39.991834407384715,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        81.50191757663241,
+        387.5613656433846,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-S01",
+      "level": "L4",
+      "name": "文献管理",
+      "use": "office",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-S01/space_specific_contents/white",
+        "L4-S01/space_specific_contents/frame",
+        "L4-S01/space_specific_contents/stone",
+        "L4-S01/space_specific_contents/glass",
+        "L4-S01/space_specific_contents/trim"
+      ],
+      "door": [
+        13.25,
+        10.65,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        57.74550087130527,
+        357.17700971976194,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-S02",
+      "level": "L4",
+      "name": "服务点",
+      "use": "service",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-S02/space_specific_contents/white",
+        "L4-S02/space_specific_contents/frame",
+        "L4-S02/space_specific_contents/stone",
+        "L4-S02/space_specific_contents/trim"
+      ],
+      "door": [
+        21.7,
+        10.65,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        66.02876368921363,
+        355.50666332171846,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-N01",
+      "level": "L4",
+      "name": "合订资料室",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-N01/space_specific_contents/stone",
+        "L4-N01/space_specific_contents/trim",
+        "L4-N01/space_specific_contents/white",
+        "L4-N01/space_specific_contents/frame"
+      ],
+      "door": [
+        13.25,
+        35.55,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        64.57253956387335,
+        391.0323560268563,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-N02",
+      "level": "L4",
+      "name": "硕士研讨厅",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-N02/space_specific_contents/white",
+        "L4-N02/space_specific_contents/frame",
+        "L4-N02/space_specific_contents/stone",
+        "L4-N02/space_specific_contents/trim"
+      ],
+      "door": [
+        21.7,
+        35.55,
+        21.87910282777196
+      ],
+      "center_xyz": [
+        72.85580238178171,
+        389.36200962881287,
+        21.87910282777196
+      ]
+    },
+    {
+      "id": "L4-P",
+      "level": "L4",
+      "name": "采光环廊及公共通道",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L5-W01",
+      "level": "L5",
+      "name": "研究资料办公",
+      "use": "office",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-W01/space_specific_contents/white",
+        "L5-W01/space_specific_contents/frame",
+        "L5-W01/space_specific_contents/stone",
+        "L5-W01/space_specific_contents/glass",
+        "L5-W01/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        4.49,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        49.18689268253946,
+        357.8613282648787,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-W02",
+      "level": "L5",
+      "name": "南梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        12.75,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        50.81968099589323,
+        365.9583402028577,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-W03",
+      "level": "L5",
+      "name": "专题档案",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-W03/space_specific_contents/stone",
+        "L5-W03/space_specific_contents/trim",
+        "L5-W03/space_specific_contents/white",
+        "L5-W03/space_specific_contents/frame"
+      ],
+      "door": [
+        9.05,
+        23.45,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        52.934794186315195,
+        376.4472055462446,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-W04",
+      "level": "L5",
+      "name": "北梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "door": [
+        9.05,
+        33.65,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        54.95107031176417,
+        386.44593699508073,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-W05",
+      "level": "L5",
+      "name": "西北阅读室",
+      "use": "reading",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-W05/space_specific_contents/white",
+        "L5-W05/space_specific_contents/frame",
+        "L5-W05/space_specific_contents/stone",
+        "L5-W05/space_specific_contents/trim"
+      ],
+      "door": [
+        9.05,
+        40.91683440738471,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        56.38753548070544,
+        393.5693806933751,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-E01",
+      "level": "L5",
+      "name": "501研究办公",
+      "use": "office",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-E01/space_specific_contents/white",
+        "L5-E01/space_specific_contents/frame",
+        "L5-E01/space_specific_contents/stone",
+        "L5-E01/space_specific_contents/glass",
+        "L5-E01/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        5.19,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        74.62249523962863,
+        353.4462483721783,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-E02",
+      "level": "L5",
+      "name": "502研究办公",
+      "use": "office",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-E02/space_specific_contents/white",
+        "L5-E02/space_specific_contents/frame",
+        "L5-E02/space_specific_contents/stone",
+        "L5-E02/space_specific_contents/glass",
+        "L5-E02/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        13.18,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        76.201911537897,
+        361.2785880070999,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-E03",
+      "level": "L5",
+      "name": "研究会议厅",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-E03/space_specific_contents/white",
+        "L5-E03/space_specific_contents/frame",
+        "L5-E03/space_specific_contents/stone",
+        "L5-E03/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        22.46,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        78.03632746379567,
+        370.37547308996255,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-E04",
+      "level": "L5",
+      "name": "高窗阅读",
+      "use": "reading",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-E04/space_specific_contents/white",
+        "L5-E04/space_specific_contents/frame",
+        "L5-E04/space_specific_contents/stone",
+        "L5-E04/space_specific_contents/trim"
+      ],
+      "door": [
+        25.95,
+        32.004999999999995,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        79.92312703413003,
+        379.73212913693715,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-E05",
+      "level": "L5",
+      "name": "经济研究资料",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-E05/space_specific_contents/stone",
+        "L5-E05/space_specific_contents/trim",
+        "L5-E05/space_specific_contents/white",
+        "L5-E05/space_specific_contents/frame"
+      ],
+      "door": [
+        25.95,
+        39.991834407384715,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        81.50191757663241,
+        387.5613656433846,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-S01",
+      "level": "L5",
+      "name": "研究讨论间",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-S01/space_specific_contents/white",
+        "L5-S01/space_specific_contents/frame",
+        "L5-S01/space_specific_contents/stone",
+        "L5-S01/space_specific_contents/trim"
+      ],
+      "door": [
+        13.25,
+        10.65,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        57.74550087130527,
+        357.17700971976194,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-S02",
+      "level": "L5",
+      "name": "屋面检修服务",
+      "use": "service",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-S02/space_specific_contents/white",
+        "L5-S02/space_specific_contents/frame",
+        "L5-S02/space_specific_contents/stone",
+        "L5-S02/space_specific_contents/trim"
+      ],
+      "door": [
+        21.7,
+        10.65,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        66.02876368921363,
+        355.50666332171846,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-N01",
+      "level": "L5",
+      "name": "安静研读",
+      "use": "reading",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-N01/space_specific_contents/white",
+        "L5-N01/space_specific_contents/frame",
+        "L5-N01/space_specific_contents/stone",
+        "L5-N01/space_specific_contents/trim"
+      ],
+      "door": [
+        13.25,
+        35.55,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        64.57253956387335,
+        391.0323560268563,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-N02",
+      "level": "L5",
+      "name": "专题资料库",
+      "use": "archive",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-N02/space_specific_contents/stone",
+        "L5-N02/space_specific_contents/trim",
+        "L5-N02/space_specific_contents/white",
+        "L5-N02/space_specific_contents/frame"
+      ],
+      "door": [
+        21.7,
+        35.55,
+        25.109102827771963
+      ],
+      "center_xyz": [
+        72.85580238178171,
+        389.36200962881287,
+        25.109102827771963
+      ]
+    },
+    {
+      "id": "L5-P",
+      "level": "L5",
+      "name": "采光环廊及公共通道",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    }
+  ],
+  "paths": [
+    {
+      "id": "East_paving_to_L1",
+      "level": "L1",
+      "points": [
+        [
+          91.17389649513126,
+          367.7291318051313,
+          11.008624416719318
+        ],
+        [
+          88.99770200332576,
+          368.16796837361136,
+          10.791379177798248
+        ],
+        [
+          86.86267875866251,
+          368.5985026286337,
+          10.579076856125095
+        ],
+        [
+          86.5856986489197,
+          368.65435655223956,
+          10.739102827771962
+        ],
+        [
+          86.25131841419282,
+          368.7217853943433,
+          10.909102827771962
+        ],
+        [
+          85.91693817946596,
+          368.78921423644715,
+          11.079102827771962
+        ],
+        [
+          85.58255794473908,
+          368.8566430785509,
+          11.249102827771962
+        ],
+        [
+          85.24817771001221,
+          368.92407192065474,
+          11.419102827771962
+        ],
+        [
+          84.91379747528532,
+          368.9915007627585,
+          11.589102827771962
+        ],
+        [
+          84.57941724055846,
+          369.0589296048623,
+          11.759102827771962
+        ],
+        [
+          84.24503700583159,
+          369.1263584469661,
+          11.929102827771962
+        ],
+        [
+          83.91065677110473,
+          369.1937872890699,
+          12.099102827771961
+        ],
+        [
+          83.59642648537604,
+          369.2571528296137,
+          12.099102827771961
+        ],
+        [
+          83.23372740340847,
+          369.3302922576937,
+          12.099102827771961
+        ],
+        [
+          82.96905510035103,
+          369.38366427277913,
+          12.099102827771961
+        ],
+        [
+          82.80240957620377,
+          369.41726887486993,
+          12.099102827771961
+        ],
+        [
+          82.66125101457314,
+          369.4457339495822,
+          12.099102827771961
+        ],
+        [
+          82.46911852790923,
+          369.4844780790516,
+          12.099102827771961
+        ],
+        [
+          82.29267032587094,
+          369.5200594224419,
+          12.099102827771961
+        ],
+        [
+          80.2733186803217,
+          369.9272681301306,
+          12.099102827771961
+        ],
+        [
+          74.67314886783022,
+          371.05656025575325,
+          12.099102827771961
+        ],
+        [
+          73.02629898213956,
+          371.3886527940625,
+          12.099102827771961
+        ],
+        [
+          71.30102767332079,
+          371.73655926276746,
+          12.099102827771961
+        ],
+        [
+          58.57715177078227,
+          374.3023694694662,
+          12.099102827771961
+        ],
+        [
+          60.78876266999402,
+          385.2697678190416,
+          12.099102827771961
+        ],
+        [
+          58.68118692342562,
+          385.69476719842544,
+          12.099102827771961
+        ]
+      ],
+      "clearance_m": 0.23
+    },
+    {
+      "id": "L1_to_B1",
+      "level": "B1",
+      "points": [
+        [
+          58.67138424553461,
+          385.6967439397249,
+          12.099102827771961
+        ],
+        [
+          57.838156624798266,
+          385.864766950179,
+          12.099102827771961
+        ],
+        [
+          57.99678210039275,
+          386.95492196598747,
+          12.099102827771961
+        ],
+        [
+          57.423001955397915,
+          387.07062656446874,
+          12.099102827771961
+        ],
+        [
+          57.11225706625272,
+          387.1332892636616,
+          11.925769494438628
+        ],
+        [
+          56.80151217710752,
+          387.19595196285445,
+          11.752436161105294
+        ],
+        [
+          56.49076728796231,
+          387.25861466204736,
+          11.579102827771962
+        ],
+        [
+          56.180022398817115,
+          387.3212773612402,
+          11.405769494438628
+        ],
+        [
+          55.86927750967192,
+          387.3839400604331,
+          11.232436161105294
+        ],
+        [
+          55.55853262052671,
+          387.446602759626,
+          11.05910282777196
+        ],
+        [
+          55.247787731381514,
+          387.50926545881885,
+          10.885769494438629
+        ],
+        [
+          54.93704284223631,
+          387.5719281580117,
+          10.712436161105295
+        ],
+        [
+          54.1805995974203,
+          387.7244673538671,
+          10.539102827771961
+        ],
+        [
+          53.74571651153914,
+          385.56787821784366,
+          10.539102827771961
+        ],
+        [
+          54.50526720524661,
+          385.41471239499634,
+          10.539102827771961
+        ],
+        [
+          54.81601209439181,
+          385.3520496958035,
+          10.365769494438627
+        ],
+        [
+          55.12675698353701,
+          385.2893869966106,
+          10.192436161105295
+        ],
+        [
+          55.43750187268221,
+          385.2267242974177,
+          10.019102827771961
+        ],
+        [
+          55.74824676182741,
+          385.16406159822486,
+          9.845769494438628
+        ],
+        [
+          56.058991650972615,
+          385.10139889903195,
+          9.672436161105294
+        ],
+        [
+          56.36973654011781,
+          385.0387361998391,
+          9.49910282777196
+        ],
+        [
+          56.68048142926301,
+          384.97607350064624,
+          9.325769494438628
+        ],
+        [
+          56.991226318408216,
+          384.9134108014533,
+          9.152436161105294
+        ],
+        [
+          57.61091240396667,
+          384.7884491234667,
+          8.97910282777196
+        ],
+        [
+          57.82835394690725,
+          385.86674369147846,
+          8.97910282777196
+        ],
+        [
+          58.61256817818851,
+          385.7086043875217,
+          8.97910282777196
+        ],
+        [
+          60.82797338155808,
+          385.26186085384376,
+          8.97910282777196
+        ],
+        [
+          58.821580962606404,
+          375.3121427944627,
+          8.97910282777196
+        ]
+      ],
+      "clearance_m": 0.23
+    },
+    {
+      "id": "L1_to_L2",
+      "level": "L2",
+      "points": [
+        [
+          60.82797338155808,
+          385.26186085384376,
+          12.099102827771961
+        ],
+        [
+          58.61256817818851,
+          385.7086043875217,
+          12.099102827771961
+        ],
+        [
+          57.82835394690725,
+          385.86674369147846,
+          12.099102827771961
+        ],
+        [
+          57.61091240396667,
+          384.7884491234667,
+          12.099102827771961
+        ],
+        [
+          56.991226318408216,
+          384.9134108014533,
+          12.269102827771961
+        ],
+        [
+          56.68048142926301,
+          384.97607350064624,
+          12.439102827771961
+        ],
+        [
+          56.36973654011781,
+          385.0387361998391,
+          12.609102827771961
+        ],
+        [
+          56.058991650972615,
+          385.10139889903195,
+          12.779102827771961
+        ],
+        [
+          55.74824676182741,
+          385.16406159822486,
+          12.949102827771961
+        ],
+        [
+          55.43750187268221,
+          385.2267242974177,
+          13.119102827771961
+        ],
+        [
+          55.12675698353701,
+          385.2893869966106,
+          13.289102827771961
+        ],
+        [
+          54.81601209439181,
+          385.3520496958035,
+          13.45910282777196
+        ],
+        [
+          54.50526720524661,
+          385.41471239499634,
+          13.62910282777196
+        ],
+        [
+          54.194522316101406,
+          385.4773750941892,
+          13.79910282777196
+        ],
+        [
+          53.43497162239394,
+          385.63054091703657,
+          13.79910282777196
+        ],
+        [
+          53.86985470827509,
+          387.78713005306,
+          13.79910282777196
+        ],
+        [
+          54.62629795309111,
+          387.6345908572046,
+          13.96910282777196
+        ],
+        [
+          54.93704284223631,
+          387.5719281580117,
+          14.13910282777196
+        ],
+        [
+          55.247787731381514,
+          387.50926545881885,
+          14.30910282777196
+        ],
+        [
+          55.55853262052671,
+          387.446602759626,
+          14.47910282777196
+        ],
+        [
+          55.86927750967191,
+          387.3839400604331,
+          14.64910282777196
+        ],
+        [
+          56.180022398817115,
+          387.3212773612402,
+          14.81910282777196
+        ],
+        [
+          56.49076728796231,
+          387.25861466204736,
+          14.98910282777196
+        ],
+        [
+          56.80151217710751,
+          387.19595196285445,
+          15.15910282777196
+        ],
+        [
+          57.11225706625272,
+          387.1332892636616,
+          15.32910282777196
+        ],
+        [
+          57.423001955397915,
+          387.07062656446874,
+          15.49910282777196
+        ],
+        [
+          57.99678210039275,
+          386.95492196598747,
+          15.499102827771962
+        ],
+        [
+          57.838156624798266,
+          385.864766950179,
+          15.499102827771962
+        ],
+        [
+          58.67138424553461,
+          385.6967439397249,
+          15.499102827771962
+        ],
+        [
+          60.82797338155808,
+          385.26186085384376,
+          15.499102827771962
+        ],
+        [
+          58.67332536514692,
+          374.5769419526365,
+          15.499102827771962
+        ]
+      ],
+      "clearance_m": 0.23
+    },
+    {
+      "id": "L2_to_L3",
+      "level": "L3",
+      "points": [
+        [
+          60.82797338155808,
+          385.26186085384376,
+          15.499102827771962
+        ],
+        [
+          58.61256817818851,
+          385.7086043875217,
+          15.499102827771962
+        ],
+        [
+          57.82835394690725,
+          385.86674369147846,
+          15.499102827771962
+        ],
+        [
+          57.61091240396667,
+          384.7884491234667,
+          15.499102827771962
+        ],
+        [
+          56.991226318408216,
+          384.9134108014533,
+          15.676325049994183
+        ],
+        [
+          56.68048142926301,
+          384.97607350064624,
+          15.853547272216407
+        ],
+        [
+          56.36973654011781,
+          385.0387361998391,
+          16.03076949443863
+        ],
+        [
+          56.058991650972615,
+          385.10139889903195,
+          16.20799171666085
+        ],
+        [
+          55.74824676182741,
+          385.16406159822486,
+          16.385213938883073
+        ],
+        [
+          55.43750187268221,
+          385.2267242974177,
+          16.562436161105296
+        ],
+        [
+          55.12675698353701,
+          385.2893869966106,
+          16.739658383327516
+        ],
+        [
+          54.81601209439181,
+          385.3520496958035,
+          16.91688060554974
+        ],
+        [
+          54.50526720524661,
+          385.41471239499634,
+          17.094102827771962
+        ],
+        [
+          53.74571651153914,
+          385.56787821784366,
+          17.094102827771962
+        ],
+        [
+          54.1805995974203,
+          387.7244673538671,
+          17.094102827771962
+        ],
+        [
+          54.93704284223631,
+          387.5719281580117,
+          17.271325049994186
+        ],
+        [
+          55.247787731381514,
+          387.50926545881885,
+          17.448547272216405
+        ],
+        [
+          55.55853262052671,
+          387.446602759626,
+          17.62576949443863
+        ],
+        [
+          55.86927750967192,
+          387.3839400604331,
+          17.802991716660852
+        ],
+        [
+          56.180022398817115,
+          387.3212773612402,
+          17.98021393888307
+        ],
+        [
+          56.49076728796231,
+          387.25861466204736,
+          18.157436161105295
+        ],
+        [
+          56.80151217710752,
+          387.19595196285445,
+          18.33465838332752
+        ],
+        [
+          57.11225706625272,
+          387.1332892636616,
+          18.51188060554974
+        ],
+        [
+          57.423001955397915,
+          387.07062656446874,
+          18.68910282777196
+        ],
+        [
+          57.99678210039275,
+          386.95492196598747,
+          18.68910282777196
+        ],
+        [
+          57.838156624798266,
+          385.864766950179,
+          18.68910282777196
+        ],
+        [
+          58.67138424553461,
+          385.6967439397249,
+          18.68910282777196
+        ],
+        [
+          60.82797338155808,
+          385.26186085384376,
+          18.68910282777196
+        ],
+        [
+          58.67332536514692,
+          374.5769419526365,
+          18.68910282777196
+        ]
+      ],
+      "clearance_m": 0.23
+    },
+    {
+      "id": "L3_to_L4",
+      "level": "L4",
+      "points": [
+        [
+          60.82797338155808,
+          385.26186085384376,
+          18.68910282777196
+        ],
+        [
+          58.61256817818851,
+          385.7086043875217,
+          18.68910282777196
+        ],
+        [
+          57.82835394690725,
+          385.86674369147846,
+          18.68910282777196
+        ],
+        [
+          57.61091240396667,
+          384.7884491234667,
+          18.68910282777196
+        ],
+        [
+          56.991226318408216,
+          384.9134108014533,
+          18.866325049994185
+        ],
+        [
+          56.68048142926301,
+          384.97607350064624,
+          19.043547272216404
+        ],
+        [
+          56.36973654011781,
+          385.0387361998391,
+          19.220769494438628
+        ],
+        [
+          56.058991650972615,
+          385.10139889903195,
+          19.39799171666085
+        ],
+        [
+          55.74824676182741,
+          385.16406159822486,
+          19.57521393888307
+        ],
+        [
+          55.43750187268221,
+          385.2267242974177,
+          19.752436161105294
+        ],
+        [
+          55.12675698353701,
+          385.2893869966106,
+          19.929658383327517
+        ],
+        [
+          54.81601209439181,
+          385.3520496958035,
+          20.106880605549737
+        ],
+        [
+          54.50526720524661,
+          385.41471239499634,
+          20.28410282777196
+        ],
+        [
+          53.74571651153914,
+          385.56787821784366,
+          20.28410282777196
+        ],
+        [
+          54.1805995974203,
+          387.7244673538671,
+          20.28410282777196
+        ],
+        [
+          54.93704284223631,
+          387.5719281580117,
+          20.461325049994183
+        ],
+        [
+          55.247787731381514,
+          387.50926545881885,
+          20.638547272216403
+        ],
+        [
+          55.55853262052671,
+          387.446602759626,
+          20.815769494438626
+        ],
+        [
+          55.86927750967192,
+          387.3839400604331,
+          20.99299171666085
+        ],
+        [
+          56.180022398817115,
+          387.3212773612402,
+          21.17021393888307
+        ],
+        [
+          56.49076728796231,
+          387.25861466204736,
+          21.347436161105293
+        ],
+        [
+          56.80151217710752,
+          387.19595196285445,
+          21.524658383327516
+        ],
+        [
+          57.11225706625272,
+          387.1332892636616,
+          21.701880605549736
+        ],
+        [
+          57.423001955397915,
+          387.07062656446874,
+          21.87910282777196
+        ],
+        [
+          57.99678210039275,
+          386.95492196598747,
+          21.87910282777196
+        ],
+        [
+          57.838156624798266,
+          385.864766950179,
+          21.87910282777196
+        ],
+        [
+          58.67138424553461,
+          385.6967439397249,
+          21.87910282777196
+        ],
+        [
+          60.82797338155808,
+          385.26186085384376,
+          21.87910282777196
+        ],
+        [
+          58.67332536514692,
+          374.5769419526365,
+          21.87910282777196
+        ]
+      ],
+      "clearance_m": 0.23
+    },
+    {
+      "id": "L4_to_L5",
+      "level": "L5",
+      "points": [
+        [
+          60.82797338155808,
+          385.26186085384376,
+          21.87910282777196
+        ],
+        [
+          58.61256817818851,
+          385.7086043875217,
+          21.87910282777196
+        ],
+        [
+          57.82835394690725,
+          385.86674369147846,
+          21.87910282777196
+        ],
+        [
+          57.61091240396667,
+          384.7884491234667,
+          21.87910282777196
+        ],
+        [
+          56.991226318408216,
+          384.9134108014533,
+          22.04060282777196
+        ],
+        [
+          56.68048142926301,
+          384.97607350064624,
+          22.20210282777196
+        ],
+        [
+          56.36973654011781,
+          385.0387361998391,
+          22.36360282777196
+        ],
+        [
+          56.058991650972615,
+          385.10139889903195,
+          22.52510282777196
+        ],
+        [
+          55.74824676182741,
+          385.16406159822486,
+          22.68660282777196
+        ],
+        [
+          55.43750187268221,
+          385.2267242974177,
+          22.84810282777196
+        ],
+        [
+          55.12675698353701,
+          385.2893869966106,
+          23.00960282777196
+        ],
+        [
+          54.81601209439181,
+          385.3520496958035,
+          23.17110282777196
+        ],
+        [
+          54.50526720524661,
+          385.41471239499634,
+          23.33260282777196
+        ],
+        [
+          54.194522316101406,
+          385.4773750941892,
+          23.49410282777196
+        ],
+        [
+          53.43497162239394,
+          385.63054091703657,
+          23.49410282777196
+        ],
+        [
+          53.86985470827509,
+          387.78713005306,
+          23.49410282777196
+        ],
+        [
+          54.62629795309111,
+          387.6345908572046,
+          23.65560282777196
+        ],
+        [
+          54.93704284223631,
+          387.5719281580117,
+          23.81710282777196
+        ],
+        [
+          55.247787731381514,
+          387.50926545881885,
+          23.97860282777196
+        ],
+        [
+          55.55853262052671,
+          387.446602759626,
+          24.140102827771962
+        ],
+        [
+          55.86927750967191,
+          387.3839400604331,
+          24.301602827771962
+        ],
+        [
+          56.180022398817115,
+          387.3212773612402,
+          24.463102827771962
+        ],
+        [
+          56.49076728796231,
+          387.25861466204736,
+          24.624602827771962
+        ],
+        [
+          56.80151217710751,
+          387.19595196285445,
+          24.786102827771963
+        ],
+        [
+          57.11225706625272,
+          387.1332892636616,
+          24.947602827771963
+        ],
+        [
+          57.423001955397915,
+          387.07062656446874,
+          25.109102827771963
+        ],
+        [
+          57.99678210039275,
+          386.95492196598747,
+          25.109102827771963
+        ],
+        [
+          57.838156624798266,
+          385.864766950179,
+          25.109102827771963
+        ],
+        [
+          58.67138424553461,
+          385.6967439397249,
+          25.109102827771963
+        ],
+        [
+          60.82797338155808,
+          385.26186085384376,
+          25.109102827771963
+        ],
+        [
+          58.67332536514692,
+          374.5769419526365,
+          25.109102827771963
+        ]
+      ],
+      "clearance_m": 0.23
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "east/stone_shell/stucco",
+      "vertex_index": 0,
+      "expected_xyz": [
+        78.06330432705738,
+        347.4589467308107,
+        28.329102827771962
+      ]
+    },
+    {
+      "component_id": "South/wall/stucco",
+      "vertex_index": 0,
+      "expected_xyz": [
+        43.74980297363457,
+        354.8017275560736,
+        28.329102827771962
+      ]
+    },
+    {
+      "component_id": "roof/parapet_roof_and_box/stone",
+      "vertex_index": 0,
+      "expected_xyz": [
+        43.66776820970699,
+        354.39491642359644,
+        28.31910282777196
+      ]
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "SW",
+      "xyz": [
+        43.62698589987488,
+        354.647971364676,
+        12.818674508393356
+      ]
+    },
+    {
+      "id": "NW",
+      "xyz": [
+        52.402546786550595,
+        398.2166450745923,
+        9.729530555160446
+      ]
+    },
+    {
+      "id": "SE",
+      "xyz": [
+        78.62143322492383,
+        347.57082672619134,
+        12.670860755426553
+      ]
+    },
+    {
+      "id": "NE",
+      "xyz": [
+        87.41075027208949,
+        391.15712905059024,
+        8.859820217614669
+      ]
+    },
+    {
+      "id": "入口阶下",
+      "xyz": [
+        86.87052090097532,
+        368.59692123559415,
+        10.579789286721747
+      ]
+    }
+  ],
+  "height_status": "display_design_not_as_built",
+  "historic_area_comparison_m2": 5000,
+  "frozen_plan_area_m2": 1595.4749604432388,
+  "site_preserves_frozen_outer_display_terrain": true,
+  "east_entrance_display_z_m": 12.099102827771961,
+  "total_display_floor_area_m2": 8280.639445177569
+}

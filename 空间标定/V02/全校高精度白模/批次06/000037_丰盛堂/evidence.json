@@ -1,0 +1,844 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000037",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000037",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000037-R001",
+  "as_of_date": "2026-12-02",
+  "records": [
+    {
+      "id": "FS-01",
+      "title": "冻结 GIS、旧校园体量与 B1.1 对应记录",
+      "publisher": "项目 V01/B1.1、OSM、GlobalBuildingAtlas",
+      "url": "https://www.openstreetmap.org/way/301056119",
+      "kind": "frozen_registry",
+      "era": "项目冻结版本",
+      "observations": [
+        "part ...000037、实体 ...000037、几何 ...000037-R001、OSM way/301056119。原始数据为一个连续的 U 形 Polygon，面积 3643.4217267 m²。",
+        "旧 GBA LoD1 参考 43.885 m、model_variance 43.8387、IoU 0.9999999999345791，冻结证据 ...HEIGHT-000038，待审。旧统一顶面场景 Z 为 51.33297 m。"
+      ],
+      "limits": [
+        "IoU 是平面对应分数。模型方差按源字段保存，未据此给逐分部高程或测绘误差。单个 LoD1 高度无法拆给前厅、南北长翼或两端圆体。"
+      ],
+      "license_context": "OSM 要素保有 ODbL 来源标记。B1.1 只读，工程原料状态不变。"
+    },
+    {
+      "id": "FS-02",
+      "title": "冻结地形、邻栋、近路截面",
+      "publisher": "项目 V01/B3/全校园体量",
+      "url": "terrain_input.json.gz",
+      "kind": "frozen_terrain",
+      "era": "工程冻结样本",
+      "observations": [
+        "本楼冻结截面 770 节点、1311 三角面，EGM2008 口径下场景显示参考 H0=0.00 m，分析以实际三角网平面插值。",
+        "586、576 两个邻栋沿东侧路分开。岭南堂 ...000038 在本楼东南侧约 76.87 m（R001 最近边界距离）。"
+      ],
+      "limits": [
+        "地形为约 30 米级来源的显示面。节点数和插值密度不代表新增实测，也不用于推定实际台基。"
+      ],
+      "license_context": "工程只读输入。可复现采样和摘要随本栋归档。"
+    },
+    {
+      "id": "FS-03",
+      "title": "Esri World Imagery 局部正射地图服务",
+      "publisher": "Esri World Imagery 及供应方",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "kind": "orienting_imagery",
+      "era": "底层拍摄日期未由服务确认",
+      "observations": [
+        "zoom 19 的 675×607 局部拼接。独立读见两套东西向长屋面和中轴透明/深色带，众多屋顶机组、东连接的低平台与两枚圆端。",
+        "东主门前长弧以及外路、586 筒拱与 576 平顶可作为方向锚；西开 U 形与北翼西端退台需保存。"
+      ],
+      "limits": [
+        "局部屋顶有明显投影错位，约 0.275 m/像素为显示采样口径。资料未提供测图误差，树遮和不同时期的局部屋面不可当墙脚。"
+      ],
+      "license_context": "仅留原服务、图像读图像素和哈希。携带自绘控制线，不打包底图瓦片或临时裁图。",
+      "sha256": "0e5c2981f508e2b2ea00db0d7b99652aa90d91011d33d6eebe3366732db0b89e"
+    },
+    {
+      "id": "FS-04",
+      "title": "逸仙路西侧围蔽方案（原页 CAD 底图）",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2021-11/%E5%8D%97%E6%A0%A1%E5%9B%AD%E9%80%B8%E4%BB%99%E8%B7%AF%E3%80%81%E5%B2%AD%E5%8D%97%E8%B7%AF%E8%A5%BF%E6%AE%B5%EF%BC%88%E5%90%AB%E5%8D%9A%E7%89%A9%E9%A6%86%E5%91%A8%E8%BE%B9%EF%BC%89%E9%81%93%E8%B7%AF%E7%BB%B4%E4%BF%AE%E5%B7%A5%E7%A8%8B%E7%AC%AC%E5%9B%9B%E6%96%BD%E5%B7%A5%E6%AE%B5%EF%BC%88%E9%80%B8%E4%BB%99%E8%B7%AF%E8%A5%BF%E4%BE%A7%EF%BC%89%E5%9B%B4%E8%94%BD%E6%96%B9%E6%A1%88.pdf",
+      "kind": "engineering_reference",
+      "era": "2021 公布，底图记录 583 年份 1998，测绘日期不详",
+      "observations": [
+        "公共 PDF 第1页的原底图，图内583/1998，建筑质量、高度图层可见南臂 A7、东前体 A4、交接偏西局部 A5、两圆端仅 A。",
+        "底图明确院内通路、东侧红线墙体、四个连续柱脚、过渡弧带与弧形广阶、东南侧路小梯。附近 586 岭南行政中心/伍沾德堂、576 伍舜德图书馆均有单独轮廓。",
+        "复核用 PDF 公共页原有底图内容 16、20、27、33，临时略去 36、39、42、45 道路汇报叠注，仅在研究内存中查看，原 PDF 保持无改。"
+      ],
+      "limits": [
+        "这是道路工程定位底图，未给本楼竣工剖面或明确分座色签。A4、A5、A7 属制图高度注记，A 光标不等于独立分座编号。",
+        "西端旧红圆弧与中间旧化学大楼红线同现，影像与当前 GIS 尚无同形互证。不能据此封掉最新影像可见院口。10 点套合残差随设计留档。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "sha256": "296e1c204ea2129b881fcd1b5c882222eb722369ee4fa49980c28f114e1b17ac"
+    },
+    {
+      "id": "FS-05",
+      "title": "管理学院善衡堂北门步行导图",
+      "publisher": "中山大学管理学院",
+      "url": "https://mpacc.sysu.edu.cn/uploads/202509/11/1757570208897431.pdf",
+      "kind": "site_orientation",
+      "era": "2025-09",
+      "observations": [
+        "示意图把丰盛堂、东东北伍沾德堂、东东南伍舜德图书馆、东侧独立椭圆外观岭南堂分别标注。已读第 1 页具体相对方向。"
+      ],
+      "limits": [
+        "导览图为插画，只用于场地拓扑、身份和大方向。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "sha256": "5c7114c060df5dc3e7c6b1485b5014b20d9d5e267f7e80dc5844861c446c18cc"
+    },
+    {
+      "id": "FS-06",
+      "title": "中山大学化学学科百年发展史（1924—2024）图 4",
+      "publisher": "中山大学学报、冯双",
+      "url": "https://zsdz.publish.founderss.cn/en/article/doi/10.13471/j.cnki.acta.snus.ZR20240207/",
+      "kind": "photo_and_academic_history",
+      "era": "图 4 2012-11-10；学报 2024 年第6期",
+      "observations": [
+        "刊页37 / PDF 第5页照片实见丰盛堂主立面圆柱、分格窗及题字、石阶。人物可用于大尺度外观比例，不用照片推测人员信息。",
+        "同页历史叙述确认 2021 年化学学院科研部分往化学材料综合楼搬迁。"
+      ],
+      "limits": [
+        "主入口实照较近，遮住阶数部分和上方顶线。全楼轴高和现状 A/B/C 功能须独立证据。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "sha256": "07ea895a460b5d2d2b95dcaec133903b3f452a8de0a4ea270fecd0d948200b71",
+      "pdf_url": "https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/75560677/lowqualitypdf/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6%E5%AD%A6%E7%A7%91%E7%99%BE%E5%B9%B4%E5%8F%91%E5%B1%95%E5%8F%B2%EF%BC%881924%E2%80%942024%EF%BC%89.pdf"
+    },
+    {
+      "id": "FS-07",
+      "title": "2014 年消防安全讲座和丰盛堂现场段",
+      "publisher": "中山大学化学学院",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/4175",
+      "kind": "photo_and_identity",
+      "era": "2014-12-08 / 12-12",
+      "observations": [
+        "原页第3张现场照见 583 东主门、三根以上圆柱、连窗、挂匾/门线和满铺宽台阶。后两张有长中庭与 X 格栏，层内比对为早期资料。"
+      ],
+      "limits": [
+        "开篇第1、2图是第三教学楼报告厅，本楼座席复原剔除。合影人群遮踏面局部。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "escape14-2",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/20141216174127.jpg",
+          "sha256": "184484f5605c41fe521944238e5c44f0d62a5205621ad97e1142784c712853b9",
+          "pixels": [
+            800,
+            530
+          ]
+        },
+        {
+          "locator": "escape14-5",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/20141216174954.jpg",
+          "sha256": "0f27634f200bdf9783746d9855fc29e41854930ff631050327da60c810351b6a",
+          "pixels": [
+            800,
+            530
+          ]
+        },
+        {
+          "locator": "escape14-6",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/20141216175125.jpg",
+          "sha256": "ab9f48e1233e9f32cedd739663d235b30e5738f350aa16ed2fd5747a7aff90ff",
+          "pixels": [
+            800,
+            530
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FS-08",
+      "title": "2016 年消防疏散演练的实地和模拟段",
+      "publisher": "中山大学化学学院",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/4041",
+      "kind": "photo_and_identity",
+      "era": "2016-12-19 / 12-20",
+      "observations": [
+        "现场撤离段明列 B5 东侧和两翼楼道。页面倒数两组实拍左为阶台反向，右为丰盛堂东柱廊由东南往东北的斜视，圆孔窗带、前柱后门线、远侧圆端可辨；标牌近照可辨 583。"
+      ],
+      "limits": [
+        "网页早场讲座图在第三教学楼。B 大堂方位、两端圆体门独立房号未能直接定位。照片连续台阶不能换算为楼内地坪标高。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "escape16-4",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/63618089571991194597649.jpg",
+          "sha256": "00b21ad1b803bcf5e0c07212dd609290c93dd5202f1fc3de0c3a7ce4c9661697",
+          "pixels": [
+            1730,
+            620
+          ]
+        },
+        {
+          "locator": "escape16-5",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/63618091321159866738591.jpg",
+          "sha256": "4c6598f0a7e462a6787938b70a46c95916a67b93768074d57a9ba0501be36676",
+          "pixels": [
+            800,
+            270
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FS-09",
+      "title": "南校园中区楼栋停电通知",
+      "publisher": "中山大学总务处、生命科学学院",
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/2828",
+      "kind": "official_identity",
+      "era": "2018-09",
+      "observations": [
+        "583A/B 同个供电分区，583C 在另一分区；576 伍舜德图书馆、586 岭南行政中心分列。"
+      ],
+      "limits": [
+        "管理分区不是物理墙边界或现状内部连通证明。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。"
+    },
+    {
+      "id": "FS-10",
+      "title": "校方校园网公开覆盖范围",
+      "publisher": "中山大学网络与信息中心",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "kind": "campus_facilities",
+      "era": "发布 2021，工作页可更新",
+      "observations": [
+        "583 的一楼讲学厅和三楼学术会议中心列为网络覆盖功能点。"
+      ],
+      "limits": [
+        "楼号可互证，功能点未下钻到房间门牌或 A/B/C 精确平面。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。"
+    },
+    {
+      "id": "FS-11",
+      "title": "丰盛堂 A 首层课室改造 20210002",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/369",
+      "kind": "alteration_notice",
+      "era": "2021-05-27",
+      "observations": [
+        "公示范围锁定 A106、A107 室，换隔墙/装饰和教学设施，不能沿用 2010 两室的硬装。"
+      ],
+      "limits": [
+        "公开公告没有竣工平面。A101 未列在这项改造范围，也不可单据公告推定近况。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。"
+    },
+    {
+      "id": "FS-12",
+      "title": "2026 年秋公共教学楼开放",
+      "publisher": "中山大学教务部",
+      "url": "https://jwb.sysu.edu.cn/node/4194",
+      "kind": "official_current_use",
+      "era": "2026-08-19",
+      "observations": [
+        "丰盛堂是南校园第四教学楼。开放通知使用 C 区一层课室概念，并把管理值班点安排在一楼大门左。"
+      ],
+      "limits": [
+        "未公开房间界面或一楼门的坐标，左侧相对入口朝向。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。"
+    },
+    {
+      "id": "FS-13",
+      "title": "丰盛堂 C 座 1–3 层课室改造 20211004",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/382",
+      "kind": "alteration_and_orientation",
+      "era": "2021-07-05",
+      "observations": [
+        "公告范围明确 583C 一至三层及西北角绿化和车道。工程新增外立面疏散通道，C 拟在北长翼和北西次入口。"
+      ],
+      "limits": [
+        "公告不提供新增疏散构件尺寸或竣工图。西北施工本身不能精确划出 B 和 C 的全部交界。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。"
+    },
+    {
+      "id": "FS-14",
+      "title": "C 座物理实验平台建设大事记",
+      "publisher": "中山大学物理学院",
+      "url": "https://phys.sysu.edu.cn/about/history",
+      "kind": "official_floor_range",
+      "era": "2021-09 事件",
+      "observations": [
+        "丰盛堂 C 座 6–9 楼教室划拨用于物理实验教学。"
+      ],
+      "limits": [
+        "只确认楼层和功能范围，房号或最高结构高程并未列明。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。"
+    },
+    {
+      "id": "FS-15",
+      "title": "C 座 6–7 楼大类物理课开课与备课",
+      "publisher": "中山大学教务部",
+      "url": "https://jwb.sysu.edu.cn/node/1321",
+      "kind": "official_floor_use",
+      "era": "2021-11-17",
+      "observations": [
+        "公告明确首次大类实验备课在 C6 与 C7。支持高区物理实验教室实际启用。"
+      ],
+      "limits": [
+        "未见教师侧桌和每间具体编号分配。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。"
+    },
+    {
+      "id": "FS-16",
+      "title": "本科课表所列丰 C106 与丰 C202",
+      "publisher": "中山大学化学工程与技术学院",
+      "url": "https://cet.sysu.edu.cn/sites/default/files/2025-08/%E5%8C%96%E5%AD%A6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A22025%E5%AD%A6%E5%B9%B4%E7%AC%AC1%E5%AD%A6%E6%9C%9F%EF%BC%88%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%EF%BC%89%E6%9C%AC%E7%A7%91%E7%94%9F%E8%AF%BE%E7%A8%8B%E5%AE%89%E6%8E%92%EF%BC%8820250820%EF%BC%89.pdf",
+      "kind": "course_schedule",
+      "era": "2025-08-20",
+      "observations": [
+        "第5页公开课表将丰盛堂标作第四教学楼，并列丰 C106、丰 C202。不同班教学人数均可见 80。"
+      ],
+      "limits": [
+        "课程人数与建筑设计容量分开，不能把 80 作为逐间测得座位数。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "sha256": "ca3197bbbb0d9c60dcfe7bf01b434e55fc3babeec29acf545a2c976069e32b4e"
+    },
+    {
+      "id": "FS-17",
+      "title": "C401 与 C501/502/503 电子、电工实验室",
+      "publisher": "中山大学电子与信息工程实验教学中心",
+      "url": "https://seit.sysu.edu.cn/syjxzx/basic/157",
+      "kind": "official_interior_photo",
+      "era": "未显示拍摄日，教学中心工作页",
+      "observations": [
+        "正文核 C401 和 C501/C502/C503，图片可见连续工作台、桌上监视器/测量外壳、岛式台、吊顶面板和吸风罩状构件两类布局。"
+      ],
+      "limits": [
+        "没有图注把两张样例逐一定位到四个房号。模型的设备用可辨的冷态外形补全。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "electronics-0",
+          "url": "https://seit.sysu.edu.cn/syjxzx/sites/default/files/inline-images/mmexport1653461392085.jpg",
+          "sha256": "b36eb3427842bff25ce7f04ab93384691381794e768e9b475fe921fbd2884c38",
+          "pixels": [
+            807,
+            605
+          ]
+        },
+        {
+          "locator": "electronics-1",
+          "url": "https://seit.sysu.edu.cn/syjxzx/sites/default/files/inline-images/mmexport1653461395874.jpg",
+          "sha256": "e1f2e1448f17ed51608c55c171bf105580e5462d00292b6c0b41bee87eab3747",
+          "pixels": [
+            807,
+            605
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FS-18",
+      "title": "2022 年物理 C 高区课堂现场图",
+      "publisher": "中山大学机关党委",
+      "url": "https://jgdw.sysu.edu.cn/node/1350",
+      "kind": "official_interior_photo",
+      "era": "2022-04-07",
+      "observations": [
+        "首个教学参观段两幅丰盛堂照片显示桌面成套物理设备壳、柱边布置、工作凳、条灯和前墙板。"
+      ],
+      "limits": [
+        "后续参观分属其他楼。单张照片无法定出 C6、C7、C8、C9 每间课室的实际分割。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "phys-1",
+          "url": "https://jgdw.sysu.edu.cn/sites/default/files/inline-images/%E5%9B%BE%E7%89%874_33.png",
+          "sha256": "1c95c43d829e2c375b73fa2d7323e1234d8ff414eec5db1e67e692d557b2efaf",
+          "pixels": [
+            1000,
+            461
+          ]
+        },
+        {
+          "locator": "phys-2",
+          "url": "https://jgdw.sysu.edu.cn/sites/default/files/inline-images/%E5%9B%BE%E7%89%875_24.png",
+          "sha256": "71d3f1a1e9ea3d47bc59cc7b5743059b7d521dfb36e0dae7838a04c7ff266417",
+          "pixels": [
+            1000,
+            461
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FS-19",
+      "title": "丰盛堂 C 座电梯更换公告",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/925",
+      "kind": "vertical_circulation_notice",
+      "era": "2026-07-14",
+      "observations": [
+        "原文明确 C 座两台电梯及 2026 年7–9月施工时段。"
+      ],
+      "limits": [
+        "井道尺寸、停靠楼层、门洞点位和是否已完工未由公开页核验。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。"
+    },
+    {
+      "id": "FS-20",
+      "title": "583 B 座通风系统及天面防水竞争性磋商、成交公告",
+      "publisher": "中山大学、中国政府采购网",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/jzxcs/202606/t20260615_26753725.htm",
+      "kind": "official_roof_repair",
+      "era": "2026-06-15 / 2026-06-26",
+      "observations": [
+        "标段中大招（工）[2026]027 明确 B 座天面与通风修缮。成交链接另核。对应原屋面处理与通风设施继续作为楼的功能特征。"
+      ],
+      "limits": [
+        "采购全文与无登录入口未取得技术图纸。公告没有屋面层高、机组定位或现状完成照片。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "related_url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202606/t20260626_26825556.htm"
+    },
+    {
+      "id": "FS-21",
+      "title": "B 座搬迁与同址大类化学实验启用",
+      "publisher": "中山大学化学学院",
+      "url": "https://ce.sysu.edu.cn/zh-hans/node/8135",
+      "kind": "official_interior_photo",
+      "era": "2021-11-08 现场，2021-11-13 刊载",
+      "observations": [
+        "B 现有大类教学。拼版左上是天光纵向中庭、玻璃竖向隔栏和跨桥过廊，其他是长台、岛台、柜门和操作台外壳、封闭设施的外形。"
+      ],
+      "limits": [
+        "旧专业实验器具搬到东校园等处。现图不能索引每层或精确房号。资料用于非功能性的空间与家具设备外观。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "newlab-0",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/IMG20211108080810.jpg",
+          "sha256": "2de3f33247f4925adb13e86c47fbb277b9763a371501826866a9f3b4507ee49c",
+          "pixels": [
+            1000,
+            750
+          ]
+        },
+        {
+          "locator": "newlab-1",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/IMG20211108082245.jpg",
+          "sha256": "8aec25e340b7890c2ce89260ddaa9ef3c8124d697a48670a6899eec0fc0a9987",
+          "pixels": [
+            1000,
+            750
+          ]
+        },
+        {
+          "locator": "newlab-2",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/%E5%A4%A7%E7%B1%BB%E5%9F%B9%E5%85%BB%E5%BC%80%E8%AF%BE_%E5%89%AF%E6%9C%AC_0.jpg",
+          "sha256": "9b1b87e1390640b29a805edfb563bc9e5b7f8ccdede5ee6ced0de797a81d3050",
+          "pixels": [
+            632,
+            442
+          ]
+        },
+        {
+          "locator": "newlab-3",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/%E5%A4%A7%E7%B1%BB%E5%AE%9E%E9%AA%8C%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C_%E5%89%AF%E6%9C%AC.jpg",
+          "sha256": "cefdd8b72194c06f25b15e8a12866286b4ae9eeb9564d58e199aba713d9e39a1",
+          "pixels": [
+            607,
+            442
+          ]
+        },
+        {
+          "locator": "newlab-5",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2021110915081410_%E5%89%AF%E6%9C%AC.png",
+          "sha256": "7450f9d2bef6789addf58668069da5eeb10a03da2269beb3220baaccca4a0932",
+          "pixels": [
+            800,
+            533
+          ]
+        }
+      ],
+      "related_url": "https://ce.sysu.edu.cn/zh-hans/article/8132"
+    },
+    {
+      "id": "FS-22",
+      "title": "B1 房号、B3/B6 历史房号与早期系统记录",
+      "publisher": "中山大学工会、化学国家级实验教学示范中心",
+      "url": "https://zdgh.sysu.edu.cn/article/3009",
+      "kind": "historical_room_index",
+      "era": "2011–2013 登记，2018 活动、2017 年报",
+      "observations": [
+        "2018 活动明确 B102、B107、B108；示范中心旧档明确丰盛堂 B302-2 和丰盛堂 B606。数据页同时有东校园化材楼 B606，二者各有不同地点字段。2017 年报 21 页是当期 B 通风维修记录。"
+      ],
+      "limits": [
+        "历史房号仅定层和过去用途。房间编排及设备现存情况未核。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "sha256": "6145a9fe5b538c63ee4f5d53e7211445e42f1d7f77dbbcca48cb557649866140",
+      "related_urls": [
+        "https://ce.sysu.edu.cn/chemexperiment/node/756",
+        "https://ce.sysu.edu.cn/chemexperiment/sites/default/files/2023-07/2017%E5%B9%B4%E5%9B%BD%E5%AE%B6%E7%BA%A7%E5%8C%96%E5%AD%A6%E5%AE%9E%E9%AA%8C%E6%95%99%E5%AD%A6%E7%A4%BA%E8%8C%83%E4%B8%AD%E5%BF%83%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf"
+      ]
+    },
+    {
+      "id": "FS-23",
+      "title": "A101 讲学厅 2020 年桌椅与台口",
+      "publisher": "中山大学化学学院",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/7838",
+      "kind": "official_interior_photo",
+      "era": "2020-10-31；相关图 2020-09-18 / 12月",
+      "observations": [
+        "室内实拍：单人高背座椅带浅色扶手和翻板，座区可见倾斜列差，末端双门，横向肋纹深色声学墙、多层浅色吊顶灯槽、成对嵌投影和侧讲台；另组照片直拍台口。"
+      ],
+      "limits": [
+        "活动报道近 200 到场不是席位。全部座位数、现今软装和楼板细部未有图纸。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "A101med-0",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/1_321.jpg",
+          "sha256": "44f85518d3c7a2db654650ca188e0af6b38103a814a559794b32b8ab7c5f3683",
+          "pixels": [
+            1000,
+            657
+          ]
+        },
+        {
+          "locator": "A101med-3",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/6_55.jpg",
+          "sha256": "38b17b1fca270b2c90060bb9098d5be55661dcf7223ab105e2744bba78fcff92",
+          "pixels": [
+            1000,
+            667
+          ]
+        },
+        {
+          "locator": "A101old-8",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/_MG_3280-17.jpg",
+          "sha256": "3548c2bb6ea3b27679ee74b4462b9a8894c55c938bae295cec3bc5936bf9c331",
+          "pixels": [
+            1000,
+            667
+          ]
+        },
+        {
+          "locator": "A101stage-1",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20210105101523.jpg",
+          "sha256": "55b665b29f731cbd0554af175de356d61d54ec38684ee4dbeb203c15a3de219d",
+          "pixels": [
+            1000,
+            688
+          ]
+        }
+      ],
+      "related_urls": [
+        "https://ce.sysu.edu.cn/zh-hans/article/7784",
+        "https://ce.sysu.edu.cn/zh-hans/article/7933"
+      ]
+    },
+    {
+      "id": "FS-24",
+      "title": "A101 早期满厅活动",
+      "publisher": "中山大学化学学院",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/4737",
+      "kind": "dated_interior_photo",
+      "era": "2010-01-08",
+      "observations": [
+        "报道在 A101 讲学厅约近 400 名观众。实拍为木椅连续书写台与平格灯盘，视觉版本与 2020 有差别。"
+      ],
+      "limits": [
+        "只能交代较早使用强度和家具年代，不能取作 2020 或 2026 房间实测容量，不用于替代新版构件。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "A101capacity-1",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/2010011311262269.jpg",
+          "sha256": "83bc5fa674de54f4f7066046df4ef30dd43daa063d25c66cbb511d8b610c50e3",
+          "pixels": [
+            550,
+            368
+          ]
+        },
+        {
+          "locator": "A101capacity-2",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/2010011311262260.jpg",
+          "sha256": "06892849080cbaee2c1b07e33a3c4f9c43d3887b0e79ff71ce8d2fd947163da1",
+          "pixels": [
+            550,
+            368
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FS-25",
+      "title": "丰盛堂 A106 首层课室近期实拍",
+      "publisher": "中山大学物理与天文学院",
+      "url": "https://spa.sysu.edu.cn/zh-hans/article/2744",
+      "kind": "official_interior_photo",
+      "era": "2025-09-27",
+      "observations": [
+        "报道明确 A106 和《力学》第一课。实见大号投影幕与双分幅板、浅木连续窄台和靠背、教师木台、窗帘、管道与线状吊灯。"
+      ],
+      "limits": [
+        "同楼 A107 已知房号与改造范围，近年室内与座数不得从 A106 直接宣布相同。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "A106now-0",
+          "url": "https://spa.sysu.edu.cn/sites/default/files/inline-images/1_16.jpg",
+          "sha256": "3b26f4e763fc67566d0f0cba99c9475c054a35e338ee0abbb21b31e9b4fba51f",
+          "pixels": [
+            1240,
+            777
+          ]
+        },
+        {
+          "locator": "A106now-1",
+          "url": "https://spa.sysu.edu.cn/sites/default/files/inline-images/2_16.jpg",
+          "sha256": "01c1083e2459b40c0dcf8c5c89128cff993883c453919d7d60f92ecc2e262945",
+          "pixels": [
+            1280,
+            960
+          ]
+        },
+        {
+          "locator": "A106now-2",
+          "url": "https://spa.sysu.edu.cn/sites/default/files/inline-images/3_16.jpg",
+          "sha256": "4e1ecb7ece6e3eb10c19311d101f48c25d0cbbc82b0fede274e7714a1a8fc21d",
+          "pixels": [
+            1280,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FS-26",
+      "title": "A402 学术报告厅及 A403 会议室",
+      "publisher": "中山大学材料科学与工程学院、化学学院",
+      "url": "https://mse.sysu.edu.cn/node/339",
+      "kind": "official_upper_level_photos",
+      "era": "2019-08/09，A403 2018-10",
+      "observations": [
+        "A402 场地有正厅主门合影和室内屏、离散会务桌椅、多排席及横格木声墙。A403 会务有主席置桌、前屏、独立落地椅和下沉格顶。A302 当期为办公室。"
+      ],
+      "limits": [
+        "A402、A403 是四号层房间标签依据，2017 至 2020 多次重现。日常门牌和会议布局可变。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "A4forum-0",
+          "url": "https://mse.sysu.edu.cn/sites/default/files/inline-images/image_458.png",
+          "sha256": "41a3ba1927e457e724b3648315acade5a3ddeff6c47d957f2047f9b556cdee2a",
+          "pixels": [
+            865,
+            577
+          ]
+        },
+        {
+          "locator": "A4forum-1",
+          "url": "https://mse.sysu.edu.cn/sites/default/files/inline-images/image_459.png",
+          "sha256": "16e3de6bfb57bddde7e9167b1be885b8e5bd364446181e52ad44759072a6c2f4",
+          "pixels": [
+            865,
+            344
+          ]
+        },
+        {
+          "locator": "A4read-0",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/TIM%E6%88%AA%E5%9B%BE20190917183207.jpg",
+          "sha256": "1813aeff13c127b288c51ac6b13f1a5b282b866775f7e72f7f141d5104e33ae3",
+          "pixels": [
+            549,
+            565
+          ]
+        },
+        {
+          "locator": "A3inspect-0",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/11_22.jpg",
+          "sha256": "e6413b72abf6309e3bed530f77a4bf1ae6c2febdceb9d81c73e559a185c28f9d",
+          "pixels": [
+            800,
+            600
+          ]
+        }
+      ],
+      "related_urls": [
+        "https://ce.sysu.edu.cn/zh-hans/article/7460",
+        "https://ce.sysu.edu.cn/zh-hans/article/6143",
+        "https://ce.sysu.edu.cn/zh-hans/event/7848"
+      ]
+    },
+    {
+      "id": "FS-27",
+      "title": "A 三楼与芙兰名称复核",
+      "publisher": "中山大学化学学院",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/8391",
+      "kind": "official_naming_conflict",
+      "era": "2023-04-04",
+      "observations": [
+        "考务公告明确 A栋三楼的芙兰讲学厅；另 2020 A101 也有芙兰讲学厅用法。报告将 A 第三层会务功能和四层 A402 独立留档。"
+      ],
+      "limits": [
+        "同一名称可能用在多个空间或不同时期。不能把 A101、A402、三楼候考点合并。建筑「芙兰堂」（262 栋）是另一点。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。"
+    },
+    {
+      "id": "FS-28",
+      "title": "捐建、落成仪式与二期批准",
+      "publisher": "中山大学化学学院校史活动稿、工会",
+      "url": "https://www.sohu.com/a/282508468_699530",
+      "kind": "dated_history",
+      "era": "1999-11、2006-12、2008-12",
+      "observations": [
+        "校史活动再述一期募资捐建，明确 1999 年10月之后的次月举行丰盛堂落成仪式。工会 2006-12-30 当期刊报已获二期批准，2008 仍在回顾。"
+      ],
+      "limits": [
+        "CAD 图注 1998 作为底图信息，1999 是仪式年月，二期批准与最终竣工时间分开。没有二期竣工页，不从光照图反推。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "related_urls": [
+        "https://zdgh.sysu.edu.cn/article/3724",
+        "https://ce.sysu.edu.cn/zh-hans/article/4894"
+      ]
+    },
+    {
+      "id": "FS-29",
+      "title": "C 座旧科研楼开放日",
+      "publisher": "中山大学聚合物复合材料及功能材料重点实验室",
+      "url": "https://ce.sysu.edu.cn/pcfmlab/sites/default/files/2020-06/%E8%81%9A%E5%90%88%E7%89%A9%E6%95%99%E8%82%B2%E9%83%A8%E9%87%8D%E7%82%B9%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A20200608.pdf#page=29",
+      "kind": "historical_floor_range",
+      "era": "2019-04-14 活动，报告 2020",
+      "observations": [
+        "第 29 页 C4–9 按当期科研楼记载；与当前 9 层上界和2021改造互证。"
+      ],
+      "limits": [
+        "旧仪器与当前物理或电子教学设备不可混用。旧 17 间只是当活动开放房间数。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "sha256": "afa8e0a24b6a54d3fccd05ca7ad899c3d17b2f0415ba324762d793c11bb82391"
+    },
+    {
+      "id": "FS-30",
+      "title": "采购、校园 VR 和同名条目的排查",
+      "publisher": "中山大学及第三方公开平台",
+      "url": "https://psy.sysu.edu.cn/article/1027",
+      "kind": "checked_source_gaps",
+      "era": "2019–2026 入口",
+      "observations": [
+        "校方公布南校园 VR。有总览与邻区，目录未见丰盛堂独立镜位。采购检索可定位 B/C 本科教学改造与设计咨询，学校采购深页跳到正常登录。",
+        "中大教务的第四教学楼、同校其他校区化材楼、旧化学楼和第三教学楼分别匹配。"
+      ],
+      "limits": [
+        "当前未获丰盛堂竣工平立剖、背立全幅近照、屋面设备净高、内部开间的完整测量。VR 未观看到本楼图像的方向不作为证据。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "related_urls": [
+        "https://www.720yun.com/t/05vktqp9rdl?scene_id=74100127",
+        "https://bidding.sysu.edu.cn/gg/jg?page=307"
+      ]
+    },
+    {
+      "id": "FS-31",
+      "title": "旧 A106 和 A107 会务用途",
+      "publisher": "中山大学化学学院",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/4615",
+      "kind": "dated_room_identity",
+      "era": "2008、2010",
+      "observations": [
+        "A106 早期作为可作讲学的会议教室；A107 校友会在近侧长窗+窗帘、台面情景中使用。"
+      ],
+      "limits": [
+        "2021 公告明确两间改造。旧照仅说明时间层与房间使用关系。"
+      ],
+      "license_context": "公开页面仅用于取证定位。转载、附件和原照不随模型归档。",
+      "observed_images": [
+        {
+          "locator": "meeting-0",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/20101211.jpg",
+          "sha256": "e0ea2624f8573304f35a76bdcc03621af119c2b51e0048d47cd599dbb4a83079",
+          "pixels": [
+            800,
+            536
+          ]
+        },
+        {
+          "locator": "meeting-1",
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/20101212.jpg",
+          "sha256": "ced5200179f9758815192fd6f5251786b5959b5c83b315fac9656045616aee22",
+          "pixels": [
+            800,
+            536
+          ]
+        }
+      ],
+      "related_url": "https://ce.sysu.edu.cn/zh-hans/article/4894"
+    },
+    {
+      "id": "FS-32",
+      "title": "丰盛堂系列：西北区583栋（东南斜照）",
+      "publisher": "中山大学化学学院",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/821",
+      "kind": "official_historic_side_elevation",
+      "era": "校方页面 2018-07-02；图片文件名提示 2005-08-24，未独立核拍摄时间",
+      "observations": [
+        "近侧南圆端为低矮封闭弧面，下部可见窄玻璃带，右后白色长弧廊立板带圆窗，远北圆端为单层横窗。",
+        "近侧 A 正立面南转角有成组方窗、两条窗下外挂机和层顶斜向转折；南圆端外台边有实栏和向主广阶方向斜接的铺装。"
+      ],
+      "limits": [
+        "该图可能是二期前，需与 2016 东侧斜照、现影像进行年代拆分。",
+        "下部落差和正面全宽有遮挡。图为尺度类别与方向约束，不能确定绝对标高或当前每台外机。"
+      ],
+      "license_context": "只归档出处和指纹，旧照不随包。",
+      "observed_images": [
+        {
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/20050824153447349.jpg",
+          "pixels": [
+            520,
+            390
+          ],
+          "sha256": "81e89edb8a2e0506cd7edf971b202ec5406636c3e5c57c64c5e5c2a2bb663b40",
+          "locator": "原页唯一建筑照片，从东南近圆端往西北"
+        }
+      ]
+    },
+    {
+      "id": "FS-33",
+      "title": "岭南学院 2025-2026 学年秋季期末考试安排 C102",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/undergraduateprogram/sites/default/files/2025-12/%E5%B2%AD%E5%8D%97%E5%AD%A6%E9%99%A2%202025-2026%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%EF%BC%88%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%EF%BC%89%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%AE%89%E6%8E%92%E8%A1%A8_0_0.pdf#page=1",
+      "kind": "official_room_index",
+      "era": "2026-01-05",
+      "observations": [
+        "第1页考试安排地点列第四教学楼（丰盛堂）丰C102。"
+      ],
+      "limits": [
+        "表内人数是考试安排；没有净房宽、座位数或精确房间定位图。"
+      ],
+      "license_context": "公开校方业务源，只登记房间公开资料。"
+    }
+  ],
+  "status": "building_research_reviewed_preview_authorized",
+  "real_dimensions": {
+    "wall_survey": null,
+    "true_base_H_m": null,
+    "true_height_m": null
+  },
+  "used_photo_file_policy": "只随包保存真实页面、可定位原图URL、指纹及自绘地理图。"
+}

@@ -1,0 +1,832 @@
+{
+  "status": "pass",
+  "part_id": "SYSU-SC-DRAFT-PART-000114",
+  "mesh_components": 4588,
+  "pathways": {
+    "paths": 267,
+    "support_stations": 1142,
+    "segments": 875,
+    "rays": 13125,
+    "route_kinds": {
+      "north_exterior_entry": 1,
+      "side_portal_display": 2,
+      "east_gallery_candidate": 1,
+      "cross_level": 4,
+      "historic_basement_service": 6,
+      "dorm_entry": 48,
+      "dorm_bedside": 177,
+      "shared_sanitary": 24,
+      "public_room": 2,
+      "roof_maintenance": 2
+    },
+    "largest_support_difference_m": 1.9073486328125e-06
+  },
+  "room_counts": {
+    "3": 20,
+    "4": 23,
+    "5": 5
+  },
+  "dorms": [
+    {
+      "id": "L1-N01",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L1-N02",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L1-N03",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L1-N04",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L1-N05",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L1-N06",
+      "beds": 5,
+      "bed_mesh_count": 5,
+      "desks": 5,
+      "bedside_routes": 5,
+      "equipment_assemblies": 81
+    },
+    {
+      "id": "L1-N07",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L1-N08",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L1-S01",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L1-S02",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L1-S03",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L1-S04",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L1-S05",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L1-S06",
+      "beds": 5,
+      "bed_mesh_count": 5,
+      "desks": 5,
+      "bedside_routes": 5,
+      "equipment_assemblies": 81
+    },
+    {
+      "id": "L1-S07",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L1-S08",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L2-N01",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L2-N02",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L2-N03",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L2-N04",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L2-N05",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L2-N06",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L2-N07",
+      "beds": 5,
+      "bed_mesh_count": 5,
+      "desks": 5,
+      "bedside_routes": 5,
+      "equipment_assemblies": 81
+    },
+    {
+      "id": "L2-N08",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L2-S01",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L2-S02",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L2-S03",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L2-S04",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L2-S05",
+      "beds": 5,
+      "bed_mesh_count": 5,
+      "desks": 5,
+      "bedside_routes": 5,
+      "equipment_assemblies": 81
+    },
+    {
+      "id": "L2-S06",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L2-S07",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L2-S08",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L3-N01",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L3-N02",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L3-N03",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L3-N04",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L3-N05",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L3-N06",
+      "beds": 5,
+      "bed_mesh_count": 5,
+      "desks": 5,
+      "bedside_routes": 5,
+      "equipment_assemblies": 81
+    },
+    {
+      "id": "L3-N07",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L3-N08",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L3-S01",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L3-S02",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L3-S03",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L3-S04",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    },
+    {
+      "id": "L3-S05",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L3-S06",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L3-S07",
+      "beds": 4,
+      "bed_mesh_count": 4,
+      "desks": 4,
+      "bedside_routes": 4,
+      "equipment_assemblies": 71
+    },
+    {
+      "id": "L3-S08",
+      "beds": 3,
+      "bed_mesh_count": 3,
+      "desks": 3,
+      "bedside_routes": 3,
+      "equipment_assemblies": 59
+    }
+  ],
+  "shared_sanitary": [
+    {
+      "room": "L1-SHOWER",
+      "fixtures": 4,
+      "verified_routes": 4
+    },
+    {
+      "room": "L1-WC",
+      "fixtures": 4,
+      "verified_routes": 4
+    },
+    {
+      "room": "L2-SHOWER",
+      "fixtures": 4,
+      "verified_routes": 4
+    },
+    {
+      "room": "L2-WC",
+      "fixtures": 4,
+      "verified_routes": 4
+    },
+    {
+      "room": "L3-SHOWER",
+      "fixtures": 4,
+      "verified_routes": 4
+    },
+    {
+      "room": "L3-WC",
+      "fixtures": 4,
+      "verified_routes": 4
+    }
+  ],
+  "visuals": [
+    {
+      "name": "north",
+      "size_px": [
+        1620,
+        1100
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "east",
+      "size_px": [
+        1450,
+        1230
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "south",
+      "size_px": [
+        1620,
+        1100
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "west",
+      "size_px": [
+        1450,
+        1230
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "exterior",
+      "size_px": [
+        1620,
+        1120
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "wall_site",
+      "size_px": [
+        1480,
+        945
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "section",
+      "size_px": [
+        1610,
+        1100
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "interior",
+      "size_px": [
+        1510,
+        1050
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "floor_B1",
+      "size_px": [
+        1610,
+        900
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "floor_L1",
+      "size_px": [
+        1610,
+        900
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "floor_L2",
+      "size_px": [
+        1610,
+        900
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "floor_L3",
+      "size_px": [
+        1610,
+        900
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "floor_A1",
+      "size_px": [
+        1610,
+        900
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "roof",
+      "size_px": [
+        1520,
+        1005
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "north_entry",
+      "size_px": [
+        1520,
+        1040
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "north_ground_and_stair",
+      "size_px": [
+        1470,
+        1085
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "entry_section",
+      "size_px": [
+        1490,
+        1110
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "east_portico",
+      "size_px": [
+        1480,
+        990
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "west_portico",
+      "size_px": [
+        1480,
+        990
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "east_gallery",
+      "size_px": [
+        1480,
+        1030
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "eave_detail",
+      "size_px": [
+        1380,
+        1040
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "roof_ornament",
+      "size_px": [
+        1180,
+        1000
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "roof_ornament_old",
+      "size_px": [
+        1180,
+        1000
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "gable_west",
+      "size_px": [
+        1480,
+        1080
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "stair_core",
+      "size_px": [
+        1500,
+        1190
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "dorm_3",
+      "size_px": [
+        1510,
+        1050
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "dorm_4",
+      "size_px": [
+        1510,
+        1050
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "dorm_5",
+      "size_px": [
+        1510,
+        1050
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "west_showers",
+      "size_px": [
+        1460,
+        1010
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "west_wc",
+      "size_px": [
+        1460,
+        1010
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "historic_kitchen",
+      "size_px": [
+        1450,
+        1000
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "historic_dining",
+      "size_px": [
+        1450,
+        985
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "roof_maintenance",
+      "size_px": [
+        1480,
+        1000
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "activity_room",
+      "size_px": [
+        1450,
+        984
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "study_room",
+      "size_px": [
+        1450,
+        950
+      ],
+      "same_saved_geometry": true
+    },
+    {
+      "name": "reception",
+      "size_px": [
+        1450,
+        990
+      ],
+      "same_saved_geometry": true
+    }
+  ],
+  "architectural_voids": [
+    {
+      "id": "north.main",
+      "opening_center_clear": true,
+      "neighbor_masonry_present": true
+    },
+    {
+      "id": "west.west_side_door",
+      "opening_center_clear": true,
+      "neighbor_masonry_present": true
+    },
+    {
+      "id": "east.east_side_door",
+      "opening_center_clear": true,
+      "neighbor_masonry_present": true
+    },
+    {
+      "id": "east.L2_gallery_door",
+      "opening_center_clear": true,
+      "neighbor_masonry_present": true
+    }
+  ],
+  "outer_joinery": [
+    {
+      "id": "north_top_stair",
+      "count": 10,
+      "max_error": 3.051757815342171e-07
+    },
+    {
+      "id": "north_portal_floor",
+      "count": 10,
+      "max_error": 3.051757815342171e-07
+    },
+    {
+      "id": "east_porchtop",
+      "count": 10,
+      "max_error": 3.051757815342171e-07
+    },
+    {
+      "id": "west_porchtop",
+      "count": 10,
+      "max_error": 3.051757815342171e-07
+    },
+    {
+      "id": "east_side_sill",
+      "count": 10,
+      "max_error": 3.051757815342171e-07
+    },
+    {
+      "id": "west_side_sill",
+      "count": 10,
+      "max_error": 3.051757815342171e-07
+    },
+    {
+      "id": "north_outer_join",
+      "count": 10,
+      "max_error": 2.5813857320144962e-05
+    },
+    {
+      "id": "east_outer_join",
+      "count": 10,
+      "max_error": 2.3338280925599975e-06
+    },
+    {
+      "id": "west_outer_join",
+      "count": 10,
+      "max_error": 8.247514813319867e-07
+    }
+  ],
+  "stair_headroom": {
+    "probe_count": 106,
+    "lowest_hit_height_m": 2.6222017822265613
+  },
+  "roof_frame_clearance": {
+    "probe_count": 3594,
+    "lowest_sheathing_difference_m": 0.15021896362304688
+  },
+  "ornament_support": [
+    {
+      "slot": "GH-RIDGE-ANIMAL-02",
+      "active_id": "roof.ornaments.ne.03.figure.photo_reconstruction",
+      "foot_checks": 136,
+      "supported": 136,
+      "seat_minus_lowest_m": 0.004000541212651143,
+      "shape_height_m": 0.24500083923339844,
+      "paws_seat_gap_m": {
+        "front_left": -0.0039997100830078125,
+        "front_right": -0.0039997100830078125,
+        "rear_left": -0.0039997100830078125,
+        "rear_right": -0.0039997100830078125
+      },
+      "cardinal_placement": "north-east lower roof, display candidate"
+    }
+  ],
+  "issues": []
+}

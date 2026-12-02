@@ -1,0 +1,82 @@
+{
+  "replacements": [
+    {
+      "component_id": "PORTRAIT-MA",
+      "glb": "Tripo原始/马文辉像.glb",
+      "glb_sha256": "390ea59983cf52fea2eb6394e6d29205cca6ebb2024218e71f442f4d2d0c6993",
+      "platform_job_id": "ecb2b7dc-3d06-4a5b-82f0-88638979d4c4",
+      "glb_front_yaw_deg": 0,
+      "evidence_records": [
+        "MW-S01",
+        "MW-S02"
+      ],
+      "source_ids": [
+        "MW-05",
+        "MW-09",
+        "MW-14"
+      ],
+      "review_status": "accepted_for_white_model_display",
+      "reviewer_note": "六向无贴图几何实看。正照和独立全景侧前可核圆镜、鼻口、长银髯、斜襟扣和方肩切面。后脑、眼帘小细节和衣表细纹保留照片推断状态。"
+    },
+    {
+      "component_id": "PORTRAIT-PU",
+      "glb": "Tripo原始/蒲蛰龙像.glb",
+      "glb_sha256": "9eb5eeddb649947c50cb668ddec1b328b17e5101b88cf92ec896550cbf0dac06",
+      "platform_job_id": "573e568a-4025-41fe-bfb3-af6c425aed24",
+      "glb_front_yaw_deg": 0,
+      "evidence_records": [
+        "MW-S03"
+      ],
+      "source_ids": [
+        "MW-14",
+        "MW-20"
+      ],
+      "review_status": "accepted_for_white_model_display",
+      "reviewer_note": "原件止于颈根。六面检查无肩胸、无服装、无附生底座。眉骨、鼻、颈和后梳发的形态更清楚。单张低分辨率原照使眼睑、唇部和背面雕刻仍待实物核对。"
+    },
+    {
+      "component_id": "MARINE-TURTLE",
+      "glb_front_yaw_deg": 90.0,
+      "glb_belly_contact_xyz": [
+        -0.04500000178813934,
+        -0.06499999761581421,
+        0.0072600096464157104
+      ],
+      "scale_relative_to_reviewed_original": 0.97,
+      "glb": "Tripo原始/海龟展品_视频近景.glb",
+      "glb_sha256": "471ad6e67e1b51a1eb1256372167af4d4e7318c093237ec822ba81b3013aa0ad",
+      "platform_job_id": "3b4edf12-59d5-46ef-9a00-5b44d46d7c15",
+      "evidence_records": [
+        "MW-S04",
+        "MW-S05",
+        "MW-S06"
+      ],
+      "source_ids": [
+        "MW-01",
+        "MW-05",
+        "MW-14"
+      ],
+      "review_status": "accepted_for_white_model_display",
+      "reviewer_note": "同展柜 05:46 高清帧生成。四鳍、低平连贯背甲、钝喙与眼可辨，视频裁掉近侧鳍的一小段，无法核对后鳍具体姿态与腹甲。以现有头尾轴长的 97% 统一缩放，试座时相邻几何均零交叠且到内柜界约 0.105 m。"
+    }
+  ],
+  "candidate_review_notes": [
+    {
+      "component_id": "MARINE-TURTLE",
+      "first_glb": "Tripo原始/海龟展品.glb",
+      "first_glb_sha256": "23eff6bcfc7070e4913be04d3774e5f62dc87372ec966d26f8458f6531ae9452",
+      "first_job_id": "f8dddb53-7bc9-48dc-af8c-bfb3510aa0c3",
+      "evidence_records": [
+        "MW-S04",
+        "MW-S05",
+        "MW-S06"
+      ],
+      "state": "rejected_keep_source_for_comparison",
+      "reason": "首份网格出现甲面大折角、倾斜态和突出的尖喙。鳍根与实际展品的高像素帧不符。已以同一件实物更清晰的近景重新提供。",
+      "retry_glb": "Tripo原始/海龟展品_视频近景.glb",
+      "retry_glb_sha256": "471ad6e67e1b51a1eb1256372167af4d4e7318c093237ec822ba81b3013aa0ad",
+      "retry_job_id": "3b4edf12-59d5-46ef-9a00-5b44d46d7c15",
+      "retry_case_clearance_m": 0.10505729092585625
+    }
+  ]
+}

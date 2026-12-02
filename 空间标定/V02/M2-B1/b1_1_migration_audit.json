@@ -1,0 +1,102 @@
+{
+  "status": "b1_1_draft_pending_human_review",
+  "b1_database_sha256_before": "41ccafb8250e2c187c02caa58b22c75bb2c71595482e8ffdf39011d838d25db1",
+  "b1_database_sha256_after": "41ccafb8250e2c187c02caa58b22c75bb2c71595482e8ffdf39011d838d25db1",
+  "b1_1_database_sha256": "6f995f546840affc4418d0faef3d54d9fb704fcd388469d01e07a129e083e49b",
+  "b1_1_schema_sha256": "4463f3bf898a6204a9d0c666fca798c11bd1f649345c62d77b01fd7a9e1b921b",
+  "dorm_crosscheck_sha256": "91c013fcc65f2429acf33ace61932322c4b846f68161f15d82f20a086a5960cd",
+  "frozen_source_files_verified": 18,
+  "frozen_match_file_sha256": "9c77822053899f3626dbf9c296481c9081318f50645e2cea5320f3c1212df354",
+  "before": {
+    "entities": 296,
+    "parts": 297,
+    "geometry_revisions": 296,
+    "source_datasets": 18,
+    "source_records": 869,
+    "height_evidence": 372,
+    "measured_heights": 0,
+    "vertical_extents": 0,
+    "baseline_total": 296,
+    "baseline_matched": 288,
+    "baseline_unknown": 8,
+    "pending_relationships": 4,
+    "missing_footprints": 1,
+    "scene_records": 2
+  },
+  "after": {
+    "entities": 296,
+    "parts": 297,
+    "geometry_revisions": 296,
+    "source_datasets": 19,
+    "source_records": 871,
+    "height_evidence": 372,
+    "measured_heights": 0,
+    "vertical_extents": 0,
+    "baseline_total": 296,
+    "baseline_matched": 288,
+    "baseline_unknown": 8,
+    "pending_relationships": 4,
+    "missing_footprints": 1,
+    "scene_records": 2
+  },
+  "height_classes_after": [
+    {
+      "height_type": "floor_count",
+      "evidence_class": "floor_information",
+      "generation_state": "reference_only",
+      "count": 34
+    },
+    {
+      "height_type": "model_estimated_height",
+      "evidence_class": "current_candidate",
+      "generation_state": "pending_height_review",
+      "count": 288
+    },
+    {
+      "height_type": "model_estimated_height",
+      "evidence_class": "historical_reference",
+      "generation_state": "reference_only",
+      "count": 3
+    },
+    {
+      "height_type": "planned_height",
+      "evidence_class": "planned_reference",
+      "generation_state": "reference_only",
+      "count": 2
+    },
+    {
+      "height_type": "remote_sensing_height",
+      "evidence_class": "current_candidate",
+      "generation_state": "pending_height_review",
+      "count": 1
+    },
+    {
+      "height_type": "remote_sensing_height",
+      "evidence_class": "geometry_match_failed",
+      "generation_state": "reference_only",
+      "count": 35
+    },
+    {
+      "height_type": "remote_sensing_height",
+      "evidence_class": "neighborhood_context",
+      "generation_state": "reference_only",
+      "count": 9
+    }
+  ],
+  "provisional_entities_after": 1,
+  "generation_ready_heights_after": 0,
+  "original_table_row_sha256": {
+    "baseline_matches": "23d7b3d5ca2cb0632bb8e5332e561ba207386ab5a931c29e80117f8dd651239d",
+    "building_entities": "4721567395a3b5dd75abf3f92ccb4def5fb0d7ff1725f7ef82f801287fd78a65",
+    "building_parts": "d0d732f39548eeeabf76bcaf763aa90f6ccd8c3b3ebdefbb7914d5de3c9cc3fe",
+    "geometry_revisions": "ed041ea6387b6ca71e614797554a8bcbf6fac3d83083ec7eb83c4ef1884621be",
+    "height_evidence": "0e137de1b99741a9c703915029e703d25bf748af42fcb756d6889afa0a96074b",
+    "entity_relationships": "6ea167bd7d679e056f5401d61a87ab8d925faee83ff2716a41e8736e5fd0928e",
+    "geometry_issues": "474608d630e88713c7e03c7686848824fad23fb2dc581edb0dad167fff0ab936",
+    "part_vertical_extents": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "scene_representations": "b6510fcb6887f175289d56316fad4d42db00200c0a71b8c6029c410330b39da7",
+    "source_datasets": "09418bc1e66cd7c719e1c3af491cab8cb60ce4cd8368371c11c7a18ccbcea05e",
+    "source_records": "b14e4698e653ff3c5bbca326d3f12bf1148da4389ccaa6b6652edc932a8f51b8",
+    "source_links": "35879a9004326bd3a6fdee8550b1fbee015559d0164a5d31c3e5518b47c25593"
+  }
+}

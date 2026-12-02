@@ -1,0 +1,451 @@
+{
+  "version": "V01",
+  "status": "公开资料坐标标定底稿，现场控制待核",
+  "date": "2026-11-30",
+  "geographic_crs": "EPSG:4326 (输入顺序经度、纬度)",
+  "projected_crs": "EPSG:32649",
+  "projected_name": "WGS 84 / UTM zone 49N",
+  "projected_wkt": "PROJCRS[\"WGS 84 / UTM zone 49N\",BASEGEOGCRS[\"WGS 84\",ENSEMBLE[\"World Geodetic System 1984 ensemble\",MEMBER[\"World Geodetic System 1984 (Transit)\"],MEMBER[\"World Geodetic System 1984 (G730)\"],MEMBER[\"World Geodetic System 1984 (G873)\"],MEMBER[\"World Geodetic System 1984 (G1150)\"],MEMBER[\"World Geodetic System 1984 (G1674)\"],MEMBER[\"World Geodetic System 1984 (G1762)\"],MEMBER[\"World Geodetic System 1984 (G2139)\"],MEMBER[\"World Geodetic System 1984 (G2296)\"],ELLIPSOID[\"WGS 84\",6378137,298.257223563,LENGTHUNIT[\"metre\",1]],ENSEMBLEACCURACY[2.0]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4326]],CONVERSION[\"UTM zone 49N\",METHOD[\"Transverse Mercator\",ID[\"EPSG\",9807]],PARAMETER[\"Latitude of natural origin\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8801]],PARAMETER[\"Longitude of natural origin\",111,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8802]],PARAMETER[\"Scale factor at natural origin\",0.9996,SCALEUNIT[\"unity\",1],ID[\"EPSG\",8805]],PARAMETER[\"False easting\",500000,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8807]]],CS[Cartesian,2],AXIS[\"(E)\",east,ORDER[1],LENGTHUNIT[\"metre\",1]],AXIS[\"(N)\",north,ORDER[2],LENGTHUNIT[\"metre\",1]],USAGE[SCOPE[\"Navigation and medium accuracy spatial referencing.\"],AREA[\"Between 108°E and 114°E, northern hemisphere between equator and 84°N, onshore and offshore. China. Hong Kong. Indonesia. Macao. Malaysia - East Malaysia - Sarawak. Mongolia. Russian Federation. Vietnam.\"],BBOX[0,108,84,114]],ID[\"EPSG\",32649]]",
+  "axis": {
+    "x": "投影东向",
+    "y": "投影北向",
+    "z": "向上"
+  },
+  "metres_per_blender_unit": 1.0,
+  "origin": {
+    "longitude": 113.2925,
+    "latitude": 23.0996,
+    "easting_m": 734809.8384190148,
+    "northing_m": 2556389.1946327644,
+    "reference_height_m": 0.0,
+    "kind": "固定计算原点"
+  },
+  "grid_meridian_convergence_degrees_at_origin": 0.8998313906510205,
+  "vertical_preview_reference": "EGM2008（仅用于 FABDEM）",
+  "horizontal_formula": "X=E−E0, Y=N−N0。E=X+E0, N=Y+N0。",
+  "terrain_vertical_formula": "Z=H_EGM2008−H0",
+  "plan_vertical_status": "平面轮廓、道路和水体显示于 Z=0。实际建筑基底、道路和水位高程待测。",
+  "survey_reference_pending": "广州2000或校方平面测绘基准及1985国家高程基准，待取得控制成果后配准。",
+  "control_points_observed_in_field": [],
+  "distribution_scope": "课程非商业建模；各源图层保留原许可和来源。",
+  "input_files": {
+    "南校园_空间标定补充数据.zip": {
+      "sha256": "1f4f9916425a12b09da6e9b49ed7311897a4471e330c1e7edf73c9193d769b1f"
+    },
+    "南校园_OSM快照_2026-11-30.json.gz": {
+      "sha256": "e7b7cb874daa715261d132af3e2f6da3801f61e20bfc803f4b4276d81183faa9",
+      "description": "原始 OSM API 数据的 gzip 压缩快照",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=113.2840,23.0935,113.3010,23.1057",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors"
+    }
+  },
+  "sources": {
+    "south-campus-osm-boundary.geojson": {
+      "title": "OpenStreetMap 南校园提取边界",
+      "url": "https://www.openstreetmap.org/way/300917756",
+      "credits": "© OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "license_url": "https://www.openstreetmap.org/copyright",
+      "crs": "OGC:CRS84，经度在前",
+      "method": "从 API 返回的 way 节点坐标组装",
+      "scope": "用于本次空间裁切和数据比对。权属和校方用地范围另行核实。",
+      "sha256": "0f509d79f2ef35105f6d87582f700e5aceb49c8efc3b6a8e98b9072e5abc568f"
+    },
+    "south-campus-overture-buildings.geojson": {
+      "title": "Overture Maps 建筑轮廓",
+      "release": "2026-11-18.0",
+      "url": "https://docs.overturemaps.org/schema/reference/buildings/building/",
+      "credits": "© Overture Maps Foundation, © OpenStreetMap contributors, source doi:10.5281/zenodo.8174931",
+      "license": "ODbL 1.0 building theme，逐对象来源见 sources",
+      "license_url": "https://docs.overturemaps.org/attribution/",
+      "crs": "OGC:CRS84，经度在前",
+      "method": "官方 overturemaps 客户端按南校园周边包络下载，再按包围盒中心筛选",
+      "scope": "轮廓查漏参考。遥感轮廓待核对边界和重叠对象。",
+      "sha256": "179a4addab17479454770e766fb35cd6b53ed65066a5bf35e411effbe325f3c0"
+    },
+    "south-campus-gba-lod1-height-estimates.geojson": {
+      "title": "GlobalBuildingAtlas LoD1 楼高估算",
+      "url": "https://data.source.coop/tge-labs/globalbuildingatlas-lod1/e110_n25_e115_n20.parquet",
+      "reference": "https://essd.copernicus.org/articles/17/6647/2025/",
+      "credits": "X. X. Zhu, S. Chen, F. Zhang, Y. Shi, Y. Wang (2025), Taylor Geospatial and Radiant Earth Source Cooperative (GeoParquet release)",
+      "license": "CC BY-NC 4.0（LoD1 高度产品），轮廓来源另见原发布许可",
+      "license_url": "https://github.com/zhu-xlab/GlobalBuildingAtlas#license-notice",
+      "crs": "OGC:CRS84，经度在前",
+      "height_unit": "metre",
+      "method": "按发布文件的行组空间范围读取，取南校园边界内包围盒中心对应的要素，保留遥感估算相对高度",
+      "scope": "仅按来源标记为遥感估高。重合比例用于检索可参考的楼高，屋檐、屋脊和基底实测仍待核对。",
+      "sha256": "2c3a24ddea5324a1561aee9115b05c9c2b28964db5aa9393b6b992d29781e0c5"
+    },
+    "south-campus-fabdem-v1-2.tif": {
+      "title": "FABDEM v1.2 地面高程估计",
+      "url": "https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn",
+      "source_tile": "https://huggingface.co/buckets/links-ads/fabdem/resolve/tiles/N20E110-N30E120_FABDEM_V1-2/N23E113_FABDEM_V1-2.tif",
+      "credits": "Hawker et al., University of Bristol FABDEM v1.2, derived from Copernicus WorldDEM-30. COG repack by Fondazione LINKS.",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/license.txt",
+      "horizontal_crs": "EPSG:4326",
+      "vertical_datum": "EGM2008",
+      "unit": "metre",
+      "method": "按南校园矩形范围裁切，保留约 30 米原始网格",
+      "scope": "估算去除树木和建筑后的场地起伏。路缘、台阶、入口、水岸及真实水准仍需实测核验。",
+      "sha256": "cca3539a360d5e5e7cca2f7847e03742de5a1a3c27043777b842ab29fa1b28f5"
+    },
+    "south-campus-esa-worldcover-2021.tif": {
+      "title": "ESA WorldCover 2021 v200 土地覆盖",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "source_tile": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N21E111_Map.tif",
+      "reference": "https://doi.org/10.5281/zenodo.7254221",
+      "credits": "ESA WorldCover project 2021 / Zanaga et al.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "horizontal_crs": "EPSG:4326",
+      "classes": {
+        "10": "树木覆盖",
+        "20": "灌木地",
+        "30": "草地",
+        "40": "耕地",
+        "50": "建成区",
+        "60": "裸地或稀疏植被",
+        "70": "冰雪",
+        "80": "永久水体",
+        "90": "草本湿地",
+        "95": "红树林",
+        "100": "苔藓地衣"
+      },
+      "method": "按南校园矩形范围裁切，保留约 10 米原始网格",
+      "scope": "水面、树木覆盖和建成区等分布概览。用于辅助校核功能分区。",
+      "sha256": "1c79377b89e87b411e9da11e35c2a3c73342a46ac66754985ddde44a0e84e550"
+    },
+    "south-campus-meta-wri-canopy-height.tif": {
+      "title": "Meta/WRI Canopy Height v1",
+      "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
+      "source_tile": "https://dataforgood-fb-data.s3.amazonaws.com/forests/v1/alsgedi_global_v6_float/chm/132122221.tif",
+      "credits": "Meta and World Resources Institute，飞行与遥感估算。Source imagery for CHM © 2016 Maxar.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "horizontal_crs": "EPSG:3857",
+      "height_type": "估算树冠离地高度，单位米",
+      "method": "按南校园矩形范围裁切，保留约 1 米级原始图层，有限值包括高度为零的有效像元",
+      "scope": "树冠范围和高度的影像估计。树干位置与单木属性需校内点云或现场核对。",
+      "sha256": "c320bf413ed660ec8204cacfba536b31d4927612356db6f57363e4f6011026a3"
+    }
+  },
+  "raster_reference_checks": {
+    "south-campus-fabdem-v1-2.tif": {
+      "crs": "EPSG:4326",
+      "checks_inside_extent": [
+        "计算原点",
+        "北门",
+        "南校园图书馆",
+        "怀士堂",
+        "惺亭",
+        "格兰堂",
+        "马丁堂"
+      ],
+      "pixel_size": [
+        0.0002777777777777778,
+        0.0002777777777777778
+      ]
+    },
+    "south-campus-esa-worldcover-2021.tif": {
+      "crs": "EPSG:4326",
+      "checks_inside_extent": [
+        "计算原点",
+        "北门",
+        "南校园图书馆",
+        "怀士堂",
+        "惺亭",
+        "格兰堂",
+        "马丁堂"
+      ],
+      "pixel_size": [
+        8.333333333333333e-05,
+        8.333333333333333e-05
+      ]
+    },
+    "south-campus-meta-wri-canopy-height.tif": {
+      "crs": "EPSG:3857",
+      "checks_inside_extent": [
+        "计算原点",
+        "北门",
+        "南校园图书馆",
+        "怀士堂",
+        "惺亭",
+        "格兰堂",
+        "马丁堂"
+      ],
+      "pixel_size": [
+        1.1943285669559032,
+        1.1943285669558819
+      ]
+    }
+  },
+  "validation": {
+    "blender_version": "5.2.3 LTS",
+    "metres_per_unit": 1.0,
+    "layer_object_counts": {
+      "校界｜OSM": 1,
+      "参考地形｜FABDEM": 1,
+      "建筑轮廓｜OSM": 296,
+      "道路中心线｜OSM": 171,
+      "水面轮廓｜OSM": 6,
+      "待核补充轮廓｜Overture": 166,
+      "楼高估算底图｜GBA": 343
+    },
+    "field_survey_control_count": 0,
+    "max_object_anchor_delta_m": 3.320928086723851e-05,
+    "max_local_geometry_coordinate_delta_m": 6.036115052477875e-05,
+    "max_checkpoint_delta_m": 3.371726028007676e-05,
+    "example_baseline": {
+      "point_a": "怀士堂",
+      "point_b": "格兰堂",
+      "projected_m": 221.53632767965394,
+      "blender_m": 221.53632984727534,
+      "numeric_delta_m": 2.1676214032595453e-06
+    },
+    "terrain": {
+      "vertices": 2835,
+      "faces": 2728,
+      "estimated_h_range_m_egm2008": [
+        0.47999998927116394,
+        25.5
+      ]
+    },
+    "points": [
+      {
+        "name": "计算原点",
+        "source": "固定的工作坐标原点",
+        "source_id": "origin",
+        "lon_lat": [
+          113.2925,
+          23.0996
+        ],
+        "expected_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "actual_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "numeric_delta_m": 0.0,
+        "round_trip_horizontal_error_m": 0.0
+      },
+      {
+        "name": "北门",
+        "source": "OSM 标注点",
+        "source_id": "node/9223895764",
+        "lon_lat": [
+          113.2943693,
+          23.105394
+        ],
+        "expected_xyz_m": [
+          181.44566790387034,
+          644.7704486995935,
+          0.0
+        ],
+        "actual_xyz_m": [
+          181.44566345214844,
+          644.7704467773438,
+          0.0
+        ],
+        "numeric_delta_m": 4.849007342210536e-06,
+        "round_trip_horizontal_error_m": 4.847152726409981e-06
+      },
+      {
+        "name": "南校园图书馆",
+        "source": "OSM 建筑轮廓内代表点",
+        "source_id": "relation/4003340",
+        "lon_lat": [
+          113.2947662049323,
+          23.1005421
+        ],
+        "expected_xyz_m": [
+          230.56242589547765,
+          107.99868857720867,
+          0.0
+        ],
+        "actual_xyz_m": [
+          230.5624237060547,
+          107.99868774414062,
+          0.0
+        ],
+        "numeric_delta_m": 2.342557416909853e-06,
+        "round_trip_horizontal_error_m": 2.341636347058602e-06
+      },
+      {
+        "name": "怀士堂",
+        "source": "OSM 建筑轮廓内代表点",
+        "source_id": "way/301319540",
+        "lon_lat": [
+          113.29274127636714,
+          23.09826165
+        ],
+        "expected_xyz_m": [
+          27.050458816462196,
+          -147.85119740106165,
+          0.0
+        ],
+        "actual_xyz_m": [
+          27.050458908081055,
+          -147.8511962890625,
+          0.0
+        ],
+        "numeric_delta_m": 1.1157670607662528e-06,
+        "round_trip_horizontal_error_m": 1.1153548855419574e-06
+      },
+      {
+        "name": "惺亭",
+        "source": "OSM 标注点",
+        "source_id": "node/3053884416",
+        "lon_lat": [
+          113.2931647,
+          23.1003158
+        ],
+        "expected_xyz_m": [
+          66.86174555204343,
+          80.35397016862407,
+          0.0
+        ],
+        "actual_xyz_m": [
+          66.86174774169922,
+          80.35397338867188,
+          0.0
+        ],
+        "numeric_delta_m": 3.894008258392746e-06,
+        "round_trip_horizontal_error_m": 3.8929222450580986e-06
+      },
+      {
+        "name": "格兰堂",
+        "source": "OSM 建筑轮廓内代表点",
+        "source_id": "way/300957327",
+        "lon_lat": [
+          113.29424805,
+          23.099695699999998
+        ],
+        "expected_xyz_m": [
+          178.944484466454,
+          13.414265279658139,
+          0.0
+        ],
+        "actual_xyz_m": [
+          178.94448852539062,
+          13.414265632629395,
+          0.0
+        ],
+        "numeric_delta_m": 4.074255161136127e-06,
+        "round_trip_horizontal_error_m": 4.072055080755335e-06
+      },
+      {
+        "name": "马丁堂",
+        "source": "OSM 建筑轮廓内代表点",
+        "source_id": "way/300957332",
+        "lon_lat": [
+          113.29364421013312,
+          23.099830150000003
+        ],
+        "expected_xyz_m": [
+          116.83902366471011,
+          27.333953571971506,
+          0.0
+        ],
+        "actual_xyz_m": [
+          116.83902740478516,
+          27.333953857421875,
+          0.0
+        ],
+        "numeric_delta_m": 3.7509523124774627e-06,
+        "round_trip_horizontal_error_m": 3.749827954983024e-06
+      },
+      {
+        "name": "裁切角点 113.2840, 23.0935",
+        "source": "数据裁切范围",
+        "source_id": "clip-bbox",
+        "lon_lat": [
+          113.284,
+          23.0935
+        ],
+        "expected_xyz_m": [
+          -860.3652300097747,
+          -689.3043798180297,
+          0.0
+        ],
+        "actual_xyz_m": [
+          -860.365234375,
+          -689.3043823242188,
+          0.0
+        ],
+        "numeric_delta_m": 5.0335053056845376e-06,
+        "round_trip_horizontal_error_m": 5.032421430015877e-06
+      },
+      {
+        "name": "裁切角点 113.2840, 23.1057",
+        "source": "数据裁切范围",
+        "source_id": "clip-bbox",
+        "lon_lat": [
+          113.284,
+          23.1057
+        ],
+        "expected_xyz_m": [
+          -881.510416006553,
+          661.9971918580122,
+          0.0
+        ],
+        "actual_xyz_m": [
+          -881.5104370117188,
+          661.9971923828125,
+          0.0
+        ],
+        "numeric_delta_m": 2.101172063548601e-05,
+        "round_trip_horizontal_error_m": 2.1005536209262467e-05
+      },
+      {
+        "name": "裁切角点 113.3010, 23.0935",
+        "source": "数据裁切范围",
+        "source_id": "clip-bbox",
+        "lon_lat": [
+          113.301,
+          23.0935
+        ],
+        "expected_xyz_m": [
+          881.5902296317508,
+          -661.9515132056549,
+          0.0
+        ],
+        "actual_xyz_m": [
+          881.5902099609375,
+          -661.9515380859375,
+          0.0
+        ],
+        "numeric_delta_m": 3.1717020019762976e-05,
+        "round_trip_horizontal_error_m": 3.170831812185854e-05
+      },
+      {
+        "name": "裁切角点 113.3010, 23.1057",
+        "source": "数据裁切范围",
+        "source_id": "clip-bbox",
+        "lon_lat": [
+          113.301,
+          23.1057
+        ],
+        "expected_xyz_m": [
+          860.2873108426575,
+          689.3612388111651,
+          0.0
+        ],
+        "actual_xyz_m": [
+          860.2872924804688,
+          689.3612670898438,
+          0.0
+        ],
+        "numeric_delta_m": 3.371726028007676e-05,
+        "round_trip_horizontal_error_m": 3.370760300193849e-05
+      }
+    ],
+    "max_xy_round_trip_error_m": 3.370760300193849e-05,
+    "validation_scope": "验证文件回读、统一比例和坐标数值。现场位置误差需使用实测检查点验收。"
+  }
+}

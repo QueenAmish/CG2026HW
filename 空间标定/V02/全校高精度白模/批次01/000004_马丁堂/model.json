@@ -1,0 +1,3086 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000004",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000004",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000004-R001",
+  "scene": "Martin Hall · V02 Campus White Model",
+  "collection": "Campus_Model",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "levels": [
+    {
+      "id": "B1",
+      "floor_z_m": 18.52,
+      "state": "inferred",
+      "evidence": [
+        "MT-SCALE",
+        "MT-2024F",
+        "MT-L3"
+      ]
+    },
+    {
+      "id": "L1",
+      "floor_z_m": 20.95,
+      "state": "inferred",
+      "evidence": [
+        "MT-SCALE",
+        "MT-2024F",
+        "MT-L3"
+      ]
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 24.85,
+      "state": "inferred",
+      "evidence": [
+        "MT-SCALE",
+        "MT-2024F",
+        "MT-L3"
+      ]
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 28.61,
+      "state": "inferred",
+      "evidence": [
+        "MT-SCALE",
+        "MT-2024F",
+        "MT-L3"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "B1.PASS",
+      "level": "B1",
+      "name": "主走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.88,
+        7.738,
+        24.88,
+        9.632000000000001
+      ],
+      "fixture_ids": []
+    },
+    {
+      "id": "B1.S01",
+      "level": "B1",
+      "name": "维护设备与工具",
+      "use": "machinery",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        -24.787,
+        2.032,
+        -18.143,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.B1.S01.fixtures.panel",
+        "interior.B1.S01.fixtures.handrail",
+        "interior.B1.S01.mechanical_support.base",
+        "interior.B1.S01.mechanical_support.device",
+        "interior.B1.S01.mechanical_support.dark",
+        "interior.B1.S01.mechanical_support.handrail",
+        "interior.B1.S01.fluorescent_and_fitting.stone",
+        "interior.B1.S01.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        95.3970125216299,
+        29.702261356046826,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.S02",
+      "level": "B1",
+      "name": "半地下整理工位",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        -17.957,
+        2.032,
+        -10.723,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.B1.S02.fixtures.panel",
+        "interior.B1.S02.fixtures.desk",
+        "interior.B1.S02.fixtures.tag",
+        "interior.B1.S02.fixtures.handrail",
+        "interior.B1.S02.fixtures.dark",
+        "interior.B1.S02.fixtures.seat",
+        "interior.B1.S02.room_devices.screen",
+        "interior.B1.S02.room_devices.dark",
+        "interior.B1.S02.room_devices.device",
+        "interior.B1.S02.room_devices.desk",
+        "interior.B1.S02.room_devices.frame",
+        "interior.B1.S02.room_devices.panel",
+        "interior.B1.S02.room_devices.handrail",
+        "interior.B1.S02.fluorescent_and_fitting.stone",
+        "interior.B1.S02.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        102.38010652608881,
+        28.287332691806082,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.S03",
+      "level": "B1",
+      "name": "西楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        -10.537,
+        2.032,
+        -5.923,
+        7.5120000000000005
+      ],
+      "fixture_ids": [],
+      "entry_xyz": [
+        108.36841591096515,
+        27.0739693039449,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.S04",
+      "level": "B1",
+      "name": "集中档案保管",
+      "use": "archive",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        -5.737,
+        2.032,
+        5.657,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.B1.S04.fixtures.panel",
+        "interior.B1.S04.fixtures.desk",
+        "interior.B1.S04.fixtures.dark",
+        "interior.B1.S04.fixtures.handrail",
+        "interior.B1.S04.fluorescent_and_fitting.stone",
+        "interior.B1.S04.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        116.39529870345896,
+        25.44754603936501,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.S05",
+      "level": "B1",
+      "name": "工具车与标本托盘",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        5.843,
+        2.032,
+        12.307,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.B1.S05.fixtures.panel",
+        "interior.B1.S05.fixtures.desk",
+        "interior.B1.S05.fixtures.tag",
+        "interior.B1.S05.fixtures.handrail",
+        "interior.B1.S05.fixtures.dark",
+        "interior.B1.S05.fixtures.seat",
+        "interior.B1.S05.room_devices.screen",
+        "interior.B1.S05.room_devices.dark",
+        "interior.B1.S05.room_devices.device",
+        "interior.B1.S05.room_devices.desk",
+        "interior.B1.S05.room_devices.frame",
+        "interior.B1.S05.room_devices.panel",
+        "interior.B1.S05.room_devices.handrail",
+        "interior.B1.S05.fluorescent_and_fitting.stone",
+        "interior.B1.S05.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        125.32875861232114,
+        23.637430281532822,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.S06",
+      "level": "B1",
+      "name": "馆舍后勤保管",
+      "use": "archive",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        12.493,
+        2.032,
+        18.507,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.B1.S06.fixtures.panel",
+        "interior.B1.S06.fixtures.desk",
+        "interior.B1.S06.fixtures.dark",
+        "interior.B1.S06.fixtures.handrail",
+        "interior.B1.S06.fluorescent_and_fitting.stone",
+        "interior.B1.S06.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        131.62579425844723,
+        22.361512152726256,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.S07",
+      "level": "B1",
+      "name": "清洁维护",
+      "use": "service",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        18.693,
+        2.032,
+        24.787,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.B1.S07.fixtures.panel",
+        "interior.B1.S07.fixtures.handrail",
+        "interior.B1.S07.fixtures.desk",
+        "interior.B1.S07.fixtures.dark",
+        "interior.B1.S07.fixtures.seat",
+        "interior.B1.S07.wash_counter_and_fittings.panel",
+        "interior.B1.S07.wash_counter_and_fittings.trim",
+        "interior.B1.S07.wash_counter_and_fittings.stone",
+        "interior.B1.S07.wash_counter_and_fittings.handrail",
+        "interior.B1.S07.fluorescent_and_fitting.stone",
+        "interior.B1.S07.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        137.74151448129967,
+        21.122332522570154,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.N01",
+      "level": "B1",
+      "name": "备件整理和移运",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        -24.787,
+        9.867,
+        -18.143,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.B1.N01.fixtures.panel",
+        "interior.B1.N01.fixtures.desk",
+        "interior.B1.N01.fixtures.tag",
+        "interior.B1.N01.fixtures.handrail",
+        "interior.B1.N01.fixtures.dark",
+        "interior.B1.N01.fixtures.seat",
+        "interior.B1.N01.room_devices.screen",
+        "interior.B1.N01.room_devices.dark",
+        "interior.B1.N01.room_devices.device",
+        "interior.B1.N01.room_devices.desk",
+        "interior.B1.N01.room_devices.frame",
+        "interior.B1.N01.room_devices.panel",
+        "interior.B1.N01.room_devices.handrail",
+        "interior.B1.N01.fluorescent_and_fitting.stone",
+        "interior.B1.N01.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        95.80808653355669,
+        31.731033929973833,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.N02",
+      "level": "B1",
+      "name": "旧档案保管",
+      "use": "archive",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        -17.957,
+        9.867,
+        -10.723,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.B1.N02.fixtures.panel",
+        "interior.B1.N02.fixtures.desk",
+        "interior.B1.N02.fixtures.dark",
+        "interior.B1.N02.fixtures.handrail",
+        "interior.B1.N02.fluorescent_and_fitting.stone",
+        "interior.B1.N02.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        102.7911805380156,
+        30.316105265733093,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.N03",
+      "level": "B1",
+      "name": "施工维护工具房",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        -10.537,
+        9.867,
+        -5.923,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.B1.N03.fixtures.panel",
+        "interior.B1.N03.fixtures.desk",
+        "interior.B1.N03.fixtures.tag",
+        "interior.B1.N03.fixtures.handrail",
+        "interior.B1.N03.fixtures.dark",
+        "interior.B1.N03.fixtures.seat",
+        "interior.B1.N03.room_devices.screen",
+        "interior.B1.N03.room_devices.dark",
+        "interior.B1.N03.room_devices.device",
+        "interior.B1.N03.room_devices.desk",
+        "interior.B1.N03.room_devices.frame",
+        "interior.B1.N03.room_devices.panel",
+        "interior.B1.N03.room_devices.handrail",
+        "interior.B1.N03.fluorescent_and_fitting.stone",
+        "interior.B1.N03.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        108.77948992289194,
+        29.102741877871907,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.N04",
+      "level": "B1",
+      "name": "供通风和维护的设备空间",
+      "use": "machinery",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        -5.737,
+        9.867,
+        5.657,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.B1.N04.fixtures.panel",
+        "interior.B1.N04.fixtures.handrail",
+        "interior.B1.N04.mechanical_support.base",
+        "interior.B1.N04.mechanical_support.device",
+        "interior.B1.N04.mechanical_support.dark",
+        "interior.B1.N04.mechanical_support.handrail",
+        "interior.B1.N04.fluorescent_and_fitting.stone",
+        "interior.B1.N04.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        116.80637271538575,
+        27.476318613292023,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.N05",
+      "level": "B1",
+      "name": "料件和教学储柜",
+      "use": "archive",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        5.843,
+        9.867,
+        12.307,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.B1.N05.fixtures.panel",
+        "interior.B1.N05.fixtures.desk",
+        "interior.B1.N05.fixtures.dark",
+        "interior.B1.N05.fixtures.handrail",
+        "interior.B1.N05.fluorescent_and_fitting.stone",
+        "interior.B1.N05.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        125.73983262424792,
+        25.66620285545983,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.N06",
+      "level": "B1",
+      "name": "建筑条件维护",
+      "use": "machinery",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        12.493,
+        9.867,
+        18.507,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.B1.N06.fixtures.panel",
+        "interior.B1.N06.fixtures.handrail",
+        "interior.B1.N06.mechanical_support.base",
+        "interior.B1.N06.mechanical_support.device",
+        "interior.B1.N06.mechanical_support.dark",
+        "interior.B1.N06.mechanical_support.handrail",
+        "interior.B1.N06.fluorescent_and_fitting.stone",
+        "interior.B1.N06.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        132.03686827037401,
+        24.390284726653263,
+        18.52
+      ]
+    },
+    {
+      "id": "B1.N07",
+      "level": "B1",
+      "name": "储物和工作灯空间",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-SCALE",
+        "MT-MEM"
+      ],
+      "local_bounds_m": [
+        18.693,
+        9.867,
+        24.787,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.B1.N07.fixtures.panel",
+        "interior.B1.N07.fixtures.desk",
+        "interior.B1.N07.fixtures.tag",
+        "interior.B1.N07.fixtures.handrail",
+        "interior.B1.N07.fixtures.dark",
+        "interior.B1.N07.fixtures.seat",
+        "interior.B1.N07.room_devices.screen",
+        "interior.B1.N07.room_devices.dark",
+        "interior.B1.N07.room_devices.device",
+        "interior.B1.N07.room_devices.desk",
+        "interior.B1.N07.room_devices.frame",
+        "interior.B1.N07.room_devices.panel",
+        "interior.B1.N07.room_devices.handrail",
+        "interior.B1.N07.fluorescent_and_fitting.stone",
+        "interior.B1.N07.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        138.15258849322646,
+        23.15110509649716,
+        18.52
+      ]
+    },
+    {
+      "id": "L1.PASS",
+      "level": "L1",
+      "name": "主走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.88,
+        7.738,
+        24.88,
+        9.632000000000001
+      ],
+      "fixture_ids": []
+    },
+    {
+      "id": "L1.S01",
+      "level": "L1",
+      "name": "西端接待及侧门",
+      "use": "lobby",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.787,
+        2.032,
+        -18.143,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L1.S01.fixtures.panel",
+        "interior.L1.S01.fixtures.handrail",
+        "interior.L1.S01.fixtures.desk",
+        "interior.L1.S01.fixtures.dark",
+        "interior.L1.S01.fixtures.seat",
+        "interior.L1.S01.room_devices.screen",
+        "interior.L1.S01.room_devices.dark",
+        "interior.L1.S01.room_devices.device",
+        "interior.L1.S01.room_devices.desk",
+        "interior.L1.S01.room_devices.frame",
+        "interior.L1.S01.fluorescent_and_fitting.stone",
+        "interior.L1.S01.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        95.3970125216299,
+        29.702261356046826,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.S02",
+      "level": "L1",
+      "name": "档案和材料工作间",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -17.957,
+        2.032,
+        -10.723,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L1.S02.fixtures.panel",
+        "interior.L1.S02.fixtures.desk",
+        "interior.L1.S02.fixtures.tag",
+        "interior.L1.S02.fixtures.handrail",
+        "interior.L1.S02.fixtures.dark",
+        "interior.L1.S02.fixtures.seat",
+        "interior.L1.S02.room_devices.screen",
+        "interior.L1.S02.room_devices.dark",
+        "interior.L1.S02.room_devices.device",
+        "interior.L1.S02.room_devices.desk",
+        "interior.L1.S02.room_devices.frame",
+        "interior.L1.S02.room_devices.panel",
+        "interior.L1.S02.room_devices.handrail",
+        "interior.L1.S02.fluorescent_and_fitting.stone",
+        "interior.L1.S02.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        102.38010652608881,
+        28.287332691806082,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.S03",
+      "level": "L1",
+      "name": "西楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -10.537,
+        2.032,
+        -5.923,
+        7.5120000000000005
+      ],
+      "fixture_ids": [],
+      "entry_xyz": [
+        108.36841591096515,
+        27.0739693039449,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.S04",
+      "level": "L1",
+      "name": "南门厅与石狮",
+      "use": "entrance",
+      "state": "inferred",
+      "source_ids": [
+        "MT-PRESS",
+        "MT-S1"
+      ],
+      "local_bounds_m": [
+        -5.737,
+        2.032,
+        5.657,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L1.S04.west_lion.stone",
+        "interior.L1.S04.west_lion.trim",
+        "interior.L1.S04.west_lion.base",
+        "interior.L1.S04.east_lion.stone",
+        "interior.L1.S04.east_lion.trim",
+        "interior.L1.S04.east_lion.base",
+        "interior.L1.S04.fixtures.panel",
+        "interior.L1.S04.fixtures.handrail",
+        "interior.L1.S04.fluorescent_and_fitting.stone",
+        "interior.L1.S04.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        116.39529870345896,
+        25.44754603936501,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.S05",
+      "level": "L1",
+      "name": "学院接待办公室",
+      "use": "office",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        5.843,
+        2.032,
+        12.307,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L1.S05.fixtures.panel",
+        "interior.L1.S05.fixtures.handrail",
+        "interior.L1.S05.fixtures.desk",
+        "interior.L1.S05.fixtures.dark",
+        "interior.L1.S05.fixtures.seat",
+        "interior.L1.S05.room_devices.screen",
+        "interior.L1.S05.room_devices.dark",
+        "interior.L1.S05.room_devices.device",
+        "interior.L1.S05.room_devices.desk",
+        "interior.L1.S05.room_devices.frame",
+        "interior.L1.S05.fluorescent_and_fitting.stone",
+        "interior.L1.S05.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        125.32875861232114,
+        23.637430281532822,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.S06",
+      "level": "L1",
+      "name": "系务办公室",
+      "use": "office",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        12.493,
+        2.032,
+        18.507,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L1.S06.fixtures.panel",
+        "interior.L1.S06.fixtures.handrail",
+        "interior.L1.S06.fixtures.desk",
+        "interior.L1.S06.fixtures.dark",
+        "interior.L1.S06.fixtures.seat",
+        "interior.L1.S06.room_devices.screen",
+        "interior.L1.S06.room_devices.dark",
+        "interior.L1.S06.room_devices.device",
+        "interior.L1.S06.room_devices.desk",
+        "interior.L1.S06.room_devices.frame",
+        "interior.L1.S06.fluorescent_and_fitting.stone",
+        "interior.L1.S06.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        131.62579425844723,
+        22.361512152726256,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.S07",
+      "level": "L1",
+      "name": "值班与茶水",
+      "use": "service",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        18.693,
+        2.032,
+        24.787,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L1.S07.fixtures.panel",
+        "interior.L1.S07.fixtures.handrail",
+        "interior.L1.S07.fixtures.desk",
+        "interior.L1.S07.fixtures.dark",
+        "interior.L1.S07.fixtures.seat",
+        "interior.L1.S07.wash_counter_and_fittings.panel",
+        "interior.L1.S07.wash_counter_and_fittings.trim",
+        "interior.L1.S07.wash_counter_and_fittings.stone",
+        "interior.L1.S07.wash_counter_and_fittings.handrail",
+        "interior.L1.S07.fluorescent_and_fitting.stone",
+        "interior.L1.S07.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        137.74151448129967,
+        21.122332522570154,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.N01",
+      "level": "L1",
+      "name": "出土材料整理展示",
+      "use": "display",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.787,
+        9.867,
+        -18.143,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L1.N01.fixtures.panel",
+        "interior.L1.N01.fixtures.desk",
+        "interior.L1.N01.fixtures.tag",
+        "interior.L1.N01.fixtures.stone",
+        "interior.L1.N01.fixtures.frame",
+        "interior.L1.N01.fixtures.frost",
+        "interior.L1.N01.fluorescent_and_fitting.stone",
+        "interior.L1.N01.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        95.80808653355669,
+        31.731033929973833,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.N02",
+      "level": "L1",
+      "name": "人类学研讨室",
+      "use": "seminar",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -17.957,
+        9.867,
+        -10.723,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L1.N02.fixtures.panel",
+        "interior.L1.N02.fixtures.desk",
+        "interior.L1.N02.fixtures.tag",
+        "interior.L1.N02.fixtures.handrail",
+        "interior.L1.N02.fixtures.dark",
+        "interior.L1.N02.fixtures.seat",
+        "interior.L1.N02.whiteboard.dark",
+        "interior.L1.N02.whiteboard.screen",
+        "interior.L1.N02.fluorescent_and_fitting.stone",
+        "interior.L1.N02.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        102.7911805380156,
+        30.316105265733093,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.N03",
+      "level": "L1",
+      "name": "北侧资料室",
+      "use": "archive",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -10.537,
+        9.867,
+        -5.923,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L1.N03.fixtures.panel",
+        "interior.L1.N03.fixtures.desk",
+        "interior.L1.N03.fixtures.dark",
+        "interior.L1.N03.fixtures.handrail",
+        "interior.L1.N03.fluorescent_and_fitting.stone",
+        "interior.L1.N03.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        108.77948992289194,
+        29.102741877871907,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.N04",
+      "level": "L1",
+      "name": "一楼中厅",
+      "use": "L1hall",
+      "state": "documented",
+      "source_ids": [
+        "MT-L1",
+        "MT-2024F"
+      ],
+      "local_bounds_m": [
+        -5.737,
+        9.867,
+        5.657,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L1.N04.middle_hall_tables_and_seats.desk",
+        "interior.L1.N04.middle_hall_tables_and_seats.handrail",
+        "interior.L1.N04.middle_hall_tables_and_seats.dark",
+        "interior.L1.N04.middle_hall_tables_and_seats.seat",
+        "interior.L1.N04.middle_hall_tables_and_seats.panel",
+        "interior.L1.N04.lecture_setup.dark",
+        "interior.L1.N04.lecture_setup.screen",
+        "interior.L1.N04.lecture_setup.device",
+        "interior.L1.N04.fluorescent_and_fitting.stone",
+        "interior.L1.N04.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        116.80637271538575,
+        27.476318613292023,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.N05",
+      "level": "L1",
+      "name": "小型工作会谈",
+      "use": "seminar",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        5.843,
+        9.867,
+        12.307,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L1.N05.fixtures.panel",
+        "interior.L1.N05.fixtures.desk",
+        "interior.L1.N05.fixtures.tag",
+        "interior.L1.N05.fixtures.handrail",
+        "interior.L1.N05.fixtures.dark",
+        "interior.L1.N05.fixtures.seat",
+        "interior.L1.N05.whiteboard.dark",
+        "interior.L1.N05.whiteboard.screen",
+        "interior.L1.N05.fluorescent_and_fitting.stone",
+        "interior.L1.N05.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        125.73983262424792,
+        25.66620285545983,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.N06",
+      "level": "L1",
+      "name": "教师工作室",
+      "use": "office",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        12.493,
+        9.867,
+        18.507,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L1.N06.fixtures.panel",
+        "interior.L1.N06.fixtures.handrail",
+        "interior.L1.N06.fixtures.desk",
+        "interior.L1.N06.fixtures.dark",
+        "interior.L1.N06.fixtures.seat",
+        "interior.L1.N06.room_devices.screen",
+        "interior.L1.N06.room_devices.dark",
+        "interior.L1.N06.room_devices.device",
+        "interior.L1.N06.room_devices.desk",
+        "interior.L1.N06.room_devices.frame",
+        "interior.L1.N06.fluorescent_and_fitting.stone",
+        "interior.L1.N06.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        132.03686827037401,
+        24.390284726653263,
+        20.95
+      ]
+    },
+    {
+      "id": "L1.N07",
+      "level": "L1",
+      "name": "清洁卫生间",
+      "use": "service",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        18.693,
+        9.867,
+        24.787,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L1.N07.fixtures.panel",
+        "interior.L1.N07.fixtures.handrail",
+        "interior.L1.N07.fixtures.desk",
+        "interior.L1.N07.fixtures.dark",
+        "interior.L1.N07.fixtures.seat",
+        "interior.L1.N07.wash_counter_and_fittings.panel",
+        "interior.L1.N07.wash_counter_and_fittings.trim",
+        "interior.L1.N07.wash_counter_and_fittings.stone",
+        "interior.L1.N07.wash_counter_and_fittings.handrail",
+        "interior.L1.N07.fluorescent_and_fitting.stone",
+        "interior.L1.N07.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        138.15258849322646,
+        23.15110509649716,
+        20.95
+      ]
+    },
+    {
+      "id": "L2.PASS",
+      "level": "L2",
+      "name": "主走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.88,
+        7.738,
+        24.88,
+        9.632000000000001
+      ],
+      "fixture_ids": []
+    },
+    {
+      "id": "L2.S01",
+      "level": "L2",
+      "name": "教师工作室西间",
+      "use": "office",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.787,
+        2.032,
+        -18.143,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L2.S01.fixtures.panel",
+        "interior.L2.S01.fixtures.handrail",
+        "interior.L2.S01.fixtures.desk",
+        "interior.L2.S01.fixtures.dark",
+        "interior.L2.S01.fixtures.seat",
+        "interior.L2.S01.room_devices.screen",
+        "interior.L2.S01.room_devices.dark",
+        "interior.L2.S01.room_devices.device",
+        "interior.L2.S01.room_devices.desk",
+        "interior.L2.S01.room_devices.frame",
+        "interior.L2.S01.fluorescent_and_fitting.stone",
+        "interior.L2.S01.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        95.3970125216299,
+        29.702261356046826,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.S02",
+      "level": "L2",
+      "name": "学生讨论和访谈",
+      "use": "seminar",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -17.957,
+        2.032,
+        -10.723,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L2.S02.fixtures.panel",
+        "interior.L2.S02.fixtures.desk",
+        "interior.L2.S02.fixtures.tag",
+        "interior.L2.S02.fixtures.handrail",
+        "interior.L2.S02.fixtures.dark",
+        "interior.L2.S02.fixtures.seat",
+        "interior.L2.S02.whiteboard.dark",
+        "interior.L2.S02.whiteboard.screen",
+        "interior.L2.S02.fluorescent_and_fitting.stone",
+        "interior.L2.S02.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        102.38010652608881,
+        28.287332691806082,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.S03",
+      "level": "L2",
+      "name": "西楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -10.537,
+        2.032,
+        -5.923,
+        7.5120000000000005
+      ],
+      "fixture_ids": [],
+      "entry_xyz": [
+        108.36841591096515,
+        27.0739693039449,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.S04",
+      "level": "L2",
+      "name": "课前资料与交流",
+      "use": "seminar",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -5.737,
+        2.032,
+        5.657,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L2.S04.fixtures.panel",
+        "interior.L2.S04.fixtures.desk",
+        "interior.L2.S04.fixtures.tag",
+        "interior.L2.S04.fixtures.handrail",
+        "interior.L2.S04.fixtures.dark",
+        "interior.L2.S04.fixtures.seat",
+        "interior.L2.S04.whiteboard.dark",
+        "interior.L2.S04.whiteboard.screen",
+        "interior.L2.S04.fluorescent_and_fitting.stone",
+        "interior.L2.S04.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        116.39529870345896,
+        25.44754603936501,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.S05",
+      "level": "L2",
+      "name": "教学助理办公室",
+      "use": "office",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        5.843,
+        2.032,
+        12.307,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L2.S05.fixtures.panel",
+        "interior.L2.S05.fixtures.handrail",
+        "interior.L2.S05.fixtures.desk",
+        "interior.L2.S05.fixtures.dark",
+        "interior.L2.S05.fixtures.seat",
+        "interior.L2.S05.room_devices.screen",
+        "interior.L2.S05.room_devices.dark",
+        "interior.L2.S05.room_devices.device",
+        "interior.L2.S05.room_devices.desk",
+        "interior.L2.S05.room_devices.frame",
+        "interior.L2.S05.fluorescent_and_fitting.stone",
+        "interior.L2.S05.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        125.32875861232114,
+        23.637430281532822,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.S06",
+      "level": "L2",
+      "name": "教材及教具管理",
+      "use": "archive",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        12.493,
+        2.032,
+        18.507,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L2.S06.fixtures.panel",
+        "interior.L2.S06.fixtures.desk",
+        "interior.L2.S06.fixtures.dark",
+        "interior.L2.S06.fixtures.handrail",
+        "interior.L2.S06.fluorescent_and_fitting.stone",
+        "interior.L2.S06.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        131.62579425844723,
+        22.361512152726256,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.S07",
+      "level": "L2",
+      "name": "茶点及备课间",
+      "use": "service",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        18.693,
+        2.032,
+        24.787,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L2.S07.fixtures.panel",
+        "interior.L2.S07.fixtures.handrail",
+        "interior.L2.S07.fixtures.desk",
+        "interior.L2.S07.fixtures.dark",
+        "interior.L2.S07.fixtures.seat",
+        "interior.L2.S07.wash_counter_and_fittings.panel",
+        "interior.L2.S07.wash_counter_and_fittings.trim",
+        "interior.L2.S07.wash_counter_and_fittings.stone",
+        "interior.L2.S07.wash_counter_and_fittings.handrail",
+        "interior.L2.S07.fluorescent_and_fitting.stone",
+        "interior.L2.S07.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        137.74151448129967,
+        21.122332522570154,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.N01",
+      "level": "L2",
+      "name": "人类学资料研习",
+      "use": "reading",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.787,
+        9.867,
+        -18.143,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L2.N01.fixtures.panel",
+        "interior.L2.N01.fixtures.desk",
+        "interior.L2.N01.fixtures.tag",
+        "interior.L2.N01.fixtures.handrail",
+        "interior.L2.N01.fixtures.dark",
+        "interior.L2.N01.fixtures.seat",
+        "interior.L2.N01.fluorescent_and_fitting.stone",
+        "interior.L2.N01.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        95.80808653355669,
+        31.731033929973833,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.N02",
+      "level": "L2",
+      "name": "教师办公室",
+      "use": "office",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -17.957,
+        9.867,
+        -10.723,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L2.N02.fixtures.panel",
+        "interior.L2.N02.fixtures.handrail",
+        "interior.L2.N02.fixtures.desk",
+        "interior.L2.N02.fixtures.dark",
+        "interior.L2.N02.fixtures.seat",
+        "interior.L2.N02.room_devices.screen",
+        "interior.L2.N02.room_devices.dark",
+        "interior.L2.N02.room_devices.device",
+        "interior.L2.N02.room_devices.desk",
+        "interior.L2.N02.room_devices.frame",
+        "interior.L2.N02.fluorescent_and_fitting.stone",
+        "interior.L2.N02.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        102.7911805380156,
+        30.316105265733093,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.N03",
+      "level": "L2",
+      "name": "投影课件准备室",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -10.537,
+        9.867,
+        -5.923,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L2.N03.fixtures.panel",
+        "interior.L2.N03.fixtures.desk",
+        "interior.L2.N03.fixtures.tag",
+        "interior.L2.N03.fixtures.handrail",
+        "interior.L2.N03.fixtures.dark",
+        "interior.L2.N03.fixtures.seat",
+        "interior.L2.N03.room_devices.screen",
+        "interior.L2.N03.room_devices.dark",
+        "interior.L2.N03.room_devices.device",
+        "interior.L2.N03.room_devices.desk",
+        "interior.L2.N03.room_devices.frame",
+        "interior.L2.N03.room_devices.panel",
+        "interior.L2.N03.room_devices.handrail",
+        "interior.L2.N03.fluorescent_and_fitting.stone",
+        "interior.L2.N03.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        108.77948992289194,
+        29.102741877871907,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.N04",
+      "level": "L2",
+      "name": "二楼中厅",
+      "use": "L2hall",
+      "state": "documented",
+      "source_ids": [
+        "MT-L2",
+        "MT-L2-RECENT"
+      ],
+      "local_bounds_m": [
+        -5.737,
+        9.867,
+        5.657,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L2.N04.middle_hall_tables_and_seats.desk",
+        "interior.L2.N04.middle_hall_tables_and_seats.handrail",
+        "interior.L2.N04.middle_hall_tables_and_seats.dark",
+        "interior.L2.N04.middle_hall_tables_and_seats.seat",
+        "interior.L2.N04.lecture_setup.dark",
+        "interior.L2.N04.lecture_setup.screen",
+        "interior.L2.N04.lecture_setup.handrail",
+        "interior.L2.N04.lecture_setup.device",
+        "interior.L2.N04.lecture_setup.frame",
+        "interior.L2.N04.middle_hall_tables_and_seats.panel",
+        "interior.L2.N04.middle_hall_tables_and_seats.screen",
+        "interior.L2.N04.middle_hall_tables_and_seats.device",
+        "interior.L2.N04.middle_hall_tables_and_seats.frame",
+        "interior.L2.N04.fluorescent_and_fitting.stone",
+        "interior.L2.N04.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        120.7953120274065,
+        26.66807164298187,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.N05",
+      "level": "L2",
+      "name": "民族志研讨室",
+      "use": "seminar",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        5.843,
+        9.867,
+        12.307,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L2.N05.fixtures.panel",
+        "interior.L2.N05.fixtures.desk",
+        "interior.L2.N05.fixtures.tag",
+        "interior.L2.N05.fixtures.handrail",
+        "interior.L2.N05.fixtures.dark",
+        "interior.L2.N05.fixtures.seat",
+        "interior.L2.N05.whiteboard.dark",
+        "interior.L2.N05.whiteboard.screen",
+        "interior.L2.N05.fluorescent_and_fitting.stone",
+        "interior.L2.N05.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        125.73983262424792,
+        25.66620285545983,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.N06",
+      "level": "L2",
+      "name": "考古资料翻阅室",
+      "use": "reading",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        12.493,
+        9.867,
+        18.507,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L2.N06.fixtures.panel",
+        "interior.L2.N06.fixtures.desk",
+        "interior.L2.N06.fixtures.tag",
+        "interior.L2.N06.fixtures.handrail",
+        "interior.L2.N06.fixtures.dark",
+        "interior.L2.N06.fixtures.seat",
+        "interior.L2.N06.fluorescent_and_fitting.stone",
+        "interior.L2.N06.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        132.03686827037401,
+        24.390284726653263,
+        24.85
+      ]
+    },
+    {
+      "id": "L2.N07",
+      "level": "L2",
+      "name": "楼层维护间",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        18.693,
+        9.867,
+        24.787,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L2.N07.fixtures.panel",
+        "interior.L2.N07.fixtures.desk",
+        "interior.L2.N07.fixtures.tag",
+        "interior.L2.N07.fixtures.handrail",
+        "interior.L2.N07.fixtures.dark",
+        "interior.L2.N07.fixtures.seat",
+        "interior.L2.N07.room_devices.screen",
+        "interior.L2.N07.room_devices.dark",
+        "interior.L2.N07.room_devices.device",
+        "interior.L2.N07.room_devices.desk",
+        "interior.L2.N07.room_devices.frame",
+        "interior.L2.N07.room_devices.panel",
+        "interior.L2.N07.room_devices.handrail",
+        "interior.L2.N07.fluorescent_and_fitting.stone",
+        "interior.L2.N07.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        138.15258849322646,
+        23.15110509649716,
+        24.85
+      ]
+    },
+    {
+      "id": "L3.PASS",
+      "level": "L3",
+      "name": "主走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.88,
+        7.738,
+        24.88,
+        9.632000000000001
+      ],
+      "fixture_ids": []
+    },
+    {
+      "id": "L3.S01",
+      "level": "L3",
+      "name": "研究工作室西端",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.787,
+        2.032,
+        -18.143,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L3.S01.fixtures.panel",
+        "interior.L3.S01.fixtures.desk",
+        "interior.L3.S01.fixtures.tag",
+        "interior.L3.S01.fixtures.handrail",
+        "interior.L3.S01.fixtures.dark",
+        "interior.L3.S01.fixtures.seat",
+        "interior.L3.S01.room_devices.screen",
+        "interior.L3.S01.room_devices.dark",
+        "interior.L3.S01.room_devices.device",
+        "interior.L3.S01.room_devices.desk",
+        "interior.L3.S01.room_devices.frame",
+        "interior.L3.S01.room_devices.panel",
+        "interior.L3.S01.room_devices.handrail",
+        "interior.L3.S01.fluorescent_and_fitting.stone",
+        "interior.L3.S01.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        95.3970125216299,
+        29.702261356046826,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.S02",
+      "level": "L3",
+      "name": "组会和田野讨论",
+      "use": "seminar",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -17.957,
+        2.032,
+        -10.723,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L3.S02.fixtures.panel",
+        "interior.L3.S02.fixtures.desk",
+        "interior.L3.S02.fixtures.tag",
+        "interior.L3.S02.fixtures.handrail",
+        "interior.L3.S02.fixtures.dark",
+        "interior.L3.S02.fixtures.seat",
+        "interior.L3.S02.whiteboard.dark",
+        "interior.L3.S02.whiteboard.screen",
+        "interior.L3.S02.fluorescent_and_fitting.stone",
+        "interior.L3.S02.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        102.38010652608881,
+        28.287332691806082,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.S03",
+      "level": "L3",
+      "name": "西楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -10.537,
+        2.032,
+        -5.923,
+        7.5120000000000005
+      ],
+      "fixture_ids": [],
+      "entry_xyz": [
+        108.36841591096515,
+        27.0739693039449,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.S04",
+      "level": "L3",
+      "name": "共同科研讨论间",
+      "use": "seminar",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -5.737,
+        2.032,
+        5.657,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L3.S04.fixtures.panel",
+        "interior.L3.S04.fixtures.desk",
+        "interior.L3.S04.fixtures.tag",
+        "interior.L3.S04.fixtures.handrail",
+        "interior.L3.S04.fixtures.dark",
+        "interior.L3.S04.fixtures.seat",
+        "interior.L3.S04.whiteboard.dark",
+        "interior.L3.S04.whiteboard.screen",
+        "interior.L3.S04.fluorescent_and_fitting.stone",
+        "interior.L3.S04.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        116.39529870345896,
+        25.44754603936501,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.S05",
+      "level": "L3",
+      "name": "计算与记录工作室",
+      "use": "office",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        5.843,
+        2.032,
+        12.307,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L3.S05.fixtures.panel",
+        "interior.L3.S05.fixtures.handrail",
+        "interior.L3.S05.fixtures.desk",
+        "interior.L3.S05.fixtures.dark",
+        "interior.L3.S05.fixtures.seat",
+        "interior.L3.S05.room_devices.screen",
+        "interior.L3.S05.room_devices.dark",
+        "interior.L3.S05.room_devices.device",
+        "interior.L3.S05.room_devices.desk",
+        "interior.L3.S05.room_devices.frame",
+        "interior.L3.S05.fluorescent_and_fitting.stone",
+        "interior.L3.S05.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        125.32875861232114,
+        23.637430281532822,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.S06",
+      "level": "L3",
+      "name": "编目工作桌间",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        12.493,
+        2.032,
+        18.507,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L3.S06.fixtures.panel",
+        "interior.L3.S06.fixtures.desk",
+        "interior.L3.S06.fixtures.tag",
+        "interior.L3.S06.fixtures.handrail",
+        "interior.L3.S06.fixtures.dark",
+        "interior.L3.S06.fixtures.seat",
+        "interior.L3.S06.room_devices.screen",
+        "interior.L3.S06.room_devices.dark",
+        "interior.L3.S06.room_devices.device",
+        "interior.L3.S06.room_devices.desk",
+        "interior.L3.S06.room_devices.frame",
+        "interior.L3.S06.room_devices.panel",
+        "interior.L3.S06.room_devices.handrail",
+        "interior.L3.S06.fluorescent_and_fitting.stone",
+        "interior.L3.S06.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        131.62579425844723,
+        22.361512152726256,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.S07",
+      "level": "L3",
+      "name": "器材整理空间",
+      "use": "work",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        18.693,
+        2.032,
+        24.787,
+        7.5120000000000005
+      ],
+      "fixture_ids": [
+        "interior.L3.S07.fixtures.panel",
+        "interior.L3.S07.fixtures.desk",
+        "interior.L3.S07.fixtures.tag",
+        "interior.L3.S07.fixtures.handrail",
+        "interior.L3.S07.fixtures.dark",
+        "interior.L3.S07.fixtures.seat",
+        "interior.L3.S07.room_devices.screen",
+        "interior.L3.S07.room_devices.dark",
+        "interior.L3.S07.room_devices.device",
+        "interior.L3.S07.room_devices.desk",
+        "interior.L3.S07.room_devices.frame",
+        "interior.L3.S07.room_devices.panel",
+        "interior.L3.S07.room_devices.handrail",
+        "interior.L3.S07.fluorescent_and_fitting.stone",
+        "interior.L3.S07.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        137.74151448129967,
+        21.122332522570154,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.N01",
+      "level": "L3",
+      "name": "西侧紧凑陈列保管",
+      "use": "archive",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -24.787,
+        9.867,
+        -18.143,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L3.N01.fixtures.panel",
+        "interior.L3.N01.fixtures.desk",
+        "interior.L3.N01.fixtures.dark",
+        "interior.L3.N01.fixtures.handrail",
+        "interior.L3.N01.fluorescent_and_fitting.stone",
+        "interior.L3.N01.fluorescent_and_fitting.screen",
+        "interior.L3.N01.historic_west_archive_sequence.panel",
+        "interior.L3.N01.historic_west_archive_sequence.tag",
+        "interior.L3.N01.historic_west_archive_sequence.dark"
+      ],
+      "entry_xyz": [
+        95.80808653355669,
+        31.731033929973833,
+        28.61
+      ],
+      "historical_program_note": "西翼条状用房为2×20 m的设计对应，贴边与分段待核。"
+    },
+    {
+      "id": "L3.N02",
+      "level": "L3",
+      "name": "体质人类学工作间",
+      "use": "lab",
+      "state": "inferred",
+      "source_ids": [
+        "MT-L3"
+      ],
+      "local_bounds_m": [
+        -17.957,
+        9.867,
+        -10.723,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L3.N02.fixtures.panel",
+        "interior.L3.N02.fixtures.handrail",
+        "interior.L3.N02.fixtures.desk",
+        "interior.L3.N02.fixtures.dark",
+        "interior.L3.N02.fixtures.seat",
+        "interior.L3.N02.room_devices.screen",
+        "interior.L3.N02.room_devices.dark",
+        "interior.L3.N02.room_devices.device",
+        "interior.L3.N02.room_devices.desk",
+        "interior.L3.N02.room_devices.frame",
+        "interior.L3.N02.room_devices.stone",
+        "interior.L3.N02.room_devices.handrail",
+        "interior.L3.N02.room_devices.panel",
+        "interior.L3.N02.fluorescent_and_fitting.stone",
+        "interior.L3.N02.fluorescent_and_fitting.screen",
+        "interior.L3.N02.historic_west_scientific_sequence.desk",
+        "interior.L3.N02.historic_west_scientific_sequence.handrail",
+        "interior.L3.N02.historic_west_scientific_sequence.dark",
+        "interior.L3.N02.west_science_optics.frame",
+        "interior.L3.N02.west_science_optics.device",
+        "interior.L3.N02.west_science_optics.handrail",
+        "interior.L3.N02.west_science_optics.dark",
+        "interior.L3.N02.west_science_optics.stone"
+      ],
+      "entry_xyz": [
+        102.7911805380156,
+        30.316105265733093,
+        28.61
+      ],
+      "historical_program_note": "西翼条状用房为2×20 m的设计对应，贴边与分段待核。"
+    },
+    {
+      "id": "L3.N03",
+      "level": "L3",
+      "name": "教学托盘准备间",
+      "use": "lab",
+      "state": "inferred",
+      "source_ids": [
+        "MT-L3"
+      ],
+      "local_bounds_m": [
+        -10.537,
+        9.867,
+        -5.923,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L3.N03.fixtures.panel",
+        "interior.L3.N03.fixtures.handrail",
+        "interior.L3.N03.fixtures.desk",
+        "interior.L3.N03.fixtures.dark",
+        "interior.L3.N03.fixtures.seat",
+        "interior.L3.N03.room_devices.screen",
+        "interior.L3.N03.room_devices.dark",
+        "interior.L3.N03.room_devices.device",
+        "interior.L3.N03.room_devices.desk",
+        "interior.L3.N03.room_devices.frame",
+        "interior.L3.N03.room_devices.stone",
+        "interior.L3.N03.room_devices.handrail",
+        "interior.L3.N03.room_devices.panel",
+        "interior.L3.N03.fluorescent_and_fitting.stone",
+        "interior.L3.N03.fluorescent_and_fitting.screen",
+        "interior.L3.N03.historic_west_scientific_sequence.desk",
+        "interior.L3.N03.historic_west_scientific_sequence.handrail",
+        "interior.L3.N03.historic_west_scientific_sequence.dark",
+        "interior.L3.N03.west_science_optics.device",
+        "interior.L3.N03.west_science_optics.dark",
+        "interior.L3.N03.west_science_optics.stone",
+        "interior.L3.N03.west_science_optics.frame",
+        "interior.L3.N03.west_science_optics.handrail"
+      ],
+      "entry_xyz": [
+        108.77948992289194,
+        29.102741877871907,
+        28.61
+      ],
+      "historical_program_note": "西翼条状用房为2×20 m的设计对应，贴边与分段待核。"
+    },
+    {
+      "id": "L3.N04",
+      "level": "L3",
+      "name": "专题资料阅览",
+      "use": "reading",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        -5.737,
+        9.867,
+        5.657,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L3.N04.fixtures.panel",
+        "interior.L3.N04.fixtures.desk",
+        "interior.L3.N04.fixtures.tag",
+        "interior.L3.N04.fixtures.handrail",
+        "interior.L3.N04.fixtures.dark",
+        "interior.L3.N04.fixtures.seat",
+        "interior.L3.N04.fluorescent_and_fitting.stone",
+        "interior.L3.N04.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        116.80637271538575,
+        27.476318613292023,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.N05",
+      "level": "L3",
+      "name": "陈列与教学器件",
+      "use": "display",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        5.843,
+        9.867,
+        12.307,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L3.N05.fixtures.panel",
+        "interior.L3.N05.fixtures.desk",
+        "interior.L3.N05.fixtures.tag",
+        "interior.L3.N05.fixtures.stone",
+        "interior.L3.N05.fixtures.frame",
+        "interior.L3.N05.fixtures.frost",
+        "interior.L3.N05.fluorescent_and_fitting.stone",
+        "interior.L3.N05.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        125.73983262424792,
+        25.66620285545983,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.N06",
+      "level": "L3",
+      "name": "办公室",
+      "use": "office",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        12.493,
+        9.867,
+        18.507,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L3.N06.fixtures.panel",
+        "interior.L3.N06.fixtures.handrail",
+        "interior.L3.N06.fixtures.desk",
+        "interior.L3.N06.fixtures.dark",
+        "interior.L3.N06.fixtures.seat",
+        "interior.L3.N06.room_devices.screen",
+        "interior.L3.N06.room_devices.dark",
+        "interior.L3.N06.room_devices.device",
+        "interior.L3.N06.room_devices.desk",
+        "interior.L3.N06.room_devices.frame",
+        "interior.L3.N06.fluorescent_and_fitting.stone",
+        "interior.L3.N06.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        132.03686827037401,
+        24.390284726653263,
+        28.61
+      ]
+    },
+    {
+      "id": "L3.N07",
+      "level": "L3",
+      "name": "洗手和小型设备间",
+      "use": "service",
+      "state": "inferred",
+      "source_ids": [
+        "MT-ID"
+      ],
+      "local_bounds_m": [
+        18.693,
+        9.867,
+        24.787,
+        17.147000000000002
+      ],
+      "fixture_ids": [
+        "interior.L3.N07.fixtures.panel",
+        "interior.L3.N07.fixtures.handrail",
+        "interior.L3.N07.fixtures.desk",
+        "interior.L3.N07.fixtures.dark",
+        "interior.L3.N07.fixtures.seat",
+        "interior.L3.N07.wash_counter_and_fittings.panel",
+        "interior.L3.N07.wash_counter_and_fittings.trim",
+        "interior.L3.N07.wash_counter_and_fittings.stone",
+        "interior.L3.N07.wash_counter_and_fittings.handrail",
+        "interior.L3.N07.fluorescent_and_fitting.stone",
+        "interior.L3.N07.fluorescent_and_fitting.screen"
+      ],
+      "entry_xyz": [
+        138.15258849322646,
+        23.15110509649716,
+        28.61
+      ]
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "ext.south.anthropology_plaque",
+      "vertex_index": 0,
+      "expected_xyz": [
+        113.4911483063553,
+        19.667144926033643,
+        24.32
+      ]
+    },
+    {
+      "component_id": "ext.west.plinth.base",
+      "vertex_index": 0,
+      "expected_xyz": [
+        91.72931065244032,
+        28.797599541475737,
+        20.069
+      ]
+    },
+    {
+      "component_id": "ext.north.wall.brick",
+      "vertex_index": 4,
+      "expected_xyz": [
+        100.17886598735754,
+        38.472319932379634,
+        23.45
+      ]
+    },
+    {
+      "component_id": "interior.B1.volume_slab",
+      "vertex_index": 2,
+      "expected_xyz": [
+        93.93928378510066,
+        39.74475929882465,
+        18.326999999999998
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "south_forecourt_to_L1",
+      "level": "L1",
+      "points": [
+        [
+          113.60464470973936,
+          11.473414571279534,
+          19.341582382962592
+        ],
+        [
+          113.7635138930927,
+          12.257481266517026,
+          19.410099974969455
+        ],
+        [
+          113.94224172436523,
+          13.139556298659201,
+          19.549332128399325
+        ],
+        [
+          114.10111090771858,
+          13.923622993896693,
+          19.675474611324656
+        ],
+        [
+          114.25005076711233,
+          14.658685520681841,
+          19.76252527519957
+        ],
+        [
+          114.353315736292,
+          15.16832887258621,
+          19.794226676388362
+        ],
+        [
+          114.53402943235645,
+          16.060204738418857,
+          19.802
+        ],
+        [
+          114.65878145858466,
+          16.675893110854098,
+          19.802
+        ],
+        [
+          114.71537860515429,
+          16.95521687103245,
+          19.966
+        ],
+        [
+          114.77197575172391,
+          17.23454063121081,
+          20.13
+        ],
+        [
+          114.82857289829354,
+          17.513864391389166,
+          20.294
+        ],
+        [
+          114.88517004486317,
+          17.79318815156752,
+          20.458
+        ],
+        [
+          114.9417671914328,
+          18.072511911745877,
+          20.622
+        ],
+        [
+          114.99836433800243,
+          18.351835671924235,
+          20.785999999999998
+        ],
+        [
+          115.10750746696618,
+          18.89048949155239,
+          20.95
+        ],
+        [
+          115.20564890498271,
+          19.37484669253535,
+          20.95
+        ],
+        [
+          115.2537068329471,
+          19.61202686784469,
+          20.95
+        ],
+        [
+          115.39291595486047,
+          20.299065309546542,
+          20.95
+        ],
+        [
+          115.76725146813679,
+          22.146522460199883,
+          20.95
+        ],
+        [
+          116.57549843844694,
+          26.135461772220616,
+          20.95
+        ],
+        [
+          116.73238175700837,
+          26.90972763376764,
+          20.95
+        ],
+        [
+          116.9250106418243,
+          27.8604085017431,
+          20.95
+        ],
+        [
+          117.12558298580791,
+          28.85029270448043,
+          20.95
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "north_steps_to_first_floor",
+      "level": "L1",
+      "points": [
+        [
+          110.33511084812797,
+          39.85190368412303,
+          21.141765351170793
+        ],
+        [
+          111.05710559665916,
+          39.70561164445182,
+          21.13427980970249
+        ],
+        [
+          111.77910034519036,
+          39.55931960478061,
+          21.092879454304168
+        ],
+        [
+          112.50109509372155,
+          39.4130275651094,
+          21.001647726631667
+        ],
+        [
+          113.22308984225273,
+          39.2667355254382,
+          20.86562635506664
+        ],
+        [
+          113.94508459078392,
+          39.120443485767,
+          20.699954653048877
+        ],
+        [
+          114.66707933931511,
+          38.97415144609579,
+          20.527496857180047
+        ],
+        [
+          115.3890740878463,
+          38.82785940642458,
+          20.372566524309867
+        ],
+        [
+          116.11106883637748,
+          38.68156736675337,
+          20.25415943138932
+        ],
+        [
+          116.83306358490869,
+          38.53527532708217,
+          20.184541412575904
+        ],
+        [
+          117.55505833343987,
+          38.38898328741096,
+          20.15998863543333
+        ],
+        [
+          118.27705308197106,
+          38.24269124773976,
+          20.157999999999998
+        ],
+        [
+          118.99904783050225,
+          38.09639920806855,
+          20.157999999999998
+        ],
+        [
+          118.98375667160448,
+          38.02093278865194,
+          20.157999999999998
+        ],
+        [
+          118.85931444028381,
+          37.406773346272416,
+          20.157999999999998
+        ],
+        [
+          118.80331305315175,
+          37.130389836201196,
+          20.29
+        ],
+        [
+          118.7473116660197,
+          36.854006326129976,
+          20.422
+        ],
+        [
+          118.69131027888764,
+          36.57762281605876,
+          20.554
+        ],
+        [
+          118.63530889175559,
+          36.30123930598755,
+          20.686
+        ],
+        [
+          118.57930750462354,
+          36.02485579591634,
+          20.817999999999998
+        ],
+        [
+          118.49606799600555,
+          35.61404405094665,
+          20.95
+        ],
+        [
+          118.4318848459308,
+          35.297281106070706,
+          20.95
+        ],
+        [
+          118.38382691796642,
+          35.060100930761365,
+          20.95
+        ],
+        [
+          118.27639163272372,
+          34.52987582810701,
+          20.95
+        ],
+        [
+          117.99638469706343,
+          33.14795827775093,
+          20.95
+        ]
+      ],
+      "clearance_m": 0.19
+    },
+    {
+      "id": "southwest_side_to_corridor",
+      "level": "L1",
+      "points": [
+        [
+          91.47410443924993,
+          21.847864741589554,
+          20.326
+        ],
+        [
+          91.59864993553978,
+          22.462533827320986,
+          20.326
+        ],
+        [
+          91.65484990915103,
+          22.73989742076125,
+          20.482
+        ],
+        [
+          91.71104988276227,
+          23.01726101420151,
+          20.637999999999998
+        ],
+        [
+          91.76724985637351,
+          23.294624607641772,
+          20.794
+        ],
+        [
+          91.85656213952518,
+          23.735407302036908,
+          20.95
+        ],
+        [
+          91.92866889011968,
+          24.091275573337825,
+          20.95
+        ],
+        [
+          91.97692540456326,
+          24.329435832016213,
+          20.95
+        ],
+        [
+          92.25401205379086,
+          24.94160246686316,
+          20.95
+        ],
+        [
+          92.46015652134285,
+          25.807919070939118,
+          20.95
+        ]
+      ],
+      "clearance_m": 0.145
+    },
+    {
+      "id": "first_floor_central_to_stair",
+      "level": "L1",
+      "points": [
+        [
+          116.5814560328227,
+          26.164864273292025,
+          20.95
+        ],
+        [
+          107.34907069640124,
+          28.03554890727768,
+          20.95
+        ],
+        [
+          107.33119791327398,
+          27.94734140406346,
+          20.95
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L1_to_basement_service",
+      "level": "B1",
+      "points": [
+        [
+          109.70498553115931,
+          27.47656295811006,
+          20.95
+        ],
+        [
+          109.53221529426254,
+          26.623890427039285,
+          20.95
+        ],
+        [
+          109.44937636294259,
+          26.215055650236877,
+          20.95
+        ],
+        [
+          109.34724617364401,
+          25.711012774727063,
+          20.77642857142857
+        ],
+        [
+          109.24511598434543,
+          25.20696989921725,
+          20.602857142857143
+        ],
+        [
+          109.14298579504684,
+          24.70292702370743,
+          20.429285714285715
+        ],
+        [
+          109.04085560574826,
+          24.198884148197614,
+          20.255714285714284
+        ],
+        [
+          108.93872541644969,
+          23.6948412726878,
+          20.082142857142856
+        ],
+        [
+          108.83659522715111,
+          23.190798397177986,
+          19.908571428571427
+        ],
+        [
+          108.70609554082515,
+          22.54674361180433,
+          19.735
+        ],
+        [
+          106.33429378773174,
+          23.027322891448204,
+          19.735
+        ],
+        [
+          106.4647934740577,
+          23.67137767682186,
+          19.735
+        ],
+        [
+          106.56692366335628,
+          24.175420552331673,
+          19.56142857142857
+        ],
+        [
+          106.66905385265486,
+          24.679463427841487,
+          19.387857142857143
+        ],
+        [
+          106.77118404195343,
+          25.183506303351304,
+          19.214285714285715
+        ],
+        [
+          106.87331423125202,
+          25.68754917886112,
+          19.040714285714284
+        ],
+        [
+          106.9754444205506,
+          26.191592054370936,
+          18.867142857142856
+        ],
+        [
+          107.07757460984918,
+          26.69563492988075,
+          18.693571428571428
+        ],
+        [
+          107.14055489324997,
+          27.00646136977847,
+          18.52
+        ],
+        [
+          107.33119791327398,
+          27.94734140406346,
+          18.52
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "L1_to_L2_western_stair",
+      "level": "L2",
+      "points": [
+        [
+          107.33119791327398,
+          27.94734140406346,
+          20.95
+        ],
+        [
+          107.14055489324997,
+          27.00646136977847,
+          20.95
+        ],
+        [
+          107.0961437351762,
+          26.787279089064356,
+          21.127272727272725
+        ],
+        [
+          107.03115179653165,
+          26.466524531921742,
+          21.304545454545455
+        ],
+        [
+          106.96615985788709,
+          26.145769974779135,
+          21.48181818181818
+        ],
+        [
+          106.90116791924254,
+          25.825015417636525,
+          21.659090909090907
+        ],
+        [
+          106.83617598059799,
+          25.504260860493915,
+          21.836363636363636
+        ],
+        [
+          106.77118404195343,
+          25.183506303351304,
+          22.013636363636362
+        ],
+        [
+          106.7061921033089,
+          24.862751746208694,
+          22.19090909090909
+        ],
+        [
+          106.64120016466434,
+          24.541997189066084,
+          22.368181818181817
+        ],
+        [
+          106.57620822601979,
+          24.221242631923474,
+          22.545454545454543
+        ],
+        [
+          106.51121628737523,
+          23.900488074780863,
+          22.722727272727273
+        ],
+        [
+          106.44622434873068,
+          23.579733517638253,
+          22.9
+        ],
+        [
+          106.33429378773174,
+          23.027322891448204,
+          22.9
+        ],
+        [
+          108.70609554082515,
+          22.54674361180433,
+          22.9
+        ],
+        [
+          108.81802610182409,
+          23.09915423799438,
+          23.077272727272724
+        ],
+        [
+          108.88301804046864,
+          23.41990879513699,
+          23.254545454545454
+        ],
+        [
+          108.9480099791132,
+          23.7406633522796,
+          23.43181818181818
+        ],
+        [
+          109.01300191775775,
+          24.06141790942221,
+          23.60909090909091
+        ],
+        [
+          109.0779938564023,
+          24.38217246656482,
+          23.786363636363635
+        ],
+        [
+          109.14298579504684,
+          24.70292702370743,
+          23.963636363636365
+        ],
+        [
+          109.2079777336914,
+          25.02368158085004,
+          24.14090909090909
+        ],
+        [
+          109.27296967233595,
+          25.344436137992652,
+          24.31818181818182
+        ],
+        [
+          109.3379616109805,
+          25.665190695135262,
+          24.495454545454546
+        ],
+        [
+          109.40295354962505,
+          25.985945252277872,
+          24.672727272727276
+        ],
+        [
+          109.4679454882696,
+          26.306699809420483,
+          24.85
+        ],
+        [
+          109.53221529426254,
+          26.623890427039285,
+          24.85
+        ],
+        [
+          109.70498553115931,
+          27.47656295811006,
+          24.85
+        ]
+      ],
+      "clearance_m": 0.19
+    },
+    {
+      "id": "L2_to_L3_western_stair",
+      "level": "L3",
+      "points": [
+        [
+          107.33119791327398,
+          27.94734140406346,
+          24.85
+        ],
+        [
+          107.14055489324997,
+          27.00646136977847,
+          24.85
+        ],
+        [
+          107.0961437351762,
+          26.787279089064356,
+          25.020909090909093
+        ],
+        [
+          107.03115179653165,
+          26.466524531921742,
+          25.19181818181818
+        ],
+        [
+          106.96615985788709,
+          26.145769974779135,
+          25.362727272727273
+        ],
+        [
+          106.90116791924254,
+          25.825015417636525,
+          25.533636363636365
+        ],
+        [
+          106.83617598059799,
+          25.504260860493915,
+          25.704545454545457
+        ],
+        [
+          106.77118404195343,
+          25.183506303351304,
+          25.875454545454545
+        ],
+        [
+          106.7061921033089,
+          24.862751746208694,
+          26.046363636363637
+        ],
+        [
+          106.64120016466434,
+          24.541997189066084,
+          26.21727272727273
+        ],
+        [
+          106.57620822601979,
+          24.221242631923474,
+          26.38818181818182
+        ],
+        [
+          106.51121628737523,
+          23.900488074780863,
+          26.55909090909091
+        ],
+        [
+          106.44622434873068,
+          23.579733517638253,
+          26.73
+        ],
+        [
+          106.33429378773174,
+          23.027322891448204,
+          26.73
+        ],
+        [
+          108.70609554082515,
+          22.54674361180433,
+          26.73
+        ],
+        [
+          108.81802610182409,
+          23.09915423799438,
+          26.900909090909092
+        ],
+        [
+          108.88301804046864,
+          23.41990879513699,
+          27.07181818181818
+        ],
+        [
+          108.9480099791132,
+          23.7406633522796,
+          27.242727272727272
+        ],
+        [
+          109.01300191775775,
+          24.06141790942221,
+          27.413636363636364
+        ],
+        [
+          109.0779938564023,
+          24.38217246656482,
+          27.584545454545456
+        ],
+        [
+          109.14298579504684,
+          24.70292702370743,
+          27.755454545454544
+        ],
+        [
+          109.2079777336914,
+          25.02368158085004,
+          27.926363636363636
+        ],
+        [
+          109.27296967233595,
+          25.344436137992652,
+          28.097272727272728
+        ],
+        [
+          109.3379616109805,
+          25.665190695135262,
+          28.26818181818182
+        ],
+        [
+          109.40295354962505,
+          25.985945252277872,
+          28.439090909090908
+        ],
+        [
+          109.4679454882696,
+          26.306699809420483,
+          28.61
+        ],
+        [
+          109.53221529426254,
+          26.623890427039285,
+          28.61
+        ],
+        [
+          109.70498553115931,
+          27.47656295811006,
+          28.61
+        ]
+      ],
+      "clearance_m": 0.19
+    },
+    {
+      "id": "second_floor_middle_hall",
+      "level": "L2",
+      "points": [
+        [
+          109.70498553115931,
+          27.47656295811006,
+          24.85
+        ],
+        [
+          109.84598193138541,
+          28.17242215013333,
+          24.85
+        ],
+        [
+          120.65630149197233,
+          25.982013284649064,
+          24.85
+        ],
+        [
+          120.78736856823883,
+          26.628868308219992,
+          24.85
+        ],
+        [
+          120.9124780501296,
+          27.24632083071952,
+          24.85
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "third_floor_research_corridor",
+      "level": "L3",
+      "points": [
+        [
+          109.70498553115931,
+          27.47656295811006,
+          28.61
+        ],
+        [
+          109.81817982429857,
+          28.03521047846677,
+          28.61
+        ],
+        [
+          95.64127389103568,
+          30.90776389997447,
+          28.61
+        ],
+        [
+          95.87163420689804,
+          32.04466060806883,
+          28.61
+        ]
+      ],
+      "clearance_m": 0.2
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "southwest",
+      "xyz": [
+        90.16989236292454,
+        24.324183553852432,
+        19.14586711323718
+      ]
+    },
+    {
+      "id": "southeast",
+      "xyz": [
+        140.2444975917192,
+        14.173884239035578,
+        20.844811257859426
+      ]
+    },
+    {
+      "id": "northwest",
+      "xyz": [
+        93.43419966069428,
+        40.489902927444426,
+        19.944471053315944
+      ]
+    },
+    {
+      "id": "northeast",
+      "xyz": [
+        143.5089906269412,
+        30.335484692672193,
+        21.171227182304072
+      ]
+    },
+    {
+      "id": "front_approach",
+      "xyz": [
+        114.54594462110794,
+        16.11900974056167,
+        19.802
+      ]
+    },
+    {
+      "id": "back_approach",
+      "xyz": [
+        118.98375667160448,
+        38.02093278865194,
+        20.157999999999998
+      ]
+    },
+    {
+      "id": "west_step_approach",
+      "xyz": [
+        91.4699341231869,
+        21.82728299083957,
+        20.326
+      ]
+    }
+  ],
+  "selected_geometry": {
+    "state": "inferred",
+    "wall_dimensions_m": [
+      50.68,
+      16.14
+    ],
+    "wall_plan_world_xy": [
+      [
+        90.38086141673234,
+        24.458972493812084
+      ],
+      [
+        140.0514865600274,
+        14.394609728377583
+      ],
+      [
+        143.25667233418116,
+        30.21315530479397
+      ],
+      [
+        93.5860471908861,
+        40.27751807022847
+      ],
+      [
+        90.38086141673234,
+        24.458972493812084
+      ]
+    ],
+    "roof_plan_world_xy": [
+      [
+        89.4230012666448,
+        23.125634977324122
+      ],
+      [
+        140.41477879141502,
+        12.793577637939233
+      ],
+      [
+        144.21433389778952,
+        31.54551273791288
+      ],
+      [
+        93.22255637301927,
+        41.877570077297776
+      ],
+      [
+        89.4230012666448,
+        23.125634977324122
+      ]
+    ],
+    "roof_type": "truncated hipped roof with shallow surrounding tiled slopes",
+    "eaves_z_m": 32.16,
+    "upper_roof_slab_z_m": 34.22,
+    "frozen_plan_world": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            144.2589991663117,
+            31.5594330704771
+          ],
+          [
+            140.41366979433224,
+            12.775436560623348
+          ],
+          [
+            89.41696115047671,
+            23.108493053354323
+          ],
+          [
+            93.27259528380819,
+            41.89263236196712
+          ],
+          [
+            144.2589991663117,
+            31.5594330704771
+          ]
+        ]
+      ]
+    },
+    "campus_terrain_replace_world_xy": [
+      [
+        143.00504406180445,
+        -1.544377789143617
+      ],
+      [
+        151.68724493206483,
+        41.304867105585274
+      ],
+      [
+        86.51170089044838,
+        54.51086797183221
+      ],
+      [
+        77.829500020188,
+        11.661623077103314
+      ],
+      [
+        143.00504406180445,
+        -1.544377789143617
+      ]
+    ],
+    "terrain_addendum": "入口与台基修复为独立显示 patch，合入先以记录边界裁去原校场地重叠显示。",
+    "architectural_bounds_notes": "50.68×16.14 m 历史墙体尺度候选，R001 略大可作檐界口径假设，现状贴合保留为推定。",
+    "current_survey_available": false,
+    "venue_landmarks": [
+      {
+        "id": "interior.L1.S04.west_lion",
+        "shape": "European seated lion holding a shield",
+        "shape_state": "photo_estimated",
+        "presence_and_identity_sources": [
+          "MT-PRESS"
+        ],
+        "placement_state": "inferred",
+        "placement_note": "马丁堂南门内成对石狮有现场报道，放置朝向、距门数值、另一件姿态和基座尺寸属于显示推定。",
+        "component_ids": [
+          "interior.L1.S04.west_lion.stone",
+          "interior.L1.S04.west_lion.trim",
+          "interior.L1.S04.west_lion.base"
+        ]
+      },
+      {
+        "id": "interior.L1.S04.east_lion",
+        "shape": "European seated lion holding a shield",
+        "shape_state": "photo_estimated",
+        "presence_and_identity_sources": [
+          "MT-PRESS"
+        ],
+        "placement_state": "inferred",
+        "placement_note": "马丁堂南门内成对石狮有现场报道，放置朝向、距门数值、另一件姿态和基座尺寸属于显示推定。",
+        "component_ids": [
+          "interior.L1.S04.east_lion.stone",
+          "interior.L1.S04.east_lion.trim",
+          "interior.L1.S04.east_lion.base"
+        ]
+      }
+    ],
+    "south_main_threshold": {
+      "state": "inferred",
+      "component_id": "site.south_main.flush_threshold",
+      "door_width_m": 3.27,
+      "longitudinal_bounds_local_m": [
+        1.4349999999999998,
+        2.093
+      ],
+      "floor_z_m": 20.95,
+      "landing_component_id": "site.south_main.treads.stone",
+      "floor_component_id": "interior.L1.volume_slab"
+    }
+  },
+  "basis": {
+    "origin_xy": [
+      114.91531547240447,
+      17.941964806988835
+    ],
+    "local_east": [
+      0.980083369046864,
+      -0.19858647919168318
+    ],
+    "local_north": [
+      0.19858647919168318,
+      0.980083369046864
+    ]
+  },
+  "controls": {
+    "site_record": "入口接地与数量.json",
+    "evidence_file": "evidence.json",
+    "reference_state": "campus_id_frozen_real_survey_unknown"
+  }
+}

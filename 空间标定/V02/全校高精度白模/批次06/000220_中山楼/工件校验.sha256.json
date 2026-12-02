@@ -1,0 +1,270 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000220",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000220-R001",
+  "building_number": 474,
+  "model_sha256": "7e329f21cbb03e362e3940a7e4a3aa6810f5407b4a828abaf544d872d6ac274e",
+  "frozen_inputs_verified": {
+    "campus_input.json": "ada160e553f28cffcd74bae7cd6841b0ffab50af366c8c36b04577add5e7f5c8",
+    "terrain_input.json.gz": "c6052c287b64a117e2860a16bf0171d6e1c1539e03f43b56839b844559894943",
+    "building_registry_b1_1_draft.sqlite": "6f995f546840affc4418d0faef3d54d9fb704fcd388469d01e07a129e083e49b",
+    "osm_gba_matches_v01.json": "9c77822053899f3626dbf9c296481c9081318f50645e2cea5320f3c1212df354"
+  },
+  "dependencies_relative_to_V02": {
+    "格兰堂白模试制/model_geometry.py": "c9c6f336a68f3d3b3ae6428dbf44dcee10e58aab021aff35051a0b18de6ae7c7",
+    "格兰堂高精度白模/model_mesh.py": "4c5f8ea2126380e0c1c21a52460e1936075c58681040223cb17520a24e89eb99",
+    "M2-B3-B1/terrain_surface.py": "e8b4536290568c45d28ec28420fe7622c5e9201adcf52365c16d3cf0eaad66b0",
+    "全校高精度白模/批次03/000051_荣光堂/build_model.py": "9432c0a92c42d7ae7c1d9905621decbc97cbe941a5dbd3e08b652eb5cc282d1a",
+    "全校高精度白模/批次05/000135_梁銶琚堂/lq_common.py": "415b80e9d0efc6aefbab166f2b8f5a7a13279ea124253d44b4f03235b3ff1ef8",
+    "全校高精度白模/批次05/000135_梁銶琚堂/build_model.py": "c0781923161e2d7d2b7e878753ddeb3e79a16e9dc1ffffdb4b86e3d5c29f2105",
+    "全校高精度白模/批次05/000135_梁銶琚堂/验收中性灯.sl": "26866832cbc8e51c394d42b9f1f8ccfafd2a99d6cca2c4013bb90e0b63a71b0e",
+    "全校高精度白模/共享/check_model.py": "b0423ee2f4f16c34b6a02901740422f8c32521b75267a228b68ae0742d88b3e2"
+  },
+  "number_of_review_images": 30,
+  "artifacts": {
+    "audit_reopen.py": {
+      "sha256": "c2bbf3f2f5c9ed4b412f08d95cea0c820457c7ceff2dae30154e670d0ef86db7",
+      "bytes": 16276
+    },
+    "build_geometry.py": {
+      "sha256": "0e964f802ed505c5347a20307f3c53081c5a0e9c2c91ede8bbcb319c12c0e5dd",
+      "bytes": 4207
+    },
+    "build_model.py": {
+      "sha256": "2d8b02fd5c4ec0d1948f3647198fa2ecc9e5bfd94a170e6eff877aa23491c57c",
+      "bytes": 17503
+    },
+    "campus_input.json": {
+      "sha256": "ada160e553f28cffcd74bae7cd6841b0ffab50af366c8c36b04577add5e7f5c8",
+      "bytes": 6807
+    },
+    "draw_built_site.py": {
+      "sha256": "8af904a776b4c1c71bed59618e034421523a75e358d98bcd9c87ad5d2231857d",
+      "bytes": 5426
+    },
+    "evidence.json": {
+      "sha256": "07c412acfc0183555cdce2ead5abeac6ef76c1f0cae2aeb88e1c669b8e26bf60",
+      "bytes": 37551
+    },
+    "model.blend": {
+      "sha256": "7e329f21cbb03e362e3940a7e4a3aa6810f5407b4a828abaf544d872d6ac274e",
+      "bytes": 13696692
+    },
+    "model.json": {
+      "sha256": "e0a13cd9e0e9b9838dced0c64bc41e11efed13cc5147176b8ba4aa02c8111497",
+      "bytes": 290239
+    },
+    "model_meshes.json.gz": {
+      "sha256": "66b7e79658dc413038a9e195bf2253f7e1a81570173f5e782de2b9b65d0c8055",
+      "bytes": 16373091
+    },
+    "research_spatial.py": {
+      "sha256": "eb53c113396ddacc48e61e728f7b569b917e082f272dcd0bcc0e43265e7a0e51",
+      "bytes": 24309
+    },
+    "seal_manifest.py": {
+      "sha256": "04e1d695fb8fb591303817d2ec0e196b03c6d9755f99a7af331e54714f585841",
+      "bytes": 3669
+    },
+    "terrain_input.json.gz": {
+      "sha256": "c6052c287b64a117e2860a16bf0171d6e1c1539e03f43b56839b844559894943",
+      "bytes": 26419
+    },
+    "visual/clocktower.png": {
+      "sha256": "ef60fdc75088f3da14bc6d4dbb8cfb6d18e394f9604bf1c80f0b1bb8c270689b",
+      "bytes": 1507611
+    },
+    "visual/conference6.png": {
+      "sha256": "fea3735abd36d339cb1e6cd8e1f859f831ed383f79d95a02ca9fee8245c5d1e2",
+      "bytes": 1577992
+    },
+    "visual/courtyard.png": {
+      "sha256": "2a47ae438c291d1f208cc977bf034f910cc33e70f6d78940ade92cf7ed6ac378",
+      "bytes": 1718489
+    },
+    "visual/east.png": {
+      "sha256": "35c5f1f205aba9cbdcdb2b30c4ce62ab88a171600e94009e01caf29b29a4f5e3",
+      "bytes": 1624006
+    },
+    "visual/entry_section.png": {
+      "sha256": "07a31cd4ba68d20df0852830617f0afa7187efb5ab5b8d3c84968cbb6cc439ef",
+      "bytes": 1649918
+    },
+    "visual/exterior.png": {
+      "sha256": "85e68f20ee1c5629f46df0eca113b364f5aeca59b68a8e743435a8a3725606cd",
+      "bytes": 2239748
+    },
+    "visual/floor_L1.png": {
+      "sha256": "9907349c05b2395c9c841e76e4dbca027309aa34b09f978ff41d9aa23847669d",
+      "bytes": 1783028
+    },
+    "visual/floor_L2.png": {
+      "sha256": "1e81bf09e35bfb811c525c9b08fe8113a89b3cadc571d0f396a12238cd4ac865",
+      "bytes": 1800962
+    },
+    "visual/floor_L3.png": {
+      "sha256": "09b9c33eac893b6374e77490c19d67ff6f3caa58bd2c823748fb7a20428f203f",
+      "bytes": 1805044
+    },
+    "visual/floor_L4.png": {
+      "sha256": "89a52f9aa172c11e13b719d6e543e1309fb753978d903bd56d9c23fad74d96a1",
+      "bytes": 1800799
+    },
+    "visual/floor_L5.png": {
+      "sha256": "afbe5a73da81ccb1471240344a0c5408104c18d3be4d5b1a97d7a9c631d7b595",
+      "bytes": 1800365
+    },
+    "visual/floor_L6.png": {
+      "sha256": "01ad485cd6b02372d87249123db5381b7bee83baa5c61e558bf290ae28d19be0",
+      "bytes": 1796818
+    },
+    "visual/floor_L7.png": {
+      "sha256": "66b8ccb8f96bbfb6c786dbb302e89f14efa4309390ceef9fef94887f70f0dc2c",
+      "bytes": 1791192
+    },
+    "visual/interior.png": {
+      "sha256": "55eeaa643e96182d5f1359393e6caf552554a50fb1d9f896caebd52e92424917",
+      "bytes": 1520399
+    },
+    "visual/newsroom7.png": {
+      "sha256": "f773051822076ff3c9350f20c1269111c05b2f3b60c581b290db9637c00a46af",
+      "bytes": 1458533
+    },
+    "visual/north.png": {
+      "sha256": "19d6cf513d15be9f83e15ae1b7a0f6e4dd08b7fda165f6c378d3e387c1bfca9b",
+      "bytes": 1770609
+    },
+    "visual/north_core_stairs.png": {
+      "sha256": "1d03c2cad980c4e25ef4e9941a4a113fb4167f4a7d80233f988e1083e7b4b8a7",
+      "bytes": 1522063
+    },
+    "visual/north_steps.png": {
+      "sha256": "d521f13172dfaf9d2a3e4e7eee8a184d264d29bd302acb33040481f5049f8fa6",
+      "bytes": 1524183
+    },
+    "visual/north_threshold.png": {
+      "sha256": "1fb66bab6d6090766d9e292230cfabe47c3a661b73c4f97f5a762796d3dd75ed",
+      "bytes": 1071120
+    },
+    "visual/portal.png": {
+      "sha256": "2b7c89d2344f8156d19d5699e01e759683f56354c4861e128f596d478b691308",
+      "bytes": 1697102
+    },
+    "visual/roof.png": {
+      "sha256": "3595f57f2b01f0f7e310dec9a5ea4c0a23edc8ec1dc3fd488a250273e5a12da1",
+      "bytes": 2646173
+    },
+    "visual/section.png": {
+      "sha256": "f9f929e41ae11a12dc503fc409fe5ee832508021d35e98fe03d47224eb7147d5",
+      "bytes": 1914013
+    },
+    "visual/south.png": {
+      "sha256": "9c66e115b12f57194cd12f169c2e284822d661748c36e60cc7a314fcc02f02c2",
+      "bytes": 1773437
+    },
+    "visual/south_cad_office.png": {
+      "sha256": "bfd7774c194d7921db88120c99a82c34dcd7194b49c844828485260b128a6d64",
+      "bytes": 1529356
+    },
+    "visual/south_steps.png": {
+      "sha256": "4e7195fe5176f68489ede3c82705131cfa98aeb407120aefc4f9646465353576",
+      "bytes": 1714960
+    },
+    "visual/staff4.png": {
+      "sha256": "73fc403974b1761ce041e59f4ac4f0a87c3227653f918a8e456b30c818034342",
+      "bytes": 1482848
+    },
+    "visual/usc_pods.png": {
+      "sha256": "b1d480d9c2c1ec92320ecae1210ff3a63ce08dde35c0ad89dc9afdc118a5d226",
+      "bytes": 1603411
+    },
+    "visual/usc_print.png": {
+      "sha256": "307652734c613e7b151cc1727d1ed7f813fdb7e416244ccd3a9c1b62b2a30d5f",
+      "bytes": 1548158
+    },
+    "visual/wall_site.png": {
+      "sha256": "009808ccca19a6e026c1b5ee71772c02d6fab66c8c881daf80eee64eb6fd92ea",
+      "bytes": 1861042
+    },
+    "visual/west.png": {
+      "sha256": "c2992484c03f528499bf4bf5dd5d5ac84c179549fae7cacae2fc7190400a350e",
+      "bytes": 1761781
+    },
+    "zs_common.py": {
+      "sha256": "4ff82d6311bd2dc34ddb30c444340d9e3c2e2b3cf3b0384ab12732b991a3c0fd",
+      "bytes": 3650
+    },
+    "zs_fixtures.py": {
+      "sha256": "90a65aa611ab2dee52b4b5b5036290a3b13f4209746fcaaefcca632ec90cce16",
+      "bytes": 13480
+    },
+    "zs_interiors.py": {
+      "sha256": "93904a1da9be18cf40d595a84465c154c90c29d78910e7fa10135ae22951779f",
+      "bytes": 27490
+    },
+    "zs_shell.py": {
+      "sha256": "5f17f83ac3a0fdc7d4fd230ba172f3bd5ff54a0b6823ff2fe845cf8a05ca7225",
+      "bytes": 25280
+    },
+    "zs_site.py": {
+      "sha256": "dd958b09426c95038fe4e19cdb25011c2038b66644c21112509eef6939874c94",
+      "bytes": 11127
+    },
+    "三向入口接地剖面.png": {
+      "sha256": "96b89d51be604baffd650ddd480e01ab30d0569c037f1403334d32d2879b9a26",
+      "bytes": 259916
+    },
+    "几何与通行专项回读.json": {
+      "sha256": "38838d3ad8979c33775f69dd158195e1a8ff8f057db86007654cb2bec378e570",
+      "bytes": 380480
+    },
+    "取证计算.json": {
+      "sha256": "fd9b27ea939686ce1c98888aaa7f3f30696ad3c184280786c8229cbd66116f31",
+      "bytes": 57176
+    },
+    "同坐标轮廓及邻接.png": {
+      "sha256": "d20e4c80c4019e3a453d51eeecdcf6a17ebedd9edf65ca6a415a5a188c26043e",
+      "bytes": 289053
+    },
+    "场地接合检查.json": {
+      "sha256": "1d83926d565d073e679292195ab50a913b888dbbddc085be128a8126a947e042",
+      "bytes": 1923
+    },
+    "楼层及高程剖面.png": {
+      "sha256": "f4240aed6469f8a47660bd3ddf65091b913484e209b30463d204001dde0815f8",
+      "bytes": 160036
+    },
+    "模型交付记录.md": {
+      "sha256": "0a984ee4c12c0c7ba0c3c3fe1e9a9fb7995d14cfa9137282a7f26cd532e9048a",
+      "bytes": 8662
+    },
+    "空间方案.json": {
+      "sha256": "39ec576b2f812644b4ba2bd6637607f11f23a483fbd80918f8aa73bb3d6327ab",
+      "bytes": 8081
+    },
+    "自检.json": {
+      "sha256": "b1a3819d7418b886a6b09391461e2641f891cdf5b4e427124b22fee4192fa28e",
+      "bytes": 873
+    },
+    "证据源登记.py": {
+      "sha256": "8ead4276ad17b6ecae49150de733b7d5e2af9282e6e12d5bcb2d44e98ffcd86a",
+      "bytes": 20488
+    },
+    "资料与建模依据.md": {
+      "sha256": "100da52dd25de9404a1f63b53db759a3da89b0fe3d09559dca1492e78fba6c4b",
+      "bytes": 12832
+    },
+    "邻楼保存版回读.json": {
+      "sha256": "10ce61da86a0069ad25a3972e47ad51312abcda50577b59a5da3f2510571cae0",
+      "bytes": 393823
+    },
+    "邻楼保存版回读.py": {
+      "sha256": "20f2597bafc17ae7372d29fbf17909bbe48bcbdf07355775f61549bc297491be",
+      "bytes": 3367
+    },
+    "首层建模分区草图.png": {
+      "sha256": "4eebd204fdfd12eabe7961f939e4ad47b9e37d135472725aedee769eab149f56",
+      "bytes": 189796
+    }
+  },
+  "distribution_scope": "Evidence metadata, citations and original parametric work included. Research image originals are not distributed."
+}

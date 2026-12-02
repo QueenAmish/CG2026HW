@@ -1,0 +1,6016 @@
+{
+  "region_id": "B3A-01",
+  "source": "south-campus-fabdem-v1-2.tif",
+  "vertical_datum": "EGM2008",
+  "sampling_policy": {
+    "inner_radius_m": 35.0,
+    "outer_radius_m": 60.0,
+    "min_valid_native_pixels": 5,
+    "min_inner_support_if_using_outer": 2,
+    "min_quadrants": 3,
+    "max_iqr_m": 2.0,
+    "max_range_m": 5.0,
+    "max_inner_outer_median_difference_m": 1.5
+  },
+  "summary": {
+    "parts": 37,
+    "passing_parts": 6,
+    "held_parts": 31,
+    "with_no_valid_35m_pixel": 14,
+    "with_no_valid_60m_pixel": 10,
+    "with_fewer_than_5_valid_60m_pixels": 20,
+    "cross_boundary_parts": 9,
+    "active_display_base_records": 0
+  },
+  "parts": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000001",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000001",
+      "osm_source_id": "way/262345161",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000001-R001",
+      "name": "英东体育馆",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "passes_perimeter_screen",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 12,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 6,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 6,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              24,
+              44
+            ],
+            [
+              25,
+              44
+            ],
+            [
+              26,
+              41
+            ],
+            [
+              26,
+              42
+            ],
+            [
+              26,
+              43
+            ],
+            [
+              26,
+              44
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.390000343322754,
+            "p10": 15.40500020980835,
+            "q1": 15.424999952316284,
+            "median": 15.459999561309814,
+            "q3": 15.479999542236328,
+            "p90": 16.139999389648438,
+            "max": 16.799999237060547,
+            "iqr": 0.054999589920043945,
+            "range": 1.409998893737793
+          },
+          "failed_checks": [],
+          "valid_source_pixels": [
+            {
+              "row": 24,
+              "col": 44,
+              "E_m": 735180.6002544868,
+              "N_m": 2556347.0133249676,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "NE"
+            },
+            {
+              "row": 25,
+              "col": 44,
+              "E_m": 735181.0842494307,
+              "N_m": 2556316.245805704,
+              "H_EGM2008_m": 15.4399995803833,
+              "quadrant": "SE"
+            },
+            {
+              "row": 26,
+              "col": 41,
+              "E_m": 735096.1813715168,
+              "N_m": 2556284.1353581497,
+              "H_EGM2008_m": 16.799999237060547,
+              "quadrant": "SW"
+            },
+            {
+              "row": 26,
+              "col": 42,
+              "E_m": 735124.6436567788,
+              "N_m": 2556284.582946932,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "SW"
+            },
+            {
+              "row": 26,
+              "col": 43,
+              "E_m": 735153.1059458926,
+              "N_m": 2556285.0305899982,
+              "H_EGM2008_m": 15.420000076293945,
+              "quadrant": "SE"
+            },
+            {
+              "row": 26,
+              "col": 44,
+              "E_m": 735181.5682388588,
+              "N_m": 2556285.4782873485,
+              "H_EGM2008_m": 15.390000343322754,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 26,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 8,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 18,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              23,
+              40
+            ],
+            [
+              23,
+              42
+            ],
+            [
+              23,
+              43
+            ],
+            [
+              23,
+              44
+            ],
+            [
+              24,
+              44
+            ],
+            [
+              24,
+              45
+            ],
+            [
+              25,
+              44
+            ],
+            [
+              25,
+              45
+            ],
+            [
+              26,
+              41
+            ],
+            [
+              26,
+              42
+            ],
+            [
+              26,
+              43
+            ],
+            [
+              26,
+              44
+            ],
+            [
+              26,
+              45
+            ],
+            [
+              27,
+              40
+            ],
+            [
+              27,
+              41
+            ],
+            [
+              27,
+              42
+            ],
+            [
+              27,
+              43
+            ],
+            [
+              27,
+              44
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.350000381469727,
+            "p10": 15.384000205993653,
+            "q1": 15.420000076293945,
+            "median": 15.459999561309814,
+            "q3": 17.475000381469727,
+            "p90": 18.789000511169434,
+            "max": 25.09000015258789,
+            "iqr": 2.0550003051757812,
+            "range": 9.739999771118164
+          },
+          "failed_checks": [
+            "iqr_too_large",
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 23,
+              "col": 40,
+              "E_m": 735066.2678094575,
+              "N_m": 2556375.9903314607,
+              "H_EGM2008_m": 25.09000015258789,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 42,
+              "E_m": 735123.1920240369,
+              "N_m": 2556376.8854797287,
+              "H_EGM2008_m": 18.690000534057617,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 43,
+              "E_m": 735151.6541371059,
+              "N_m": 2556377.333135291,
+              "H_EGM2008_m": 19.020000457763672,
+              "quadrant": "NE"
+            },
+            {
+              "row": 23,
+              "col": 44,
+              "E_m": 735180.1162540271,
+              "N_m": 2556377.7808451396,
+              "H_EGM2008_m": 17.969999313354492,
+              "quadrant": "NE"
+            },
+            {
+              "row": 24,
+              "col": 44,
+              "E_m": 735180.6002544868,
+              "N_m": 2556347.0133249676,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "NE"
+            },
+            {
+              "row": 24,
+              "col": 45,
+              "E_m": 735209.0624339455,
+              "N_m": 2556347.4610849353,
+              "H_EGM2008_m": 15.420000076293945,
+              "quadrant": "NE"
+            },
+            {
+              "row": 25,
+              "col": 44,
+              "E_m": 735181.0842494307,
+              "N_m": 2556316.245805704,
+              "H_EGM2008_m": 15.4399995803833,
+              "quadrant": "SE"
+            },
+            {
+              "row": 25,
+              "col": 45,
+              "E_m": 735209.5464875711,
+              "N_m": 2556316.6935615046,
+              "H_EGM2008_m": 15.420000076293945,
+              "quadrant": "SE"
+            },
+            {
+              "row": 26,
+              "col": 41,
+              "E_m": 735096.1813715168,
+              "N_m": 2556284.1353581497,
+              "H_EGM2008_m": 16.799999237060547,
+              "quadrant": "SW"
+            },
+            {
+              "row": 26,
+              "col": 42,
+              "E_m": 735124.6436567788,
+              "N_m": 2556284.582946932,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "SW"
+            },
+            {
+              "row": 26,
+              "col": 43,
+              "E_m": 735153.1059458926,
+              "N_m": 2556285.0305899982,
+              "H_EGM2008_m": 15.420000076293945,
+              "quadrant": "SE"
+            },
+            {
+              "row": 26,
+              "col": 44,
+              "E_m": 735181.5682388588,
+              "N_m": 2556285.4782873485,
+              "H_EGM2008_m": 15.390000343322754,
+              "quadrant": "SE"
+            },
+            {
+              "row": 26,
+              "col": 45,
+              "E_m": 735210.0305356802,
+              "N_m": 2556285.926038983,
+              "H_EGM2008_m": 15.399999618530273,
+              "quadrant": "SE"
+            },
+            {
+              "row": 27,
+              "col": 40,
+              "E_m": 735068.2028393014,
+              "N_m": 2556252.9203228643,
+              "H_EGM2008_m": 17.700000762939453,
+              "quadrant": "SW"
+            },
+            {
+              "row": 27,
+              "col": 41,
+              "E_m": 735096.6651793882,
+              "N_m": 2556253.367853198,
+              "H_EGM2008_m": 15.520000457763672,
+              "quadrant": "SW"
+            },
+            {
+              "row": 27,
+              "col": 42,
+              "E_m": 735125.1275233306,
+              "N_m": 2556253.8154378156,
+              "H_EGM2008_m": 15.420000076293945,
+              "quadrant": "SW"
+            },
+            {
+              "row": 27,
+              "col": 43,
+              "E_m": 735153.5898711247,
+              "N_m": 2556254.263076716,
+              "H_EGM2008_m": 15.369999885559082,
+              "quadrant": "SE"
+            },
+            {
+              "row": 27,
+              "col": 44,
+              "E_m": 735182.0522227712,
+              "N_m": 2556254.7107699006,
+              "H_EGM2008_m": 15.350000381469727,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.0,
+        "cross_radius_blockers": [],
+        "passing_radius_m": 35.0,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000022",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000022",
+      "osm_source_id": "way/300957350",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000022-R001",
+      "name": "南校园建筑 022",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 10,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 10,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 21,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 4,
+            "building_cell": 17,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000023",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000023",
+      "osm_source_id": "way/300957351",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000023-R001",
+      "name": "南校园建筑 023",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 10,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 2,
+            "building_cell": 8,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 20,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 4,
+            "building_cell": 16,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000024",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000024",
+      "osm_source_id": "way/300957353",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000024-R001",
+      "name": "南校园建筑 024",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 8,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 2,
+            "building_cell": 6,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 22,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 6,
+            "building_cell": 15,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 1,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              23,
+              53
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.600000381469727,
+            "p10": 15.600000381469727,
+            "q1": 15.600000381469727,
+            "median": 15.600000381469727,
+            "q3": 15.600000381469727,
+            "p90": 15.600000381469727,
+            "max": 15.600000381469727,
+            "iqr": 0.0,
+            "range": 0.0
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 23,
+              "col": 53,
+              "E_m": 735436.2754798117,
+              "N_m": 2556381.812676629,
+              "H_EGM2008_m": 15.600000381469727,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000025",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000025",
+      "osm_source_id": "way/300957355",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000025-R001",
+      "name": "南校园建筑 025",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 9,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              51
+            ],
+            [
+              19,
+              51
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.289999961853027,
+            "p10": 15.336999988555908,
+            "q1": 15.40750002861023,
+            "median": 15.525000095367432,
+            "q3": 15.642500162124634,
+            "p90": 15.713000202178955,
+            "max": 15.760000228881836,
+            "iqr": 0.2350001335144043,
+            "range": 0.4700002670288086
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 51,
+              "E_m": 735376.9290414283,
+              "N_m": 2556534.7540944275,
+              "H_EGM2008_m": 15.289999961853027,
+              "quadrant": "NW"
+            },
+            {
+              "row": 19,
+              "col": 51,
+              "E_m": 735377.4134802674,
+              "N_m": 2556503.986540542,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 21,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 15,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 6,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              50
+            ],
+            [
+              18,
+              51
+            ],
+            [
+              19,
+              50
+            ],
+            [
+              19,
+              51
+            ],
+            [
+              20,
+              50
+            ],
+            [
+              20,
+              51
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.6899995803833,
+            "p10": 14.829999923706055,
+            "q1": 15.050000190734863,
+            "median": 15.329999923706055,
+            "q3": 15.572500228881836,
+            "p90": 15.700000286102295,
+            "max": 15.760000228881836,
+            "iqr": 0.5225000381469727,
+            "range": 1.0700006484985352
+          },
+          "failed_checks": [
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 50,
+              "E_m": 735348.4671909418,
+              "N_m": 2556534.305983733,
+              "H_EGM2008_m": 14.970000267028809,
+              "quadrant": "NW"
+            },
+            {
+              "row": 18,
+              "col": 51,
+              "E_m": 735376.9290414283,
+              "N_m": 2556534.7540944275,
+              "H_EGM2008_m": 15.289999961853027,
+              "quadrant": "NW"
+            },
+            {
+              "row": 19,
+              "col": 50,
+              "E_m": 735348.9515710949,
+              "N_m": 2556503.538434016,
+              "H_EGM2008_m": 15.369999885559082,
+              "quadrant": "SW"
+            },
+            {
+              "row": 19,
+              "col": 51,
+              "E_m": 735377.4134802674,
+              "N_m": 2556503.986540542,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "SW"
+            },
+            {
+              "row": 20,
+              "col": 50,
+              "E_m": 735349.4359457283,
+              "N_m": 2556472.770885207,
+              "H_EGM2008_m": 15.640000343322754,
+              "quadrant": "SW"
+            },
+            {
+              "row": 20,
+              "col": 51,
+              "E_m": 735377.8979135861,
+              "N_m": 2556473.218987563,
+              "H_EGM2008_m": 14.6899995803833,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.19500017166137695,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000026",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000026",
+      "osm_source_id": "way/300957356",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000026-R001",
+      "name": "南校园建筑 026",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 9,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 8,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 1,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              51
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.289999961853027,
+            "p10": 15.289999961853027,
+            "q1": 15.289999961853027,
+            "median": 15.289999961853027,
+            "q3": 15.289999961853027,
+            "p90": 15.289999961853027,
+            "max": 15.289999961853027,
+            "iqr": 0.0,
+            "range": 0.0
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 51,
+              "E_m": 735376.9290414283,
+              "N_m": 2556534.7540944275,
+              "H_EGM2008_m": 15.289999961853027,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 22,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 18,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 4,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              50
+            ],
+            [
+              18,
+              51
+            ],
+            [
+              19,
+              50
+            ],
+            [
+              19,
+              51
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.970000267028809,
+            "p10": 15.066000175476074,
+            "q1": 15.210000038146973,
+            "median": 15.329999923706055,
+            "q3": 15.46749997138977,
+            "p90": 15.64300012588501,
+            "max": 15.760000228881836,
+            "iqr": 0.25749993324279785,
+            "range": 0.7899999618530273
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 50,
+              "E_m": 735348.4671909418,
+              "N_m": 2556534.305983733,
+              "H_EGM2008_m": 14.970000267028809,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 51,
+              "E_m": 735376.9290414283,
+              "N_m": 2556534.7540944275,
+              "H_EGM2008_m": 15.289999961853027,
+              "quadrant": "SW"
+            },
+            {
+              "row": 19,
+              "col": 50,
+              "E_m": 735348.9515710949,
+              "N_m": 2556503.538434016,
+              "H_EGM2008_m": 15.369999885559082,
+              "quadrant": "SW"
+            },
+            {
+              "row": 19,
+              "col": 51,
+              "E_m": 735377.4134802674,
+              "N_m": 2556503.986540542,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.039999961853027344,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000027",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000027",
+      "osm_source_id": "way/300957357",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000027-R001",
+      "name": "南校园建筑 027",
+      "crosses_region_edge": true,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 8,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 8,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 22,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 3,
+            "building_cell": 19,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000029",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000029",
+      "osm_source_id": "way/300957359",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000029-R001",
+      "name": "南校园建筑 029",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 8,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 2,
+            "building_cell": 6,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 22,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 6,
+            "building_cell": 16,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000030",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000030",
+      "osm_source_id": "way/300957360",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000030-R001",
+      "name": "南校园建筑 030",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 10,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 3,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              19,
+              51
+            ],
+            [
+              20,
+              51
+            ],
+            [
+              21,
+              51
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.449999809265137,
+            "p10": 14.49799976348877,
+            "q1": 14.569999694824219,
+            "median": 14.6899995803833,
+            "q3": 15.224999904632568,
+            "p90": 15.546000099182129,
+            "max": 15.760000228881836,
+            "iqr": 0.6550002098083496,
+            "range": 1.3100004196166992
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 19,
+              "col": 51,
+              "E_m": 735377.4134802674,
+              "N_m": 2556503.986540542,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "NW"
+            },
+            {
+              "row": 20,
+              "col": 51,
+              "E_m": 735377.8979135861,
+              "N_m": 2556473.218987563,
+              "H_EGM2008_m": 14.6899995803833,
+              "quadrant": "SW"
+            },
+            {
+              "row": 21,
+              "col": 51,
+              "E_m": 735378.3823413847,
+              "N_m": 2556442.4514354924,
+              "H_EGM2008_m": 14.449999809265137,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 24,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 16,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 8,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              51
+            ],
+            [
+              19,
+              50
+            ],
+            [
+              19,
+              51
+            ],
+            [
+              20,
+              50
+            ],
+            [
+              20,
+              51
+            ],
+            [
+              21,
+              50
+            ],
+            [
+              21,
+              51
+            ],
+            [
+              22,
+              51
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.449999809265137,
+            "p10": 14.617999649047851,
+            "q1": 14.84749960899353,
+            "median": 15.329999923706055,
+            "q3": 15.519999742507935,
+            "p90": 15.676000308990478,
+            "max": 15.760000228881836,
+            "iqr": 0.6725001335144043,
+            "range": 1.3100004196166992
+          },
+          "failed_checks": [
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 51,
+              "E_m": 735376.9290414283,
+              "N_m": 2556534.7540944275,
+              "H_EGM2008_m": 15.289999961853027,
+              "quadrant": "NW"
+            },
+            {
+              "row": 19,
+              "col": 50,
+              "E_m": 735348.9515710949,
+              "N_m": 2556503.538434016,
+              "H_EGM2008_m": 15.369999885559082,
+              "quadrant": "NW"
+            },
+            {
+              "row": 19,
+              "col": 51,
+              "E_m": 735377.4134802674,
+              "N_m": 2556503.986540542,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "NW"
+            },
+            {
+              "row": 20,
+              "col": 50,
+              "E_m": 735349.4359457283,
+              "N_m": 2556472.770885207,
+              "H_EGM2008_m": 15.640000343322754,
+              "quadrant": "SW"
+            },
+            {
+              "row": 20,
+              "col": 51,
+              "E_m": 735377.8979135861,
+              "N_m": 2556473.218987563,
+              "H_EGM2008_m": 14.6899995803833,
+              "quadrant": "SW"
+            },
+            {
+              "row": 21,
+              "col": 50,
+              "E_m": 735349.9203148423,
+              "N_m": 2556442.0033373055,
+              "H_EGM2008_m": 14.899999618530273,
+              "quadrant": "SW"
+            },
+            {
+              "row": 21,
+              "col": 51,
+              "E_m": 735378.3823413847,
+              "N_m": 2556442.4514354924,
+              "H_EGM2008_m": 14.449999809265137,
+              "quadrant": "SW"
+            },
+            {
+              "row": 22,
+              "col": 51,
+              "E_m": 735378.8667636627,
+              "N_m": 2556411.6838843296,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.6400003433227539,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000031",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000031",
+      "osm_source_id": "way/300957361",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000031-R001",
+      "name": "南校园建筑 031",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 10,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 9,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 1,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              23,
+              53
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.600000381469727,
+            "p10": 15.600000381469727,
+            "q1": 15.600000381469727,
+            "median": 15.600000381469727,
+            "q3": 15.600000381469727,
+            "p90": 15.600000381469727,
+            "max": 15.600000381469727,
+            "iqr": 0.0,
+            "range": 0.0
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 23,
+              "col": 53,
+              "E_m": 735436.2754798117,
+              "N_m": 2556381.812676629,
+              "H_EGM2008_m": 15.600000381469727,
+              "quadrant": "NW"
+            }
+          ],
+          "quadrants": [
+            "NW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 20,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 16,
+            "water_cell": 2
+          },
+          "valid_native_pixels": 3,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              23,
+              52
+            ],
+            [
+              23,
+              53
+            ],
+            [
+              26,
+              52
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.050000190734863,
+            "p10": 15.160000228881836,
+            "q1": 15.325000286102295,
+            "median": 15.600000381469727,
+            "q3": 15.730000019073486,
+            "p90": 15.807999801635741,
+            "max": 15.859999656677246,
+            "iqr": 0.4049997329711914,
+            "range": 0.8099994659423828
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 23,
+              "col": 52,
+              "E_m": 735407.8133281872,
+              "N_m": 2556381.3644782086,
+              "H_EGM2008_m": 15.050000190734863,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 53,
+              "E_m": 735436.2754798117,
+              "N_m": 2556381.812676629,
+              "H_EGM2008_m": 15.600000381469727,
+              "quadrant": "NW"
+            },
+            {
+              "row": 26,
+              "col": 52,
+              "E_m": 735409.2667213837,
+              "N_m": 2556289.0618203823,
+              "H_EGM2008_m": 15.859999656677246,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.0,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000059",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000059",
+      "osm_source_id": "way/301183603",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000059-R001",
+      "name": "南校园建筑 059",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "passes_perimeter_screen",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 8,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 6,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              28,
+              50
+            ],
+            [
+              29,
+              50
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 16.139999389648438,
+            "p10": 16.141999435424804,
+            "q1": 16.144999504089355,
+            "median": 16.149999618530273,
+            "q3": 16.15499973297119,
+            "p90": 16.157999801635743,
+            "max": 16.15999984741211,
+            "iqr": 0.010000228881835938,
+            "range": 0.020000457763671875
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 28,
+              "col": 50,
+              "E_m": 735353.3107440859,
+              "N_m": 2556226.630527418,
+              "H_EGM2008_m": 16.139999389648438,
+              "quadrant": "NW"
+            },
+            {
+              "row": 29,
+              "col": 50,
+              "E_m": 735353.7950690417,
+              "N_m": 2556195.86298678,
+              "H_EGM2008_m": 16.15999984741211,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 19,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 2,
+            "building_cell": 12,
+            "water_cell": 2
+          },
+          "valid_native_pixels": 5,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              27,
+              52
+            ],
+            [
+              28,
+              49
+            ],
+            [
+              28,
+              50
+            ],
+            [
+              29,
+              49
+            ],
+            [
+              29,
+              50
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.760000228881836,
+            "p10": 15.87599983215332,
+            "q1": 16.049999237060547,
+            "median": 16.09000015258789,
+            "q3": 16.139999389648438,
+            "p90": 16.15199966430664,
+            "max": 16.15999984741211,
+            "iqr": 0.09000015258789062,
+            "range": 0.39999961853027344
+          },
+          "failed_checks": [],
+          "valid_source_pixels": [
+            {
+              "row": 27,
+              "col": 52,
+              "E_m": 735409.7511747404,
+              "N_m": 2556258.294269589,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "NE"
+            },
+            {
+              "row": 28,
+              "col": 49,
+              "E_m": 735324.8483106266,
+              "N_m": 2556226.1825127006,
+              "H_EGM2008_m": 16.049999237060547,
+              "quadrant": "NW"
+            },
+            {
+              "row": 28,
+              "col": 50,
+              "E_m": 735353.3107440859,
+              "N_m": 2556226.630527418,
+              "H_EGM2008_m": 16.139999389648438,
+              "quadrant": "NW"
+            },
+            {
+              "row": 29,
+              "col": 49,
+              "E_m": 735325.3325769032,
+              "N_m": 2556195.4149762318,
+              "H_EGM2008_m": 16.09000015258789,
+              "quadrant": "SW"
+            },
+            {
+              "row": 29,
+              "col": 50,
+              "E_m": 735353.7950690417,
+              "N_m": 2556195.86298678,
+              "H_EGM2008_m": 16.15999984741211,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.05999946594238281,
+        "cross_radius_blockers": [],
+        "passing_radius_m": 60.0,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000062",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000279",
+      "osm_source_id": "way/301183606",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000062-R001",
+      "name": "109 栋学五饭堂与宿舍",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "pending_xy_relationship",
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 11,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 3,
+            "building_cell": 8,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 25,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 8,
+            "building_cell": 16,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 1,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              23,
+              53
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.600000381469727,
+            "p10": 15.600000381469727,
+            "q1": 15.600000381469727,
+            "median": 15.600000381469727,
+            "q3": 15.600000381469727,
+            "p90": 15.600000381469727,
+            "max": 15.600000381469727,
+            "iqr": 0.0,
+            "range": 0.0
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 23,
+              "col": 53,
+              "E_m": 735436.2754798117,
+              "N_m": 2556381.812676629,
+              "H_EGM2008_m": 15.600000381469727,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000063",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000063",
+      "osm_source_id": "way/301183607",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000063-R001",
+      "name": "南校园建筑 063",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 8,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 1,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              21,
+              51
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.449999809265137,
+            "p10": 14.449999809265137,
+            "q1": 14.449999809265137,
+            "median": 14.449999809265137,
+            "q3": 14.449999809265137,
+            "p90": 14.449999809265137,
+            "max": 14.449999809265137,
+            "iqr": 0.0,
+            "range": 0.0
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 21,
+              "col": 51,
+              "E_m": 735378.3823413847,
+              "N_m": 2556442.4514354924,
+              "H_EGM2008_m": 14.449999809265137,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 18,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 14,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 4,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              20,
+              51
+            ],
+            [
+              21,
+              51
+            ],
+            [
+              22,
+              51
+            ],
+            [
+              23,
+              52
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.449999809265137,
+            "p10": 14.521999740600586,
+            "q1": 14.62999963760376,
+            "median": 14.869999885559082,
+            "q3": 15.15750002861023,
+            "p90": 15.350999736785889,
+            "max": 15.479999542236328,
+            "iqr": 0.5275003910064697,
+            "range": 1.0299997329711914
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 20,
+              "col": 51,
+              "E_m": 735377.8979135861,
+              "N_m": 2556473.218987563,
+              "H_EGM2008_m": 14.6899995803833,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 51,
+              "E_m": 735378.3823413847,
+              "N_m": 2556442.4514354924,
+              "H_EGM2008_m": 14.449999809265137,
+              "quadrant": "SW"
+            },
+            {
+              "row": 22,
+              "col": 51,
+              "E_m": 735378.8667636627,
+              "N_m": 2556411.6838843296,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 52,
+              "E_m": 735407.8133281872,
+              "N_m": 2556381.3644782086,
+              "H_EGM2008_m": 15.050000190734863,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.4200000762939453,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000064",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000064",
+      "osm_source_id": "way/301183608",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000064-R001",
+      "name": "南校园建筑 064",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 8,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 6,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              23,
+              52
+            ],
+            [
+              23,
+              53
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.050000190734863,
+            "p10": 15.105000209808349,
+            "q1": 15.187500238418579,
+            "median": 15.325000286102295,
+            "q3": 15.46250033378601,
+            "p90": 15.545000362396241,
+            "max": 15.600000381469727,
+            "iqr": 0.27500009536743164,
+            "range": 0.5500001907348633
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 23,
+              "col": 52,
+              "E_m": 735407.8133281872,
+              "N_m": 2556381.3644782086,
+              "H_EGM2008_m": 15.050000190734863,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 53,
+              "E_m": 735436.2754798117,
+              "N_m": 2556381.812676629,
+              "H_EGM2008_m": 15.600000381469727,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 17,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 13,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 4,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              21,
+              51
+            ],
+            [
+              22,
+              51
+            ],
+            [
+              23,
+              52
+            ],
+            [
+              23,
+              53
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.449999809265137,
+            "p10": 14.629999923706055,
+            "q1": 14.900000095367432,
+            "median": 15.264999866485596,
+            "q3": 15.509999752044678,
+            "p90": 15.564000129699707,
+            "max": 15.600000381469727,
+            "iqr": 0.6099996566772461,
+            "range": 1.1500005722045898
+          },
+          "failed_checks": [
+            "too_few_pixels"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 21,
+              "col": 51,
+              "E_m": 735378.3823413847,
+              "N_m": 2556442.4514354924,
+              "H_EGM2008_m": 14.449999809265137,
+              "quadrant": "NW"
+            },
+            {
+              "row": 22,
+              "col": 51,
+              "E_m": 735378.8667636627,
+              "N_m": 2556411.6838843296,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 52,
+              "E_m": 735407.8133281872,
+              "N_m": 2556381.3644782086,
+              "H_EGM2008_m": 15.050000190734863,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 53,
+              "E_m": 735436.2754798117,
+              "N_m": 2556381.812676629,
+              "H_EGM2008_m": 15.600000381469727,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.06000041961669922,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000073",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000073",
+      "osm_source_id": "way/301319439",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000073-R001",
+      "name": "南校园建筑 073",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 11,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 4,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 26,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 10,
+            "building_cell": 17,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000074",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000074",
+      "osm_source_id": "way/301319441",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000074-R001",
+      "name": "高等继续教育学院",
+      "crosses_region_edge": true,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 13,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 3,
+            "building_cell": 12,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 1,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              27,
+              52
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.760000228881836,
+            "p10": 15.760000228881836,
+            "q1": 15.760000228881836,
+            "median": 15.760000228881836,
+            "q3": 15.760000228881836,
+            "p90": 15.760000228881836,
+            "max": 15.760000228881836,
+            "iqr": 0.0,
+            "range": 0.0
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 27,
+              "col": 52,
+              "E_m": 735409.7511747404,
+              "N_m": 2556258.294269589,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "NW"
+            }
+          ],
+          "quadrants": [
+            "NW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 24,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 7,
+            "building_cell": 20,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              26,
+              52
+            ],
+            [
+              27,
+              52
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.760000228881836,
+            "p10": 15.770000171661376,
+            "q1": 15.785000085830688,
+            "median": 15.809999942779541,
+            "q3": 15.834999799728394,
+            "p90": 15.849999713897706,
+            "max": 15.859999656677246,
+            "iqr": 0.04999971389770508,
+            "range": 0.09999942779541016
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 26,
+              "col": 52,
+              "E_m": 735409.2667213837,
+              "N_m": 2556289.0618203823,
+              "H_EGM2008_m": 15.859999656677246,
+              "quadrant": "NW"
+            },
+            {
+              "row": 27,
+              "col": 52,
+              "E_m": 735409.7511747404,
+              "N_m": 2556258.294269589,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "NW"
+            }
+          ],
+          "quadrants": [
+            "NW"
+          ]
+        },
+        "absolute_median_difference_m": 0.04999971389770508,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000084",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000084",
+      "osm_source_id": "way/301319466",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000084-R001",
+      "name": "南校园建筑 084",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 6,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 3,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 3,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              41
+            ],
+            [
+              18,
+              43
+            ],
+            [
+              19,
+              41
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 19.770000457763672,
+            "p10": 20.472000503540038,
+            "q1": 21.52500057220459,
+            "median": 23.280000686645508,
+            "q3": 23.789999961853027,
+            "p90": 24.09599952697754,
+            "max": 24.299999237060547,
+            "iqr": 2.2649993896484375,
+            "range": 4.529998779296875
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "iqr_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 41,
+              "E_m": 735092.3107100499,
+              "N_m": 2556530.275430455,
+              "H_EGM2008_m": 24.299999237060547,
+              "quadrant": "NW"
+            },
+            {
+              "row": 18,
+              "col": 43,
+              "E_m": 735149.2343454938,
+              "N_m": 2556531.1707289442,
+              "H_EGM2008_m": 19.770000457763672,
+              "quadrant": "NE"
+            },
+            {
+              "row": 19,
+              "col": 41,
+              "E_m": 735092.7945620314,
+              "N_m": 2556499.507918238,
+              "H_EGM2008_m": 23.280000686645508,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 17,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 9,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 8,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              17,
+              41
+            ],
+            [
+              17,
+              42
+            ],
+            [
+              17,
+              43
+            ],
+            [
+              18,
+              41
+            ],
+            [
+              18,
+              43
+            ],
+            [
+              18,
+              44
+            ],
+            [
+              19,
+              41
+            ],
+            [
+              19,
+              44
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 17.84000015258789,
+            "p10": 18.036000633239745,
+            "q1": 18.360000610351562,
+            "median": 21.52500057220459,
+            "q3": 24.462499618530273,
+            "p90": 25.046000671386718,
+            "max": 25.270000457763672,
+            "iqr": 6.102499008178711,
+            "range": 7.430000305175781
+          },
+          "failed_checks": [
+            "iqr_too_large",
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 17,
+              "col": 41,
+              "E_m": 735091.826852555,
+              "N_m": 2556561.0429435805,
+              "H_EGM2008_m": 25.270000457763672,
+              "quadrant": "NW"
+            },
+            {
+              "row": 17,
+              "col": 42,
+              "E_m": 735120.2886096649,
+              "N_m": 2556561.490569846,
+              "H_EGM2008_m": 24.950000762939453,
+              "quadrant": "NE"
+            },
+            {
+              "row": 17,
+              "col": 43,
+              "E_m": 735148.7503706262,
+              "N_m": 2556561.938250399,
+              "H_EGM2008_m": 18.1200008392334,
+              "quadrant": "NE"
+            },
+            {
+              "row": 18,
+              "col": 41,
+              "E_m": 735092.3107100499,
+              "N_m": 2556530.275430455,
+              "H_EGM2008_m": 24.299999237060547,
+              "quadrant": "NW"
+            },
+            {
+              "row": 18,
+              "col": 43,
+              "E_m": 735149.2343454938,
+              "N_m": 2556531.1707289442,
+              "H_EGM2008_m": 19.770000457763672,
+              "quadrant": "NE"
+            },
+            {
+              "row": 18,
+              "col": 44,
+              "E_m": 735177.6961689933,
+              "N_m": 2556531.618459621,
+              "H_EGM2008_m": 18.440000534057617,
+              "quadrant": "NE"
+            },
+            {
+              "row": 19,
+              "col": 41,
+              "E_m": 735092.7945620314,
+              "N_m": 2556499.507918238,
+              "H_EGM2008_m": 23.280000686645508,
+              "quadrant": "SW"
+            },
+            {
+              "row": 19,
+              "col": 44,
+              "E_m": 735178.1801970314,
+              "N_m": 2556500.850934908,
+              "H_EGM2008_m": 17.84000015258789,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 1.755000114440918,
+        "cross_radius_blockers": [
+          "medians_disagree"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000085",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000085",
+      "osm_source_id": "way/301319468",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000085-R001",
+      "name": "南校园建筑 085",
+      "crosses_region_edge": true,
+      "risk_flags": [
+        "pending_xy_relationship",
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 8,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 4,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 20,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 11,
+            "building_cell": 15,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000086",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000086",
+      "osm_source_id": "way/301319469",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000086-R001",
+      "name": "南校园建筑 086",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 7,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 3,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 4,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              21,
+              42
+            ],
+            [
+              22,
+              40
+            ],
+            [
+              23,
+              40
+            ],
+            [
+              23,
+              42
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 18.690000534057617,
+            "p10": 19.221000099182127,
+            "q1": 20.017499446868896,
+            "median": 22.739999771118164,
+            "q3": 25.037500381469727,
+            "p90": 25.069000244140625,
+            "max": 25.09000015258789,
+            "iqr": 5.02000093460083,
+            "range": 6.399999618530273
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "iqr_too_large",
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 21,
+              "col": 42,
+              "E_m": 735122.2242413037,
+              "N_m": 2556438.4205061346,
+              "H_EGM2008_m": 20.459999084472656,
+              "quadrant": "NE"
+            },
+            {
+              "row": 22,
+              "col": 40,
+              "E_m": 735065.7840382138,
+              "N_m": 2556406.7578358804,
+              "H_EGM2008_m": 25.020000457763672,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 40,
+              "E_m": 735066.2678094575,
+              "N_m": 2556375.9903314607,
+              "H_EGM2008_m": 25.09000015258789,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 42,
+              "E_m": 735123.1920240369,
+              "N_m": 2556376.8854797287,
+              "H_EGM2008_m": 18.690000534057617,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 17,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 9,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 8,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              21,
+              41
+            ],
+            [
+              21,
+              42
+            ],
+            [
+              21,
+              43
+            ],
+            [
+              22,
+              39
+            ],
+            [
+              22,
+              40
+            ],
+            [
+              23,
+              40
+            ],
+            [
+              23,
+              42
+            ],
+            [
+              23,
+              43
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.279999732971191,
+            "p10": 17.66700029373169,
+            "q1": 18.937500476837158,
+            "median": 20.56999969482422,
+            "q3": 24.5625,
+            "p90": 25.041000366210938,
+            "max": 25.09000015258789,
+            "iqr": 5.624999523162842,
+            "range": 9.8100004196167
+          },
+          "failed_checks": [
+            "iqr_too_large",
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 21,
+              "col": 41,
+              "E_m": 735093.7622494529,
+              "N_m": 2556437.9728965284,
+              "H_EGM2008_m": 20.68000030517578,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 42,
+              "E_m": 735122.2242413037,
+              "N_m": 2556438.4205061346,
+              "H_EGM2008_m": 20.459999084472656,
+              "quadrant": "NE"
+            },
+            {
+              "row": 21,
+              "col": 43,
+              "E_m": 735150.6862370061,
+              "N_m": 2556438.868170028,
+              "H_EGM2008_m": 15.279999732971191,
+              "quadrant": "NE"
+            },
+            {
+              "row": 22,
+              "col": 39,
+              "E_m": 735037.3219953852,
+              "N_m": 2556406.3103390103,
+              "H_EGM2008_m": 24.40999984741211,
+              "quadrant": "NW"
+            },
+            {
+              "row": 22,
+              "col": 40,
+              "E_m": 735065.7840382138,
+              "N_m": 2556406.7578358804,
+              "H_EGM2008_m": 25.020000457763672,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 40,
+              "E_m": 735066.2678094575,
+              "N_m": 2556375.9903314607,
+              "H_EGM2008_m": 25.09000015258789,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 42,
+              "E_m": 735123.1920240369,
+              "N_m": 2556376.8854797287,
+              "H_EGM2008_m": 18.690000534057617,
+              "quadrant": "SE"
+            },
+            {
+              "row": 23,
+              "col": 43,
+              "E_m": 735151.6541371059,
+              "N_m": 2556377.333135291,
+              "H_EGM2008_m": 19.020000457763672,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 2.1700000762939453,
+        "cross_radius_blockers": [
+          "medians_disagree"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000090",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000090",
+      "osm_source_id": "way/301319475",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000090-R001",
+      "name": "南校园建筑 090",
+      "crosses_region_edge": true,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 7,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 4,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 3,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              17,
+              47
+            ],
+            [
+              18,
+              48
+            ],
+            [
+              18,
+              49
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 12.5,
+            "p10": 12.807999992370606,
+            "q1": 13.269999980926514,
+            "median": 14.039999961853027,
+            "q3": 14.050000190734863,
+            "p90": 14.056000328063964,
+            "max": 14.0600004196167,
+            "iqr": 0.7800002098083496,
+            "range": 1.5600004196166992
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 17,
+              "col": 47,
+              "E_m": 735262.5974530078,
+              "N_m": 2556563.7295155,
+              "H_EGM2008_m": 12.5,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 48,
+              "E_m": 735291.543501538,
+              "N_m": 2556533.4099252094,
+              "H_EGM2008_m": 14.0600004196167,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 49,
+              "E_m": 735320.0053443119,
+              "N_m": 2556533.857927327,
+              "H_EGM2008_m": 14.039999961853027,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 16,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 9,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              15,
+              48
+            ],
+            [
+              16,
+              47
+            ],
+            [
+              17,
+              47
+            ],
+            [
+              18,
+              47
+            ],
+            [
+              18,
+              48
+            ],
+            [
+              18,
+              49
+            ],
+            [
+              18,
+              50
+            ],
+            [
+              19,
+              48
+            ],
+            [
+              19,
+              49
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 9.630000114440918,
+            "p10": 11.926000022888184,
+            "q1": 14.039999961853027,
+            "median": 14.09000015258789,
+            "q3": 14.1899995803833,
+            "p90": 14.506000328063966,
+            "max": 14.970000267028809,
+            "iqr": 0.14999961853027344,
+            "range": 5.340000152587891
+          },
+          "failed_checks": [
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 15,
+              "col": 48,
+              "E_m": 735290.090680084,
+              "N_m": 2556625.7125547985,
+              "H_EGM2008_m": 14.390000343322754,
+              "quadrant": "NW"
+            },
+            {
+              "row": 16,
+              "col": 47,
+              "E_m": 735262.1132378769,
+              "N_m": 2556594.497054529,
+              "H_EGM2008_m": 9.630000114440918,
+              "quadrant": "NW"
+            },
+            {
+              "row": 17,
+              "col": 47,
+              "E_m": 735262.5974530078,
+              "N_m": 2556563.7295155,
+              "H_EGM2008_m": 12.5,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 47,
+              "E_m": 735263.0816626209,
+              "N_m": 2556532.96197738,
+              "H_EGM2008_m": 14.09000015258789,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 48,
+              "E_m": 735291.543501538,
+              "N_m": 2556533.4099252094,
+              "H_EGM2008_m": 14.0600004196167,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 49,
+              "E_m": 735320.0053443119,
+              "N_m": 2556533.857927327,
+              "H_EGM2008_m": 14.039999961853027,
+              "quadrant": "SE"
+            },
+            {
+              "row": 18,
+              "col": 50,
+              "E_m": 735348.4671909418,
+              "N_m": 2556534.305983733,
+              "H_EGM2008_m": 14.970000267028809,
+              "quadrant": "SE"
+            },
+            {
+              "row": 19,
+              "col": 48,
+              "E_m": 735292.0277643193,
+              "N_m": 2556502.6423838288,
+              "H_EGM2008_m": 14.1899995803833,
+              "quadrant": "SW"
+            },
+            {
+              "row": 19,
+              "col": 49,
+              "E_m": 735320.4896657792,
+              "N_m": 2556503.090381779,
+              "H_EGM2008_m": 14.180000305175781,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.05000019073486328,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000095",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000095",
+      "osm_source_id": "way/301319484",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000095-R001",
+      "name": "南校园建筑 095",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 6,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 4,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              19,
+              44
+            ],
+            [
+              20,
+              44
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 16.31999969482422,
+            "p10": 16.471999740600587,
+            "q1": 16.699999809265137,
+            "median": 17.079999923706055,
+            "q3": 17.460000038146973,
+            "p90": 17.688000106811522,
+            "max": 17.84000015258789,
+            "iqr": 0.7600002288818359,
+            "range": 1.5200004577636719
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 19,
+              "col": 44,
+              "E_m": 735178.1801970314,
+              "N_m": 2556500.850934908,
+              "H_EGM2008_m": 17.84000015258789,
+              "quadrant": "NE"
+            },
+            {
+              "row": 20,
+              "col": 44,
+              "E_m": 735178.6642195538,
+              "N_m": 2556470.0834111036,
+              "H_EGM2008_m": 16.31999969482422,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "SE"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 16,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 6,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 10,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              43
+            ],
+            [
+              18,
+              44
+            ],
+            [
+              19,
+              41
+            ],
+            [
+              19,
+              44
+            ],
+            [
+              19,
+              45
+            ],
+            [
+              20,
+              44
+            ],
+            [
+              20,
+              45
+            ],
+            [
+              21,
+              42
+            ],
+            [
+              21,
+              43
+            ],
+            [
+              21,
+              44
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.329999923706055,
+            "p10": 14.861000061035156,
+            "q1": 15.175000190734863,
+            "median": 17.079999923706055,
+            "q3": 19.437500476837158,
+            "p90": 20.74199924468994,
+            "max": 23.280000686645508,
+            "iqr": 4.262500286102295,
+            "range": 8.950000762939453
+          },
+          "failed_checks": [
+            "iqr_too_large",
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 43,
+              "E_m": 735149.2343454938,
+              "N_m": 2556531.1707289442,
+              "H_EGM2008_m": 19.770000457763672,
+              "quadrant": "NW"
+            },
+            {
+              "row": 18,
+              "col": 44,
+              "E_m": 735177.6961689933,
+              "N_m": 2556531.618459621,
+              "H_EGM2008_m": 18.440000534057617,
+              "quadrant": "NE"
+            },
+            {
+              "row": 19,
+              "col": 41,
+              "E_m": 735092.7945620314,
+              "N_m": 2556499.507918238,
+              "H_EGM2008_m": 23.280000686645508,
+              "quadrant": "NW"
+            },
+            {
+              "row": 19,
+              "col": 44,
+              "E_m": 735178.1801970314,
+              "N_m": 2556500.850934908,
+              "H_EGM2008_m": 17.84000015258789,
+              "quadrant": "NE"
+            },
+            {
+              "row": 19,
+              "col": 45,
+              "E_m": 735206.6420830715,
+              "N_m": 2556501.298715707,
+              "H_EGM2008_m": 14.329999923706055,
+              "quadrant": "NE"
+            },
+            {
+              "row": 20,
+              "col": 44,
+              "E_m": 735178.6642195538,
+              "N_m": 2556470.0834111036,
+              "H_EGM2008_m": 16.31999969482422,
+              "quadrant": "SE"
+            },
+            {
+              "row": 20,
+              "col": 45,
+              "E_m": 735207.1261642792,
+              "N_m": 2556470.531187736,
+              "H_EGM2008_m": 14.920000076293945,
+              "quadrant": "SE"
+            },
+            {
+              "row": 21,
+              "col": 42,
+              "E_m": 735122.2242413037,
+              "N_m": 2556438.4205061346,
+              "H_EGM2008_m": 20.459999084472656,
+              "quadrant": "SW"
+            },
+            {
+              "row": 21,
+              "col": 43,
+              "E_m": 735150.6862370061,
+              "N_m": 2556438.868170028,
+              "H_EGM2008_m": 15.279999732971191,
+              "quadrant": "SW"
+            },
+            {
+              "row": 21,
+              "col": 44,
+              "E_m": 735179.1482365608,
+              "N_m": 2556439.315888207,
+              "H_EGM2008_m": 15.140000343322754,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.0,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000097",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000097",
+      "osm_source_id": "way/301319492",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000097-R001",
+      "name": "南校园建筑 097",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 7,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 2,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 5,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              21,
+              43
+            ],
+            [
+              21,
+              44
+            ],
+            [
+              23,
+              42
+            ],
+            [
+              23,
+              43
+            ],
+            [
+              23,
+              44
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.140000343322754,
+            "p10": 15.196000099182129,
+            "q1": 15.279999732971191,
+            "median": 17.969999313354492,
+            "q3": 18.690000534057617,
+            "p90": 18.88800048828125,
+            "max": 19.020000457763672,
+            "iqr": 3.410000801086426,
+            "range": 3.880000114440918
+          },
+          "failed_checks": [
+            "iqr_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 21,
+              "col": 43,
+              "E_m": 735150.6862370061,
+              "N_m": 2556438.868170028,
+              "H_EGM2008_m": 15.279999732971191,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 44,
+              "E_m": 735179.1482365608,
+              "N_m": 2556439.315888207,
+              "H_EGM2008_m": 15.140000343322754,
+              "quadrant": "NE"
+            },
+            {
+              "row": 23,
+              "col": 42,
+              "E_m": 735123.1920240369,
+              "N_m": 2556376.8854797287,
+              "H_EGM2008_m": 18.690000534057617,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 43,
+              "E_m": 735151.6541371059,
+              "N_m": 2556377.333135291,
+              "H_EGM2008_m": 19.020000457763672,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 44,
+              "E_m": 735180.1162540271,
+              "N_m": 2556377.7808451396,
+              "H_EGM2008_m": 17.969999313354492,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 18,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 11,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              20,
+              44
+            ],
+            [
+              21,
+              41
+            ],
+            [
+              21,
+              42
+            ],
+            [
+              21,
+              43
+            ],
+            [
+              21,
+              44
+            ],
+            [
+              21,
+              45
+            ],
+            [
+              23,
+              42
+            ],
+            [
+              23,
+              43
+            ],
+            [
+              23,
+              44
+            ],
+            [
+              23,
+              45
+            ],
+            [
+              24,
+              44
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.140000343322754,
+            "p10": 15.279999732971191,
+            "q1": 15.654999732971191,
+            "median": 17.1200008392334,
+            "q3": 18.855000495910645,
+            "p90": 20.459999084472656,
+            "max": 20.68000030517578,
+            "iqr": 3.200000762939453,
+            "range": 5.539999961853027
+          },
+          "failed_checks": [
+            "iqr_too_large",
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 20,
+              "col": 44,
+              "E_m": 735178.6642195538,
+              "N_m": 2556470.0834111036,
+              "H_EGM2008_m": 16.31999969482422,
+              "quadrant": "NE"
+            },
+            {
+              "row": 21,
+              "col": 41,
+              "E_m": 735093.7622494529,
+              "N_m": 2556437.9728965284,
+              "H_EGM2008_m": 20.68000030517578,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 42,
+              "E_m": 735122.2242413037,
+              "N_m": 2556438.4205061346,
+              "H_EGM2008_m": 20.459999084472656,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 43,
+              "E_m": 735150.6862370061,
+              "N_m": 2556438.868170028,
+              "H_EGM2008_m": 15.279999732971191,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 44,
+              "E_m": 735179.1482365608,
+              "N_m": 2556439.315888207,
+              "H_EGM2008_m": 15.140000343322754,
+              "quadrant": "NE"
+            },
+            {
+              "row": 21,
+              "col": 45,
+              "E_m": 735207.6102399703,
+              "N_m": 2556439.7636606735,
+              "H_EGM2008_m": 15.829999923706055,
+              "quadrant": "NE"
+            },
+            {
+              "row": 23,
+              "col": 42,
+              "E_m": 735123.1920240369,
+              "N_m": 2556376.8854797287,
+              "H_EGM2008_m": 18.690000534057617,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 43,
+              "E_m": 735151.6541371059,
+              "N_m": 2556377.333135291,
+              "H_EGM2008_m": 19.020000457763672,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 44,
+              "E_m": 735180.1162540271,
+              "N_m": 2556377.7808451396,
+              "H_EGM2008_m": 17.969999313354492,
+              "quadrant": "SE"
+            },
+            {
+              "row": 23,
+              "col": 45,
+              "E_m": 735208.5783748035,
+              "N_m": 2556378.2286092727,
+              "H_EGM2008_m": 17.1200008392334,
+              "quadrant": "SE"
+            },
+            {
+              "row": 24,
+              "col": 44,
+              "E_m": 735180.6002544868,
+              "N_m": 2556347.0133249676,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.8499984741210938,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000107",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000107",
+      "osm_source_id": "way/301319508",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000107-R001",
+      "name": "南校园建筑 107",
+      "crosses_region_edge": true,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "passes_perimeter_screen",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 7,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 3,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 4,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              15,
+              48
+            ],
+            [
+              16,
+              47
+            ],
+            [
+              17,
+              47
+            ],
+            [
+              18,
+              48
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 9.630000114440918,
+            "p10": 10.491000080108643,
+            "q1": 11.78250002861023,
+            "median": 13.28000020980835,
+            "q3": 14.142500400543213,
+            "p90": 14.291000366210938,
+            "max": 14.390000343322754,
+            "iqr": 2.3600003719329834,
+            "range": 4.760000228881836
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "iqr_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 15,
+              "col": 48,
+              "E_m": 735290.090680084,
+              "N_m": 2556625.7125547985,
+              "H_EGM2008_m": 14.390000343322754,
+              "quadrant": "NW"
+            },
+            {
+              "row": 16,
+              "col": 47,
+              "E_m": 735262.1132378769,
+              "N_m": 2556594.497054529,
+              "H_EGM2008_m": 9.630000114440918,
+              "quadrant": "NW"
+            },
+            {
+              "row": 17,
+              "col": 47,
+              "E_m": 735262.5974530078,
+              "N_m": 2556563.7295155,
+              "H_EGM2008_m": 12.5,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 48,
+              "E_m": 735291.543501538,
+              "N_m": 2556533.4099252094,
+              "H_EGM2008_m": 14.0600004196167,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 18,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 8,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 10,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              15,
+              47
+            ],
+            [
+              15,
+              48
+            ],
+            [
+              16,
+              47
+            ],
+            [
+              17,
+              46
+            ],
+            [
+              17,
+              47
+            ],
+            [
+              18,
+              46
+            ],
+            [
+              18,
+              47
+            ],
+            [
+              18,
+              48
+            ],
+            [
+              18,
+              49
+            ],
+            [
+              19,
+              48
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 9.630000114440918,
+            "p10": 12.213000011444091,
+            "q1": 13.682499647140503,
+            "median": 14.03499984741211,
+            "q3": 14.082500219345093,
+            "p90": 14.209999656677246,
+            "max": 14.390000343322754,
+            "iqr": 0.40000057220458984,
+            "range": 4.760000228881836
+          },
+          "failed_checks": [],
+          "valid_source_pixels": [
+            {
+              "row": 15,
+              "col": 47,
+              "E_m": 735261.6290172286,
+              "N_m": 2556625.2645944655,
+              "H_EGM2008_m": 13.899999618530273,
+              "quadrant": "NW"
+            },
+            {
+              "row": 15,
+              "col": 48,
+              "E_m": 735290.090680084,
+              "N_m": 2556625.7125547985,
+              "H_EGM2008_m": 14.390000343322754,
+              "quadrant": "NW"
+            },
+            {
+              "row": 16,
+              "col": 47,
+              "E_m": 735262.1132378769,
+              "N_m": 2556594.497054529,
+              "H_EGM2008_m": 9.630000114440918,
+              "quadrant": "NW"
+            },
+            {
+              "row": 17,
+              "col": 46,
+              "E_m": 735234.1356766311,
+              "N_m": 2556563.281617792,
+              "H_EGM2008_m": 14.029999732971191,
+              "quadrant": "SW"
+            },
+            {
+              "row": 17,
+              "col": 47,
+              "E_m": 735262.5974530078,
+              "N_m": 2556563.7295155,
+              "H_EGM2008_m": 12.5,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 46,
+              "E_m": 735234.6198275577,
+              "N_m": 2556532.514083838,
+              "H_EGM2008_m": 13.609999656677246,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 47,
+              "E_m": 735263.0816626209,
+              "N_m": 2556532.96197738,
+              "H_EGM2008_m": 14.09000015258789,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 48,
+              "E_m": 735291.543501538,
+              "N_m": 2556533.4099252094,
+              "H_EGM2008_m": 14.0600004196167,
+              "quadrant": "SE"
+            },
+            {
+              "row": 18,
+              "col": 49,
+              "E_m": 735320.0053443119,
+              "N_m": 2556533.857927327,
+              "H_EGM2008_m": 14.039999961853027,
+              "quadrant": "SE"
+            },
+            {
+              "row": 19,
+              "col": 48,
+              "E_m": 735292.0277643193,
+              "N_m": 2556502.6423838288,
+              "H_EGM2008_m": 14.1899995803833,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.7549996376037598,
+        "cross_radius_blockers": [],
+        "passing_radius_m": 60.0,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000110",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000110",
+      "osm_source_id": "way/301319512",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000110-R001",
+      "name": "南校园建筑 110",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 7,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 4,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 3,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              19,
+              41
+            ],
+            [
+              21,
+              41
+            ],
+            [
+              21,
+              42
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 20.459999084472656,
+            "p10": 20.503999328613283,
+            "q1": 20.56999969482422,
+            "median": 20.68000030517578,
+            "q3": 21.980000495910645,
+            "p90": 22.76000061035156,
+            "max": 23.280000686645508,
+            "iqr": 1.4100008010864258,
+            "range": 2.8200016021728516
+          },
+          "failed_checks": [
+            "too_few_pixels"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 19,
+              "col": 41,
+              "E_m": 735092.7945620314,
+              "N_m": 2556499.507918238,
+              "H_EGM2008_m": 23.280000686645508,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 41,
+              "E_m": 735093.7622494529,
+              "N_m": 2556437.9728965284,
+              "H_EGM2008_m": 20.68000030517578,
+              "quadrant": "SW"
+            },
+            {
+              "row": 21,
+              "col": 42,
+              "E_m": 735122.2242413037,
+              "N_m": 2556438.4205061346,
+              "H_EGM2008_m": 20.459999084472656,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 17,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 12,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 5,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              41
+            ],
+            [
+              19,
+              41
+            ],
+            [
+              21,
+              41
+            ],
+            [
+              21,
+              42
+            ],
+            [
+              21,
+              43
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.279999732971191,
+            "p10": 17.351999473571777,
+            "q1": 20.459999084472656,
+            "median": 20.68000030517578,
+            "q3": 23.280000686645508,
+            "p90": 23.891999816894533,
+            "max": 24.299999237060547,
+            "iqr": 2.8200016021728516,
+            "range": 9.019999504089355
+          },
+          "failed_checks": [
+            "iqr_too_large",
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 41,
+              "E_m": 735092.3107100499,
+              "N_m": 2556530.275430455,
+              "H_EGM2008_m": 24.299999237060547,
+              "quadrant": "NW"
+            },
+            {
+              "row": 19,
+              "col": 41,
+              "E_m": 735092.7945620314,
+              "N_m": 2556499.507918238,
+              "H_EGM2008_m": 23.280000686645508,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 41,
+              "E_m": 735093.7622494529,
+              "N_m": 2556437.9728965284,
+              "H_EGM2008_m": 20.68000030517578,
+              "quadrant": "SW"
+            },
+            {
+              "row": 21,
+              "col": 42,
+              "E_m": 735122.2242413037,
+              "N_m": 2556438.4205061346,
+              "H_EGM2008_m": 20.459999084472656,
+              "quadrant": "SE"
+            },
+            {
+              "row": 21,
+              "col": 43,
+              "E_m": 735150.6862370061,
+              "N_m": 2556438.868170028,
+              "H_EGM2008_m": 15.279999732971191,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.0,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000117",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000117",
+      "osm_source_id": "way/301319522",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000117-R001",
+      "name": "南校园建筑 117",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 6,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 6,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 20,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 6,
+            "building_cell": 18,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000118",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000118",
+      "osm_source_id": "way/301319523",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000118-R001",
+      "name": "南校园建筑 118",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "passes_perimeter_screen",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 8,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 1,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 7,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              21,
+              44
+            ],
+            [
+              21,
+              45
+            ],
+            [
+              21,
+              46
+            ],
+            [
+              22,
+              46
+            ],
+            [
+              23,
+              44
+            ],
+            [
+              23,
+              45
+            ],
+            [
+              23,
+              46
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.520000457763672,
+            "p10": 14.89200038909912,
+            "q1": 15.485000133514404,
+            "median": 16.780000686645508,
+            "q3": 17.030000686645508,
+            "p90": 17.460000228881835,
+            "max": 17.969999313354492,
+            "iqr": 1.5450005531311035,
+            "range": 3.4499988555908203
+          },
+          "failed_checks": [],
+          "valid_source_pixels": [
+            {
+              "row": 21,
+              "col": 44,
+              "E_m": 735179.1482365608,
+              "N_m": 2556439.315888207,
+              "H_EGM2008_m": 15.140000343322754,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 45,
+              "E_m": 735207.6102399703,
+              "N_m": 2556439.7636606735,
+              "H_EGM2008_m": 15.829999923706055,
+              "quadrant": "NE"
+            },
+            {
+              "row": 21,
+              "col": 46,
+              "E_m": 735236.0722472356,
+              "N_m": 2556440.2114874264,
+              "H_EGM2008_m": 14.520000457763672,
+              "quadrant": "NE"
+            },
+            {
+              "row": 22,
+              "col": 46,
+              "E_m": 735236.556376094,
+              "N_m": 2556409.4439571053,
+              "H_EGM2008_m": 16.940000534057617,
+              "quadrant": "SE"
+            },
+            {
+              "row": 23,
+              "col": 44,
+              "E_m": 735180.1162540271,
+              "N_m": 2556377.7808451396,
+              "H_EGM2008_m": 17.969999313354492,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 45,
+              "E_m": 735208.5783748035,
+              "N_m": 2556378.2286092727,
+              "H_EGM2008_m": 17.1200008392334,
+              "quadrant": "SE"
+            },
+            {
+              "row": 23,
+              "col": 46,
+              "E_m": 735237.0404994356,
+              "N_m": 2556378.6764276926,
+              "H_EGM2008_m": 16.780000686645508,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 19,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 3,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 16,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              20,
+              44
+            ],
+            [
+              20,
+              45
+            ],
+            [
+              21,
+              43
+            ],
+            [
+              21,
+              44
+            ],
+            [
+              21,
+              45
+            ],
+            [
+              21,
+              46
+            ],
+            [
+              21,
+              47
+            ],
+            [
+              22,
+              46
+            ],
+            [
+              22,
+              47
+            ],
+            [
+              23,
+              43
+            ],
+            [
+              23,
+              44
+            ],
+            [
+              23,
+              45
+            ],
+            [
+              23,
+              46
+            ],
+            [
+              23,
+              47
+            ],
+            [
+              24,
+              44
+            ],
+            [
+              24,
+              45
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.520000457763672,
+            "p10": 14.735000133514404,
+            "q1": 15.244999885559082,
+            "median": 16.074999809265137,
+            "q3": 16.940000534057617,
+            "p90": 17.545000076293945,
+            "max": 19.020000457763672,
+            "iqr": 1.6950006484985352,
+            "range": 4.5
+          },
+          "failed_checks": [],
+          "valid_source_pixels": [
+            {
+              "row": 20,
+              "col": 44,
+              "E_m": 735178.6642195538,
+              "N_m": 2556470.0834111036,
+              "H_EGM2008_m": 16.31999969482422,
+              "quadrant": "NW"
+            },
+            {
+              "row": 20,
+              "col": 45,
+              "E_m": 735207.1261642792,
+              "N_m": 2556470.531187736,
+              "H_EGM2008_m": 14.920000076293945,
+              "quadrant": "NE"
+            },
+            {
+              "row": 21,
+              "col": 43,
+              "E_m": 735150.6862370061,
+              "N_m": 2556438.868170028,
+              "H_EGM2008_m": 15.279999732971191,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 44,
+              "E_m": 735179.1482365608,
+              "N_m": 2556439.315888207,
+              "H_EGM2008_m": 15.140000343322754,
+              "quadrant": "NW"
+            },
+            {
+              "row": 21,
+              "col": 45,
+              "E_m": 735207.6102399703,
+              "N_m": 2556439.7636606735,
+              "H_EGM2008_m": 15.829999923706055,
+              "quadrant": "NE"
+            },
+            {
+              "row": 21,
+              "col": 46,
+              "E_m": 735236.0722472356,
+              "N_m": 2556440.2114874264,
+              "H_EGM2008_m": 14.520000457763672,
+              "quadrant": "NE"
+            },
+            {
+              "row": 21,
+              "col": 47,
+              "E_m": 735264.5342583542,
+              "N_m": 2556440.6593684666,
+              "H_EGM2008_m": 14.550000190734863,
+              "quadrant": "NE"
+            },
+            {
+              "row": 22,
+              "col": 46,
+              "E_m": 735236.556376094,
+              "N_m": 2556409.4439571053,
+              "H_EGM2008_m": 16.940000534057617,
+              "quadrant": "SE"
+            },
+            {
+              "row": 22,
+              "col": 47,
+              "E_m": 735265.0184458966,
+              "N_m": 2556409.8918339773,
+              "H_EGM2008_m": 16.940000534057617,
+              "quadrant": "SE"
+            },
+            {
+              "row": 23,
+              "col": 43,
+              "E_m": 735151.6541371059,
+              "N_m": 2556377.333135291,
+              "H_EGM2008_m": 19.020000457763672,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 44,
+              "E_m": 735180.1162540271,
+              "N_m": 2556377.7808451396,
+              "H_EGM2008_m": 17.969999313354492,
+              "quadrant": "SW"
+            },
+            {
+              "row": 23,
+              "col": 45,
+              "E_m": 735208.5783748035,
+              "N_m": 2556378.2286092727,
+              "H_EGM2008_m": 17.1200008392334,
+              "quadrant": "SE"
+            },
+            {
+              "row": 23,
+              "col": 46,
+              "E_m": 735237.0404994356,
+              "N_m": 2556378.6764276926,
+              "H_EGM2008_m": 16.780000686645508,
+              "quadrant": "SE"
+            },
+            {
+              "row": 23,
+              "col": 47,
+              "E_m": 735265.5026279212,
+              "N_m": 2556379.1243003975,
+              "H_EGM2008_m": 16.84000015258789,
+              "quadrant": "SE"
+            },
+            {
+              "row": 24,
+              "col": 44,
+              "E_m": 735180.6002544868,
+              "N_m": 2556347.0133249676,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "SW"
+            },
+            {
+              "row": 24,
+              "col": 45,
+              "E_m": 735209.0624339455,
+              "N_m": 2556347.4610849353,
+              "H_EGM2008_m": 15.420000076293945,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.7050008773803711,
+        "cross_radius_blockers": [],
+        "passing_radius_m": 35.0,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000119",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000119",
+      "osm_source_id": "way/301319524",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000119-R001",
+      "name": "南校园建筑 119",
+      "crosses_region_edge": true,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 7,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 5,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              48
+            ],
+            [
+              18,
+              49
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.039999961853027,
+            "p10": 14.042000007629394,
+            "q1": 14.045000076293945,
+            "median": 14.050000190734863,
+            "q3": 14.055000305175781,
+            "p90": 14.058000373840333,
+            "max": 14.0600004196167,
+            "iqr": 0.010000228881835938,
+            "range": 0.020000457763671875
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 48,
+              "E_m": 735291.543501538,
+              "N_m": 2556533.4099252094,
+              "H_EGM2008_m": 14.0600004196167,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 49,
+              "E_m": 735320.0053443119,
+              "N_m": 2556533.857927327,
+              "H_EGM2008_m": 14.039999961853027,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 16,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 9,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              15,
+              48
+            ],
+            [
+              16,
+              47
+            ],
+            [
+              17,
+              47
+            ],
+            [
+              18,
+              47
+            ],
+            [
+              18,
+              48
+            ],
+            [
+              18,
+              49
+            ],
+            [
+              18,
+              50
+            ],
+            [
+              19,
+              48
+            ],
+            [
+              19,
+              49
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 9.630000114440918,
+            "p10": 11.926000022888184,
+            "q1": 14.039999961853027,
+            "median": 14.09000015258789,
+            "q3": 14.1899995803833,
+            "p90": 14.506000328063966,
+            "max": 14.970000267028809,
+            "iqr": 0.14999961853027344,
+            "range": 5.340000152587891
+          },
+          "failed_checks": [
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 15,
+              "col": 48,
+              "E_m": 735290.090680084,
+              "N_m": 2556625.7125547985,
+              "H_EGM2008_m": 14.390000343322754,
+              "quadrant": "NW"
+            },
+            {
+              "row": 16,
+              "col": 47,
+              "E_m": 735262.1132378769,
+              "N_m": 2556594.497054529,
+              "H_EGM2008_m": 9.630000114440918,
+              "quadrant": "NW"
+            },
+            {
+              "row": 17,
+              "col": 47,
+              "E_m": 735262.5974530078,
+              "N_m": 2556563.7295155,
+              "H_EGM2008_m": 12.5,
+              "quadrant": "NW"
+            },
+            {
+              "row": 18,
+              "col": 47,
+              "E_m": 735263.0816626209,
+              "N_m": 2556532.96197738,
+              "H_EGM2008_m": 14.09000015258789,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 48,
+              "E_m": 735291.543501538,
+              "N_m": 2556533.4099252094,
+              "H_EGM2008_m": 14.0600004196167,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 49,
+              "E_m": 735320.0053443119,
+              "N_m": 2556533.857927327,
+              "H_EGM2008_m": 14.039999961853027,
+              "quadrant": "SE"
+            },
+            {
+              "row": 18,
+              "col": 50,
+              "E_m": 735348.4671909418,
+              "N_m": 2556534.305983733,
+              "H_EGM2008_m": 14.970000267028809,
+              "quadrant": "SE"
+            },
+            {
+              "row": 19,
+              "col": 48,
+              "E_m": 735292.0277643193,
+              "N_m": 2556502.6423838288,
+              "H_EGM2008_m": 14.1899995803833,
+              "quadrant": "SW"
+            },
+            {
+              "row": 19,
+              "col": 49,
+              "E_m": 735320.4896657792,
+              "N_m": 2556503.090381779,
+              "H_EGM2008_m": 14.180000305175781,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.039999961853027344,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000121",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000121",
+      "osm_source_id": "way/301319527",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000121-R001",
+      "name": "南校园建筑 121",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 8,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 5,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 20,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 13,
+            "building_cell": 12,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000126",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000126",
+      "osm_source_id": "way/301319536",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000126-R001",
+      "name": "南校园建筑 126",
+      "crosses_region_edge": true,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 7,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 5,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              23,
+              40
+            ],
+            [
+              23,
+              42
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 18.690000534057617,
+            "p10": 19.330000495910646,
+            "q1": 20.290000438690186,
+            "median": 21.890000343322754,
+            "q3": 23.490000247955322,
+            "p90": 24.450000190734862,
+            "max": 25.09000015258789,
+            "iqr": 3.1999998092651367,
+            "range": 6.399999618530273
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants",
+            "iqr_too_large",
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 23,
+              "col": 40,
+              "E_m": 735066.2678094575,
+              "N_m": 2556375.9903314607,
+              "H_EGM2008_m": 25.09000015258789,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 42,
+              "E_m": 735123.1920240369,
+              "N_m": 2556376.8854797287,
+              "H_EGM2008_m": 18.690000534057617,
+              "quadrant": "NE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 19,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 14,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 5,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              22,
+              40
+            ],
+            [
+              23,
+              40
+            ],
+            [
+              23,
+              42
+            ],
+            [
+              23,
+              43
+            ],
+            [
+              26,
+              41
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 16.799999237060547,
+            "p10": 17.555999755859375,
+            "q1": 18.690000534057617,
+            "median": 19.020000457763672,
+            "q3": 25.020000457763672,
+            "p90": 25.062000274658203,
+            "max": 25.09000015258789,
+            "iqr": 6.329999923706055,
+            "range": 8.290000915527344
+          },
+          "failed_checks": [
+            "iqr_too_large",
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 22,
+              "col": 40,
+              "E_m": 735065.7840382138,
+              "N_m": 2556406.7578358804,
+              "H_EGM2008_m": 25.020000457763672,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 40,
+              "E_m": 735066.2678094575,
+              "N_m": 2556375.9903314607,
+              "H_EGM2008_m": 25.09000015258789,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 42,
+              "E_m": 735123.1920240369,
+              "N_m": 2556376.8854797287,
+              "H_EGM2008_m": 18.690000534057617,
+              "quadrant": "NE"
+            },
+            {
+              "row": 23,
+              "col": 43,
+              "E_m": 735151.6541371059,
+              "N_m": 2556377.333135291,
+              "H_EGM2008_m": 19.020000457763672,
+              "quadrant": "NE"
+            },
+            {
+              "row": 26,
+              "col": 41,
+              "E_m": 735096.1813715168,
+              "N_m": 2556284.1353581497,
+              "H_EGM2008_m": 16.799999237060547,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE"
+          ]
+        },
+        "absolute_median_difference_m": 2.869999885559082,
+        "cross_radius_blockers": [
+          "medians_disagree"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000127",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000127",
+      "osm_source_id": "way/301319537",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000127-R001",
+      "name": "中大培训公寓",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 10,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 3,
+            "building_cell": 8,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 23,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 9,
+            "building_cell": 17,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000128",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000128",
+      "osm_source_id": "way/301319539",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000128-R001",
+      "name": "南校园建筑 128",
+      "crosses_region_edge": false,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "passes_perimeter_screen",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 6,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 4,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              19,
+              48
+            ],
+            [
+              20,
+              48
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.1899995803833,
+            "p10": 14.20199966430664,
+            "q1": 14.21999979019165,
+            "median": 14.25,
+            "q3": 14.28000020980835,
+            "p90": 14.29800033569336,
+            "max": 14.3100004196167,
+            "iqr": 0.06000041961669922,
+            "range": 0.12000083923339844
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 19,
+              "col": 48,
+              "E_m": 735292.0277643193,
+              "N_m": 2556502.6423838288,
+              "H_EGM2008_m": 14.1899995803833,
+              "quadrant": "NE"
+            },
+            {
+              "row": 20,
+              "col": 48,
+              "E_m": 735292.5120215822,
+              "N_m": 2556471.874843356,
+              "H_EGM2008_m": 14.3100004196167,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "SE"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 18,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 4,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 14,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              18,
+              45
+            ],
+            [
+              18,
+              46
+            ],
+            [
+              18,
+              47
+            ],
+            [
+              18,
+              48
+            ],
+            [
+              19,
+              45
+            ],
+            [
+              19,
+              48
+            ],
+            [
+              19,
+              49
+            ],
+            [
+              20,
+              45
+            ],
+            [
+              20,
+              48
+            ],
+            [
+              20,
+              49
+            ],
+            [
+              21,
+              45
+            ],
+            [
+              21,
+              46
+            ],
+            [
+              21,
+              47
+            ],
+            [
+              21,
+              48
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 13.609999656677246,
+            "p10": 14.069000339508056,
+            "q1": 14.182500123977661,
+            "median": 14.320000171661377,
+            "q3": 14.542500257492065,
+            "p90": 14.830000019073486,
+            "max": 15.829999923706055,
+            "iqr": 0.3600001335144043,
+            "range": 2.2200002670288086
+          },
+          "failed_checks": [],
+          "valid_source_pixels": [
+            {
+              "row": 18,
+              "col": 45,
+              "E_m": 735206.1579963478,
+              "N_m": 2556532.0662445854,
+              "H_EGM2008_m": 14.229999542236328,
+              "quadrant": "NW"
+            },
+            {
+              "row": 18,
+              "col": 46,
+              "E_m": 735234.6198275577,
+              "N_m": 2556532.514083838,
+              "H_EGM2008_m": 13.609999656677246,
+              "quadrant": "NW"
+            },
+            {
+              "row": 18,
+              "col": 47,
+              "E_m": 735263.0816626209,
+              "N_m": 2556532.96197738,
+              "H_EGM2008_m": 14.09000015258789,
+              "quadrant": "NE"
+            },
+            {
+              "row": 18,
+              "col": 48,
+              "E_m": 735291.543501538,
+              "N_m": 2556533.4099252094,
+              "H_EGM2008_m": 14.0600004196167,
+              "quadrant": "NE"
+            },
+            {
+              "row": 19,
+              "col": 45,
+              "E_m": 735206.6420830715,
+              "N_m": 2556501.298715707,
+              "H_EGM2008_m": 14.329999923706055,
+              "quadrant": "NW"
+            },
+            {
+              "row": 19,
+              "col": 48,
+              "E_m": 735292.0277643193,
+              "N_m": 2556502.6423838288,
+              "H_EGM2008_m": 14.1899995803833,
+              "quadrant": "NE"
+            },
+            {
+              "row": 19,
+              "col": 49,
+              "E_m": 735320.4896657792,
+              "N_m": 2556503.090381779,
+              "H_EGM2008_m": 14.180000305175781,
+              "quadrant": "NE"
+            },
+            {
+              "row": 20,
+              "col": 45,
+              "E_m": 735207.1261642792,
+              "N_m": 2556470.531187736,
+              "H_EGM2008_m": 14.920000076293945,
+              "quadrant": "SW"
+            },
+            {
+              "row": 20,
+              "col": 48,
+              "E_m": 735292.5120215822,
+              "N_m": 2556471.874843356,
+              "H_EGM2008_m": 14.3100004196167,
+              "quadrant": "SE"
+            },
+            {
+              "row": 20,
+              "col": 49,
+              "E_m": 735320.9739817274,
+              "N_m": 2556472.3228371385,
+              "H_EGM2008_m": 14.619999885559082,
+              "quadrant": "SE"
+            },
+            {
+              "row": 21,
+              "col": 45,
+              "E_m": 735207.6102399703,
+              "N_m": 2556439.7636606735,
+              "H_EGM2008_m": 15.829999923706055,
+              "quadrant": "SW"
+            },
+            {
+              "row": 21,
+              "col": 46,
+              "E_m": 735236.0722472356,
+              "N_m": 2556440.2114874264,
+              "H_EGM2008_m": 14.520000457763672,
+              "quadrant": "SW"
+            },
+            {
+              "row": 21,
+              "col": 47,
+              "E_m": 735264.5342583542,
+              "N_m": 2556440.6593684666,
+              "H_EGM2008_m": 14.550000190734863,
+              "quadrant": "SE"
+            },
+            {
+              "row": 21,
+              "col": 48,
+              "E_m": 735292.9962733268,
+              "N_m": 2556441.107303793,
+              "H_EGM2008_m": 14.510000228881836,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.07000017166137695,
+        "cross_radius_blockers": [],
+        "passing_radius_m": 60.0,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000133",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000133",
+      "osm_source_id": "way/301319552",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000133-R001",
+      "name": "南校园建筑 133",
+      "crosses_region_edge": true,
+      "risk_flags": [],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 13,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 9,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 4,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              15,
+              48
+            ],
+            [
+              18,
+              49
+            ],
+            [
+              18,
+              50
+            ],
+            [
+              18,
+              51
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.039999961853027,
+            "p10": 14.145000076293945,
+            "q1": 14.302500247955322,
+            "median": 14.680000305175781,
+            "q3": 15.050000190734863,
+            "p90": 15.194000053405762,
+            "max": 15.289999961853027,
+            "iqr": 0.747499942779541,
+            "range": 1.25
+          },
+          "failed_checks": [
+            "too_few_pixels"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 15,
+              "col": 48,
+              "E_m": 735290.090680084,
+              "N_m": 2556625.7125547985,
+              "H_EGM2008_m": 14.390000343322754,
+              "quadrant": "NW"
+            },
+            {
+              "row": 18,
+              "col": 49,
+              "E_m": 735320.0053443119,
+              "N_m": 2556533.857927327,
+              "H_EGM2008_m": 14.039999961853027,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 50,
+              "E_m": 735348.4671909418,
+              "N_m": 2556534.305983733,
+              "H_EGM2008_m": 14.970000267028809,
+              "quadrant": "SE"
+            },
+            {
+              "row": 18,
+              "col": 51,
+              "E_m": 735376.9290414283,
+              "N_m": 2556534.7540944275,
+              "H_EGM2008_m": 15.289999961853027,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 29,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 18,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 11,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              15,
+              47
+            ],
+            [
+              15,
+              48
+            ],
+            [
+              16,
+              47
+            ],
+            [
+              17,
+              47
+            ],
+            [
+              18,
+              48
+            ],
+            [
+              18,
+              49
+            ],
+            [
+              18,
+              50
+            ],
+            [
+              18,
+              51
+            ],
+            [
+              19,
+              49
+            ],
+            [
+              19,
+              50
+            ],
+            [
+              19,
+              51
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 9.630000114440918,
+            "p10": 12.5,
+            "q1": 13.96999979019165,
+            "median": 14.180000305175781,
+            "q3": 15.130000114440918,
+            "p90": 15.369999885559082,
+            "max": 15.760000228881836,
+            "iqr": 1.1600003242492676,
+            "range": 6.130000114440918
+          },
+          "failed_checks": [
+            "range_too_large"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 15,
+              "col": 47,
+              "E_m": 735261.6290172286,
+              "N_m": 2556625.2645944655,
+              "H_EGM2008_m": 13.899999618530273,
+              "quadrant": "NW"
+            },
+            {
+              "row": 15,
+              "col": 48,
+              "E_m": 735290.090680084,
+              "N_m": 2556625.7125547985,
+              "H_EGM2008_m": 14.390000343322754,
+              "quadrant": "NW"
+            },
+            {
+              "row": 16,
+              "col": 47,
+              "E_m": 735262.1132378769,
+              "N_m": 2556594.497054529,
+              "H_EGM2008_m": 9.630000114440918,
+              "quadrant": "SW"
+            },
+            {
+              "row": 17,
+              "col": 47,
+              "E_m": 735262.5974530078,
+              "N_m": 2556563.7295155,
+              "H_EGM2008_m": 12.5,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 48,
+              "E_m": 735291.543501538,
+              "N_m": 2556533.4099252094,
+              "H_EGM2008_m": 14.0600004196167,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 49,
+              "E_m": 735320.0053443119,
+              "N_m": 2556533.857927327,
+              "H_EGM2008_m": 14.039999961853027,
+              "quadrant": "SW"
+            },
+            {
+              "row": 18,
+              "col": 50,
+              "E_m": 735348.4671909418,
+              "N_m": 2556534.305983733,
+              "H_EGM2008_m": 14.970000267028809,
+              "quadrant": "SE"
+            },
+            {
+              "row": 18,
+              "col": 51,
+              "E_m": 735376.9290414283,
+              "N_m": 2556534.7540944275,
+              "H_EGM2008_m": 15.289999961853027,
+              "quadrant": "SE"
+            },
+            {
+              "row": 19,
+              "col": 49,
+              "E_m": 735320.4896657792,
+              "N_m": 2556503.090381779,
+              "H_EGM2008_m": 14.180000305175781,
+              "quadrant": "SW"
+            },
+            {
+              "row": 19,
+              "col": 50,
+              "E_m": 735348.9515710949,
+              "N_m": 2556503.538434016,
+              "H_EGM2008_m": 15.369999885559082,
+              "quadrant": "SE"
+            },
+            {
+              "row": 19,
+              "col": 51,
+              "E_m": 735377.4134802674,
+              "N_m": 2556503.986540542,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.5,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000138",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000138",
+      "osm_source_id": "way/301319563",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000138-R001",
+      "name": "计算中心",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 11,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 9,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              26,
+              52
+            ],
+            [
+              27,
+              52
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.760000228881836,
+            "p10": 15.770000171661376,
+            "q1": 15.785000085830688,
+            "median": 15.809999942779541,
+            "q3": 15.834999799728394,
+            "p90": 15.849999713897706,
+            "max": 15.859999656677246,
+            "iqr": 0.04999971389770508,
+            "range": 0.09999942779541016
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 26,
+              "col": 52,
+              "E_m": 735409.2667213837,
+              "N_m": 2556289.0618203823,
+              "H_EGM2008_m": 15.859999656677246,
+              "quadrant": "NW"
+            },
+            {
+              "row": 27,
+              "col": 52,
+              "E_m": 735409.7511747404,
+              "N_m": 2556258.294269589,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 24,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 20,
+            "water_cell": 3
+          },
+          "valid_native_pixels": 2,
+          "quadrants_occupied": 2,
+          "valid_indices_row_col_0_based": [
+            [
+              26,
+              52
+            ],
+            [
+              27,
+              52
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.760000228881836,
+            "p10": 15.770000171661376,
+            "q1": 15.785000085830688,
+            "median": 15.809999942779541,
+            "q3": 15.834999799728394,
+            "p90": 15.849999713897706,
+            "max": 15.859999656677246,
+            "iqr": 0.04999971389770508,
+            "range": 0.09999942779541016
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 26,
+              "col": 52,
+              "E_m": 735409.2667213837,
+              "N_m": 2556289.0618203823,
+              "H_EGM2008_m": 15.859999656677246,
+              "quadrant": "NW"
+            },
+            {
+              "row": 27,
+              "col": 52,
+              "E_m": 735409.7511747404,
+              "N_m": 2556258.294269589,
+              "H_EGM2008_m": 15.760000228881836,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NW",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.0,
+        "cross_radius_blockers": [],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000279",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000279",
+      "osm_source_id": "way/952731576",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000279-R001",
+      "name": "109 栋学五饭堂与宿舍",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "pending_xy_relationship",
+        "section_required",
+        "frozen_height_match_missing"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 10,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 3,
+            "building_cell": 7,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 24,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 8,
+            "building_cell": 15,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 1,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              23,
+              53
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.600000381469727,
+            "p10": 15.600000381469727,
+            "q1": 15.600000381469727,
+            "median": 15.600000381469727,
+            "q3": 15.600000381469727,
+            "p90": 15.600000381469727,
+            "max": 15.600000381469727,
+            "iqr": 0.0,
+            "range": 0.0
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 23,
+              "col": 53,
+              "E_m": 735436.2754798117,
+              "N_m": 2556381.812676629,
+              "H_EGM2008_m": 15.600000381469727,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000280",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000280",
+      "osm_source_id": "way/952731604",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000280-R001",
+      "name": "五月餐厅",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 10,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 2,
+            "building_cell": 8,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 23,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 6,
+            "building_cell": 16,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 1,
+          "quadrants_occupied": 1,
+          "valid_indices_row_col_0_based": [
+            [
+              23,
+              53
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 15.600000381469727,
+            "p10": 15.600000381469727,
+            "q1": 15.600000381469727,
+            "median": 15.600000381469727,
+            "q3": 15.600000381469727,
+            "p90": 15.600000381469727,
+            "max": 15.600000381469727,
+            "iqr": 0.0,
+            "range": 0.0
+          },
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 23,
+              "col": 53,
+              "E_m": 735436.2754798117,
+              "N_m": 2556381.812676629,
+              "H_EGM2008_m": 15.600000381469727,
+              "quadrant": "NW"
+            }
+          ],
+          "quadrants": [
+            "NW"
+          ]
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000281",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000281",
+      "osm_source_id": "way/977869352",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000281-R001",
+      "name": "南校园建筑 281",
+      "crosses_region_edge": true,
+      "risk_flags": [
+        "pending_xy_relationship",
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "hold_due_to_insufficient_or_inconsistent_support",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 14,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 9,
+            "building_cell": 11,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 31,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 19,
+            "building_cell": 19,
+            "water_cell": 0
+          },
+          "valid_native_pixels": 0,
+          "quadrants_occupied": 0,
+          "valid_indices_row_col_0_based": [],
+          "sample_egm2008_m": null,
+          "failed_checks": [
+            "too_few_pixels",
+            "too_few_quadrants"
+          ],
+          "valid_source_pixels": [],
+          "quadrants": []
+        },
+        "absolute_median_difference_m": null,
+        "cross_radius_blockers": [
+          "too_few_nearby_pixels"
+        ],
+        "passing_radius_m": null,
+        "status": "diagnostic_only"
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000295",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000295",
+      "osm_source_id": "relation/4005807",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000295-R001",
+      "name": "熊德龙学生活动中心",
+      "crosses_region_edge": false,
+      "risk_flags": [
+        "gba_height_review"
+      ],
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "sampling_screen": "passes_perimeter_screen",
+      "sampling": {
+        "inner": {
+          "radius_m": 35.0,
+          "centers_in_exterior_ring": 11,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 4,
+            "water_cell": 3
+          },
+          "valid_native_pixels": 4,
+          "quadrants_occupied": 3,
+          "valid_indices_row_col_0_based": [
+            [
+              22,
+              51
+            ],
+            [
+              23,
+              49
+            ],
+            [
+              23,
+              52
+            ],
+            [
+              24,
+              49
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.979999542236328,
+            "p10": 15.00099973678589,
+            "q1": 15.03250002861023,
+            "median": 15.264999866485596,
+            "q3": 15.529999732971191,
+            "p90": 15.620000076293945,
+            "max": 15.680000305175781,
+            "iqr": 0.4974997043609619,
+            "range": 0.7000007629394531
+          },
+          "failed_checks": [
+            "too_few_pixels"
+          ],
+          "valid_source_pixels": [
+            {
+              "row": 22,
+              "col": 51,
+              "E_m": 735378.8667636627,
+              "N_m": 2556411.6838843296,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "NE"
+            },
+            {
+              "row": 23,
+              "col": 49,
+              "E_m": 735322.4268964576,
+              "N_m": 2556380.0202086642,
+              "H_EGM2008_m": 15.680000305175781,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 52,
+              "E_m": 735407.8133281872,
+              "N_m": 2556381.3644782086,
+              "H_EGM2008_m": 15.050000190734863,
+              "quadrant": "NE"
+            },
+            {
+              "row": 24,
+              "col": 49,
+              "E_m": 735322.9111903296,
+              "N_m": 2556349.252667656,
+              "H_EGM2008_m": 14.979999542236328,
+              "quadrant": "SW"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SW"
+          ]
+        },
+        "outer": {
+          "radius_m": 60.0,
+          "centers_in_exterior_ring": 24,
+          "excluded_flags_may_overlap": {
+            "invalid": 0,
+            "outside_campus_cell": 0,
+            "building_cell": 8,
+            "water_cell": 6
+          },
+          "valid_native_pixels": 10,
+          "quadrants_occupied": 4,
+          "valid_indices_row_col_0_based": [
+            [
+              22,
+              49
+            ],
+            [
+              22,
+              50
+            ],
+            [
+              22,
+              51
+            ],
+            [
+              23,
+              48
+            ],
+            [
+              23,
+              49
+            ],
+            [
+              23,
+              52
+            ],
+            [
+              23,
+              53
+            ],
+            [
+              24,
+              48
+            ],
+            [
+              24,
+              49
+            ],
+            [
+              26,
+              52
+            ]
+          ],
+          "sample_egm2008_m": {
+            "min": 14.59000015258789,
+            "p10": 14.940999603271484,
+            "q1": 15.15750002861023,
+            "median": 15.640000343322754,
+            "q3": 15.819999694824219,
+            "p90": 16.70800018310547,
+            "max": 16.959999084472656,
+            "iqr": 0.6624996662139893,
+            "range": 2.3699989318847656
+          },
+          "failed_checks": [],
+          "valid_source_pixels": [
+            {
+              "row": 22,
+              "col": 49,
+              "E_m": 735321.9425970665,
+              "N_m": 2556410.787750581,
+              "H_EGM2008_m": 14.59000015258789,
+              "quadrant": "NW"
+            },
+            {
+              "row": 22,
+              "col": 50,
+              "E_m": 735350.4046784362,
+              "N_m": 2556411.235790312,
+              "H_EGM2008_m": 15.699999809265137,
+              "quadrant": "NW"
+            },
+            {
+              "row": 22,
+              "col": 51,
+              "E_m": 735378.8667636627,
+              "N_m": 2556411.6838843296,
+              "H_EGM2008_m": 15.479999542236328,
+              "quadrant": "NE"
+            },
+            {
+              "row": 23,
+              "col": 48,
+              "E_m": 735293.9647602608,
+              "N_m": 2556379.5722273877,
+              "H_EGM2008_m": 16.959999084472656,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 49,
+              "E_m": 735322.4268964576,
+              "N_m": 2556380.0202086642,
+              "H_EGM2008_m": 15.680000305175781,
+              "quadrant": "NW"
+            },
+            {
+              "row": 23,
+              "col": 52,
+              "E_m": 735407.8133281872,
+              "N_m": 2556381.3644782086,
+              "H_EGM2008_m": 15.050000190734863,
+              "quadrant": "NE"
+            },
+            {
+              "row": 23,
+              "col": 53,
+              "E_m": 735436.2754798117,
+              "N_m": 2556381.812676629,
+              "H_EGM2008_m": 15.600000381469727,
+              "quadrant": "NE"
+            },
+            {
+              "row": 24,
+              "col": 48,
+              "E_m": 735294.4489954503,
+              "N_m": 2556348.8046905473,
+              "H_EGM2008_m": 16.68000030517578,
+              "quadrant": "SW"
+            },
+            {
+              "row": 24,
+              "col": 49,
+              "E_m": 735322.9111903296,
+              "N_m": 2556349.252667656,
+              "H_EGM2008_m": 14.979999542236328,
+              "quadrant": "SW"
+            },
+            {
+              "row": 26,
+              "col": 52,
+              "E_m": 735409.2667213837,
+              "N_m": 2556289.0618203823,
+              "H_EGM2008_m": 15.859999656677246,
+              "quadrant": "SE"
+            }
+          ],
+          "quadrants": [
+            "NE",
+            "NW",
+            "SE",
+            "SW"
+          ]
+        },
+        "absolute_median_difference_m": 0.3750004768371582,
+        "cross_radius_blockers": [],
+        "passing_radius_m": 60.0,
+        "status": "diagnostic_only"
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000139",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000139",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000139-R001",
+  "osm_id": "way/301319566",
+  "role": "preview_massing_unapproved_source_height",
+  "nominal_relative_display_height_m": 6.794,
+  "height_display_method": "gba_candidate",
+  "height_evidence_ids": [
+    "SYSU-SC-DRAFT-HEIGHT-000149"
+  ],
+  "source_record_ids": [
+    "SRC/gba_v01/osm/301319566",
+    "SRC/osm_v01/way/301319566"
+  ],
+  "true_base_H_m": null,
+  "true_height_m": null,
+  "profile_approved": false,
+  "base_mode": "balanced_platform",
+  "original_outline_shown_in_main": true,
+  "alternate_reference": false,
+  "display_ground_contact_range_m": [
+    22.290892524426237,
+    22.290892524426244
+  ],
+  "display_roof_z_m": 29.08489252442624,
+  "display_outline_area_m2": 322.39503891937943,
+  "contact_plan_area_error_m2": 0.0,
+  "analytical_contact_max_error_m": 3.552713678800501e-15,
+  "name": "陈寅恪故居",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "frozen_plan": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          156.81290202238597,
+          -34.89472112804651
+        ],
+        [
+          181.89258140034508,
+          -40.15084121003747
+        ],
+        [
+          179.27780094568152,
+          -52.45643063355237
+        ],
+        [
+          154.2085232861573,
+          -47.21121979644522
+        ],
+        [
+          156.81290202238597,
+          -34.89472112804651
+        ]
+      ]
+    ]
+  },
+  "frozen_plan_area_m2": 322.39503891937943,
+  "frozen_source_ids": [
+    "SRC/gba_v01/osm/301319566",
+    "SRC/osm_v01/way/301319566",
+    "SYSU-SC-DRAFT-GEOM-000139-R001",
+    "V01/校园显示地形"
+  ],
+  "context_terrain": "terrain_input.json.gz",
+  "nearby_buildings": [],
+  "nearby_roads": [
+    {
+      "osm_id": "way/300949472",
+      "name": null,
+      "geometry_local": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            190.6668868693523,
+            -126.9501006375067
+          ],
+          [
+            196.92561913002282,
+            -93.48167330538854
+          ],
+          [
+            213.01765028736554,
+            -7.499136528000236
+          ]
+        ]
+      }
+    },
+    {
+      "osm_id": "way/301016516",
+      "name": null,
+      "geometry_local": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            123.02912101417314,
+            -131.85751306684688
+          ],
+          [
+            132.9413687363267,
+            -81.08166838483885
+          ],
+          [
+            149.45562780485488,
+            3.489284561481327
+          ],
+          [
+            155.25509206810966,
+            34.878698867280036
+          ]
+        ]
+      }
+    }
+  ]
+}

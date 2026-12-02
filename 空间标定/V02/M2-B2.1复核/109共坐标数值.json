@@ -1,0 +1,184 @@
+{
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000279",
+  "grouping_status": "provisional",
+  "relationships": [
+    {
+      "relationship_id": "B1/109/possible-stack",
+      "subject_entity_id": null,
+      "subject_part_id": "SYSU-SC-DRAFT-PART-000279",
+      "object_entity_id": null,
+      "object_part_id": "SYSU-SC-DRAFT-PART-000062",
+      "relationship_kind": "vertical_stack",
+      "source_record_id": "SRC/research_v02/109-roof",
+      "review_status": "pending",
+      "reviewer": null,
+      "notes": "假设宿舍在上、餐饮在下。实际楼层界面和竖向范围需剖面核实。",
+      "details_json": "{\"dorm_fully_within_canteen\":true,\"intersection_m2\":915.6685153023972,\"iou\":0.5054025447820383}"
+    },
+    {
+      "relationship_id": "B1/109/same-entity",
+      "subject_entity_id": null,
+      "subject_part_id": "SYSU-SC-DRAFT-PART-000279",
+      "object_entity_id": null,
+      "object_part_id": "SYSU-SC-DRAFT-PART-000062",
+      "relationship_kind": "same_entity",
+      "source_record_id": "SRC/campus_net/109",
+      "review_status": "pending",
+      "reviewer": null,
+      "notes": "同一校内栋号包含餐饮和宿舍。两个 OSM 来源面的实体归属仍需竣工图确认。",
+      "details_json": "{}"
+    }
+  ],
+  "parts": [
+    {
+      "name": "109 栋学五饭堂",
+      "part_id": "SYSU-SC-DRAFT-PART-000279",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000279-R001",
+      "display_height_m": 7.159792,
+      "display_z_m": [
+        0.0,
+        7.159791946411133
+      ]
+    },
+    {
+      "name": "109 栋宿舍部件",
+      "part_id": "SYSU-SC-DRAFT-PART-000062",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000062-R001",
+      "display_height_m": 20.473,
+      "display_z_m": [
+        0.0,
+        20.472999572753906
+      ]
+    }
+  ],
+  "gis_overlap": {
+    "a_area_m2": 1811.7607929680912,
+    "b_area_m2": 915.6685153023973,
+    "intersection_m2": 915.6685153023972,
+    "iou": 0.5054025447820383,
+    "symmetric_difference_m2": 896.0922776656946,
+    "hausdorff_boundary_m": 12.686278698089948,
+    "centroid_shift_m": 1.4649726315370384,
+    "a": {
+      "polygon_type": "Polygon",
+      "components": 1,
+      "inner_rings": 0,
+      "boundary_vertices": 4
+    },
+    "b": {
+      "polygon_type": "Polygon",
+      "components": 1,
+      "inner_rings": 0,
+      "boundary_vertices": 8
+    }
+  },
+  "mesh_overlap": {
+    "a_area_m2": 1811.760837103775,
+    "b_area_m2": 915.6685067305908,
+    "intersection_m2": 915.6685067305908,
+    "iou": 0.5054025277388986,
+    "symmetric_difference_m2": 896.092330373184,
+    "hausdorff_boundary_m": 12.686281604097262,
+    "centroid_shift_m": 1.4649703959795868,
+    "a": {
+      "polygon_type": "Polygon",
+      "components": 1,
+      "inner_rings": 0,
+      "boundary_vertices": 4
+    },
+    "b": {
+      "polygon_type": "Polygon",
+      "components": 1,
+      "inner_rings": 0,
+      "boundary_vertices": 8
+    }
+  },
+  "gis_dorm_coverage_ratio": 0.9999999999999999,
+  "mesh_dorm_coverage_ratio": 1.0,
+  "registered_physical_vertical_extents": {
+    "SYSU-SC-DRAFT-PART-000279": [],
+    "SYSU-SC-DRAFT-PART-000062": []
+  },
+  "camera": {
+    "camera_target_in_original_blender_world": [
+      694.4442138671875,
+      -4.227313995361328,
+      10.236499786376953
+    ],
+    "ortho_scale_m": 78.12213134765625,
+    "resolution_px": [
+      900,
+      680
+    ],
+    "original_part_transforms_retained": true,
+    "vertical_hypothesis": "同基底试显诊断。楼栋竖向关系仍待核。",
+    "views": {
+      "top": {
+        "camera_matrix_world": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            694.4442138671875
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -4.227313995361328
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            310.23651123046875
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "images": {
+          "food": "109_top_food.png",
+          "dorm": "109_top_dorm.png",
+          "both": "109_top_both.png"
+        }
+      },
+      "oblique": {
+        "camera_matrix_world": [
+          [
+            0.8232128024101257,
+            -0.3337518572807312,
+            0.459271639585495,
+            832.2257080078125
+          ],
+          [
+            0.5677329897880554,
+            0.48394015431404114,
+            -0.6659439206123352,
+            -204.01046752929688
+          ],
+          [
+            -1.3576670454540363e-08,
+            0.8089571595191956,
+            0.5878676176071167,
+            186.59678649902344
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "images": {
+          "food": "109_oblique_food.png",
+          "dorm": "109_oblique_dorm.png",
+          "both": "109_oblique_both.png"
+        }
+      }
+    }
+  }
+}

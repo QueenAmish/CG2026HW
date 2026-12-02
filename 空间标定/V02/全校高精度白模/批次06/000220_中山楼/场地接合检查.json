@@ -1,0 +1,48 @@
+{
+  "reopened_model_sha256": "7e329f21cbb03e362e3940a7e4a3aa6810f5407b4a828abaf544d872d6ac274e",
+  "coordinate_note": "EPSG:32649 local V01 world XY. Conservative owner mesh hulls from reopened files.",
+  "comparisons": {
+    "486": {
+      "model_file_sha256": "7347ae5d5bb1d4c9ba84aeabe425f7016975c3085087fb0c78a1ba7ef84eac7f",
+      "frozen_footprint_distance_m": 39.452282385934396,
+      "reopened_474_shell_to_reopened_neighbour_m": 32.58963788149105,
+      "reopened_474_approach_to_reopened_neighbour_m": 36.711250523984575,
+      "conservative_shell_overlap_m2": 0.0,
+      "conservative_approach_overlap_m2": 0.0
+    },
+    "487": {
+      "model_file_sha256": "ee8a848c474f816a107e2ded449424b269ab0a8ac128f85d6e2c5001a3bd3f76",
+      "frozen_footprint_distance_m": 51.694420625652675,
+      "reopened_474_shell_to_reopened_neighbour_m": 51.45289399172416,
+      "reopened_474_approach_to_reopened_neighbour_m": 46.57888294751566,
+      "conservative_shell_overlap_m2": 0.0,
+      "conservative_approach_overlap_m2": 0.0
+    }
+  },
+  "entrances": {
+    "east": {
+      "spacing_m": 0.055925925925925934,
+      "tested_samples": 406,
+      "maximum_change_m": 0.1761608123779297,
+      "missing_support_samples": 0
+    },
+    "north": {
+      "spacing_m": 0.05599078341013826,
+      "tested_samples": 218,
+      "maximum_change_m": 0.14249229431152344,
+      "missing_support_samples": 0
+    },
+    "south": {
+      "spacing_m": 0.055984251968503936,
+      "tested_samples": 255,
+      "maximum_change_m": 0.17889022827148438,
+      "missing_support_samples": 0
+    }
+  },
+  "comparison_excludes": [
+    "display-terrain context",
+    "shared campus road display bands",
+    "unmodeled underground parking"
+  ],
+  "site_geodesic_note": "Exterior hardscape and road surfaces follow the frozen terrain planes. Local stairs and understructure use independent solids."
+}

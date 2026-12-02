@@ -1,0 +1,1397 @@
+{
+  "status": "research_evidence_unapproved",
+  "date": "2026-12-01",
+  "frozen_baseline": {
+    "match_file": "osm_gba_matches_v01.json",
+    "file_sha256": "9c77822053899f3626dbf9c296481c9081318f50645e2cea5320f3c1212df354",
+    "canonical_records_sha256": "009a19748bb7459c119cd2a5e19038059e4b2aeecf92f4a2fca89c3d7c79757b",
+    "counts": {
+      "osm": 296,
+      "gba": 343,
+      "eligible_pairs": 289,
+      "matched": 288,
+      "unknown": 8
+    },
+    "blend_sha256": "0fbb86652e36823180f700113a203f6d7e5b02b12854a827bd030c40cc95562d"
+  },
+  "source_data": {
+    "cmab_guangdong": {
+      "release_v2_doi": "10.6084/m9.figshare.27992417.v2",
+      "release_v2_file_id": 51085214,
+      "v2_archive_md5_published": "3bb0c9fa8fdd55bb2def8a8b4ec719cc",
+      "release_v7_doi": "10.6084/m9.figshare.27992417.v7",
+      "release_v7_file_id": 53670575,
+      "v7_archive_md5_published": "749451948dcadc24f60527f924659738",
+      "license": "CC BY 4.0",
+      "v7_shapefile_headers_examined": 147,
+      "v7_members_read": [
+        {
+          "name": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+          "raw_crs": "EPSG:3857",
+          "fields": [
+            "merged_id",
+            "Height",
+            "Function",
+            "Age",
+            "Quality",
+            "Structure",
+            "Style"
+          ],
+          "window_count": 687
+        },
+        {
+          "name": "广东省/processed_zhusanjiaosan20220407_all.shp",
+          "raw_crs": "EPSG:3857",
+          "fields": [
+            "merged_id",
+            "Height",
+            "Function",
+            "Age",
+            "Quality",
+            "Structure",
+            "Style"
+          ],
+          "window_count": 0
+        }
+      ],
+      "v2_v7_window_comparison": {
+        "v2_records": 687,
+        "v7_records": 687,
+        "shared_ids": 687,
+        "exact_height_same_count": 687,
+        "changed_area_threshold_0_001_m2": 0,
+        "changed_area_examples": [],
+        "v2_only": 0,
+        "v7_only": 0
+      }
+    },
+    "globfp_2264": {
+      "release_doi": "10.6084/m9.figshare.28904453.v4",
+      "license": "CC BY 4.0",
+      "height_reference_year": 2020,
+      "official_grid_index": "https://zenodo.org/records/15487006",
+      "grid_id": 2264,
+      "grid_bounds_crs84": [
+        112.5,
+        22.5,
+        113.75,
+        23.75
+      ],
+      "file": "2264_112.5_22.5_113.75_23.75_guangdongCN.zip",
+      "file_id": 54101540,
+      "md5_download_verified": "00f97cf17bb6f4276a9ade92d9df0e6c",
+      "source_crs": "EPSG:4326",
+      "fields": [
+        "Height",
+        "id"
+      ],
+      "tile_feature_count": 3671859,
+      "window_feature_count": 2178
+    },
+    "cnbh": {
+      "publication": "https://zenodo.org/records/7827315",
+      "file": "CNBH10m_X113Y23.tif",
+      "file_md5_published": "92d04d45acc9f7b097a71c4fc8e96687",
+      "license": "CC BY 4.0",
+      "height_reference_year": 2020,
+      "source_crs": "EPSG:32649",
+      "pixel_m": 10,
+      "window": [
+        13220,
+        10039,
+        180,
+        141
+      ],
+      "total_window_cells": 25380,
+      "finite_positive_window_cells": 13129,
+      "window_sha256": "550e8efa6eeebb5e07ef3a953de546e1582677e0abd2c6d91fa704b1a6ddb70f",
+      "method": "Area-weighted quantiles of finite positive source pixels intersecting each current polygon. Context only."
+    }
+  },
+  "vector_screen": {
+    "bounds_wgs84": [
+      113.284,
+      23.0935,
+      113.301,
+      23.1057
+    ],
+    "area_crs": "EPSG:32649",
+    "iou_min": 0.5,
+    "near_search_m": 18,
+    "passing_requires_positive_height": true,
+    "owner_comparison_features": 296,
+    "cmab_v7_target_records_passing": 1,
+    "globfp_target_records_passing": 0
+  },
+  "targets": [
+    {
+      "osm_source_id": "way/301319465",
+      "label": "英东田径场南缘西段",
+      "height_measured_m": null,
+      "approved_for_blockout": false,
+      "building_evidence": null,
+      "cmab_v7_screen": {
+        "top5": [
+          {
+            "source_key": "109805",
+            "height_m": 16.338522822768425,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 3.057,
+            "source_area_m2": 253.005,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "94190",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": []
+          }
+        ],
+        "positive_area_intersections": 0,
+        "passing_count": 0
+      },
+      "globfp_2264_screen": {
+        "top5": [
+          {
+            "source_key": "2264/fid/1570199",
+            "height_m": 13.868591999999992,
+            "iou": 0.05342,
+            "target_cover": 0.10421,
+            "source_cover": 0.09878,
+            "overlap_m2": 38.592,
+            "distance_m": 0.0,
+            "source_area_m2": 390.68,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "13.868591999999992",
+              "id": "1042100.0"
+            },
+            "owners": [
+              {
+                "id": "way/301319465",
+                "iou": 0.05342,
+                "target_cover": 0.10421,
+                "source_cover": 0.09878
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1570197",
+            "height_m": 8.597791999999998,
+            "iou": 0.01905,
+            "target_cover": 0.03551,
+            "source_cover": 0.03945,
+            "overlap_m2": 13.152,
+            "distance_m": 0.0,
+            "source_area_m2": 333.331,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "8.597791999999998",
+              "id": "1042080.0"
+            },
+            "owners": [
+              {
+                "id": "way/301319525",
+                "iou": 0.41492,
+                "target_cover": 0.5993,
+                "source_cover": 0.57422
+              },
+              {
+                "id": "way/301319465",
+                "iou": 0.01905,
+                "target_cover": 0.03551,
+                "source_cover": 0.03945
+              }
+            ]
+          }
+        ],
+        "positive_area_intersections": 2,
+        "passing_count": 0
+      },
+      "cnbh_context": {
+        "osm": "way/301319465",
+        "area_m2": 370.332,
+        "positive_cells": 4,
+        "positive_centers": 0,
+        "nan_or_nonpositive_cells": 10,
+        "positive_area_fraction": 0.36889,
+        "min_m": 17.9153,
+        "p10_m": 17.9153,
+        "area_weighted_median_m": 19.6695,
+        "p90_m": 21.4788,
+        "max_m": 21.4788,
+        "area_weighted_mean_m": 19.5632
+      },
+      "status": "height_unresolved"
+    },
+    {
+      "osm_source_id": "way/301319479",
+      "label": "英东田径场南缘东段",
+      "height_measured_m": null,
+      "approved_for_blockout": false,
+      "building_evidence": null,
+      "cmab_v7_screen": {
+        "top5": [
+          {
+            "source_key": "109805",
+            "height_m": 16.338522822768425,
+            "iou": 0.01293,
+            "target_cover": 0.02091,
+            "source_cover": 0.03274,
+            "overlap_m2": 8.284,
+            "distance_m": 0.0,
+            "source_area_m2": 253.005,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "94190",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": [
+              {
+                "id": "way/301319525",
+                "iou": 0.65294,
+                "target_cover": 0.70794,
+                "source_cover": 0.89366
+              },
+              {
+                "id": "way/301319479",
+                "iou": 0.01293,
+                "target_cover": 0.02091,
+                "source_cover": 0.03274
+              }
+            ]
+          }
+        ],
+        "positive_area_intersections": 1,
+        "passing_count": 0
+      },
+      "globfp_2264_screen": {
+        "top5": [
+          {
+            "source_key": "2264/fid/1570198",
+            "height_m": 18.31559199999999,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 0.235,
+            "source_area_m2": 361.619,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "18.31559199999999",
+              "id": "1042090.0"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "2264/fid/1570197",
+            "height_m": 8.597791999999998,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 1.124,
+            "source_area_m2": 333.331,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "8.597791999999998",
+              "id": "1042080.0"
+            },
+            "owners": []
+          }
+        ],
+        "positive_area_intersections": 0,
+        "passing_count": 0
+      },
+      "cnbh_context": {
+        "osm": "way/301319479",
+        "area_m2": 396.218,
+        "positive_cells": 9,
+        "positive_centers": 3,
+        "nan_or_nonpositive_cells": 4,
+        "positive_area_fraction": 0.73677,
+        "min_m": 17.2787,
+        "p10_m": 17.2787,
+        "area_weighted_median_m": 17.5482,
+        "p90_m": 18.4048,
+        "max_m": 18.4048,
+        "area_weighted_mean_m": 17.6624
+      },
+      "status": "height_unresolved"
+    },
+    {
+      "osm_source_id": "way/301319525",
+      "label": "英东田径场南缘中段",
+      "height_measured_m": null,
+      "approved_for_blockout": false,
+      "building_evidence": null,
+      "cmab_v7_screen": {
+        "top5": [
+          {
+            "source_key": "109805",
+            "height_m": 16.338522822768425,
+            "iou": 0.65294,
+            "target_cover": 0.70794,
+            "source_cover": 0.89366,
+            "overlap_m2": 226.101,
+            "distance_m": 0.0,
+            "source_area_m2": 253.005,
+            "passing_iou_with_positive_height": true,
+            "other_attributes": {
+              "fid": "94190",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": [
+              {
+                "id": "way/301319525",
+                "iou": 0.65294,
+                "target_cover": 0.70794,
+                "source_cover": 0.89366
+              },
+              {
+                "id": "way/301319479",
+                "iou": 0.01293,
+                "target_cover": 0.02091,
+                "source_cover": 0.03274
+              }
+            ]
+          }
+        ],
+        "positive_area_intersections": 1,
+        "passing_count": 1
+      },
+      "globfp_2264_screen": {
+        "top5": [
+          {
+            "source_key": "2264/fid/1570197",
+            "height_m": 8.597791999999998,
+            "iou": 0.41492,
+            "target_cover": 0.5993,
+            "source_cover": 0.57422,
+            "overlap_m2": 191.404,
+            "distance_m": 0.0,
+            "source_area_m2": 333.331,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "8.597791999999998",
+              "id": "1042080.0"
+            },
+            "owners": [
+              {
+                "id": "way/301319525",
+                "iou": 0.41492,
+                "target_cover": 0.5993,
+                "source_cover": 0.57422
+              },
+              {
+                "id": "way/301319465",
+                "iou": 0.01905,
+                "target_cover": 0.03551,
+                "source_cover": 0.03945
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1570198",
+            "height_m": 18.31559199999999,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 0.222,
+            "source_area_m2": 361.619,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "18.31559199999999",
+              "id": "1042090.0"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "2264/fid/1570199",
+            "height_m": 13.868591999999992,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 2.108,
+            "source_area_m2": 390.68,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "13.868591999999992",
+              "id": "1042100.0"
+            },
+            "owners": []
+          }
+        ],
+        "positive_area_intersections": 1,
+        "passing_count": 0
+      },
+      "cnbh_context": {
+        "osm": "way/301319525",
+        "area_m2": 319.378,
+        "positive_cells": 6,
+        "positive_centers": 4,
+        "nan_or_nonpositive_cells": 0,
+        "positive_area_fraction": 1.0,
+        "min_m": 16.9615,
+        "p10_m": 16.9615,
+        "area_weighted_median_m": 17.577,
+        "p90_m": 17.9153,
+        "max_m": 17.9153,
+        "area_weighted_mean_m": 17.508
+      },
+      "status": "pending_estimated_height_candidate"
+    },
+    {
+      "osm_source_id": "way/952731576",
+      "label": "109栋学五饭堂",
+      "height_measured_m": null,
+      "approved_for_blockout": false,
+      "building_evidence": {
+        "canteen_service_floors": [
+          1,
+          2
+        ],
+        "state": "official_use_description",
+        "source": "https://zwc.sysu.edu.cn/article/219"
+      },
+      "cmab_v7_screen": {
+        "top5": [
+          {
+            "source_key": "111470",
+            "height_m": 15.427974433185094,
+            "iou": 0.2551,
+            "target_cover": 0.25519,
+            "source_cover": 0.99855,
+            "overlap_m2": 462.348,
+            "distance_m": 0.0,
+            "source_area_m2": 463.021,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "95538",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": [
+              {
+                "id": "way/952731576",
+                "iou": 0.2551,
+                "target_cover": 0.25519,
+                "source_cover": 0.99855
+              },
+              {
+                "id": "way/301183606",
+                "iou": 0.12694,
+                "target_cover": 0.1696,
+                "source_cover": 0.3354
+              }
+            ]
+          },
+          {
+            "source_key": "111467",
+            "height_m": 14.865895575433864,
+            "iou": 0.08643,
+            "target_cover": 0.12583,
+            "source_cover": 0.21631,
+            "overlap_m2": 227.967,
+            "distance_m": 0.0,
+            "source_area_m2": 1053.909,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "95535",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Residence"
+            },
+            "owners": [
+              {
+                "id": "way/952731604",
+                "iou": 0.28701,
+                "target_cover": 0.66464,
+                "source_cover": 0.33561
+              },
+              {
+                "id": "way/952731576",
+                "iou": 0.08643,
+                "target_cover": 0.12583,
+                "source_cover": 0.21631
+              },
+              {
+                "id": "way/301183606",
+                "iou": 0.0659,
+                "target_cover": 0.13298,
+                "source_cover": 0.11554
+              }
+            ]
+          },
+          {
+            "source_key": "111468",
+            "height_m": 7.533344813375924,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 3.156,
+            "source_area_m2": 374.164,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "95536",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "111471",
+            "height_m": 25.613130936898035,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 8.282,
+            "source_area_m2": 197.558,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "95539",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Residence"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "111472",
+            "height_m": 7.379688585835942,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 15.196,
+            "source_area_m2": 539.342,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "95540",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": []
+          }
+        ],
+        "positive_area_intersections": 2,
+        "passing_count": 0
+      },
+      "globfp_2264_screen": {
+        "top5": [
+          {
+            "source_key": "2264/fid/1569834",
+            "height_m": 22.481292000000007,
+            "iou": 0.21019,
+            "target_cover": 0.21019,
+            "source_cover": 1.0,
+            "overlap_m2": 380.82,
+            "distance_m": 0.0,
+            "source_area_m2": 380.82,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "22.481292000000007",
+              "id": "1046910.0"
+            },
+            "owners": [
+              {
+                "id": "way/301183606",
+                "iou": 0.21548,
+                "target_cover": 0.25101,
+                "source_cover": 0.60355
+              },
+              {
+                "id": "way/952731576",
+                "iou": 0.21019,
+                "target_cover": 0.21019,
+                "source_cover": 1.0
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1569830",
+            "height_m": 35.258392,
+            "iou": 0.09156,
+            "target_cover": 0.09156,
+            "source_cover": 1.0,
+            "overlap_m2": 165.891,
+            "distance_m": 0.0,
+            "source_area_m2": 165.891,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "35.258392",
+              "id": "1046900.0"
+            },
+            "owners": [
+              {
+                "id": "way/301183606",
+                "iou": 0.12384,
+                "target_cover": 0.13015,
+                "source_cover": 0.71841
+              },
+              {
+                "id": "way/952731576",
+                "iou": 0.09156,
+                "target_cover": 0.09156,
+                "source_cover": 1.0
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1569831",
+            "height_m": 25.683691999999997,
+            "iou": 0.09077,
+            "target_cover": 0.09077,
+            "source_cover": 1.0,
+            "overlap_m2": 164.455,
+            "distance_m": 0.0,
+            "source_area_m2": 164.455,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "25.683691999999997",
+              "id": "1046910.0"
+            },
+            "owners": [
+              {
+                "id": "way/301183606",
+                "iou": 0.14395,
+                "target_cover": 0.14844,
+                "source_cover": 0.82649
+              },
+              {
+                "id": "way/952731576",
+                "iou": 0.09077,
+                "target_cover": 0.09077,
+                "source_cover": 1.0
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1569835",
+            "height_m": 24.49279199999999,
+            "iou": 0.07784,
+            "target_cover": 0.07825,
+            "source_cover": 0.93705,
+            "overlap_m2": 141.772,
+            "distance_m": 0.0,
+            "source_area_m2": 151.296,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "24.49279199999999",
+              "id": "1046920.0"
+            },
+            "owners": [
+              {
+                "id": "way/952731576",
+                "iou": 0.07784,
+                "target_cover": 0.07825,
+                "source_cover": 0.93705
+              },
+              {
+                "id": "way/301183606",
+                "iou": 0.07555,
+                "target_cover": 0.08185,
+                "source_cover": 0.49536
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1569808",
+            "height_m": 14.418592,
+            "iou": 0.07674,
+            "target_cover": 0.07674,
+            "source_cover": 1.0,
+            "overlap_m2": 139.027,
+            "distance_m": 0.0,
+            "source_area_m2": 139.027,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "14.418592",
+              "id": "1046920.0"
+            },
+            "owners": [
+              {
+                "id": "way/301183606",
+                "iou": 0.08265,
+                "target_cover": 0.08793,
+                "source_cover": 0.57915
+              },
+              {
+                "id": "way/952731576",
+                "iou": 0.07674,
+                "target_cover": 0.07674,
+                "source_cover": 1.0
+              }
+            ]
+          }
+        ],
+        "positive_area_intersections": 7,
+        "passing_count": 0
+      },
+      "cnbh_context": {
+        "osm": "way/952731576",
+        "area_m2": 1811.761,
+        "positive_cells": 27,
+        "positive_centers": 15,
+        "nan_or_nonpositive_cells": 3,
+        "positive_area_fraction": 0.96566,
+        "min_m": 17.7567,
+        "p10_m": 17.9276,
+        "area_weighted_median_m": 18.2765,
+        "p90_m": 19.3415,
+        "max_m": 20.7302,
+        "area_weighted_mean_m": 18.4267
+      },
+      "status": "height_unresolved"
+    },
+    {
+      "osm_source_id": "way/1415928029",
+      "label": "162栋",
+      "height_measured_m": null,
+      "approved_for_blockout": false,
+      "building_evidence": {
+        "above_ground_storeys": 13,
+        "state": "permitted_storeys",
+        "design_building_number": 1,
+        "source": "https://ghzyj.gz.gov.cn/ywpd/cxgh/ghxkgsgb/phgbnew/gcghxkz/content/mpost_7670626.html"
+      },
+      "cmab_v7_screen": {
+        "top5": [
+          {
+            "source_key": "110710",
+            "height_m": 24.122309454728395,
+            "iou": 0.00421,
+            "target_cover": 0.04289,
+            "source_cover": 0.00464,
+            "overlap_m2": 45.825,
+            "distance_m": 0.0,
+            "source_area_m2": 9868.074,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "94883",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": [
+              {
+                "id": "relation/4005805",
+                "iou": 0.13615,
+                "target_cover": 0.57546,
+                "source_cover": 0.15135
+              },
+              {
+                "id": "way/301183612",
+                "iou": 0.04682,
+                "target_cover": 0.50202,
+                "source_cover": 0.0491
+              },
+              {
+                "id": "way/301183613",
+                "iou": 0.02857,
+                "target_cover": 0.34557,
+                "source_cover": 0.03021
+              }
+            ]
+          }
+        ],
+        "positive_area_intersections": 1,
+        "passing_count": 0
+      },
+      "globfp_2264_screen": {
+        "top5": [
+          {
+            "source_key": "2264/fid/1594214",
+            "height_m": 14.085391999999999,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 2.675,
+            "source_area_m2": 188.729,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "14.085391999999999",
+              "id": "1047140.0"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "2264/fid/1594218",
+            "height_m": 9.463591999999997,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 3.052,
+            "source_area_m2": 317.818,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "9.463591999999997",
+              "id": "1047130.0"
+            },
+            "owners": []
+          }
+        ],
+        "positive_area_intersections": 0,
+        "passing_count": 0
+      },
+      "cnbh_context": {
+        "osm": "way/1415928029",
+        "area_m2": 1068.326,
+        "positive_cells": 0,
+        "positive_centers": 0,
+        "nan_or_nonpositive_cells": 25,
+        "positive_area_fraction": 0.0
+      },
+      "status": "height_unresolved"
+    },
+    {
+      "osm_source_id": "way/1415928030",
+      "label": "161栋",
+      "height_measured_m": null,
+      "approved_for_blockout": false,
+      "building_evidence": {
+        "above_ground_storeys": 13,
+        "state": "permitted_storeys",
+        "design_building_number": 2,
+        "source": "https://ghzyj.gz.gov.cn/ywpd/cxgh/ghxkgsgb/phgbnew/gcghxkz/content/mpost_7670626.html"
+      },
+      "cmab_v7_screen": {
+        "top5": [
+          {
+            "source_key": "111503",
+            "height_m": 18.042514604905783,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 2.181,
+            "source_area_m2": 112.678,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "95571",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "110704",
+            "height_m": 12.21063521132244,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 4.398,
+            "source_area_m2": 114.961,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "94877",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "111502",
+            "height_m": 21.510324199885908,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 4.481,
+            "source_area_m2": 42.152,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "fid": "95570",
+              "member": "广东省/processed_zhusanjiaoqi20230302_all.shp",
+              "function_prediction": "Public service"
+            },
+            "owners": []
+          }
+        ],
+        "positive_area_intersections": 0,
+        "passing_count": 0
+      },
+      "globfp_2264_screen": {
+        "top5": [
+          {
+            "source_key": "2264/fid/1570969",
+            "height_m": 12.182091999999994,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 1.389,
+            "source_area_m2": 673.42,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "12.182091999999994",
+              "id": "1047160.0"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "2264/fid/1594194",
+            "height_m": 6.367492,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 1.616,
+            "source_area_m2": 165.942,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "6.367492",
+              "id": "1047170.0"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "2264/fid/1570967",
+            "height_m": 9.286492000000006,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 5.72,
+            "source_area_m2": 118.406,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "9.286492000000006",
+              "id": "1047170.0"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "2264/fid/1594214",
+            "height_m": 14.085391999999999,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 7.19,
+            "source_area_m2": 188.729,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "14.085391999999999",
+              "id": "1047140.0"
+            },
+            "owners": []
+          },
+          {
+            "source_key": "2264/fid/1570965",
+            "height_m": 15.656191999999997,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 14.15,
+            "source_area_m2": 709.35,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "15.656191999999997",
+              "id": "1047160.0"
+            },
+            "owners": []
+          }
+        ],
+        "positive_area_intersections": 0,
+        "passing_count": 0
+      },
+      "cnbh_context": {
+        "osm": "way/1415928030",
+        "area_m2": 1068.847,
+        "positive_cells": 6,
+        "positive_centers": 4,
+        "nan_or_nonpositive_cells": 17,
+        "positive_area_fraction": 0.33319,
+        "min_m": 20.9675,
+        "p10_m": 20.9675,
+        "area_weighted_median_m": 21.3589,
+        "p90_m": 21.9721,
+        "max_m": 21.9721,
+        "area_weighted_mean_m": 21.5323
+      },
+      "status": "height_unresolved"
+    },
+    {
+      "osm_source_id": "way/1554041545",
+      "label": "408栋生命科学楼1号楼",
+      "height_measured_m": null,
+      "approved_for_blockout": false,
+      "building_evidence": {
+        "above_ground_storeys": 4,
+        "state": "storeys_annotated_on_planning_verification_map",
+        "local_storeys": [
+          1,
+          2
+        ],
+        "source": "https://ghzyj.gz.gov.cn/attachment/7/7394/7394893/9120050.pdf",
+        "planned_heights": [
+          {
+            "component": "A1、A2四层主体",
+            "m": 19.95
+          },
+          {
+            "component": "中部二层屋面",
+            "m": 8.9
+          }
+        ],
+        "planned_heights_source": "https://ghzyj.gz.gov.cn/attachment/7/7204/7204772/8689540.jpg",
+        "measurement_archive_book": "2022复41B052"
+      },
+      "cmab_v7_screen": {
+        "top5": [],
+        "positive_area_intersections": 0,
+        "passing_count": 0
+      },
+      "globfp_2264_screen": {
+        "top5": [
+          {
+            "source_key": "2264/fid/1566678",
+            "height_m": 6.325391999999995,
+            "iou": 0.08333,
+            "target_cover": 0.08352,
+            "source_cover": 0.97361,
+            "overlap_m2": 518.785,
+            "distance_m": 0.0,
+            "source_area_m2": 532.849,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "6.325391999999995",
+              "id": "1032680.0"
+            },
+            "owners": [
+              {
+                "id": "way/1554041545",
+                "iou": 0.08333,
+                "target_cover": 0.08352,
+                "source_cover": 0.97361
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1566721",
+            "height_m": 14.089092000000004,
+            "iou": 0.06351,
+            "target_cover": 0.06351,
+            "source_cover": 1.0,
+            "overlap_m2": 394.488,
+            "distance_m": 0.0,
+            "source_area_m2": 394.488,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "14.089092000000004",
+              "id": "1032680.0"
+            },
+            "owners": [
+              {
+                "id": "way/1554041545",
+                "iou": 0.06351,
+                "target_cover": 0.06351,
+                "source_cover": 1.0
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1566677",
+            "height_m": 7.908391999999996,
+            "iou": 0.05479,
+            "target_cover": 0.05479,
+            "source_cover": 1.0,
+            "overlap_m2": 340.319,
+            "distance_m": 0.0,
+            "source_area_m2": 340.319,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "7.908391999999996",
+              "id": "1032680.0"
+            },
+            "owners": [
+              {
+                "id": "way/1554041545",
+                "iou": 0.05479,
+                "target_cover": 0.05479,
+                "source_cover": 1.0
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1566679",
+            "height_m": 8.708792,
+            "iou": 0.04607,
+            "target_cover": 0.04607,
+            "source_cover": 1.0,
+            "overlap_m2": 286.196,
+            "distance_m": 0.0,
+            "source_area_m2": 286.196,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "8.708792",
+              "id": "1032690.0"
+            },
+            "owners": [
+              {
+                "id": "way/1554041545",
+                "iou": 0.04607,
+                "target_cover": 0.04607,
+                "source_cover": 1.0
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1566726",
+            "height_m": 7.275592000000005,
+            "iou": 0.02983,
+            "target_cover": 0.02987,
+            "source_cover": 0.94982,
+            "overlap_m2": 185.572,
+            "distance_m": 0.0,
+            "source_area_m2": 195.377,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "7.275592000000005",
+              "id": "1032680.0"
+            },
+            "owners": [
+              {
+                "id": "way/1554041545",
+                "iou": 0.02983,
+                "target_cover": 0.02987,
+                "source_cover": 0.94982
+              }
+            ]
+          }
+        ],
+        "positive_area_intersections": 9,
+        "passing_count": 0
+      },
+      "cnbh_context": {
+        "osm": "way/1554041545",
+        "area_m2": 6211.86,
+        "positive_cells": 37,
+        "positive_centers": 30,
+        "nan_or_nonpositive_cells": 46,
+        "positive_area_fraction": 0.46912,
+        "min_m": 15.8513,
+        "p10_m": 16.2886,
+        "area_weighted_median_m": 16.6257,
+        "p90_m": 17.1294,
+        "max_m": 17.8893,
+        "area_weighted_mean_m": 16.707
+      },
+      "status": "height_unresolved"
+    },
+    {
+      "osm_source_id": "way/1554041547",
+      "label": "东北区398号小体块",
+      "height_measured_m": null,
+      "approved_for_blockout": false,
+      "building_evidence": {
+        "above_ground_storeys": 1,
+        "state": "OSM_tag_pending_verification",
+        "source": "V01 OSM snapshot"
+      },
+      "cmab_v7_screen": {
+        "top5": [],
+        "positive_area_intersections": 0,
+        "passing_count": 0
+      },
+      "globfp_2264_screen": {
+        "top5": [],
+        "positive_area_intersections": 0,
+        "passing_count": 0
+      },
+      "cnbh_context": {
+        "osm": "way/1554041547",
+        "area_m2": 50.59,
+        "positive_cells": 2,
+        "positive_centers": 1,
+        "nan_or_nonpositive_cells": 0,
+        "positive_area_fraction": 1.0,
+        "min_m": 22.6726,
+        "p10_m": 22.6726,
+        "area_weighted_median_m": 22.6726,
+        "p90_m": 23.1642,
+        "max_m": 23.1642,
+        "area_weighted_mean_m": 22.7303
+      },
+      "status": "height_unresolved"
+    }
+  ],
+  "identity_checks": {
+    "science_life_building_2": {
+      "map_fit_rms_px": 13.342566362753178,
+      "position_lonlat": [
+        113.29021924128175,
+        23.094639194336583
+      ],
+      "candidate_geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.2899427395031,
+              23.094882624001894
+            ],
+            [
+              113.29058134752218,
+              23.09475255900157
+            ],
+            [
+              113.2904840742474,
+              23.09440126657143
+            ],
+            [
+              113.28987452110869,
+              23.09451280595674
+            ],
+            [
+              113.2899427395031,
+              23.094882624001894
+            ]
+          ]
+        ]
+      },
+      "osm_near": [
+        {
+          "id": "way/1554041545",
+          "tags": {
+            "building": "university"
+          },
+          "in_296": true,
+          "area": 6211.86,
+          "distance_to_outline_m": 0.12,
+          "distance_to_locator_center_m": 33.35,
+          "intersection_m2": 0.0
+        },
+        {
+          "id": "way/301426307",
+          "tags": {
+            "building": "university",
+            "name": "曾宪梓堂南院",
+            "name:en": "Tsang Hin-chi South Hall",
+            "name:zh": "曾宪梓堂南院"
+          },
+          "in_296": true,
+          "area": 1019.97,
+          "distance_to_outline_m": 32.17,
+          "distance_to_locator_center_m": 52.85,
+          "intersection_m2": 0.0
+        }
+      ],
+      "geopack_hits": {
+        "south-campus-overture-buildings.geojson": [],
+        "south-campus-gba-lod1-height-estimates.geojson": []
+      },
+      "map_source": "https://www.sysu.edu.cn/images/map-south-2024-10.jpg",
+      "planning_verification_map": "https://ghzyj.gz.gov.cn/attachment/7/7394/7394893/9120050.pdf",
+      "geometry_role": "approximate locator only",
+      "globfp_screen_against_locator": {
+        "top5": [
+          {
+            "source_key": "2264/fid/1566678",
+            "height_m": 6.325391999999995,
+            "iou": 0.00256,
+            "target_cover": 0.00306,
+            "source_cover": 0.01533,
+            "overlap_m2": 8.167,
+            "distance_m": 0.0,
+            "source_area_m2": 532.849,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "6.325391999999995",
+              "id": "1032680.0"
+            },
+            "owners": [
+              {
+                "id": "way/1554041545",
+                "iou": 0.08333,
+                "target_cover": 0.08352,
+                "source_cover": 0.97361
+              }
+            ]
+          },
+          {
+            "source_key": "2264/fid/1566720",
+            "height_m": 6.181891999999999,
+            "iou": 0.0,
+            "target_cover": 0.0,
+            "source_cover": 0.0,
+            "overlap_m2": 0.0,
+            "distance_m": 13.433,
+            "source_area_m2": 81.495,
+            "passing_iou_with_positive_height": false,
+            "other_attributes": {
+              "Height": "6.181891999999999",
+              "id": "1032690.0"
+            },
+            "owners": []
+          }
+        ],
+        "positive_area_intersections": 1,
+        "passing_count": 0
+      },
+      "status": "primary_footprint_gap_to_verify"
+    },
+    "dorm_within_109": {
+      "parent_canteen": "way/952731576",
+      "dorm": "way/301183606",
+      "derived": {
+        "id": "way/301183606",
+        "tags": {
+          "building": "dormitory",
+          "building:levels": "9",
+          "min_level": "2"
+        },
+        "centroid_lonlat": [
+          113.29928842632265,
+          23.099458345890454
+        ],
+        "area_m2": 915.67,
+        "diff_east_m": 1.37,
+        "diff_north_m": -0.52,
+        "distance_m": 0.0,
+        "overlap_m2": 915.67,
+        "iou": 0.5054,
+        "frozen_height_m": 20.473,
+        "frozen_match": {
+          "gba_source_id": "osm/301183606",
+          "iou_crs84": 0.999999999894085,
+          "height_estimated_m": 20.473,
+          "raw_model_variance": 10.9207
+        }
+      },
+      "frozen_gba": {
+        "gba_source_id": "osm/301183606",
+        "iou_crs84": 0.999999999894085,
+        "height_estimated_m": 20.473,
+        "raw_model_variance": 10.9207
+      },
+      "cnbh_context_for_dorm": {
+        "osm": "way/301183606",
+        "area_m2": 915.669,
+        "positive_cells": 19,
+        "positive_centers": 11,
+        "nan_or_nonpositive_cells": 1,
+        "positive_area_fraction": 0.99796,
+        "min_m": 17.7567,
+        "p10_m": 18.0169,
+        "area_weighted_median_m": 18.2989,
+        "p90_m": 19.3187,
+        "max_m": 20.2657,
+        "area_weighted_mean_m": 18.4129
+      },
+      "campus_use_source": "https://inc.sysu.edu.cn/cat/156",
+      "relation_status": "vertical_parts_supported_by_sources_pending_section_check"
+    }
+  }
+}

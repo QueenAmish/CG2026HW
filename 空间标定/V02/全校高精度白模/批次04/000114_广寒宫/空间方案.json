@@ -1,0 +1,112 @@
+{
+  "state": "submitted_for_review",
+  "part_id": "SYSU-SC-DRAFT-PART-000114",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000114-R001",
+  "building_name": "广寒宫（新女学、南校园东南区210栋）",
+  "working_axis": "u 沿面湖长墙向建筑东，v 指向临湖北侧，Z 使用校园 EGM2008 显示值",
+  "horizontal_candidate_m": {
+    "body_wall_bounds": [-20.31, -7.03, 20.31, 6.57],
+    "lower_eave_bounds": [-21.35, -7.88, 21.35, 7.94],
+    "upper_wall_bounds": [-19.63, -6.42, 19.63, 5.88],
+    "upper_eave_bounds": [-20.87, -7.43, 20.87, 7.54],
+    "north_terrace_bounds": [-18.30, 6.57, 18.30, 9.66],
+    "north_stair_bounds": [-4.29, 9.66, 4.29, 14.39],
+    "east_porch_bounds": [20.31, -2.07, 22.53, 2.08],
+    "west_porch_bounds": [-22.53, -2.05, -20.31, 2.05],
+    "side_stair_outer_u_abs_m": 26.34,
+    "north_main_stair_risers_candidate": 16,
+    "horizontal_state": "photo_estimated_shell_with_inferred_side_joints"
+  },
+  "vertical_candidate_m": {
+    "B1": 15.43,
+    "L1": 18.68,
+    "L2": 22.89,
+    "L3": 26.41,
+    "A1": 30.05,
+    "lower_eave": 26.24,
+    "upper_eave": 30.12,
+    "main_ridge": 34.64,
+    "z_state": "display_only_not_surveyed"
+  },
+  "levels": [
+    {
+      "id": "B1",
+      "old_level": "一层基座",
+      "evidence": ["GH-CIV", "GH-MEMOIR", "GH-HOSPITAL", "GH-1930S"],
+      "use_state": "historical documented use; present status and subgrade limits unknown",
+      "spaces": [
+        {"name": "旧膳堂", "fitout": "多列长餐桌、厚实木凳、餐具柜、餐线及运输过道"},
+        {"name": "旧厨房和洗消", "fitout": "灶台、铁锅圈、抽排罩、双槽洗涤和准备工作台"},
+        {"name": "备餐库、设备及管理", "fitout": "存货架、清洁车、管线、风管和可检修设备"},
+        {"name": "基座交通", "fitout": "中央楼梯下端、实体扶手、低石拱窗和分离的维护通道"}
+      ]
+    },
+    {
+      "id": "L1",
+      "old_level": "历史二层",
+      "evidence": ["GH-CIV", "GH-MEMOIR", "GH-FEE-26", "GH-N23"],
+      "use_state": "present student residence documented; room outline and mapping inferred",
+      "spaces": [
+        {"name": "临湖主入口和前堂", "fitout": "中门和小侧窗、历史风灯、接待台、告示框和短椅"},
+        {"name": "南北双排宿舍", "fitout": "八间一排的历史口径作分区候选，使用现行三／四／五人独立组合家具"},
+        {"name": "西端公共卫生区", "fitout": "分开的公厕、公共浴室、洗手盆、给排水架、隔板、门和设备"}
+      ]
+    },
+    {
+      "id": "L2",
+      "old_level": "历史三层",
+      "evidence": ["GH-CIV", "GH-MEMOIR", "GH-FEE-26"],
+      "use_state": "historical east gallery; display alignment and exact usage inferred",
+      "spaces": [
+        {"name": "南北双排宿舍", "fitout": "同类两排，轮换符合房前净空的三／四／五人配比"},
+        {"name": "历史间厅和乒乓", "fitout": "正对主楼梯以北的共享候选，设球桌、球网及观坐边"},
+        {"name": "东侧长廊和西端卫浴", "fitout": "独立东廊梯口及栏杆，分组洁具、隔间、淋浴和洗护设备"}
+      ]
+    },
+    {
+      "id": "L3",
+      "old_level": "历史四层",
+      "evidence": ["GH-CIV", "GH-1930S", "GH-FEE-26", "GH-W-ARCH"],
+      "use_state": "occupied floor documented historically; exact upper setbacks and current arrangement inferred",
+      "spaces": [
+        {"name": "内收的南北宿舍列", "fitout": "优先布置三、四人房，保留少量大进深五人候选，组合床桌、书架和风扇"},
+        {"name": "公共卫生和西区家政", "fitout": "冲淋、公共洁具、洗手和清洁工具，房务与晾挂"},
+        {"name": "学习／会客及楼梯前厅", "fitout": "短书桌、椅和低书架，与历史会客与学习功能有别地标记补全"}
+      ]
+    },
+    {
+      "id": "A1",
+      "old_level": "历史第五层的大屋顶",
+      "evidence": ["GH-CIV", "GH-HOSPITAL", "GH-2026-CIVIC"],
+      "use_state": "roof void documented historically; maintenance details inferred",
+      "spaces": [
+        {"name": "屋顶内检修", "fitout": "檩、梁、山花与可通过的局部检修台。固定候选通风设备、检修灯和梯栏；保留屋面边缘和未来设备更新的接口。"}
+      ]
+    }
+  ],
+  "typical_dorm": {
+    "observed_current_seats": [3, 4, 5],
+    "campus_fee_per_person_building_area_m2": {"3": 10.9, "4": 8.2, "5": 6.56},
+    "row_count_basis": "1978级校友记双排各八间，只约束候选走廊与模块组织，不作现时房间统计",
+    "clear_depth_target_m": [4.7, 5.5],
+    "west_room_width_target_m": [3.3, 3.7],
+    "east_room_width_target_m": [4.15, 4.7],
+    "illustrative_bed_mix": {
+      "L1": {"north": [3, 4, 4, 3, 4, 5, 4, 3], "south": [3, 4, 4, 3, 4, 5, 4, 3]},
+      "L2": {"north": [4, 3, 4, 3, 4, 4, 5, 3], "south": [3, 3, 4, 4, 5, 4, 4, 3]},
+      "L3": {"north": [3, 4, 3, 3, 4, 5, 4, 3], "south": [3, 3, 4, 3, 4, 4, 4, 3]}
+    },
+    "minimum_verification": ["走廊至每间实体门", "室内横向通道可达床边及书桌", "公共浴室和洗手间", "各层楼梯踏面、休息平台及防护"],
+    "furniture": {
+      "three_or_four_person": "带真梯、床档和圆角扶手的上床下桌组合，衣柜、挂架、书架、靠背椅、纱帘、风扇及设备",
+      "five_person": "较宽开间的三组上床下桌与一组上下铺，地面独立桌椅、衣柜、护栏加密和通行抽样",
+      "all": "家具与围护各自独立，无独立卧室卫浴。以标识区分功能模型和已见原物。"
+    }
+  },
+  "footing_treatment": {
+    "stairs_and_podium": "大楼本身由历史可见的台基抬起。北中轴石跑和两侧门楼各自过渡，沿庭地缓接。基础外表、扶栏、低层窗和台面均带厚度。",
+    "site": "保留原冻结地形，仅试做小范围独立铺地，计算切填、保护低层窗并查对滴水处。湖栏与湖界作为相邻地物引用。",
+    "roof_shape": "上层主脊长、端部歇山山花、下层一圈外伸挑檐、北坡偏东小砖烟囱、脊端正吻与较低檐角走兽的离散构件。",
+    "status": "technical proposal, approvals pending"
+  }
+}

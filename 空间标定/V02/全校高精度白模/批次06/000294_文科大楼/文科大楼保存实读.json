@@ -1,0 +1,205 @@
+{
+  "passed": true,
+  "sha256_model": "fa4d2da2f48786da23136d02d5913d4624341b62ba8ac84074a830838b9f6918",
+  "model_roles": {
+    "floor": 8,
+    "wall": 20,
+    "frame": 16,
+    "glazing": 16,
+    "facade_detail": 16,
+    "door": 19,
+    "stair_enclosure": 16,
+    "stair": 14,
+    "rail": 14,
+    "partition": 93,
+    "opening": 93,
+    "interior_detail": 93,
+    "ceiling": 93,
+    "furniture": 178,
+    "seat_block": 75,
+    "equipment": 26,
+    "signage": 19,
+    "stage": 3,
+    "roof": 12,
+    "roof_detail": 1,
+    "site": 1,
+    "stairs": 2,
+    "site_detail": 2,
+    "foundation": 1,
+    "site_fixture": 1
+  },
+  "objects": 832,
+  "rooms": 93,
+  "levels": 8,
+  "paths": 140,
+  "route_stats": {
+    "total_support_stations": 892,
+    "max_support_error_m": 0.0024585723876953125,
+    "ray_count": 6768,
+    "site_pins": 8
+  },
+  "footing_failures": {},
+  "clearance_failures": {},
+  "capacity_confirmed": {
+    "223": true,
+    "225": true,
+    "307": true,
+    "310": true
+  },
+  "seat_geometry_by_room": {
+    "223": {
+      "component_id": "WK-FIX-223-seats",
+      "registered": 60,
+      "observed": 60,
+      "unique_centers": 60,
+      "errors": [],
+      "seat_height_m_range": [
+        0.47299957275390625,
+        0.47299957275390625
+      ]
+    },
+    "225": {
+      "component_id": "WK-FIX-225-seats-169",
+      "registered": 169,
+      "observed": 169,
+      "unique_centers": 169,
+      "errors": [],
+      "seat_height_m_range": [
+        0.5009994506835938,
+        0.5009994506835938
+      ]
+    },
+    "307": {
+      "component_id": "WK-FIX-307-seats",
+      "registered": 30,
+      "observed": 30,
+      "unique_centers": 30,
+      "errors": [],
+      "seat_height_m_range": [
+        0.5009992218017594,
+        0.5009992218017594
+      ]
+    },
+    "310": {
+      "component_id": "WK-FIX-310-seats",
+      "registered": 35,
+      "observed": 35,
+      "unique_centers": 35,
+      "errors": [],
+      "seat_height_m_range": [
+        0.5009992218017594,
+        0.5009992218017594
+      ]
+    },
+    "624": {
+      "component_id": "WK-FIX-624-seats",
+      "registered": 56,
+      "observed": 56,
+      "unique_centers": 56,
+      "errors": [],
+      "seat_height_m_range": [
+        0.4729992675781247,
+        0.4729992675781247
+      ]
+    },
+    "811": {
+      "component_id": "WK-FIX-811-seats",
+      "registered": 56,
+      "observed": 56,
+      "unique_centers": 56,
+      "errors": [],
+      "seat_height_m_range": [
+        0.5009985351562491,
+        0.5009985351562491
+      ]
+    }
+  },
+  "courtyard_sky_samples": {
+    "west_court": [
+      {
+        "xy": [
+          52.01828335518076,
+          -247.78744316366982
+        ],
+        "first_cover_component": null,
+        "sky_accessible": true
+      },
+      {
+        "xy": [
+          57.061221128631715,
+          -252.45830803145412
+        ],
+        "first_cover_component": null,
+        "sky_accessible": true
+      },
+      {
+        "xy": [
+          51.613518606993395,
+          -259.50287595544603
+        ],
+        "first_cover_component": null,
+        "sky_accessible": true
+      }
+    ],
+    "east_court": [
+      {
+        "xy": [
+          72.60832394286919,
+          -259.6060695050575
+        ],
+        "first_cover_component": null,
+        "sky_accessible": true
+      },
+      {
+        "xy": [
+          76.04724744085651,
+          -253.58312129218118
+        ],
+        "first_cover_component": null,
+        "sky_accessible": true
+      },
+      {
+        "xy": [
+          77.22879734910755,
+          -263.33750696296084
+        ],
+        "first_cover_component": null,
+        "sky_accessible": true
+      }
+    ]
+  },
+  "absolute_display_crown_z_m": 48.505001068115234,
+  "identity_mismatches": [],
+  "file_remained_equal": true,
+  "plinth_contact": {
+    "n_cross_wall_samples": 651,
+    "missing_ground": [],
+    "open_gaps": []
+  },
+  "portal_clearances": {
+    "south": {
+      "ray_count": 12,
+      "evaluated_width_m": 0.68,
+      "evaluated_height_m": 2.065,
+      "hits": []
+    },
+    "west": {
+      "ray_count": 12,
+      "evaluated_width_m": 0.68,
+      "evaluated_height_m": 2.065,
+      "hits": []
+    },
+    "court_w": {
+      "ray_count": 12,
+      "evaluated_width_m": 0.68,
+      "evaluated_height_m": 2.065,
+      "hits": []
+    },
+    "court_e": {
+      "ray_count": 12,
+      "evaluated_width_m": 0.68,
+      "evaluated_height_m": 2.065,
+      "hits": []
+    }
+  }
+}

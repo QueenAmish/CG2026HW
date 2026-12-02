@@ -1,0 +1,369 @@
+{
+  "passed": true,
+  "blend_sha256": "1671cc1e1df993caa1d227d043789056b8c83430ce1e47c398bda72d4087fe4c",
+  "geometry": {
+    "objects": 683,
+    "faces": 1598768,
+    "verts": 2007834,
+    "roles": {
+      "floor": 23,
+      "wall": 152,
+      "window": 23,
+      "trim": 22,
+      "stair": 25,
+      "ceiling": 121,
+      "door": 121,
+      "rail": 30,
+      "furniture": 123,
+      "sign": 16,
+      "equipment": 12,
+      "roof": 9,
+      "column": 1,
+      "site": 5
+    },
+    "levels": 20,
+    "room_count": 131,
+    "selected_solid_shells": {
+      "A101-tiered-floor": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 144,
+        "faces": 114
+      },
+      "A1-up-stairs": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 184,
+        "faces": 138
+      },
+      "B1-up-stairs": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 184,
+        "faces": 138
+      },
+      "C1-up-stairs": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 184,
+        "faces": 138
+      },
+      "portico-columns": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 22080,
+        "faces": 12328
+      },
+      "portico-vault-and-band": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 3616,
+        "faces": 4916
+      },
+      "B-roof-primary": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 652,
+        "faces": 814
+      },
+      "C-roof-primary": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 810,
+        "faces": 1027
+      },
+      "B-skylight": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 8631,
+        "faces": 7493
+      },
+      "C-skylight": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 8946,
+        "faces": 7765
+      },
+      "east-grand-stairs": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 3492,
+        "faces": 5202
+      },
+      "A-B-south-connection": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 104,
+        "faces": 78
+      },
+      "A-C-north-connection": {
+        "nonmanifold_saved_edges": 0,
+        "verts": 136,
+        "faces": 102
+      }
+    },
+    "window_apertures": [
+      "A1 east main",
+      "B1 south",
+      "B south round",
+      "C west",
+      "C north round"
+    ],
+    "inspected_materials_without_images": true
+  },
+  "special_features": {
+    "A101_seat_count": 288,
+    "A101_both_feet_probes": 576,
+    "A101_unsupported_feet": 0,
+    "A101_foot_z_max_difference_m": 4.6539306808313086e-07,
+    "four_column_base_checks": 36,
+    "unseated_column_probes": 0,
+    "column_base_to_walking_surface_m": [
+      -0.01900005340576172,
+      -0.01900005340576172
+    ],
+    "peer_model_terrain_contact": [
+      {
+        "campus_number": "586",
+        "samples_just_outside_clipped_edge": 118,
+        "max_display_z_difference_m": 5.626678466796875e-05
+      },
+      {
+        "campus_number": "576",
+        "samples_just_outside_clipped_edge": 94,
+        "max_display_z_difference_m": 7.62939453125e-05
+      }
+    ]
+  },
+  "analysis": {
+    "foot_probe_count": 1440,
+    "path_obstruction_rays": 7230,
+    "maximum_good_foot_difference_m": 0.003002166748046875,
+    "support_faults": [],
+    "clearance_faults": [],
+    "wall_site_contacts": [
+      {
+        "id": "margin-01",
+        "expected": [
+          -41.5,
+          -24.100000381469727,
+          6.153756141662598
+        ],
+        "hit": {
+          "hit": [
+            -41.5,
+            -24.100000381469727,
+            6.153754711151123
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.08000122010707855
+        },
+        "offset_m": 1.430511474609375e-06
+      },
+      {
+        "id": "margin-02",
+        "expected": [
+          -43.119998931884766,
+          20.479999542236328,
+          6.1540446281433105
+        ],
+        "hit": {
+          "hit": [
+            -43.119998931884766,
+            20.479999542236328,
+            6.1540446281433105
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.0799999013543129
+        },
+        "offset_m": 0.0
+      },
+      {
+        "id": "margin-03",
+        "expected": [
+          -22.0,
+          36.70000076293945,
+          6.49872350692749
+        ],
+        "hit": {
+          "hit": [
+            -22.0,
+            36.70000076293945,
+            6.498723030090332
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.08000040054321289
+        },
+        "offset_m": 4.76837158203125e-07
+      },
+      {
+        "id": "margin-04",
+        "expected": [
+          -9.399999618530273,
+          -36.20000076293945,
+          8.868672370910645
+        ],
+        "hit": {
+          "hit": [
+            -9.399999618530273,
+            -36.20000076293945,
+            8.868672370910645
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.08000008761882782
+        },
+        "offset_m": 0.0
+      },
+      {
+        "id": "margin-06",
+        "expected": [
+          39.099998474121094,
+          -38.279998779296875,
+          9.315699577331543
+        ],
+        "hit": {
+          "hit": [
+            39.099998474121094,
+            -38.279998779296875,
+            9.315699577331543
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.07999972254037857
+        },
+        "offset_m": 0.0
+      },
+      {
+        "id": "margin-07",
+        "expected": [
+          39.79999923706055,
+          0.0,
+          9.051279067993164
+        ],
+        "hit": {
+          "hit": [
+            39.79999923706055,
+            0.0,
+            9.051275253295898
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.08000338822603226
+        },
+        "offset_m": 3.814697265625e-06
+      },
+      {
+        "id": "margin-08",
+        "expected": [
+          -31.200000762939453,
+          -0.949999988079071,
+          7.011548042297363
+        ],
+        "hit": {
+          "hit": [
+            -31.200000762939453,
+            -0.949999988079071,
+            7.011548042297363
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.07999986410140991
+        },
+        "offset_m": 0.0
+      },
+      {
+        "id": "margin-09",
+        "expected": [
+          4.309999942779541,
+          4.420000076293945,
+          7.547578811645508
+        ],
+        "hit": {
+          "hit": [
+            4.309999942779541,
+            4.420000076293945,
+            7.547578811645508
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.07999970018863678
+        },
+        "offset_m": 0.0
+      },
+      {
+        "id": "gate-B-South",
+        "expected": [
+          -1.0499999523162842,
+          -38.795040130615234,
+          9.75815486907959
+        ],
+        "hit": {
+          "hit": [
+            -1.0499999523162842,
+            -38.795040130615234,
+            9.75815486907959
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.08000027388334274
+        },
+        "offset_m": 0.0
+      },
+      {
+        "id": "gate-C-West",
+        "expected": [
+          -44.191898345947266,
+          24.5,
+          6.416676998138428
+        ],
+        "hit": {
+          "hit": [
+            -44.191898345947266,
+            24.5,
+            6.416676044464111
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.08000090718269348
+        },
+        "offset_m": 9.5367431640625e-07
+      },
+      {
+        "id": "gate-B-Round",
+        "expected": [
+          38.48166275024414,
+          -35.19327926635742,
+          9.33694076538086
+        ],
+        "hit": {
+          "hit": [
+            38.48166275024414,
+            -35.19327926635742,
+            9.33694076538086
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.08000008016824722
+        },
+        "offset_m": 0.0
+      },
+      {
+        "id": "gate-C-Round",
+        "expected": [
+          40.29438400268555,
+          37.0252685546875,
+          6.288259029388428
+        ],
+        "hit": {
+          "hit": [
+            40.29438400268555,
+            37.0252685546875,
+            6.288259029388428
+          ],
+          "id": "site-locally-graded",
+          "distance": 0.08000002801418304
+        },
+        "offset_m": 0.0
+      },
+      {
+        "id": "A-column-plaza-hinge",
+        "expected": [
+          29.899999618530273,
+          2.5899999141693115,
+          10.289999961853027
+        ],
+        "hit": {
+          "hit": [
+            29.899999618530273,
+            2.5899999141693115,
+            10.289999961853027
+          ],
+          "id": "east-grand-stairs",
+          "distance": 0.07999991625547409
+        },
+        "offset_m": 0.0
+      }
+    ]
+  }
+}

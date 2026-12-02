@@ -1,0 +1,762 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000011",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000011",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000011-R001",
+  "building_number": 586,
+  "display_name": "伍沾德堂",
+  "scope": "资料已齐供开工审核；本阶段仅做证据、米制草案和取证图",
+  "room_number_evidence": {
+    "210": [
+      "WZ-15"
+    ],
+    "302": [
+      "WZ-15",
+      "WZ-16"
+    ],
+    "314": [
+      "WZ-15"
+    ],
+    "315": [
+      "WZ-15"
+    ],
+    "319": [
+      "WZ-15"
+    ],
+    "321": [
+      "WZ-15",
+      "WZ-16"
+    ],
+    "322": [
+      "WZ-15"
+    ],
+    "402": [
+      "WZ-15"
+    ],
+    "404": [
+      "WZ-15"
+    ],
+    "406": [
+      "WZ-15"
+    ],
+    "409": [
+      "WZ-15"
+    ],
+    "412": [
+      "WZ-15"
+    ],
+    "414": [
+      "WZ-15",
+      "WZ-16"
+    ],
+    "416": [
+      "WZ-15"
+    ],
+    "418": [
+      "WZ-15",
+      "WZ-16"
+    ],
+    "421": [
+      "WZ-15",
+      "WZ-16"
+    ],
+    "502": [
+      "WZ-15",
+      "WZ-16"
+    ],
+    "503": [
+      "WZ-15",
+      "WZ-16"
+    ],
+    "514": [
+      "WZ-15"
+    ],
+    "519": [
+      "WZ-15"
+    ],
+    "605": [
+      "WZ-15"
+    ],
+    "607": [
+      "WZ-15"
+    ],
+    "618": [
+      "WZ-15",
+      "WZ-16"
+    ],
+    "205": [
+      "WZ-16"
+    ],
+    "309": [
+      "WZ-16"
+    ],
+    "310": [
+      "WZ-16"
+    ],
+    "312": [
+      "WZ-16"
+    ],
+    "316": [
+      "WZ-16"
+    ],
+    "405": [
+      "WZ-16"
+    ],
+    "410": [
+      "WZ-16"
+    ],
+    "413": [
+      "WZ-16"
+    ],
+    "504": [
+      "WZ-16"
+    ],
+    "508": [
+      "WZ-16"
+    ],
+    "509": [
+      "WZ-16"
+    ],
+    "516": [
+      "WZ-16"
+    ],
+    "521": [
+      "WZ-16"
+    ],
+    "606": [
+      "WZ-16"
+    ],
+    "609": [
+      "WZ-16"
+    ],
+    "610": [
+      "WZ-16"
+    ],
+    "103": [
+      "WZ-12"
+    ],
+    "105": [
+      "WZ-12"
+    ],
+    "109": [
+      "WZ-13"
+    ],
+    "201": [
+      "WZ-14"
+    ],
+    "214": [
+      "WZ-10"
+    ]
+  },
+  "records": [
+    {
+      "id": "WZ-01",
+      "title": "冻结的 586 墙域轮廓、邻楼与显示地形",
+      "publisher": "中山大学南校园 V02 工程",
+      "url": "campus_input.json",
+      "kind": "frozen_project_source",
+      "era": "V01 与 V02 既有冻结试显",
+      "observations": "SYSU-SC-DRAFT-PART-000011、实体 000011、R001 对应 OSM way/300957339。冻结轮廓近似24.43×39.08m，图层已用UTM49N固定原点；既有平顶显示Z=26.18081m，高度来源campus_prior。",
+      "limits": "名义18.122m 并无实测匹配，墙底各点来自显示 TIN。维持固定XY，保留独立屋面、雨篷与贴地候选。",
+      "licensing": "工程内部冻结证据，OSM 受 ODbL 约束，地形许可继承工程",
+      "inspected_assets": [
+        {
+          "url": "campus_input.json",
+          "sha256": "cc16b869095fae4f9b49cd157a4d746673a15505ed5b516418fc27ffcd3d4452"
+        },
+        {
+          "url": "terrain_input.json.gz",
+          "sha256": "dc7239c9eca6072a9396fcb6e66b75c3acbd13e5ecb26bd02d15c37fc24ebd07"
+        }
+      ]
+    },
+    {
+      "id": "WZ-02",
+      "title": "中山大学无线校园网覆盖范围",
+      "publisher": "中山大学网络与信息中心",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "kind": "official_building_numbers_and_levels",
+      "era": "公开校园南校园清单",
+      "observations": "586为岭南行政中心，明确列首层、二楼南侧会议桌、3–6楼走廊；576为伍舜德图书馆，独立列号。",
+      "limits": "无线覆盖清单能证明实际楼层和部分用途，其信息缺口不能当成建筑缺失。清单没有楼层布局或标高。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": []
+    },
+    {
+      "id": "WZ-03",
+      "title": "转发总务处关于南校园9月22号停电通知",
+      "publisher": "中山大学总务处／生命科学学院",
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/2828",
+      "kind": "official_cross_identity",
+      "era": "2018-09-18",
+      "observations": "586岭南行政中心和576伍舜德图书馆分属不同电力分区，同版点名。独立核到学人馆与586区位关系。",
+      "limits": "名单只作建筑身份和分离的互证。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": []
+    },
+    {
+      "id": "WZ-04",
+      "title": "杨竞初学长：无私奉献爱岭南的一生",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/node/3224",
+      "kind": "official_history_and_exterior",
+      "era": "1994、1995档案，加上2025发布的现状视角",
+      "observations": "1994年6月伍沾德堂奠基。对照1995年6月伍舜德图书馆开幕。文章另载署明伍沾德堂的高清东向正面斜照，主楼跨层圆柱与放射半圆窗、首层红砖和双柱雨篷清楚，远端侧窗被树覆盖。",
+      "limits": "东正面像素不是测绘。出版页时间晚于拍摄并未说明照片年代，西、北、南近地部分不可从这张重建为实测。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://lingnan.sysu.edu.cn/sites/default/files/inline-images/066caa9d882d29a29f8bc5542016909f_0.png",
+          "alt": "",
+          "pixels": [
+            379,
+            266
+          ],
+          "sha256": "c690c103ff58bdd04dd5cde3c1fc02c4b1290f0304faf6185ba01c5ca019c9f4",
+          "selector": "1994 伍沾德堂奠基典礼红色标横"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/sites/default/files/inline-images/48014d8acfb52145ca31422d22f767df.png",
+          "alt": "",
+          "pixels": [
+            346,
+            218
+          ],
+          "sha256": "90fe1de241ed22b5c1322e14fe0b520cc620df735360e41c0708bd89207e02cb",
+          "selector": "1995 伍舜德图书馆开幕，用来排除混栋"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/sites/default/files/inline-images/7b13c02c5774824aa3805ff67e36ca5f.png",
+          "alt": "",
+          "pixels": [
+            606,
+            356
+          ],
+          "sha256": "c16130a31940e6e8d292f5f2fd0558a7dfbf6d410472edd991099b38de68d9b7",
+          "selector": "相邻576现状，窄直拱窗"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/sites/default/files/inline-images/c58b5b260c16b2d205d104f50480fa92.png",
+          "alt": "",
+          "pixels": [
+            2984,
+            1989
+          ],
+          "sha256": "4898c41e1c105422ee335e7cdfc06ed0481c378f626bacf94881b739759c842d",
+          "selector": "586现状样本大正面，中文及英文额"
+        }
+      ]
+    },
+    {
+      "id": "WZ-05",
+      "title": "教师发展日：探访中山大学岭南学院",
+      "publisher": "岭南衡怡纪念中学",
+      "url": "https://www.lhymss.edu.hk/2026/05/29/20260430/",
+      "kind": "dated_portal_and_bust_context",
+      "era": "2026-04-30活动，2026-05-29发布",
+      "observations": "署名实照显示伍沾德堂雨篷柱脚、双侧踏步与红石贴面，中文匾右至左。正文独立记述到访伍沾德先生纪念铜像。其他合影分别读出处，另处石狮及岭南牛不归属586。",
+      "limits": "白台阶被合影中的人遮住中段，视角可读两端多级连续踏步，绝对级高未知。馆史展墙没有归为586。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://www.lhymss.edu.hk/wp-content/uploads/2026/05/Cover5-4-2048x1365.jpg",
+          "sha256": "b704d6dfe6dad5afb3e186b5948f1560a85ebcfef24beb968cb4f2056e5e46a8",
+          "pixels": [
+            2048,
+            1365
+          ],
+          "selector": "Cover5-4-2048x1365.jpg，以侧边实景查台阶与门廊字型"
+        }
+      ]
+    },
+    {
+      "id": "WZ-06",
+      "title": "伍沾德堂碑记转录与校园建设时段",
+      "publisher": "《Floating Clouds and Passing Time》公开数字版",
+      "url": "https://anyflip.com/uemii/ztkp/basic/101-145",
+      "kind": "historical_transcription_lead",
+      "era": "碑记转录署1998-06-27；电子版上传年代在后",
+      "observations": "第104页碑记转录称伍沾德与李玉珍捐建办公中心，叙述时大楼已落成。时间可与学院1994年奠基相接。",
+      "limits": "公开索引已读文字，未核验现场原碑、竣工验收文号或当天的工程验收。1998-06-27作为碑记日期登记，不直接等同竣工日期。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": []
+    },
+    {
+      "id": "WZ-07",
+      "title": "伍沾德堂与周边卫星影像",
+      "publisher": "Esri World Imagery",
+      "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "kind": "plan_imagery_estimate",
+      "era": "2026-12-02查看，单瓦片拍摄日期未知",
+      "observations": "坡面/阴影和筒形面自身分格呈现中央玻璃筒拱，沿楼的局部v轴（近南北向），长边在约22m，短跨约13m。周边为平屋面；屋顶不是同一东面半圆纹饰。由屋顶墙轮廓方向分辨近邻。",
+      "limits": "树盖住东门外缘和西/北边。高屋顶投影较R001表观偏西1.65m和向北6.45m，不移楼位。只用相对屋顶尺度与内部排布。原影像不入项目包。",
+      "licensing": "Esri及影像提供者权利保留；引用定位、独立绘图",
+      "inspected_assets": [
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227544/427138",
+          "selector": "用于第19级读尺；主要8个像素见证据校准"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227546/427138",
+          "selector": "用于第19级读尺；主要8个像素见证据校准"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227545/427139",
+          "selector": "用于第19级读尺；主要8个像素见证据校准"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227544/427139",
+          "selector": "用于第19级读尺；主要8个像素见证据校准"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227546/427139",
+          "selector": "用于第19级读尺；主要8个像素见证据校准"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227545/427138",
+          "selector": "用于第19级读尺；主要8个像素见证据校准"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227544/427140",
+          "selector": "用于第19级读尺；主要8个像素见证据校准"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227545/427140",
+          "selector": "用于第19级读尺；主要8个像素见证据校准"
+        },
+        {
+          "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227546/427140",
+          "selector": "用于第19级读尺；主要8个像素见证据校准"
+        }
+      ]
+    },
+    {
+      "id": "WZ-08",
+      "title": "书法交流活动现场视频",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/article/1906",
+      "kind": "official_l1_video",
+      "era": "2022-09-27",
+      "observations": "开头东门拱窗、双语铭牌。00:04–00:10，展墙、展座和学院文字；00:22.25楼内铜像另一角，00:25–00:29首层实梯；00:52.45清楚半身像、石台姓名；01:15–01:22横向看大厅有连续方灯槽、浅地砖、玻璃隔房和办公台，吊顶覆盖此大厅。",
+      "limits": "实拍书法桌为临时活动，永久家具借同形空间照片和办公室线索拟定。片中雕像背面未拍到，玻璃隔墙与楼梯实际平面无尺寸。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://webvideos.sysu.edu.cn/xiaowai/vod/storage/mp4/4FB716390AE630522172DAAFA221B654",
+          "sha256": "8728bed8570a2cfcd523ef2fcab6c1320c63c473e4e01652275b4b9e7fff4180",
+          "selector": "00:00–00:10；00:22.25、00:25.0–00:29.0、00:52.45；01:15–01:22",
+          "resolution": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WZ-09",
+      "title": "教职工数字生活体验日",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/article/1931",
+      "kind": "official_l1_video_crosscheck",
+      "era": "2022-10-19",
+      "observations": "活动明确在伍沾德堂一楼大厅。00:05–00:12 记看展墙和入口，00:28–00:48 从侧看吊顶格光、室内窗墙以及可布活动家具的厅面积。",
+      "limits": "桌和展位为活动场布，作为陈设启发；不能作为常年固定展品。顶棚不证明其它区域或上面楼层的中庭贯通。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://webvideos.sysu.edu.cn/xiaowai/vod/storage/mp4/4544B977A9E4FEE48C8CE313F08AAD13",
+          "sha256": "5ed383cf549587c290e0d9796fbe6bcdf54cd159bead99a6785602cee66f2b2e",
+          "selector": "00:05–00:12、00:28–00:48",
+          "resolution": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WZ-10",
+      "title": "岭南学院经济学教师党支部在214活动室召开大会",
+      "publisher": "中山大学岭南学院党委",
+      "url": "https://lingnan.sysu.edu.cn/dangjian/article/465",
+      "kind": "official_room214_photos",
+      "era": "2023-11-21",
+      "observations": "校方正文明确586二楼214。实拍可见桌面U形、黑职务椅、墙面相框和展示板、木门及窗帘、绿边玻璃窗。",
+      "limits": "合影部分有别栋的岭南堂。照片不标房间在楼内精确位置，显示口径先用南部门厅边安排。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://lingnan.sysu.edu.cn/dangjian/sites/default/files/inline-images/IMG_0048.JPG",
+          "alt": "",
+          "pixels": [
+            5184,
+            3456
+          ],
+          "sha256": "8bd9b884ca8b5a85259d1bc7241fe66bc4f120ef10869c94d429c970eceeb64f",
+          "selector": "214室木门和奖牌墙"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/dangjian/sites/default/files/inline-images/IMG_0125.JPG",
+          "alt": "",
+          "pixels": [
+            2609,
+            1908
+          ],
+          "sha256": "679246e5b723a49e2096cd00a50c62773cb1d44c987edea7902ebeb75a51a882",
+          "selector": "214近窗侧"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/dangjian/sites/default/files/inline-images/IMG_0452.JPG",
+          "alt": "",
+          "pixels": [
+            5184,
+            3456
+          ],
+          "sha256": "af18549ac2614b1b743564f62c792b7d7c8555f97f4df1ab6af986182d4bb15d",
+          "selector": "214主墙与U形主桌"
+        }
+      ]
+    },
+    {
+      "id": "WZ-11",
+      "title": "辅导员工作会暨青年教师专职辅导员聘用仪式",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/article/2756",
+      "kind": "official_meeting_room_repeated_view",
+      "era": "2024-04-18",
+      "observations": "二楼会议室同时可见浅厚弧形吊顶灯槽内圈、U桌、木带视窗两门、绿玻窗、独立立式空调、资料架及移动大屏。主要构件能与2023的214交叉对应。",
+      "limits": "2024新闻未打房号，家具布局细节与房号对应是图像比对结论。绝对座位数及开间宽度未知。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://lingnan.sysu.edu.cn/sites/default/files/inline-images/c08d448670f611e0fe5772b65591210.jpg",
+          "alt": "",
+          "pixels": [
+            1500,
+            1125
+          ],
+          "sha256": "49deecc65f0db3cd7145507d776f2a5818aeca3f7bdb18e8cbc6bace417d6de1",
+          "selector": "会议室前向全景和灯槽"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/sites/default/files/inline-images/45ef833ea6364085df19a75f7402d80.jpg",
+          "alt": "",
+          "pixels": [
+            1500,
+            1125
+          ],
+          "sha256": "5d0cf342b6f1a2dfaff00114bfb88a0d5824802deaee2a06c3b92e8daebb106b",
+          "selector": "窗、窗台和多联面板"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/sites/default/files/inline-images/33c290289635b23ea5d9f435c1f927b.jpg",
+          "alt": "",
+          "pixels": [
+            1500,
+            1125
+          ],
+          "sha256": "27a9a0e58da91debf303c9180c6ecee80e48e1609e89fe91c775d28323557791",
+          "selector": "对侧两扇带观察窗的门"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/sites/default/files/inline-images/888919d39ed7272f165c1342e3633f5.jpg",
+          "alt": "",
+          "pixels": [
+            1500,
+            1125
+          ],
+          "sha256": "c4d57bc8646266403ef717c762427393d4c677c7fccb76d42a6c84a20eedef18",
+          "selector": "背墙轮式屏"
+        }
+      ]
+    },
+    {
+      "id": "WZ-12",
+      "title": "2021年下半年博士论文答辩安排及2026教务通知",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/doctorprogram/article/543",
+      "kind": "official_first_floor_room_roles",
+      "era": "2021/2026",
+      "observations": "公开办事材料可核首层103原研究生项目窗口，现期105教务管理办公。校园开放国际招生信息另列Room 105。",
+      "limits": "两个时间的文件使用名称可能变动，房号按已公开时间登记。空间布局和家具由使用场景拟定。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://lingnan.sysu.edu.cn/postgraduateprogram/article/335",
+          "selector": "2021 年103研究生项目办公室"
+        },
+        {
+          "url": "https://iso.sysu.edu.cn/docs/2025-12/20251219091716485756.pdf#page=3",
+          "selector": "Room 105, Administration Center"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/undergraduateprogram/article/781",
+          "selector": "105 办公地址"
+        }
+      ]
+    },
+    {
+      "id": "WZ-13",
+      "title": "岭南校友联络及服务地址",
+      "publisher": "中山大学岭南学院校友",
+      "url": "https://lingnan.sysu.edu.cn/alumni/basic/502",
+      "kind": "official_l1_room109",
+      "era": "现公开招生及校友资料",
+      "observations": "109 属伍沾德堂当前公开的校友、合作行政类办公联络，2025招聘确认同地址。",
+      "limits": "房内陈设未公开，本栋证据只保留机构功能、房号及出处。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://lingnan.sysu.edu.cn/node/3227",
+          "selector": "国际合作行政岗启事，楼号109"
+        }
+      ]
+    },
+    {
+      "id": "WZ-14",
+      "title": "岭南学院国际商务全球硕士项目联系方式",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/mibprogram/basic/83",
+      "kind": "official_l2_room201",
+      "era": "现开放网页",
+      "observations": "岭南行政中心201为国际关系办公室。台湾政治大学交换生公开心得亦把交换行政服务定位二楼。",
+      "limits": "房门形制、朝向和用途平面未公开。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://outgoing-iep.nccu.edu.tw/sites/default/files/105305038_elife.pdf#page=1",
+          "selector": "二楼交换服务地址"
+        }
+      ]
+    },
+    {
+      "id": "WZ-15",
+      "title": "2025-2026学年上学期课程答疑时间表",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/undergraduateprogram/sites/default/files/2025-09/%E5%B2%AD%E5%8D%97%E5%AD%A6%E9%99%A22025-2026%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E6%9C%AC%E7%A7%91%E7%94%9F%E8%AF%BE%E7%A8%8B%E4%BB%BB%E8%AF%BE%E6%95%99%E5%B8%88%E7%AD%94%E7%96%91%E6%97%B6%E9%97%B4%E8%A1%A80926_1.pdf#page=1",
+      "kind": "official_upper_room_codes",
+      "era": "2025-09",
+      "observations": "读取位于伍沾德堂的2至6楼教师答疑房间，另明确有五楼休息室。详见用房证据资产的rooms字段。",
+      "limits": "表并非所有房间清单，只纳入公开房号用途，客户姓名、时间、联络信息不复制。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://lingnan.sysu.edu.cn/undergraduateprogram/sites/default/files/2025-09/%E5%B2%AD%E5%8D%97%E5%AD%A6%E9%99%A22025-2026%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E6%9C%AC%E7%A7%91%E7%94%9F%E8%AF%BE%E7%A8%8B%E4%BB%BB%E8%AF%BE%E6%95%99%E5%B8%88%E7%AD%94%E7%96%91%E6%97%B6%E9%97%B4%E8%A1%A80926_1.pdf",
+          "sha256": "70051e67f266d704358f25c2d5162de84c080a5cfa4e2fb96f5df09ce0a32507",
+          "page_count": 1,
+          "rooms": [
+            "210",
+            "302",
+            "314",
+            "315",
+            "319",
+            "321",
+            "322",
+            "402",
+            "404",
+            "406",
+            "409",
+            "412",
+            "414",
+            "416",
+            "418",
+            "421",
+            "502",
+            "503",
+            "514",
+            "519",
+            "605",
+            "607",
+            "618"
+          ],
+          "mentions_recess_5": true,
+          "mentions_576": false,
+          "mentions_586": true,
+          "selector": "第1页，剥离房号及五楼休息室"
+        }
+      ]
+    },
+    {
+      "id": "WZ-16",
+      "title": "2025-2026学年下学期课程答疑时间表",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/undergraduateprogram/sites/default/files/2026-03/%E5%B2%AD%E5%8D%97%E5%AD%A6%E9%99%A22025-2026%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E6%9C%AC%E7%A7%91%E7%94%9F%E8%AF%BE%E7%A8%8B%E4%BB%BB%E8%AF%BE%E6%95%99%E5%B8%88%E7%AD%94%E7%96%91%E6%97%B6%E9%97%B4%E8%A1%A8.pdf#page=1",
+      "kind": "official_upper_room_codes",
+      "era": "2026-03",
+      "observations": "复核302、309/310、405/410/418等；二楼205、五楼521、六楼606/609/610等证明同栋不同楼层的办公功能。表中同列伍舜德图书馆204，明确另行留存。",
+      "limits": "公开表不能推出门牌的排列、窗数量和所有房间的用途。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://lingnan.sysu.edu.cn/undergraduateprogram/sites/default/files/2026-03/%E5%B2%AD%E5%8D%97%E5%AD%A6%E9%99%A22025-2026%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E6%9C%AC%E7%A7%91%E7%94%9F%E8%AF%BE%E7%A8%8B%E4%BB%BB%E8%AF%BE%E6%95%99%E5%B8%88%E7%AD%94%E7%96%91%E6%97%B6%E9%97%B4%E8%A1%A8.pdf",
+          "sha256": "2c1a92eb0716ccd633d7dec16218ba3408435c16790ba4d87a544855d828f908",
+          "page_count": 1,
+          "rooms": [
+            "205",
+            "302",
+            "309",
+            "310",
+            "312",
+            "316",
+            "321",
+            "405",
+            "410",
+            "413",
+            "414",
+            "418",
+            "421",
+            "502",
+            "503",
+            "504",
+            "508",
+            "509",
+            "516",
+            "521",
+            "606",
+            "609",
+            "610",
+            "618"
+          ],
+          "mentions_recess_5": false,
+          "mentions_576": true,
+          "mentions_586": true,
+          "selector": "第1页，按行政中心筛选，不纳图书馆204"
+        }
+      ]
+    },
+    {
+      "id": "WZ-17",
+      "title": "以前的兄弟捐建馆与两栋现用空间",
+      "publisher": "中山大学新闻网／岭南学院",
+      "url": "https://www.sysu.edu.cn/news/info/2171/576111.htm",
+      "kind": "official_neighbor_disambiguation",
+      "era": "2015报道与2023当代招生信息",
+      "observations": "伍沾德堂由弟伍沾德捐建办公用，伍舜德图书馆由兄伍舜德捐建、学院通告注明承担自习和资料等用途。",
+      "limits": "未找到586与伍舜德旧馆或新馆改名身份的依据。不能把图书馆室内和伍沾德堂混用。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://lingnan.sysu.edu.cn/article/2343",
+          "selector": "分列伍沾德堂和伍舜德图书馆"
+        },
+        {
+          "url": "https://lingnan.sysu.edu.cn/ife/node/25",
+          "selector": "576图书馆另有501、502用途"
+        }
+      ]
+    },
+    {
+      "id": "WZ-18",
+      "title": "公共用房共享共用收费信息表",
+      "publisher": "中山大学总务处",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2026-01/%E9%99%84%E4%BB%B61.%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%85%AC%E5%85%B1%E7%94%A8%E6%88%BF%E5%85%B1%E4%BA%AB%E5%85%B1%E7%94%A8%E6%94%B6%E8%B4%B9%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB%E8%A1%A8.pdf#page=2",
+      "kind": "official_named_room_negative_control",
+      "era": "2026-01公开版",
+      "observations": "名为“伍沾德会议室”的是577岭南堂204，另有伍舜德会议室205。576图书馆和586行政中心为独立在校用途。",
+      "limits": "本房资料只作剔除其它楼会议照片线索。面积、人数与设备不得迁到586。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://zwc.sysu.edu.cn/sites/default/files/2026-01/%E9%99%84%E4%BB%B61.%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%85%AC%E5%85%B1%E7%94%A8%E6%88%BF%E5%85%B1%E4%BA%AB%E5%85%B1%E7%94%A8%E6%94%B6%E8%B4%B9%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB%E8%A1%A8.pdf",
+          "sha256": "cbb57d46f48482de2e2c28590270ecf8b3a4b856c8322396896884de6c76fead",
+          "page_count": 9,
+          "rooms": [],
+          "mentions_recess_5": false,
+          "mentions_576": false,
+          "mentions_586": false,
+          "selector": "第2页，577岭南堂条目"
+        }
+      ]
+    },
+    {
+      "id": "WZ-19",
+      "title": "中山大学考点与校园导引",
+      "publisher": "中山大学马克思主义学院／校务",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf#page=1",
+      "kind": "official_plan_context",
+      "era": "2025-08公开路径",
+      "observations": "北门、学人馆及伍舜德图书馆等与项目轮廓空间一致，辅助定向。",
+      "limits": "示意图不是建筑足尺轮廓。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf",
+          "sha256": "76c11ca99b450d4916d754eeef6661a9731bfea96324456f9a197203ac0f1ed9",
+          "page_count": 1,
+          "rooms": [],
+          "mentions_recess_5": false,
+          "mentions_576": false,
+          "mentions_586": false,
+          "selector": "第1页，北门一带"
+        }
+      ]
+    },
+    {
+      "id": "WZ-20",
+      "title": "第十八届中国经济学年会官方会前须知",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/node/536",
+      "kind": "official_hall_use",
+      "era": "2018-12",
+      "observations": "行政楼一楼大厅是现场报到。会务明确把伍舜德图书馆、586、岭南堂、学人馆分列为不同场所。",
+      "limits": "会务期间的桌椅属于临时；另外能查到图书展在576一楼。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": []
+    },
+    {
+      "id": "WZ-21",
+      "title": "伍沾德堂首层铜像、雕件底座和前方动线",
+      "publisher": "中山大学岭南学院视频；岭南衡怡纪念中学访校正文穿插确认",
+      "url": "https://lingnan.sysu.edu.cn/article/1906",
+      "kind": "named_sculpture_reference_candidate",
+      "era": "2022室内照片与2026独立参访",
+      "observations": "00:52.45实际半身像与底座文字“伍沾德”；眼镜、西装、领带、交叠双手和两肘连续接台，00:22.25另有部分侧视。基座前立面缓阶；雕件将在独立网格落座。",
+      "limits": "正面为原物证据，背面和准确尺寸均未知。用于后续高精度白模的几何候选，第三方导入由负责人管理。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": [
+        {
+          "url": "https://webvideos.sysu.edu.cn/xiaowai/vod/storage/mp4/4FB716390AE630522172DAAFA221B654",
+          "selector": "时点52.45 s，1920×1080 原帧半开 [199,197,595,497]；同物侧视22.25 s局部遮挡",
+          "sha256": "8728bed8570a2cfcd523ef2fcab6c1320c63c473e4e01652275b4b9e7fff4180",
+          "masked_source_sha256": "915daeca35377962fcc1174a03adf0845f2b5dbda5c4285908a5f73273a58983"
+        },
+        {
+          "url": "https://www.lhymss.edu.hk/2026/05/29/20260430/",
+          "selector": "访问正文记名铜像和同栋阶梯"
+        }
+      ]
+    },
+    {
+      "id": "WZ-22",
+      "title": "校区生活官方入口摘要",
+      "publisher": "中山大学",
+      "url": "https://www.sysu.edu.cn/zdkd1/xysh.htm",
+      "kind": "official_site_separation",
+      "era": "当前校园生活栏目",
+      "observations": "学人馆与伍沾德堂近邻，伍舜德学术交流中心另标在珠海校区。用于排除相似命名及历史照片混淆。",
+      "limits": "近邻在这里是通行说明，没有精确距离或建筑测绘定位。",
+      "licensing": "公开资料供取证；图片及原视频不随模型发布",
+      "inspected_assets": []
+    },
+    {
+      "id": "WZ-23",
+      "title": "伍沾德纪念半身像重建试显",
+      "publisher": "项目主审使用 Tripo 私有图生",
+      "url": "https://lingnan.sysu.edu.cn/article/1906",
+      "kind": "generated_photo_based_geometry",
+      "era": "2026-12-02 生成；依据2022原物",
+      "observations": "无贴图真实几何能看出镜腿、镜框、翻领、衣纹和交叠手指。独立修整底边后放入586首层候选，保持现场石座仍可编辑。",
+      "limits": "正面依据原照，背面由生成补全。实际雕像米制尺寸、落位和还原偏差待实地量核。保留源生成文件，源照片仅记录出处。",
+      "licensing": "供工程内证据追溯；视频帧与去背景图不打包",
+      "inspected_assets": [
+        {
+          "url": "Tripo原始/伍沾德像.glb",
+          "sha256": "14616692f7c2ea0f754f5f26740c9969eadf54ff8f02f33c55b83ad70544f65d",
+          "source_evidence_id": "WZ-21",
+          "generation_job": "963fde4f-c9e1-4de6-a367-5ae074ef5475",
+          "masked_reference_sha256": "915daeca35377962fcc1174a03adf0845f2b5dbda5c4285908a5f73273a58983",
+          "status": "untextured replayable source"
+        }
+      ]
+    }
+  ]
+}

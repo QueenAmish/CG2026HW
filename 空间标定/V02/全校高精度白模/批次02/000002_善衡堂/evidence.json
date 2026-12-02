@@ -1,0 +1,299 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000002",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000002",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000002-R001",
+  "building_name_zh": "善衡堂",
+  "building_name_en_official_usage": "Shanheng Hall",
+  "campus_number": "387",
+  "research_date": "2026-12-01",
+  "geometry_basis": {
+    "origin_xy": [194.53209760441678, 335.85431930073537],
+    "u_east": [0.9849648260403511, -0.17275500416283449],
+    "v_north": [0.17275500416283449, 0.9849648260403511],
+    "field_xy_crs": "EPSG:32649, fixed V01 origin removed",
+    "display_vertical_datum": "EGM2008"
+  },
+  "redistribution": "外部影像仅列出处和定位。地理对照图为依据本工程冻结数据生成的独立图件。",
+  "records": [
+    {
+      "id": "SH-GIS",
+      "title": "冻结 R001 与局部显示地形",
+      "publisher": "南校园开放世界项目",
+      "url": "campus_input.json",
+      "kind": "frozen_gis",
+      "era": "OSM way v6，2026-09-01 更新；快照日期 2026-11-30",
+      "observations": ["way/300917764，东北区387栋，OSM 英文别名 S.H. Ho Hall", "单面面积 1373.703593 m²，东西约44.02 m、南北约52.10 m。东西向长窗墙南北两组，高低翼之间有偏西连片和朝东开口", "西侧逸仙路 way/300949482，南侧松园路 way/301016548，东邻善思堂，南邻荣光堂"],
+      "limits": ["轮廓是同一来源的横向参考，墙厚、露台起止、楼层、门洞和檐界需独立确定"]
+    },
+    {
+      "id": "SH-GBA",
+      "title": "冻结 GBA LoD1 对应记录",
+      "publisher": "GlobalBuildingAtlas；项目 B1.1",
+      "url": "../../../M2审查/osm_gba_matches_v01.json",
+      "kind": "remote_estimate",
+      "era": "V01 冻结配对",
+      "observations": ["SYSU-SC-DRAFT-HEIGHT-000002，SRC/gba_v01/osm/300917764，31.401 m，匹配 IoU 0.9999999999231693，模型原字段 model_variance=33.2646", "几何源标记为 osm，基础试显平屋顶 Z=42.793678 m，审批 pending"],
+      "limits": ["几何几乎一致来自同源轮廓；未见单翼高度和真实标高。方差按产品原字段保留，未转为测绘精度"]
+    },
+    {
+      "id": "SH-HIST",
+      "title": "管理学院院史《从两层红砖楼开始》",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/node/9120",
+      "kind": "official_history",
+      "era": "1988–1990 事件；2022 年发布",
+      "observations": ["选址荣光堂以北、松园湖以西，1990-04 土建竣工，1990-09 完成装饰", "原设计总建筑面积约6000 m²，竣工约5520 m²，南楼减一层，分南北主楼", "含讲学厅、教学和行政、资料及阅览、培训、语音和计算机等房，早年配40座语音设施及 VAX3500 一台", "同页后部明确把7500 m²和6层写于后建 MBA 大楼善思堂段落"],
+      "limits": ["1990年功能和设备有演变，复用布局逻辑时作为历史参考。院史未给善衡堂两翼准确的竣工层数"]
+    },
+    {
+      "id": "SH-ORAL",
+      "title": "学院创办者口述史的善衡堂原照",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11661",
+      "kind": "historic_photo",
+      "era": "所附落成照片约1990年，访谈由学院2025-04-21发布",
+      "observations": ["图题注明为1990年落成的善衡堂，原图为正文靠末段 a1fb6ce0feada436c9823e97ad5ceb4f.jpg", "西侧高位斜视，左为高端竖带窗和实墙，右侧较低主体窗带延伸到内院，两翼间可辨两层高的较低门厅屋面与分格玻璃", "照片右主翼至少可辨四个完整水平窗层带，最底层部分被入口屋面挡住。结合 S502 可把南翼五层作为较有依据的方案"],
+      "limits": ["旧照外墙浅色和旧设备保持历史口径；透视和树冠遮住了最下部，无法按照片补齐所有楼层或精确窗数"]
+    },
+    {
+      "id": "SH-1990",
+      "title": "1990 年西入口、阅览室和初建场地图片",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/node/9120",
+      "kind": "historic_photo",
+      "era": "1990",
+      "observations": ["题注为1990年落成的善衡堂和阅览室一角，同组图序列末号 154237；后图154239为1990-03-11楼前植树", "落成图见低门厅和背后两翼错落，阅览室是典型书架加共读桌；建设期地坪未完成图只用于观察幕窗与竖柱"],
+      "limits": ["初建未铺场地无法确定今天台阶和坡地，当前阅览室位置也未核实"]
+    },
+    {
+      "id": "SH-WEST",
+      "title": "学院风光图集善衡堂一号外观",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/sites/default/files/2020-09/Shanheng%20Hall.jpg",
+      "kind": "directional_photo",
+      "era": "归档路径 2020-09；原片拍摄日期没有 EXIF",
+      "observations": ["原图正面两翼与R001中部西侧门厅、正式来校路线一致。面向东时左侧是北翼高侧红砖端墙，右侧是南侧近门厅低翼及凹进开间", "连续低踏步、正中匾额、六根柱身圆柱、背后双层玻璃分格、入口中心的开门通路、两尊不同石狮、两座分层石台、门内靠左斜段楼梯可辨", "左红砖端墙竖排管理学院及圆形徽记，顶压带和平行楼层明带；右侧近角嵌入式宽窗与有肌理的砖底"],
+      "limits": ["南翼高区、北面整立面和东场地在画面之外。照片早于 2023 修缮线索，石狮当前朝向和标识复核仍有价值"]
+    },
+    {
+      "id": "SH-WCLOSE",
+      "title": "西入口仰拍和2013 MBA报告封面",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/mba/sites/default/files/2023-02/report2013.pdf#page=1",
+      "kind": "directional_photo",
+      "era": "2013 年报告；照片早于或同时发布",
+      "observations": ["封面可辨善衡堂题额、方板组成的雨棚外缘、圆柱与檐下网格、北侧带管理学院立字的红砖端墙。与图集二号 Shanheng Hall (2).jpg 同图"],
+      "limits": ["报告第8页背景实体是善思堂，只有联系地址 S137 属本栋。封面仰拍不能单独给总高"]
+    },
+    {
+      "id": "SH-ALT",
+      "title": "善思堂参照以排除大弧阶和湖边设施",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/PhotoGallery/School",
+      "kind": "identity_check_photo",
+      "era": "网页图集资料，对应文件路径 2020-09",
+      "observations": ["图集中泛称管理学院的 SYSBS(3).jpg 可见善思堂匾额和展开弧形大阶。2013 MBA 报告第8页也是其背景，同页地址 S137 只描述办公室", "图集 SYSBS(1).jpg 从湖上视角显示善思堂湖侧及弧形伸体，照片归邻栋一侧"],
+      "limits": ["此例只用于区分建筑和分离照片语义，善思堂的窗带、亭和大弧阶留在邻栋工作范围"]
+    },
+    {
+      "id": "SH-COURT",
+      "title": "学院图集中开放内院的场地与窗洞",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/sites/default/files/2020-09/SYSBS%284%29.jpg",
+      "kind": "directional_photo_candidate",
+      "era": "归档路径 2020-09，拍摄时间未知",
+      "observations": ["与同组 SYSBS(2).jpg 对照。同庭院中前景是砖框窗组和装饰性腰线、条格铺装及有伞桌椅，后段为高侧有窗墙和通向高台的楼梯、穿行洞", "右侧转角压带和低屋段可辅助南翼朝内院面；远端玻璃护栏、顶塔和大阶落在管理学院邻楼组合的观察区"],
+      "limits": ["图注是管理学院组团，精确相机位置和邻接设施归属未核定。竖塔和远端阶梯不作为 387 栋的确定建筑部件"]
+    },
+    {
+      "id": "SH-MAP",
+      "title": "北门到善衡堂的2025校方路线指引",
+      "publisher": "中山大学管理学院 MPAcc/MAud 教育中心",
+      "url": "https://mpacc.sysu.edu.cn/uploads/202509/11/1757570208897431.pdf#page=1",
+      "kind": "official_route_map",
+      "era": "2025-09 公布路径",
+      "observations": ["一页彩图中红点从北门南进，至岭南堂东边步道，再折向图面东侧的善衡堂 387 栋西接近点；湖在右侧，隔有另栋建筑", "直接原页图像已核对，支撑西向主入口而非学校界之外的其他校区建筑"],
+      "limits": ["校园示意画没有建筑各构件尺寸与进深，地图图例与 GIS 同读"]
+    },
+    {
+      "id": "SH-MAP22",
+      "title": "南校园官方带楼号的2022版总览",
+      "publisher": "中山大学访客门户",
+      "url": "https://www.sysu.edu.cn/index/fk.htm",
+      "kind": "official_map",
+      "era": "图右下角2022-08编制",
+      "observations": ["南校园总览能将西侧主轴和松园湖以西的管理学院、387 善衡堂、386 善思堂与南侧350荣光堂对读"],
+      "limits": ["校园印刷图绘制尺度适合定位，立面与室内须另证"]
+    },
+    {
+      "id": "SH-ROOF",
+      "title": "地图影像中屋面与近邻的只读观察",
+      "publisher": "Esri World Imagery",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "kind": "context_imagery_reference",
+      "era": "2026-12-01读取公开影像服务；局部影像成像日期未知",
+      "observations": ["z19，图幅附近 x427140、y227547–227548。北侧平屋面和南侧顺建筑轴长方形屋面清楚，西段屋面把两翼接在一起，东侧内院保留开口", "善衡堂与善思堂地理上邻近，北翼东端局部可读到浅色覆盖物，入口开通、归属及竖向层位待核", "松园湖在善思堂东侧，R001外的岸线与半圆滨水建筑体分开"],
+      "limits": ["地图影像适用屋形、开院和方向对照，有投影差及树冠遮挡。影像不进入数据包，构件精确平面仍以冻结轮廓和尺寸候选记录"]
+    },
+    {
+      "id": "SH-DRONE",
+      "title": "2024南校园航拍中的定向楼体和屋面",
+      "publisher": "飞翔xmfly（哔哩哔哩）",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=124",
+      "kind": "directional_video",
+      "era": "2024-10-23发布；标注帧 02:03–02:08",
+      "observations": ["逐帧核看。02:06从西至西北上方，高位辨认画面中部的两片深灰平屋面，前方圆顶地标是岭南堂，右侧绿坡屋顶是荣光堂；两座主楼前靠西以低门厅平顶相接", "北侧楼体较高，其南向内院外墙有连续横竖白框窗序；南侧较低平屋面层差清楚，靠西端实墙压带和凹入角窗可读。东北相邻白框大屋顶属于善思堂，不能作为本栋屋面"],
+      "limits": ["低处被树冠和透视遮挡，层带适用于高低翼和上部开间判断。精确整体层数、东外墙和底层入口依其他证据及推定"]
+    },
+    {
+      "id": "SH-SITE",
+      "title": "冻结三角地形与松园湖距离复算",
+      "publisher": "南校园开放世界项目、OpenStreetMap contributors",
+      "url": "取证计算.json",
+      "kind": "derived_gis_checks",
+      "era": "2026-12-01",
+      "observations": ["松园湖 way/300957326 到 R001 轮廓最短约51.08 m，场地连湖的最近线从邻栋方向跨过", "西向步道附近约11.72–11.77 m，西门旧地形约11.67 m，门厅东端约11.30 m，开放内院向东低至10.12 m，北墙外约10.55–10.73 m，南主翼外侧路约12.10 m"],
+      "limits": ["这些数字为冻结校园显示三角网中的样点，门槛和岸线真实标高待测"]
+    },
+    {
+      "id": "SH-ID",
+      "title": "校方无线校园网楼栋名录",
+      "publisher": "中山大学网络与信息中心",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "kind": "official_building_identity",
+      "era": "页面覆盖口径截至2024-03",
+      "observations": ["广州校区南校园 387 栋善衡堂与386栋善思堂分别列出，支持独立建筑身份"],
+      "limits": ["无线覆盖名录提供楼名编号，具体机柜和各层网络设备位置未知"]
+    },
+    {
+      "id": "SH-ROOMLIST",
+      "title": "公共用房共享共用收费信息汇总表第4页",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2026-01/%E9%99%84%E4%BB%B61.%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%85%AC%E5%85%B1%E7%94%A8%E6%88%BF%E5%85%B1%E4%BA%AB%E5%85%B1%E7%94%A8%E6%94%B6%E8%B4%B9%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB%E8%A1%A8.pdf#page=4",
+      "kind": "official_room_capacity",
+      "era": "2026-01 归档路径",
+      "observations": ["S109 南座会议室44–50，固定椭圆会议桌12–16席。S201 南座会议室64–100，34张可移动长方桌、桌席64人、总椅100把", "S131党校讲学厅193席，S412会议室40席，S502会议室25席", "善思堂M203国际会议厅410席及M201课室另列"],
+      "limits": ["房间边界、入口方向和已标房号所在层的完整拓扑仍需现场核实。以 S502 结合图像及院史使用南五层候选"]
+    },
+    {
+      "id": "SH-R131",
+      "title": "善衡堂党校讲学厅2024现场",
+      "publisher": "中山大学新闻网、博物馆（校史馆）",
+      "url": "https://www.sysu.edu.cn/news/info/2161/1190531.htm",
+      "kind": "official_interior_photo",
+      "era": "2024-05-07现场",
+      "observations": ["同文前部仪式明确在善衡堂党校讲学厅，照片取会场、发言区和台前多个角度。用房表将这个讲学厅对应S131", "正文第1与第3现场图可见内嵌宽幅显示屏及细金属框、连续水平缝声学面板、条形顶灯、圆形风口、左右音响、云台摄像机、椅背及讲台话筒。较新实景可修正过往同房号的投影视听配置"],
+      "limits": ["报道末段永芳堂活动属另一地点。活动当日可移动桌椅能因场景变化，光照和完工平面仍待考证"]
+    },
+    {
+      "id": "SH-2019-R131",
+      "title": "国际交流项目开放日与后续活动的分段图文",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/node/3019",
+      "kind": "official_room_event",
+      "era": "2019-11-28 S131 开放日",
+      "observations": ["S131 上课及跨校交流使用有明确日期。该段的照片可辨长桌、讲台、投影吊臂、显示面和配套照明"],
+      "limits": ["后段还有善思堂和校外参访；分段图注决定使用，其他照片只作同校教学空间类型参考"]
+    },
+    {
+      "id": "SH-FORUM",
+      "title": "2024城市社会研究前沿论坛会议室安排",
+      "publisher": "中山大学社会学与人类学学院",
+      "url": "https://ssa.sysu.edu.cn/event/3908",
+      "kind": "official_room_program",
+      "era": "2024-11",
+      "observations": ["大会报告在善衡堂S201，分论坛分别使用S109、S412和S502。能够确定多房间同时使用，宜按独立房和独立桌型做空间"],
+      "limits": ["论坛议程无平面，房门方位和主席席位置仍是方案层"]
+    },
+    {
+      "id": "SH-MEET",
+      "title": "善衡堂2025开题报告会议现场",
+      "publisher": "中山大学自贸区综合研究院",
+      "url": "https://iftzr.sysu.edu.cn/article/221",
+      "kind": "official_room_unspecified_photo",
+      "era": "2025-04-12现场",
+      "observations": ["首图明确活动在善衡堂，见长形多席会议桌、嵌灯网格天花、吸顶空调、沿窗和台前显示设备，适合约束科研会议室内陈设"],
+      "limits": ["正文不给具体房号，该图适用本栋会议空间类型，S412具体布置仍待核"]
+    },
+    {
+      "id": "SH-SMALL",
+      "title": "善衡堂自贸区研究论坛室内",
+      "publisher": "中山大学自贸区综合研究院",
+      "url": "https://iftzr.sysu.edu.cn/article/107",
+      "kind": "official_room_unspecified_photo",
+      "era": "2026-01-30现场，2026-02-06 发布",
+      "observations": ["页面有正式小型研讨的现场俯视照片，见长形桌席、双列会议椅、电视或显示端、沿墙装饰框、平吊顶与照明"],
+      "limits": ["未见可读门牌，室型仅用作 S412/S502 的陈设参考"]
+    },
+    {
+      "id": "SH-N2",
+      "title": "管理学院 N218 与 N216 办公点",
+      "publisher": "中山大学研究生招生网、管理学院",
+      "url": "https://graduate.sysu.edu.cn/zsw/sites/default/files/2025-09/6%E3%80%81%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A62026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E5%8D%95%E4%BD%8D%E9%80%9A%E8%AE%AF%E5%BD%95.pdf#page=1",
+      "kind": "official_room_address",
+      "era": "2023–2026公开文件",
+      "observations": ["2026招生通讯录把 MBA、MPAcc/MAud 在南校园的联系点列为善衡堂 N218；2023届MBA就业报告另列专业学位办公室 N216"],
+      "limits": ["跨年份的房号可作独立门牌，模型用办公功能表达。现场分配及室内家具位置仍待确认"]
+    },
+    {
+      "id": "SH-N4",
+      "title": "2023博士论文答辩安排中的善衡堂四楼",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/sites/default/files/2023-05/%E3%80%90%E7%AD%94%E8%BE%A9%E3%80%912023%E5%B9%B4%E4%B8%8A%E5%8D%8A%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%94%9F%E8%AE%BA%E6%96%87%E7%AD%94%E8%BE%A9%E5%8F%8A%E7%9B%B8%E5%85%B3%E5%AE%89%E6%8E%92%EF%BC%88%E5%AD%A6%E7%94%9F%E7%94%A8%EF%BC%89_0.pdf#page=3",
+      "kind": "official_floor_room",
+      "era": "2023上半年文件",
+      "observations": ["正文明确写善衡堂四楼 N419，材料接收与教研服务点，提供北翼四层明确下界"],
+      "limits": ["当前具体业务有可能调整；北翼五、六层尚未找到明确房号或层牌"]
+    },
+    {
+      "id": "SH-S21",
+      "title": "善衡堂 S216 国家治理研究院",
+      "publisher": "中山大学国家治理研究院",
+      "url": "https://isg.sysu.edu.cn/",
+      "kind": "official_room_address",
+      "era": "站点现有联系地址，旧活动持续留存",
+      "observations": ["官方页面联系地址写南校园善衡堂S216，作为二楼研究支持房的一条独立约束"],
+      "limits": ["无室内图、相对位置和层平面资料"]
+    },
+    {
+      "id": "SH-S1OFFICES",
+      "title": "历史办公点 S135、S137",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/sites/default/files/2022-06/%E9%99%84%E4%BB%B62%20%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E7%AE%A1%E7%90%86%E5%AD%A6%E9%99%A22022%E5%B9%B4%E5%85%A8%E5%9B%BD%E4%BC%98%E7%A7%80%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%A4%8F%E4%BB%A4%E8%90%A5%E6%97%A5%E7%A8%8B%E5%AE%89%E6%8E%92.pdf#page=1",
+      "kind": "historic_official_room_address",
+      "era": "2013至2022文件",
+      "observations": ["2022夏令营校方资料给出南校园善衡堂S135 MBA中心，2013 MBA就业报告第8页文字给出S137职业发展办公地址"],
+      "limits": ["历史室名用途和办公台形仅为侧厅白模参考，公开后期联系场所已有搬迁变化"]
+    },
+    {
+      "id": "SH-LOBBY",
+      "title": "2024专业学位复试签到点为善衡堂一楼大堂",
+      "publisher": "中山大学管理学院 MBA",
+      "url": "https://bus.sysu.edu.cn/mba/sites/default/files/2024-03/%E9%99%84%E4%BB%B63.%20%E5%A4%8D%E8%AF%95%E5%AE%89%E6%8E%92_1.pdf#page=4",
+      "kind": "official_room_program",
+      "era": "2024-03",
+      "observations": ["签到地点作为善衡堂一楼大堂，支持主门内的临时接待、导向和等候安排，不把相邻善思堂大厅编入"],
+      "limits": ["签到设备属于活动布置。门厅隔墙和常态家具可依据影像再优化"]
+    },
+    {
+      "id": "SH-LIFT",
+      "title": "2025南校园电梯更换施工公告",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/765",
+      "kind": "official_equipment",
+      "era": "2025-07-29发布",
+      "observations": ["善衡堂一台电梯列入计划更换，包含井道、机房整改及安装"],
+      "limits": ["公告为施工安排，一台指参与更换数。精确井道落位、总数量、层站和本公告项目验收资料尚未知"]
+    },
+    {
+      "id": "SH-REPAIR",
+      "title": "2023善衡堂S座修缮线索和空调天花机采购",
+      "publisher": "中山大学政府采购与招投标管理中心；建筑市场网索引",
+      "url": "https://bidding.sysu.edu.cn/gg/cg?page=42",
+      "kind": "procurement_lead",
+      "era": "2023",
+      "observations": ["学校公告索引列中大招（货）[2023]240号空调天花机采购。聚合索引2023-05-11列出387栋善衡堂S座修缮招标"],
+      "limits": ["公开索引可核对项目主题。竣工图、工程量清单、施工细节和安装数量未取得"]
+    }
+  ]
+}

@@ -1,0 +1,3101 @@
+{
+  "passed": true,
+  "saved_blend_sha256": "2e6fc25f2009937b2376c541cced4d5c2759cc8b83a585106c1202f59c864e7f",
+  "frozen_inputs_hash_match": {
+    "campus_input.json": true,
+    "terrain_input.json.gz": true
+  },
+  "footprint_readback": {
+    "saved_slab_xy_dimensions_m": [
+      17.96343211324104,
+      10.89991323074647
+    ],
+    "saved_slab_area_m2": 195.79985136073205,
+    "same_plan_display_reconstruction": true,
+    "frozen_original_area_m2": 203.9539645522825,
+    "frozen_vs_candidate_iou": 0.9600205636101163
+  },
+  "plaque_first_hits": [
+    {
+      "label": "堂",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": 0.011998579025538803,
+      "depth_error_m": 1.4209744611977382e-06,
+      "passed": true
+    },
+    {
+      "label": "念",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": 0.011992288752855629,
+      "depth_error_m": 7.711247144371464e-06,
+      "passed": true
+    },
+    {
+      "label": "紀",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": 0.012000208910240673,
+      "depth_error_m": 2.089102406725718e-07,
+      "passed": true
+    },
+    {
+      "label": "庚",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": 0.011992918975535005,
+      "depth_error_m": 7.0810244649950616e-06,
+      "passed": true
+    },
+    {
+      "label": "嘉",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": 0.011997098785350602,
+      "depth_error_m": 2.901214649398548e-06,
+      "passed": true
+    },
+    {
+      "label": "陳",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": 0.011992935800988036,
+      "depth_error_m": 7.064199011964228e-06,
+      "passed": true
+    },
+    {
+      "label": "左側題識",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": 0.012006369195821875,
+      "depth_error_m": 6.369195821875201e-06,
+      "passed": true
+    },
+    {
+      "label": "石面",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": 7.047234849011375e-07,
+      "depth_error_m": 7.047234849011375e-07,
+      "passed": true
+    },
+    {
+      "label": "石面",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": 2.3335053498385605e-06,
+      "depth_error_m": 2.3335053498385605e-06,
+      "passed": true
+    },
+    {
+      "label": "石面",
+      "first_hit_component": "PLAQUE-INSCRIBED",
+      "depth_m": -3.132713986886415e-06,
+      "depth_error_m": 3.132713986886415e-06,
+      "passed": true
+    }
+  ],
+  "wall_apertures": [
+    {
+      "id": "B1-S-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-S-01",
+      "actual_reveal_probe": [
+        -5.3713963335402415,
+        -5.280959488450968,
+        18.373600006103516
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-S-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-S-02",
+      "actual_reveal_probe": [
+        -1.4130966766052049,
+        -5.280959290940336,
+        18.429500579833984
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-S-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-S-03",
+      "actual_reveal_probe": [
+        2.7386002505196654,
+        -5.280961714131421,
+        18.420700073242188
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-S-04",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-S-04",
+      "actual_reveal_probe": [
+        6.922594768949647,
+        -5.280950077639785,
+        18.524900436401367
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-N-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-N-01",
+      "actual_reveal_probe": [
+        -4.537909851157807,
+        5.2809572886742595,
+        18.425399780273438
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-N-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-N-02",
+      "actual_reveal_probe": [
+        0.2075910396337589,
+        5.280957261535279,
+        18.46310043334961
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-N-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-N-03",
+      "actual_reveal_probe": [
+        5.27820010679687,
+        5.280959043419902,
+        18.54789924621582
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-E-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-E-01",
+      "actual_reveal_probe": [
+        8.812705863324403,
+        -2.277394417684535,
+        18.736169815063477
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-E-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-E-02",
+      "actual_reveal_probe": [
+        8.812721910726186,
+        2.033397473781807,
+        18.738290786743164
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-W-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-W-01",
+      "actual_reveal_probe": [
+        -8.812719975505576,
+        1.8426970620784764,
+        18.389400482177734
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-W-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-W-02",
+      "actual_reveal_probe": [
+        -8.812723158041884,
+        -2.3072886343697663,
+        18.389400482177734
+      ],
+      "passed": true
+    },
+    {
+      "id": "B1-W-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-B1-W-03",
+      "actual_reveal_probe": [
+        -8.812717821261117,
+        4.281912580893044,
+        18.356199264526367
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-S-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-S-01",
+      "actual_reveal_probe": [
+        -5.524492255981761,
+        -5.28095721642835,
+        20.7544002532959
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-S-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-S-02",
+      "actual_reveal_probe": [
+        -1.7207990623438576,
+        -5.280957322030674,
+        20.747900009155273
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-S-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-S-03",
+      "actual_reveal_probe": [
+        2.488404313341208,
+        -5.280954500177238,
+        20.743799209594727
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-S-04",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-S-04",
+      "actual_reveal_probe": [
+        6.503904016906891,
+        -5.280962527499778,
+        20.776199340820312
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-N-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-N-01",
+      "actual_reveal_probe": [
+        -5.567784521374297,
+        5.280973235622206,
+        20.760900497436523
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-N-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-N-02",
+      "actual_reveal_probe": [
+        -1.4683977601937137,
+        5.280961478359933,
+        20.743200302124023
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-N-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-N-03",
+      "actual_reveal_probe": [
+        2.6915014295285067,
+        5.2809579327464675,
+        20.774999618530273
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-N-04",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-N-04",
+      "actual_reveal_probe": [
+        6.556818396588502,
+        5.280957143779442,
+        20.79330062866211
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-E-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-E-01",
+      "actual_reveal_probe": [
+        8.81272131737438,
+        -2.6813918752092185,
+        20.81450080871582
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-E-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-E-02",
+      "actual_reveal_probe": [
+        8.81271910660164,
+        0.6261972552950964,
+        20.77090072631836
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-E-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-E-03",
+      "actual_reveal_probe": [
+        8.812709313649073,
+        3.1509009829589267,
+        20.793899536132812
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-W-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-W-01",
+      "actual_reveal_probe": [
+        -8.812718781719182,
+        4.077414963899822,
+        20.684099197387695
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-W-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-W-02",
+      "actual_reveal_probe": [
+        -8.812714660089018,
+        1.830718447342087,
+        20.716699600219727
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-W-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-W-03",
+      "actual_reveal_probe": [
+        -8.812720408971323,
+        -2.2392817248023515,
+        20.707300186157227
+      ],
+      "passed": true
+    },
+    {
+      "id": "L1-W-04",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L1-W-04",
+      "actual_reveal_probe": [
+        -8.81272610245051,
+        -4.437183330814665,
+        20.677600860595703
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-S-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-S-01",
+      "actual_reveal_probe": [
+        -5.064589005861312,
+        -3.561008692260976,
+        23.399900436401367
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-S-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-S-02",
+      "actual_reveal_probe": [
+        -1.664604153215199,
+        -3.560997863972656,
+        23.399900436401367
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-S-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-S-03",
+      "actual_reveal_probe": [
+        2.3454057838679545,
+        -3.560997986749568,
+        23.399900436401367
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-S-04",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-S-04",
+      "actual_reveal_probe": [
+        5.65540100855754,
+        -3.561002463731273,
+        23.399900436401367
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-N-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-N-01",
+      "actual_reveal_probe": [
+        -5.2562091173872,
+        3.5610019991536577,
+        23.425800323486328
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-N-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-N-02",
+      "actual_reveal_probe": [
+        -1.3261998063376412,
+        3.5609971263638833,
+        23.425800323486328
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-N-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-N-03",
+      "actual_reveal_probe": [
+        2.333801682715296,
+        3.5610023773494706,
+        23.425800323486328
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-N-04",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-N-04",
+      "actual_reveal_probe": [
+        5.733803820758064,
+        3.5610002875748625,
+        23.425800323486328
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-E-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-E-01",
+      "actual_reveal_probe": [
+        8.330998096008871,
+        -2.136090577851008,
+        23.45639991760254
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-E-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-E-02",
+      "actual_reveal_probe": [
+        8.330998062191675,
+        0.2639025509692571,
+        23.45639991760254
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-E-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-E-03",
+      "actual_reveal_probe": [
+        8.330996948741717,
+        2.613896630318033,
+        23.45639991760254
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-W-01",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-W-01",
+      "actual_reveal_probe": [
+        -7.471000135633332,
+        1.8138153732564426,
+        23.4281005859375
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-W-02",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-W-02",
+      "actual_reveal_probe": [
+        -7.471000736838171,
+        -0.21618912002087864,
+        23.4281005859375
+      ],
+      "passed": true
+    },
+    {
+      "id": "L2-W-03",
+      "structural_depth_open": true,
+      "first_hit_component": "GLASS-L2-W-03",
+      "actual_reveal_probe": [
+        -7.47100133804301,
+        -2.2461936132981997,
+        23.4281005859375
+      ],
+      "passed": true
+    }
+  ],
+  "west_arch_clearance_rays": [
+    {
+      "y_m": -0.57,
+      "height_above_sill_m": 0.44,
+      "clear": true
+    },
+    {
+      "y_m": -0.57,
+      "height_above_sill_m": 1.48,
+      "clear": true
+    },
+    {
+      "y_m": -0.57,
+      "height_above_sill_m": 1.96,
+      "clear": true
+    },
+    {
+      "y_m": -0.42,
+      "height_above_sill_m": 0.44,
+      "clear": true
+    },
+    {
+      "y_m": -0.42,
+      "height_above_sill_m": 1.48,
+      "clear": true
+    },
+    {
+      "y_m": -0.42,
+      "height_above_sill_m": 1.96,
+      "clear": true
+    },
+    {
+      "y_m": -0.23,
+      "height_above_sill_m": 0.44,
+      "clear": true
+    },
+    {
+      "y_m": -0.23,
+      "height_above_sill_m": 1.48,
+      "clear": true
+    },
+    {
+      "y_m": -0.23,
+      "height_above_sill_m": 1.96,
+      "clear": true
+    },
+    {
+      "y_m": 0.0,
+      "height_above_sill_m": 0.44,
+      "clear": true
+    },
+    {
+      "y_m": 0.0,
+      "height_above_sill_m": 1.48,
+      "clear": true
+    },
+    {
+      "y_m": 0.0,
+      "height_above_sill_m": 1.96,
+      "clear": true
+    },
+    {
+      "y_m": 0.23,
+      "height_above_sill_m": 0.44,
+      "clear": true
+    },
+    {
+      "y_m": 0.23,
+      "height_above_sill_m": 1.48,
+      "clear": true
+    },
+    {
+      "y_m": 0.23,
+      "height_above_sill_m": 1.96,
+      "clear": true
+    },
+    {
+      "y_m": 0.42,
+      "height_above_sill_m": 0.44,
+      "clear": true
+    },
+    {
+      "y_m": 0.42,
+      "height_above_sill_m": 1.48,
+      "clear": true
+    },
+    {
+      "y_m": 0.42,
+      "height_above_sill_m": 1.96,
+      "clear": true
+    },
+    {
+      "y_m": 0.57,
+      "height_above_sill_m": 0.44,
+      "clear": true
+    },
+    {
+      "y_m": 0.57,
+      "height_above_sill_m": 1.48,
+      "clear": true
+    },
+    {
+      "y_m": 0.57,
+      "height_above_sill_m": 1.96,
+      "clear": true
+    }
+  ],
+  "sill_level_contact": [
+    {
+      "x_m": -10.49,
+      "y_m": -0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -10.49,
+      "y_m": 0.0,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -10.49,
+      "y_m": 0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -9.97,
+      "y_m": -0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -9.97,
+      "y_m": 0.0,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -9.97,
+      "y_m": 0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -9.42,
+      "y_m": -0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -9.42,
+      "y_m": 0.0,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -9.42,
+      "y_m": 0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -9.08,
+      "y_m": -0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -9.08,
+      "y_m": 0.0,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -9.08,
+      "y_m": 0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -8.88,
+      "y_m": -0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -8.88,
+      "y_m": 0.0,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -8.88,
+      "y_m": 0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -8.63,
+      "y_m": -0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -8.63,
+      "y_m": 0.0,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -8.63,
+      "y_m": 0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -8.38,
+      "y_m": -0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -8.38,
+      "y_m": 0.0,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    },
+    {
+      "x_m": -8.38,
+      "y_m": 0.315,
+      "z_error_m": 6.866455066756316e-07,
+      "passed": true
+    }
+  ],
+  "saved_floor_and_stair_routes": [
+    {
+      "route_id": "FOLDED-B1",
+      "points": 18,
+      "supported": 18,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.0779991149902344,
+      "passed": true
+    },
+    {
+      "route_id": "FOLDED-L1",
+      "points": 20,
+      "supported": 20,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.154001235961914,
+      "passed": true
+    },
+    {
+      "route_id": "ARRIVE-WEST-1",
+      "points": 23,
+      "supported": 23,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.506999969482422,
+      "passed": true
+    },
+    {
+      "route_id": "ARRIVE-WEST-2",
+      "points": 23,
+      "supported": 23,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.506999969482422,
+      "passed": true
+    },
+    {
+      "route_id": "STAIR-TRANSFER-L1",
+      "points": 3,
+      "supported": 3,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.427000045776367,
+      "passed": true
+    },
+    {
+      "route_id": "STAIR-ARRIVAL-L2",
+      "points": 4,
+      "supported": 4,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.154001235961914,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-B1-LAB",
+      "points": 56,
+      "supported": 56,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-B1-STORE",
+      "points": 78,
+      "supported": 78,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-B1-RECORD",
+      "points": 37,
+      "supported": 37,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-B1-STAIR",
+      "points": 20,
+      "supported": 20,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 1.8464279174804688,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-B1-SERVICE",
+      "points": 40,
+      "supported": 40,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L1-FOYER",
+      "points": 5,
+      "supported": 5,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.427000045776367,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L1-ARCHIVE",
+      "points": 22,
+      "supported": 22,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L1-COLLAB",
+      "points": 22,
+      "supported": 22,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L1-HALL",
+      "points": 46,
+      "supported": 46,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L1-OPEN",
+      "points": 58,
+      "supported": 58,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L1-STAIR",
+      "points": 93,
+      "supported": 93,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L1-SERVICE",
+      "points": 90,
+      "supported": 90,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.059999465942383,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L2-WEST",
+      "points": 72,
+      "supported": 72,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.052999496459961,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L2-DATA",
+      "points": 39,
+      "supported": 39,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.052999496459961,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L2-MEETING",
+      "points": 54,
+      "supported": 54,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.052999496459961,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L2-STAIR",
+      "points": 6,
+      "supported": 6,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.0900001525878906,
+      "passed": true
+    },
+    {
+      "route_id": "WALK-L2-STORE",
+      "points": 58,
+      "supported": 58,
+      "max_height_error_m": 0.0,
+      "min_headroom_m": 2.052999496459961,
+      "passed": true
+    }
+  ],
+  "entry_profiles_from_saved_mesh": [
+    {
+      "lane": "north",
+      "points": [
+        {
+          "u_m": -13.3301090400638,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.14215660095215
+        },
+        {
+          "u_m": -13.291420566491801,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.14223861694336
+        },
+        {
+          "u_m": -13.252732092919803,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.142322540283203
+        },
+        {
+          "u_m": -13.214043619347805,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.142404556274414
+        },
+        {
+          "u_m": -13.175355145775807,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.142488479614258
+        },
+        {
+          "u_m": -13.136666672203809,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.14257049560547
+        },
+        {
+          "u_m": -13.097978198631811,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.142654418945312
+        },
+        {
+          "u_m": -13.059289725059813,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.142736434936523
+        },
+        {
+          "u_m": -13.020601251487815,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.142820358276367
+        },
+        {
+          "u_m": -12.981912777915817,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.142902374267578
+        },
+        {
+          "u_m": -12.943224304343817,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.142986297607422
+        },
+        {
+          "u_m": -12.904535830771819,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.143068313598633
+        },
+        {
+          "u_m": -12.86584735719982,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.323375701904297
+        },
+        {
+          "u_m": -12.827158883627822,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.323375701904297
+        },
+        {
+          "u_m": -12.788470410055824,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.323375701904297
+        },
+        {
+          "u_m": -12.749781936483826,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.323375701904297
+        },
+        {
+          "u_m": -12.711093462911828,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.323375701904297
+        },
+        {
+          "u_m": -12.67240498933983,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.323375701904297
+        },
+        {
+          "u_m": -12.633716515767832,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.323375701904297
+        },
+        {
+          "u_m": -12.595028042195834,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.495750427246094
+        },
+        {
+          "u_m": -12.556339568623835,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.495750427246094
+        },
+        {
+          "u_m": -12.517651095051837,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.495750427246094
+        },
+        {
+          "u_m": -12.47896262147984,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.495750427246094
+        },
+        {
+          "u_m": -12.440274147907841,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.495750427246094
+        },
+        {
+          "u_m": -12.401585674335843,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.495750427246094
+        },
+        {
+          "u_m": -12.362897200763845,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.495750427246094
+        },
+        {
+          "u_m": -12.324208727191847,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.495750427246094
+        },
+        {
+          "u_m": -12.285520253619849,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.66812515258789
+        },
+        {
+          "u_m": -12.246831780047849,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.66812515258789
+        },
+        {
+          "u_m": -12.20814330647585,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.66812515258789
+        },
+        {
+          "u_m": -12.169454832903853,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.66812515258789
+        },
+        {
+          "u_m": -12.130766359331854,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.66812515258789
+        },
+        {
+          "u_m": -12.092077885759856,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.66812515258789
+        },
+        {
+          "u_m": -12.053389412187858,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.66812515258789
+        },
+        {
+          "u_m": -12.01470093861586,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.840499877929688
+        },
+        {
+          "u_m": -11.976012465043862,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.840499877929688
+        },
+        {
+          "u_m": -11.937323991471864,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.840499877929688
+        },
+        {
+          "u_m": -11.898635517899866,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.840499877929688
+        },
+        {
+          "u_m": -11.859947044327868,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.840499877929688
+        },
+        {
+          "u_m": -11.82125857075587,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.840499877929688
+        },
+        {
+          "u_m": -11.782570097183871,
+          "v_m": 3.05,
+          "actual_support_z_m": 18.840499877929688
+        },
+        {
+          "u_m": -11.743881623611873,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.012874603271484
+        },
+        {
+          "u_m": -11.705193150039875,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.012874603271484
+        },
+        {
+          "u_m": -11.666504676467877,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.012874603271484
+        },
+        {
+          "u_m": -11.627816202895879,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.012874603271484
+        },
+        {
+          "u_m": -11.58912772932388,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.012874603271484
+        },
+        {
+          "u_m": -11.550439255751883,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.012874603271484
+        },
+        {
+          "u_m": -11.511750782179883,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.012874603271484
+        },
+        {
+          "u_m": -11.473062308607885,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.012874603271484
+        },
+        {
+          "u_m": -11.434373835035887,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.18524932861328
+        },
+        {
+          "u_m": -11.395685361463888,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.18524932861328
+        },
+        {
+          "u_m": -11.35699688789189,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.18524932861328
+        },
+        {
+          "u_m": -11.318308414319892,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.18524932861328
+        },
+        {
+          "u_m": -11.279619940747894,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.18524932861328
+        },
+        {
+          "u_m": -11.240931467175896,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.18524932861328
+        },
+        {
+          "u_m": -11.202242993603898,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.18524932861328
+        },
+        {
+          "u_m": -11.1635545200319,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.357624053955078
+        },
+        {
+          "u_m": -11.124866046459902,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.357624053955078
+        },
+        {
+          "u_m": -11.086177572887904,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.357624053955078
+        },
+        {
+          "u_m": -11.047489099315905,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.357624053955078
+        },
+        {
+          "u_m": -11.008800625743907,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.357624053955078
+        },
+        {
+          "u_m": -10.97011215217191,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.357624053955078
+        },
+        {
+          "u_m": -10.93142367859991,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.357624053955078
+        },
+        {
+          "u_m": -10.892735205027911,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.357624053955078
+        },
+        {
+          "u_m": -10.854046731455913,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.815358257883915,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.776669784311917,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.737981310739919,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.69929283716792,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.660604363595922,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.621915890023924,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.583227416451926,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.544538942879928,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.50585046930793,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.467161995735932,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.428473522163934,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.389785048591936,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.351096575019938,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.31240810144794,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.273719627875941,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.235031154303943,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.196342680731945,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.157654207159947,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.118965733587949,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.08027726001595,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.041588786443953,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.002900312871954,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.964211839299956,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.925523365727958,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.886834892155958,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.84814641858396,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.809457945011962,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.770769471439964,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.732080997867966,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.693392524295968,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.65470405072397,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.616015577151972,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.577327103579973,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.538638630007975,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.499950156435975,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.461261682863977,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.42257320929198,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.383884735719981,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.345196262147983,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.306507788575985,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.267819315003987,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.229130841431989,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.19044236785999,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.151753894287992,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.113065420715994,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.074376947143996,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.035688473571998,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -8.997,
+          "v_m": 3.05,
+          "actual_support_z_m": 19.530000686645508
+        }
+      ],
+      "turn_on_landing_z_m": 19.53
+    },
+    {
+      "lane": "south",
+      "points": [
+        {
+          "u_m": -14.21716273301589,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.198322296142578
+        },
+        {
+          "u_m": -14.170554137185391,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.197738647460938
+        },
+        {
+          "u_m": -14.123945541354892,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.197153091430664
+        },
+        {
+          "u_m": -14.077336945524392,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.196569442749023
+        },
+        {
+          "u_m": -14.030728349693893,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.19598388671875
+        },
+        {
+          "u_m": -13.984119753863395,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.19540023803711
+        },
+        {
+          "u_m": -13.937511158032896,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.194814682006836
+        },
+        {
+          "u_m": -13.890902562202397,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.194229125976562
+        },
+        {
+          "u_m": -13.844293966371898,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.193645477294922
+        },
+        {
+          "u_m": -13.797685370541398,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.19305992126465
+        },
+        {
+          "u_m": -13.7510767747109,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.192476272583008
+        },
+        {
+          "u_m": -13.7044681788804,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.191890716552734
+        },
+        {
+          "u_m": -13.657859583049902,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.191307067871094
+        },
+        {
+          "u_m": -13.611250987219403,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.19072151184082
+        },
+        {
+          "u_m": -13.564642391388904,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.190135955810547
+        },
+        {
+          "u_m": -13.518033795558404,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.189552307128906
+        },
+        {
+          "u_m": -13.471425199727905,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.188966751098633
+        },
+        {
+          "u_m": -13.424816603897407,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.188383102416992
+        },
+        {
+          "u_m": -13.378208008066908,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.18779754638672
+        },
+        {
+          "u_m": -13.33159941223641,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.187213897705078
+        },
+        {
+          "u_m": -13.284990816405909,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.187135696411133
+        },
+        {
+          "u_m": -13.23838222057541,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.187591552734375
+        },
+        {
+          "u_m": -13.191773624744911,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.18804931640625
+        },
+        {
+          "u_m": -13.145165028914413,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.188982009887695
+        },
+        {
+          "u_m": -13.098556433083914,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.190959930419922
+        },
+        {
+          "u_m": -13.051947837253415,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.19293785095215
+        },
+        {
+          "u_m": -13.005339241422915,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.194915771484375
+        },
+        {
+          "u_m": -12.958730645592416,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.1968936920166
+        },
+        {
+          "u_m": -12.912122049761917,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.198801040649414
+        },
+        {
+          "u_m": -12.865513453931419,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.3435001373291
+        },
+        {
+          "u_m": -12.81890485810092,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.3435001373291
+        },
+        {
+          "u_m": -12.77229626227042,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.3435001373291
+        },
+        {
+          "u_m": -12.72568766643992,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.3435001373291
+        },
+        {
+          "u_m": -12.679079070609422,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.3435001373291
+        },
+        {
+          "u_m": -12.632470474778923,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.3435001373291
+        },
+        {
+          "u_m": -12.585861878948425,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.51300048828125
+        },
+        {
+          "u_m": -12.539253283117926,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.51300048828125
+        },
+        {
+          "u_m": -12.492644687287425,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.51300048828125
+        },
+        {
+          "u_m": -12.446036091456927,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.51300048828125
+        },
+        {
+          "u_m": -12.399427495626428,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.51300048828125
+        },
+        {
+          "u_m": -12.35281889979593,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.51300048828125
+        },
+        {
+          "u_m": -12.30621030396543,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.6825008392334
+        },
+        {
+          "u_m": -12.259601708134932,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.6825008392334
+        },
+        {
+          "u_m": -12.212993112304432,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.6825008392334
+        },
+        {
+          "u_m": -12.166384516473933,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.6825008392334
+        },
+        {
+          "u_m": -12.119775920643434,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.6825008392334
+        },
+        {
+          "u_m": -12.073167324812935,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.6825008392334
+        },
+        {
+          "u_m": -12.026558728982437,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.851999282836914
+        },
+        {
+          "u_m": -11.979950133151938,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.851999282836914
+        },
+        {
+          "u_m": -11.933341537321438,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.851999282836914
+        },
+        {
+          "u_m": -11.886732941490939,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.851999282836914
+        },
+        {
+          "u_m": -11.84012434566044,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.851999282836914
+        },
+        {
+          "u_m": -11.793515749829941,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.851999282836914
+        },
+        {
+          "u_m": -11.746907153999441,
+          "v_m": -3.05,
+          "actual_support_z_m": 18.851999282836914
+        },
+        {
+          "u_m": -11.700298558168942,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.021499633789062
+        },
+        {
+          "u_m": -11.653689962338444,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.021499633789062
+        },
+        {
+          "u_m": -11.607081366507945,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.021499633789062
+        },
+        {
+          "u_m": -11.560472770677446,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.021499633789062
+        },
+        {
+          "u_m": -11.513864174846947,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.021499633789062
+        },
+        {
+          "u_m": -11.467255579016449,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.021499633789062
+        },
+        {
+          "u_m": -11.420646983185948,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.19099998474121
+        },
+        {
+          "u_m": -11.37403838735545,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.19099998474121
+        },
+        {
+          "u_m": -11.32742979152495,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.19099998474121
+        },
+        {
+          "u_m": -11.280821195694452,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.19099998474121
+        },
+        {
+          "u_m": -11.234212599863952,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.19099998474121
+        },
+        {
+          "u_m": -11.187604004033453,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.19099998474121
+        },
+        {
+          "u_m": -11.140995408202954,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.36050033569336
+        },
+        {
+          "u_m": -11.094386812372456,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.36050033569336
+        },
+        {
+          "u_m": -11.047778216541957,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.36050033569336
+        },
+        {
+          "u_m": -11.001169620711458,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.36050033569336
+        },
+        {
+          "u_m": -10.95456102488096,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.36050033569336
+        },
+        {
+          "u_m": -10.90795242905046,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.36050033569336
+        },
+        {
+          "u_m": -10.86134383321996,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.814735237389462,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.768126641558963,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.721518045728462,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.674909449897964,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.628300854067465,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.581692258236966,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.535083662406468,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.488475066575969,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.44186647074547,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.395257874914972,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.348649279084471,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.302040683253972,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.255432087423474,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.208823491592973,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.162214895762474,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.115606299931976,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.068997704101477,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -10.022389108270978,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.97578051244048,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.929171916609981,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.882563320779482,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.835954724948982,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.789346129118483,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.742737533287984,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.696128937457484,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.649520341626985,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.602911745796487,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.556303149965988,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.50969455413549,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.46308595830499,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.416477362474492,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.369868766643993,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.323260170813493,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.276651574982994,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.230042979152495,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.183434383321995,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.136825787491496,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.090217191660997,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -9.043608595830499,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        },
+        {
+          "u_m": -8.997,
+          "v_m": -3.05,
+          "actual_support_z_m": 19.530000686645508
+        }
+      ],
+      "turn_on_landing_z_m": 19.53
+    }
+  ],
+  "foot_contact": [
+    {
+      "side": "W",
+      "local_xy": [
+        -9.089715271465709,
+        4.686966656996941
+      ],
+      "ground_z_m": 18.07889175415039,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "W",
+      "local_xy": [
+        -9.089715271465709,
+        3.7059736357650235
+      ],
+      "ground_z_m": 18.08472442626953,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "W",
+      "local_xy": [
+        -9.089715271465709,
+        0.0
+      ],
+      "ground_z_m": 18.134002685546875,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "W",
+      "local_xy": [
+        -9.089715271465709,
+        -3.7059736357650235
+      ],
+      "ground_z_m": 18.189054489135742,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "W",
+      "local_xy": [
+        -9.089715271465709,
+        -4.686966656996941
+      ],
+      "ground_z_m": 18.203519821166992,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "E",
+      "local_xy": [
+        9.089715271465709,
+        -4.686966656996941
+      ],
+      "ground_z_m": 18.507287979125977,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "E",
+      "local_xy": [
+        9.089715271465709,
+        -3.7059736357650235
+      ],
+      "ground_z_m": 18.49064826965332,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "E",
+      "local_xy": [
+        9.089715271465709,
+        -1.8529868178825117
+      ],
+      "ground_z_m": 18.45989990234375,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "E",
+      "local_xy": [
+        9.089715271465709,
+        0.0
+      ],
+      "ground_z_m": 18.472084045410156,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "E",
+      "local_xy": [
+        9.089715271465709,
+        1.8529868178825117
+      ],
+      "ground_z_m": 18.4833927154541,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "E",
+      "local_xy": [
+        9.089715271465709,
+        3.7059736357650235
+      ],
+      "ground_z_m": 18.494699478149414,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "E",
+      "local_xy": [
+        9.089715271465709,
+        4.686966656996941
+      ],
+      "ground_z_m": 18.500686645507812,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "S",
+      "local_xy": [
+        -7.724275133460509,
+        -5.55796122906621
+      ],
+      "ground_z_m": 18.233203887939453,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "S",
+      "local_xy": [
+        -6.107566384596682,
+        -5.55796122906621
+      ],
+      "ground_z_m": 18.230920791625977,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "S",
+      "local_xy": [
+        -3.053783192298341,
+        -5.55796122906621
+      ],
+      "ground_z_m": 18.243993759155273,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "S",
+      "local_xy": [
+        0.0,
+        -5.55796122906621
+      ],
+      "ground_z_m": 18.258853912353516,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "S",
+      "local_xy": [
+        3.053783192298341,
+        -5.55796122906621
+      ],
+      "ground_z_m": 18.28874397277832,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "S",
+      "local_xy": [
+        6.107566384596682,
+        -5.55796122906621
+      ],
+      "ground_z_m": 18.389179229736328,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "S",
+      "local_xy": [
+        7.724275133460509,
+        -5.55796122906621
+      ],
+      "ground_z_m": 18.461219787597656,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "N",
+      "local_xy": [
+        7.724275133460509,
+        5.55796122906621
+      ],
+      "ground_z_m": 18.38402557373047,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "N",
+      "local_xy": [
+        6.107566384596682,
+        5.55796122906621
+      ],
+      "ground_z_m": 18.304424285888672,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "N",
+      "local_xy": [
+        3.053783192298341,
+        5.55796122906621
+      ],
+      "ground_z_m": 18.160926818847656,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "N",
+      "local_xy": [
+        0.0,
+        5.55796122906621
+      ],
+      "ground_z_m": 18.047853469848633,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "N",
+      "local_xy": [
+        -3.053783192298341,
+        5.55796122906621
+      ],
+      "ground_z_m": 18.058988571166992,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "N",
+      "local_xy": [
+        -6.107566384596682,
+        5.55796122906621
+      ],
+      "ground_z_m": 18.071569442749023,
+      "supporting_wall_hit": true,
+      "passed": true
+    },
+    {
+      "side": "N",
+      "local_xy": [
+        -7.724275133460509,
+        5.55796122906621
+      ],
+      "ground_z_m": 18.072044372558594,
+      "supporting_wall_hit": true,
+      "passed": true
+    }
+  ],
+  "modular_hall_layout": {
+    "seats": 48,
+    "enabled_by_default": false,
+    "central_aisle_clear": true,
+    "attached_to_ground": true,
+    "outside_default_campus_geometry": true
+  },
+  "registered_room_fixtures": {
+    "B1-LAB": {
+      "fixtures": [
+        {
+          "component_id": "B1-TANK-BENCH-1",
+          "local_center_xy_m": [
+            -6.580002217952089,
+            3.840000077348033
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "B1-TANK-BENCH-2",
+          "local_center_xy_m": [
+            -4.200006562041206,
+            3.8399995657763526
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "B1-TANK-BENCH-3",
+          "local_center_xy_m": [
+            -1.8200026892775967,
+            3.7199980189566535
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "B1-LAB-DESK",
+          "local_center_xy_m": [
+            -7.90000035921945,
+            1.9600004700454186
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "B1-LAB-CHAIR",
+          "local_center_xy_m": [
+            -7.241992454990262,
+            2.000000794766895
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "B1-STORE": {
+      "fixtures": [
+        {
+          "component_id": "B1-BOX-SHELF-1",
+          "local_center_xy_m": [
+            -7.620004050105214,
+            -4.573356255418147
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "B1-BOX-SHELF-2",
+          "local_center_xy_m": [
+            -5.759999785492008,
+            -4.57336024016416
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "B1-BOX-SHELF-3",
+          "local_center_xy_m": [
+            -1.400000389157694,
+            -4.57335657231943
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "B1-BOX-SHELF-4",
+          "local_center_xy_m": [
+            0.31999900446427354,
+            -4.573360772806343
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "B1-RECORD": {
+      "fixtures": [
+        {
+          "component_id": "B1-FILING",
+          "local_center_xy_m": [
+            2.729999062190626,
+            -4.593079505686216
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "B1-RECORD-DESK",
+          "local_center_xy_m": [
+            3.4999979669780434,
+            -3.2599999695966853
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "B1-SERVICE": {
+      "fixtures": [
+        {
+          "component_id": "B1-SERVICE-BOXES",
+          "local_center_xy_m": [
+            6.739999181737035,
+            -4.5238504374838655
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "B1-POWER",
+          "local_center_xy_m": [
+            7.6969907169953835,
+            -3.000001605255293
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L1-FOYER": {
+      "fixtures": [
+        {
+          "component_id": "FOYER-BOARD",
+          "local_center_xy_m": [
+            -7.759998684888312,
+            1.2622384458247131
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "FOYER-SEAT",
+          "local_center_xy_m": [
+            -7.839999623788699,
+            -1.1480097226619561
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L1-ARCHIVE": {
+      "fixtures": [
+        {
+          "component_id": "WALL-LIBRARY-1",
+          "local_center_xy_m": [
+            -7.649996755323768,
+            4.646992968173677
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "WALL-LIBRARY-2",
+          "local_center_xy_m": [
+            -6.310000687120427,
+            4.646992811607287
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "READING-TABLE",
+          "local_center_xy_m": [
+            -7.5500038096944575,
+            3.0100020509428145
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "READING-CHAIR-A",
+          "local_center_xy_m": [
+            -6.958007781446894,
+            3.2899984207083577
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "READING-CHAIR-B",
+          "local_center_xy_m": [
+            -6.988007534991903,
+            2.7900042800147
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L1-COLLAB": {
+      "fixtures": [
+        {
+          "component_id": "COORDINATION-STATION",
+          "local_center_xy_m": [
+            -7.950001458083885,
+            -3.4900014627178555
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "COORDINATION-CHAIR",
+          "local_center_xy_m": [
+            -7.2719953455691435,
+            -3.5399998588981667
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "COORDINATION-CAB",
+          "local_center_xy_m": [
+            -6.520005368897161,
+            -4.706637253756922
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L1-HALL": {
+      "fixtures": [
+        {
+          "component_id": "HALL-LECTERN",
+          "local_center_xy_m": [
+            3.080001241728091,
+            -2.759999396323437
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SCREEN",
+          "local_center_xy_m": [
+            3.672000363790519,
+            -3.640000976994272
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-01-01",
+          "local_center_xy_m": [
+            -3.6280065811648026,
+            -2.370000085923241
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-01-02",
+          "local_center_xy_m": [
+            -3.628007782831942,
+            -1.810000046445901
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-01-03",
+          "local_center_xy_m": [
+            -3.628008355692381,
+            -1.24999768851524
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-01-04",
+          "local_center_xy_m": [
+            -3.6280079372121015,
+            0.8199995669139835
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-01-05",
+          "local_center_xy_m": [
+            -3.6280106427670615,
+            1.320004071525235
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-02-01",
+          "local_center_xy_m": [
+            -2.618006725056045,
+            -2.370000364349438
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-02-02",
+          "local_center_xy_m": [
+            -2.618008679853075,
+            -1.8099980064187768
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-02-03",
+          "local_center_xy_m": [
+            -2.618008152265073,
+            -1.2500043585796718
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-02-04",
+          "local_center_xy_m": [
+            -2.6180042975893087,
+            0.8200003803212185
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-02-05",
+          "local_center_xy_m": [
+            -2.618009404721711,
+            1.3199974014608031
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-03-01",
+          "local_center_xy_m": [
+            -1.6080076220771773,
+            -2.3699983243223137
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-03-02",
+          "local_center_xy_m": [
+            -1.6080092867710476,
+            -1.8100046764832087
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-03-03",
+          "local_center_xy_m": [
+            -1.6080052657721715,
+            -1.249995926914313
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-03-04",
+          "local_center_xy_m": [
+            -1.6080062864438736,
+            0.8200013285149106
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-03-05",
+          "local_center_xy_m": [
+            -1.608010301742844,
+            1.319999441487927
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-04-01",
+          "local_center_xy_m": [
+            -0.5980085190983102,
+            -2.370004994386745
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-04-02",
+          "local_center_xy_m": [
+            -0.5980068996768763,
+            -1.8099962448178495
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-04-03",
+          "local_center_xy_m": [
+            -0.5980054096634135,
+            -1.2500025969787447
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-04-04",
+          "local_center_xy_m": [
+            -0.5980060916315746,
+            0.8199946584504787
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-04-05",
+          "local_center_xy_m": [
+            -0.5980111987639769,
+            1.3199991630617303
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-05-01",
+          "local_center_xy_m": [
+            0.41199196581714914,
+            -2.3699965627213864
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-05-02",
+          "local_center_xy_m": [
+            0.41199111146855893,
+            -1.8100029148822818
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-05-03",
+          "local_center_xy_m": [
+            0.4119947851488855,
+            -1.2500005569516208
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-05-04",
+          "local_center_xy_m": [
+            0.4119922582174016,
+            0.8200041819492698
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-05-05",
+          "local_center_xy_m": [
+            0.41199109135943074,
+            1.3199988846355335
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-06-01",
+          "local_center_xy_m": [
+            1.4219899769625846,
+            -2.3700032327858183
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-06-02",
+          "local_center_xy_m": [
+            1.4219947510913513,
+            -1.8100008748551573
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-06-03",
+          "local_center_xy_m": [
+            1.4219927962943208,
+            -1.2500008353778176
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-06-04",
+          "local_center_xy_m": [
+            1.4219921143261596,
+            0.8199975118848377
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "HALL-SEAT-06-05",
+          "local_center_xy_m": [
+            1.4219940466615393,
+            1.3200009246626574
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L1-OPEN": {
+      "fixtures": [
+        {
+          "component_id": "OPEN-LIBRARY",
+          "local_center_xy_m": [
+            0.14000408894357136,
+            4.707274446848505
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "OPEN-WALL-DESK",
+          "local_center_xy_m": [
+            2.73000234403078,
+            4.420000909637537
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L1-SERVICE": {
+      "fixtures": [
+        {
+          "component_id": "L1-UTILITY-CAB",
+          "local_center_xy_m": [
+            6.5400028877171605,
+            -4.603289845458008
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "L1-UTILITY-TABLE",
+          "local_center_xy_m": [
+            7.779999736034828,
+            -3.350004211439214
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L2-WEST": {
+      "fixtures": [
+        {
+          "component_id": "WORK-DR-1",
+          "local_center_xy_m": [
+            -6.7799998632252985,
+            -2.0199993891919314
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "WORK-CH-1",
+          "local_center_xy_m": [
+            -6.7800050965014345,
+            -1.331994552423164
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "WORK-DR-2",
+          "local_center_xy_m": [
+            -4.809998331732622,
+            -2.059996860975036
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "WORK-CH-2",
+          "local_center_xy_m": [
+            -4.8100024731753255,
+            -1.3719925560422062
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "WORK-DR-3",
+          "local_center_xy_m": [
+            -2.869998489908273,
+            -2.0299982728248662
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "WORK-CH-3",
+          "local_center_xy_m": [
+            -2.8699956211670252,
+            -1.3419928760586042
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "L2-BOOKS",
+          "local_center_xy_m": [
+            -5.0699982744043535,
+            -3.1972667103564234
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L2-DATA": {
+      "fixtures": [
+        {
+          "component_id": "L2-DATA-WS-1",
+          "local_center_xy_m": [
+            -0.3699992919990003,
+            -2.2600035012030526
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "L2-DATA-CHAIR-1",
+          "local_center_xy_m": [
+            -0.37000108147605576,
+            -1.5919943310965914
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "L2-DATA-WS-2",
+          "local_center_xy_m": [
+            1.6999979634302234,
+            -2.2600039497845694
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "L2-DATA-CHAIR-2",
+          "local_center_xy_m": [
+            1.7000025655914028,
+            -1.5919936491284299
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "L2-DATA-BOARD",
+          "local_center_xy_m": [
+            3.0520005438068782,
+            -1.929999683876695
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L2-MEETING": {
+      "fixtures": [
+        {
+          "component_id": "DISCUSSION-TABLE",
+          "local_center_xy_m": [
+            -4.8200005509438,
+            2.056997651631785
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "DISCUSS-1",
+          "local_center_xy_m": [
+            -5.650003219091005,
+            2.8719921879694916
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "DISCUSS-2",
+          "local_center_xy_m": [
+            -5.099999665008264,
+            2.871988422871455
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "DISCUSS-3",
+          "local_center_xy_m": [
+            -4.549997202758956,
+            2.871992450371091
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "DISCUSS-4",
+          "local_center_xy_m": [
+            -4.00000004031445,
+            2.871991130881522
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "DISCUSS-END",
+          "local_center_xy_m": [
+            -6.9376221417777835,
+            2.6700031856198887
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    },
+    "L2-STORE": {
+      "fixtures": [
+        {
+          "component_id": "L2-STORE-SHELF",
+          "local_center_xy_m": [
+            5.279999923919196,
+            -2.984713543135293
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "L2-STORE-WORKTABLE",
+          "local_center_xy_m": [
+            7.229997466981622,
+            -1.890005062756813
+          ],
+          "within_room": true
+        },
+        {
+          "component_id": "L2-PRINTER",
+          "local_center_xy_m": [
+            7.230002068646815,
+            -1.770003031872988
+          ],
+          "within_room": true
+        }
+      ],
+      "passed": true
+    }
+  },
+  "min_headroom_sampled_m": 1.8464279174804688,
+  "saved_roof_mesh_z_range_m": [
+    21.69499969482422,
+    27.025999069213867
+  ],
+  "chimney_to_roof_contact_face_pairs": 621,
+  "site_works": {
+    "cut_m3": 0.0584238997587585,
+    "fill_m3": 0.3200133474122626,
+    "maximum_adjustment_m": 0.036977528223729905,
+    "scope": "vertex quadrature of independent small display surface adjustment; building and basement geometric cutout are outside volume accounting"
+  }
+}

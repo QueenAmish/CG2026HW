@@ -1,0 +1,35 @@
+{
+  "floor_offsets_from_l2_m": [-3.14, 0.0, 3.64, 6.82],
+  "main_eave_from_l2_m": 9.26,
+  "corridor_y_m": [7.35, 9.65],
+  "evidence": {
+    "identity_anchor": "冻结的 R001 建筑定位和平面",
+    "photo_form_dimension_estimated": "公开影像支持形体关系，米制参数为模型设计值",
+    "historic_style_design": "历史资料提供形制依据，细部由本轮复原设计",
+    "documented_program_designed_layout": "公开资料支持用途，房间位置、隔墙和陈设由本轮设计",
+    "design_inference": "缺资料处按用途补全，等待平剖立面或现场校核",
+    "derived_display_surface": "沿用冻结校园显示地形，地面和排水接口为几何接合设计"
+  },
+  "levels": [
+    {
+      "level": 1, "label": "文献收藏与研究", "clear_height_m": 2.81,
+      "south": [["文献阅览室", "reading"], ["纸本文献修护", "workshop"], ["编目与数字化", "digitize"], ["馆员研讨与办公", "office"], ["入藏整理与调阅", "collection"]],
+      "north": [["西楼梯间", "stair"], ["文献保管", "storage"], ["实物藏品保管", "collection"], ["馆务后勤与器材", "service"], ["东楼梯间", "stair"]]
+    },
+    {
+      "level": 2, "label": "门厅和中山手创", "clear_height_m": 3.29,
+      "south": [["中山手创 · 首展厅", "intro"], ["校史图文展廊", "documents"], ["入口门厅", "foyer"], ["门厅右侧短梯和侧厅", "side_foyer"], ["中大早期纪念陈列", "objects"]],
+      "north": [["西楼梯间", "stair"], ["创校档案与文物", "documents"], ["校史影像回廊", "screening"], ["人民中大 · 序厅", "objects"], ["东楼梯间", "stair"]]
+    },
+    {
+      "level": 3, "label": "人民中大与勇立潮头", "clear_height_m": 2.86,
+      "south": [["人民中大 · 史料长廊", "documents"], ["口述校史", "screening"], ["文献专题展", "objects"], ["勇立潮头 · 改革篇", "intro"], ["教学与学术交流展", "lecture"]],
+      "north": [["西楼梯间", "stair"], ["社会服务与校园记忆", "objects"], ["专题影像放映", "screening"], ["改革与学科发展", "documents"], ["东楼梯间", "stair"]]
+    },
+    {
+      "level": 4, "label": "星辰大海与临展", "clear_height_m": 2.31,
+      "south": [["星辰大海 · 天琴计划", "orbits"], ["逸仙星与航天互动", "satellite"], ["海上科考 · 中大舰队", "ship"], ["深海探测", "subsea"], ["科学互动与研学", "lecture"]],
+      "north": [["西楼梯间", "stair"], ["四楼临展厅", "objects"], ["研学教室", "lecture"], ["观展休憩", "lounge"], ["东楼梯间", "stair"]]
+    }
+  ]
+}

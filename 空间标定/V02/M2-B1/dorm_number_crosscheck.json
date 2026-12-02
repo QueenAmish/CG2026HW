@@ -1,0 +1,46 @@
+{
+  "checked_on": "2026-12-01",
+  "result": "supported_by_plan_map_and_frozen_outline_order",
+  "method": "复读批后总平指北针、总平与校图的道路及周边宿舍，再比较冻结源面的 UTM 质心北坐标。图面位置一致性只核查楼号对应。",
+  "public_sources": {
+    "permit": {
+      "document_number": "穗规划资源建证〔2020〕5146号",
+      "case_number": "2020020000034990",
+      "url": "https://ghzyj.gz.gov.cn/ywpd/cxgh/ghxkgsgb/phgbnew/gcghxkz/content/mpost_7670626.html"
+    },
+    "plan": {
+      "source_record_id": "SRC/dorm_plan/2020020000034990",
+      "url": "https://ghzyj.gz.gov.cn/attachment/6/6891/6891392/7599646.jpg",
+      "reviewed_image_sha256": "af0cceaad3e5582b7319405605263023fb59f7c87f372c88c345b9588b0904dc",
+      "observation": "指北针指向图上方。北侧长条为自编号 1 幢，南侧长条为自编号 2 幢，南侧再向下接两栋既有宿舍。"
+    },
+    "campus_map": {
+      "source_record_id": "SRC/campus_map/campus-south",
+      "url": "https://www.sysu.edu.cn/images/map-south-2024-10.jpg",
+      "reviewed_image_sha256": "74a1955f6a5e139010333551a0c03f1c9e14e5ff9c88380518977c6e2ebc939b",
+      "observation": "北至 173 栋，向南依次为 162 栋、161 栋，再向南为 137 栋与 138 栋。同组为校园道路间相邻的两栋长条建筑。"
+    }
+  },
+  "north_minus_south_centroid_m": 29.288331082,
+  "mappings": [
+    {
+      "campus_number": "162",
+      "osm_source_id": "way/1415928029",
+      "permit_source_record_id": "SRC/dorm_permit/self-1",
+      "plan_building_number": 1,
+      "label": "自编号 1 幢本科宿舍",
+      "position": "north",
+      "above_ground_storeys": 13
+    },
+    {
+      "campus_number": "161",
+      "osm_source_id": "way/1415928030",
+      "permit_source_record_id": "SRC/dorm_permit/self-2",
+      "plan_building_number": 2,
+      "label": "自编号 2 幢博士宿舍",
+      "position": "south",
+      "above_ground_storeys": 13
+    }
+  ],
+  "limitations": "批后示意图和校方校园图用于识别楼号，本核对未取得竣工立面、单栋米制高度或项目人审结论。"
+}

@@ -1,0 +1,251 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000051",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000051",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000051-R001",
+  "building_name_zh": "荣光堂",
+  "building_name_en": "Wing Kwong Hall",
+  "campus_number": "350",
+  "historical_number": "21",
+  "research_date": "2026-12-01",
+  "state": "evidence_review",
+  "geometry_basis": {
+    "origin_xy": [160.33062440360663, 310.5384000821505],
+    "u_east": [0.9824594060303357, -0.18647658164638214],
+    "v_north": [0.18647658164638214, 0.9824594060303357],
+    "horizontal_reference": "EPSG:32649, fixed V01 origin removed",
+    "vertical_reference": "EGM2008 display elevation"
+  },
+  "records": [
+    {
+      "id": "RG-GIS",
+      "title": "东北区350栋冻结平面与三角显示地形",
+      "publisher": "南校园开放世界项目、OpenStreetMap contributors",
+      "url": "campus_input.json",
+      "kind": "frozen_gis",
+      "era": "OSM way/301102121 v9，2022-06-30 更新",
+      "observations": ["R001 约628.099 m²、局部轴向框约37.36 × 16.84 m，OSM building:levels=4", "北为善衡堂，相距22.32 m，南为第一教学楼，相距11.63 m。西侧逸仙路中心线到 R001 约4.81 m，北侧松园路约14.64 m"],
+      "limits": ["冻结面近似覆盖主屋面，西附体、外墙、拱棚和来路需按它们各自图像或来源表达"]
+    },
+    {
+      "id": "RG-GBA",
+      "title": "冻结试显和未采用的 GBA 相对估高",
+      "publisher": "GlobalBuildingAtlas、项目 B1.1",
+      "url": "../../../M2审查/osm_gba_matches_v01.json",
+      "kind": "reference_height",
+      "era": "冻结配对和全校体量",
+      "observations": ["旧体量采用 OSM 楼层推断相对高 14.319583 m，试显平顶 Z=26.843108 m", "另有估高 8.386 m，原样 OSM 轮廓的 IoU 0.9999999999098882，原字段模型方差 3.5011，待审"],
+      "limits": ["楼层推断与 GBA 是不同证据。两者均缺少屋檐、女儿墙、屋脊或单点实测语义"]
+    },
+    {
+      "id": "RG-ID",
+      "title": "岭南学院康乐建筑档案",
+      "publisher": "中山大学岭南学院岭南校友",
+      "url": "https://lingnan.sysu.edu.cn/alumni/article/222",
+      "kind": "official_history",
+      "era": "1921 设计、1924 落成，文章 2016 发布",
+      "observations": ["原21号建筑，现东北区350号。埃德蒙兹与尤茨于1921年设计，1924年落成，1970年代加一层", "早期是第二大学寄宿舍，北正门荣光堂石匾为容庚所题"],
+      "limits": ["文献主要记录沿革，不提供逐层平面和米制檐口"]
+    },
+    {
+      "id": "RG-CE",
+      "title": "原四层口径和重修荣光堂碑记",
+      "publisher": "中山大学化学学院",
+      "url": "https://ce.sysu.edu.cn/zh-hans/node/1220",
+      "kind": "official_building_history",
+      "era": "1970年代增层，碑记1999-12-05，页面2009发布",
+      "observations": ["原四层含地下室，1970年代增建一层，所以现四层地上与历史地下室可同时成立", "1999碑记记重修为岭南堂会务配套，后作招待所，校方介绍记西餐和咖啡等功能"],
+      "limits": ["碑记和后期服务页面对应不同时点，不能推出当前房号和经营布局"]
+    },
+    {
+      "id": "RG-FOUND",
+      "title": "重修荣光堂贵宾楼与已知建筑面积",
+      "publisher": "中山大学教育发展基金会",
+      "url": "https://edf-edaao.sysu.edu.cn/node/625",
+      "kind": "official_reuse_and_area",
+      "era": "1999募资，2001-01正式投入使用，2013发布",
+      "observations": ["总建筑面积2558.90 m²、首层560.70 m²，首层西餐厅和会议室、二至四层33个客房", "现歇山顶有两个老虎窗，一二层间原出檐拆除，东侧后来增室外铁阳台，北正门容庚石横匾", "同页照片给西附体正面拱窗、北向返角单窗和近侧主体砖墙的真实交接"],
+      "limits": ["面积的计量图和对应层边界未公开。东铁阳台的层数、尺寸和窗门连接待证"]
+    },
+    {
+      "id": "RG-WGB",
+      "title": "红楼映初心荣光堂北面照片",
+      "publisher": "中山大学文献与文化遗产管理部",
+      "url": "https://wgb.sysu.edu.cn/article/201",
+      "kind": "official_directional_photo",
+      "era": "2021 文保主题图文",
+      "observations": ["正文附图6，文件6_6.jpg，是北向近正射。长墙有四层窗，北中入口砖券、双分格小方窗、容庚石匾、檐下深挑、格栅及线管、半地下通风格可读", "校方说明庑殿形改为歇山形并设老虎窗"],
+      "limits": ["北正面树木遮中心最上部分，右侧框外缺少完整短端。可用2026和2021近照互补"]
+    },
+    {
+      "id": "RG-NW26",
+      "title": "带拍摄坐标的2026荣光堂西北现状",
+      "publisher": "瑞丽江的河水，Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:中山大学南校园_-_荣光堂_-_2026-05-12.jpg",
+      "kind": "geotagged_directional_photo",
+      "era": "2026-05-12 13:29:27",
+      "observations": ["相机约23.102522°N、113.293853°E，真方位146.188°，转到本建筑局部约u=-29.17、v=10.03 m", "画左北长墙含半地下格栅、黑框窗和长拱棚，画右西附体长立面为五孔拱窗、三组釉砖通花、矮砖种植槽，北向转角另有一孔侧窗", "西面靠南玻璃可见 luckin coffee 和瑞幸咖啡文字，保留为2026-05-12标识证据"],
+      "limits": ["树冠遮住大部屋面。EXIF 海拔基准不作 EGM2008 绝对标高。玻璃外标识不代表本轮取得最新版店内平面"]
+    },
+    {
+      "id": "RG-WEST11",
+      "title": "2011年西翼五孔拱窗直读",
+      "publisher": "AlexHe34，Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Wing_Kwong_Hall_in_SYSU.jpg",
+      "kind": "licensed_directional_photo",
+      "era": "2011-01-16",
+      "observations": ["五孔为固定玻璃券窗，顶通花可见双层花砖和水平砖腰线，350号牌和 WING KWONG HALL 标识均在这排西墙上", "窗口下方独立矮花槽及帽砖可辨。室外的绿蓬与原同一面照片时代对应"],
+      "limits": ["图是西侧窗口所在墙，北正门为另一处建筑构件。2011遮阳棚样式与2026情况分别取证"]
+    },
+    {
+      "id": "RG-WEST10",
+      "title": "2010年西附体正面校对",
+      "publisher": "燕难飞，Panoramio/Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:荣光堂_-_panoramio.jpg",
+      "kind": "licensed_directional_photo",
+      "era": "2010-12-01",
+      "observations": ["西侧机位约23.102230°N、113.293846°E，五拱中的正中三孔与2011照、西端350号牌可对读", "西侧既有低位添筑和主体上部相互错开，玻璃券洞有明确砖厚"],
+      "limits": ["作用是补充西侧水平正面细节，罩棚与附体具体尺寸没有量测"]
+    },
+    {
+      "id": "RG-NORTH21",
+      "title": "2021北立面、前庭和双狮",
+      "publisher": "沈澄心，Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:SYSU_Guangzhou_South_Campus_202109-202110_061.jpg",
+      "kind": "licensed_directional_photo",
+      "era": "2021-09-26",
+      "observations": ["近正面可见北门拱棚外牌、券口、黑色直立棚柱、正面窗和大体分层。门前双狮独立于大门前阶，均为带矩形石座", "一尊前掌旁小形体待判，另一尊前爪旁的团球易辨。照片足以证明2021的存在和大体姿态"],
+      "limits": ["2026西北侧的前庭视域不同，双狮现状及米制落位继续待核，不能用其证明当前门口陈设位置"]
+    },
+    {
+      "id": "RG-GATE21",
+      "title": "2021正门券洞、花格门和前室",
+      "publisher": "沈澄心，Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:SYSU_Guangzhou_South_Campus_202109-202110_062.jpg",
+      "kind": "licensed_entrance_detail",
+      "era": "2021-09-26 10:57:06",
+      "observations": ["350号牌与球形壁灯同景，浅灰前坪见一道外槛。旧砖拱为多圈砖券，有长砖袖口，铁门由竖杆、曲线交叉花格组成", "拱中能辨第二层木质题头、门联和向上的室内楼梯。2021照片铁门闭合，可通行白模使用另存的开启状态"],
+      "limits": ["深处楼梯具体层位和总级数未看全。门厅内外高差设计须把已见一道外槛与室内层位分开"]
+    },
+    {
+      "id": "RG-AIR",
+      "title": "2024年航拍的荣光堂歇山与周围建筑",
+      "publisher": "飞翔xmfly，哔哩哔哩",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=124",
+      "kind": "directional_video",
+      "era": "2024-10-23发布",
+      "observations": ["02:03–02:08，从圆形岭南堂向善衡堂南和第一教学楼北辨认荣光堂。沿东西的绿瓦单主脊、西端山花和下半段斜脊可见，一处低体量上挑小构件可能是老虎窗", "04:29–04:34回看中央轴线时能复核南侧相邻教学楼和被树冠遮挡的荣光堂屋顶"],
+      "limits": ["植被和分辨率限制完整东、南立面，第二个老虎窗的落位及精确坡度留为推定"]
+    },
+    {
+      "id": "RG-SAT",
+      "title": "地图影像与 R001 屋檐尺度复核",
+      "publisher": "Esri World Imagery",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "kind": "context_imagery_reference",
+      "era": "2026-12-01只读获取影像；成像日期未知",
+      "observations": ["公开 z19 栅格中在善衡堂南、第一教学楼北辨认可见红楼屋形，R001在主屋面位置附近。对照中仍有树冠、遮蔽和投影错定距离"],
+      "limits": ["仅作屋形和轴向的视觉对照。图件保持原 GIS 与推定候选，外部影像未归入交付"]
+    },
+    {
+      "id": "RG-HIST-P076",
+      "title": "司徒卫历史荣光堂 P076",
+      "publisher": "香港岭南大学邝森活图书馆",
+      "url": "https://ln.omeka.net/items/show/185",
+      "kind": "historic_artwork",
+      "era": "画集1937–1944，早于增层",
+      "observations": ["馆藏画面有三层上部历史比例、旧中腰屋檐和大坡绿瓦屋顶，可用于区分修缮前后"],
+      "limits": ["绘画有艺术变形，旧中腰挑檐和老楼层不直接纳入现状候选"]
+    },
+    {
+      "id": "RG-ALUMNI-GUEST",
+      "title": "岭南通讯《荣光堂巡礼》照片和客房类型",
+      "publisher": "香港岭南大学校友会",
+      "url": "https://luaa.hk/news/lnn_155.pdf#page=11",
+      "kind": "historical_interior_photo_and_program",
+      "era": "约2003，记1999年重修和较早启用阶段",
+      "observations": ["PDF第11页（印刷第9页）组图中真实出现本栋北门、首层临拱口的桌椅和一间客房。客房可辨大床、贴墙家具、框画、明木护墙与开门柜", "文中明确33套房，提到标准单人、豪华大床、豪华双人三类。空调、电视、卫浴和梳妆或小工作台均见文字"],
+      "limits": ["组图早于当前经营条件，房间数作历史总体依据。三类各自数量、具体层位和现行家具仍缺房表"]
+    },
+    {
+      "id": "RG-ALUMNI-B1",
+      "title": "岭南通讯下一页的五层功能分述",
+      "publisher": "香港岭南大学校友会",
+      "url": "https://luaa.hk/news/lnn_155.pdf#page=12",
+      "kind": "historical_floor_program",
+      "era": "约2003",
+      "observations": ["PDF第12页（印刷第10页）记录地下为旧宿舍及仓库，首层西餐厅和办公室，二至四层酒店客房", "描述走廊和房内悬挂画框、老照片，餐厅有通透落地玻璃，客房设独立卫生和浴室设施"],
+      "limits": ["地下一层现状用途、分区和实铺范围未知。洗手与淋浴的具体隔断是白模候选"]
+    },
+    {
+      "id": "RG-INTERVIEW",
+      "title": "2019荣光堂会务空间与文史陈设实拍",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/article/3081",
+      "kind": "official_interior_photo",
+      "era": "2019年现场拍摄，2025-04-03重刊",
+      "observations": ["站点正文说明采访在荣光堂会议室内进行。图1实见钟荣光半身像，圆眼镜、西装、领带和独立铭文台，背景为菱缝墙板、下部竖纹木护墙及壁挂机", "图2有靠墙展览说明、廊顶层线、嵌灯和一列翻盖餐炉。末图为弧边会议桌、软背椅、分块墙面和浅框艺术品"],
+      "limits": ["采访、展陈和餐炉的当天设置并非当前永久配置。胸像的头部尺寸与精确房内坐标待核，不能替换成孙中山或移到其他建筑"]
+    },
+    {
+      "id": "RG-COUPLETS",
+      "title": "院史照片和荣光堂门联的作者记录",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/article/3224",
+      "kind": "official_historical_detail",
+      "era": "2025-07-31发布，附历史照片",
+      "observations": ["正文有杨竞初手刻荣光堂对联线索。经看图，近荣光堂题注的 ce968a120c9392dbfd765edc4177a7b4.png 是旧的北门剪彩照，可见拱棚和北面座列",
+        "相邻不同院楼的照片以题名和主体铭牌排除"],
+      "limits": ["剪彩布置和临时装饰是历史线索。对联字样和所在的木门以2021门洞近照互验"]
+    },
+    {
+      "id": "RG-RENT",
+      "title": "一楼西大堂吧招租",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/808",
+      "kind": "official_contemporary_program",
+      "era": "2025-11-13网页发布",
+      "observations": ["南校园350栋荣光堂一楼西面大堂吧建筑面积48.87 m²，经营主题咖啡饮品轻食，瑞幸咖啡为第一承租候选。2026实拍可确认玻璃上同名标识"],
+      "limits": ["公示只给建筑面积、使用面和候选，不给店内隔墙、桌椅、出入口和营业日程"]
+    },
+    {
+      "id": "RG-STAY24",
+      "title": "香港岭南大学2024访问住宿记录",
+      "publisher": "香港岭南大学 Lingnan Touch",
+      "url": "https://www.ln.edu.hk/lingnan-touch/166/lingnan-is-family-an-exchange-programme-visiting-lingnan-college-of-sun-yat-sen-university",
+      "kind": "documented_guest_use",
+      "era": "2024-06",
+      "observations": ["对粤交流团队在中山大学活动，报道明确记住宿在 Wing Kwong Hall（Rong Guang Tang），校方访客服务页也将它独立列名"],
+      "limits": ["正文其他活动图片不是本栋客房图，无现行房型数量"]
+    },
+    {
+      "id": "RG-MSE",
+      "title": "住宿指引跨页归属复核",
+      "publisher": "中山大学材料学院",
+      "url": "https://mse.sysu.edu.cn/sites/default/files/inline-files/jiao_tong_zhu_su_zhi_yin_.pdf#page=3",
+      "kind": "official_guide_and_identity_review",
+      "era": "第七届材料创新大赛住宿指引，约2017",
+      "observations": ["已渲染第2–4页看版式。荣光堂33间标准间位置文字在第3页底部，对应外景图跨到第4页顶部，照片有西侧五拱窗与砖花槽", "第3页带美团水印的双床照片跟随紫荆园宾馆段，网页自动图片说明会把它与下方荣光堂标题错配"],
+      "limits": ["以荣光堂专文照片和文字选客房陈设，保留该PDF给位置与历史房数"]
+    },
+    {
+      "id": "RG-ZHONG",
+      "title": "岭南精神·钟荣光及其生卒",
+      "publisher": "中山大学岭南学院",
+      "url": "https://lingnan.sysu.edu.cn/node/2089",
+      "kind": "official_biography",
+      "era": "校史栏目",
+      "observations": ["钟荣光（1866—1942）曾任岭南大学首任华人校长，白模台座以这两个年份作辨识信息"],
+      "limits": ["传记不提供荣光堂胸像的尺寸和现刻台铭全文。台铭其余内容以白模陈列说明表达"]
+    },
+    {
+      "id": "RG-SITE",
+      "title": "建筑本地轴与冻结地面采样",
+      "publisher": "南校园开放世界项目",
+      "url": "取证计算.json",
+      "kind": "frozen_display_surface_recalculation",
+      "era": "2026-12-01复算",
+      "observations": ["建筑北轴较格网北向东偏约10.7472°，北门轴基线地面约12.43 m，西侧近外墙约12.79 m，北西与东北端相差约0.68 m", "外地与候选门槛接合可用小范围铺地校正，北入口一道浅门槛后采用室内楼梯处理层位"],
+      "limits": ["数值是旧显示地表独立重读，门槛、屋顶和楼层设计标高保留待核"]
+    }
+  ]
+}

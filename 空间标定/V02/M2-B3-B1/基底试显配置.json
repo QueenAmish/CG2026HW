@@ -1,0 +1,285 @@
+{
+  "status": "perimeter_dem_preview_pending_review",
+  "part_id": "SYSU-SC-DRAFT-PART-000128",
+  "osm_source_id": "way/301319539",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000128-R001",
+  "frozen_horizontal_geometry_wkb_sha256": "13043ddd6cb3bdeed31afb2d864ca2cc7b2358f648848ca34bbfd58b6076a75a",
+  "raw_source_id": "south-campus-fabdem-v1-2.tif",
+  "vertical_datum": "EGM2008",
+  "h0_display_m": 0.0,
+  "display_base_H_EGM2008_m": 14.32,
+  "display_base_z_m": 14.32,
+  "display_height_above_base_m": 3.514,
+  "display_height_method": "gba_candidate",
+  "height_evidence_ids": [
+    "SYSU-SC-DRAFT-HEIGHT-000136"
+  ],
+  "display_height_status": "preview_pending_review",
+  "display_approval_id": null,
+  "display_top_z_m": 17.834,
+  "method": "native_perimeter_median_preview",
+  "rounding_decimals_for_display_only": 2,
+  "sampling_policy": {
+    "inner_radius_m": 35.0,
+    "outer_radius_m": 60.0,
+    "min_valid_native_pixels": 5,
+    "min_inner_support_if_using_outer": 2,
+    "min_quadrants": 3,
+    "max_iqr_m": 2.0,
+    "max_range_m": 5.0,
+    "max_inner_outer_median_difference_m": 1.5
+  },
+  "perimeter_trial": {
+    "inner": {
+      "radius_m": 35.0,
+      "centers_in_exterior_ring": 6,
+      "excluded_flags_may_overlap": {
+        "invalid": 0,
+        "outside_campus_cell": 0,
+        "building_cell": 4,
+        "water_cell": 0
+      },
+      "valid_native_pixels": 2,
+      "quadrants_occupied": 2,
+      "valid_indices_row_col_0_based": [
+        [
+          19,
+          48
+        ],
+        [
+          20,
+          48
+        ]
+      ],
+      "sample_egm2008_m": {
+        "min": 14.1899995803833,
+        "p10": 14.20199966430664,
+        "q1": 14.21999979019165,
+        "median": 14.25,
+        "q3": 14.28000020980835,
+        "p90": 14.29800033569336,
+        "max": 14.3100004196167,
+        "iqr": 0.06000041961669922,
+        "range": 0.12000083923339844
+      },
+      "failed_checks": [
+        "too_few_pixels",
+        "too_few_quadrants"
+      ]
+    },
+    "outer": {
+      "radius_m": 60.0,
+      "centers_in_exterior_ring": 18,
+      "excluded_flags_may_overlap": {
+        "invalid": 0,
+        "outside_campus_cell": 0,
+        "building_cell": 4,
+        "water_cell": 0
+      },
+      "valid_native_pixels": 14,
+      "quadrants_occupied": 4,
+      "valid_indices_row_col_0_based": [
+        [
+          18,
+          45
+        ],
+        [
+          18,
+          46
+        ],
+        [
+          18,
+          47
+        ],
+        [
+          18,
+          48
+        ],
+        [
+          19,
+          45
+        ],
+        [
+          19,
+          48
+        ],
+        [
+          19,
+          49
+        ],
+        [
+          20,
+          45
+        ],
+        [
+          20,
+          48
+        ],
+        [
+          20,
+          49
+        ],
+        [
+          21,
+          45
+        ],
+        [
+          21,
+          46
+        ],
+        [
+          21,
+          47
+        ],
+        [
+          21,
+          48
+        ]
+      ],
+      "sample_egm2008_m": {
+        "min": 13.609999656677246,
+        "p10": 14.069000339508056,
+        "q1": 14.182500123977661,
+        "median": 14.320000171661377,
+        "q3": 14.542500257492065,
+        "p90": 14.830000019073486,
+        "max": 15.829999923706055,
+        "iqr": 0.3600001335144043,
+        "range": 2.2200002670288086
+      },
+      "failed_checks": []
+    },
+    "absolute_median_difference_m": 0.07000017166137695,
+    "cross_radius_blockers": [],
+    "passing_radius_m": 60.0,
+    "status": "diagnostic_only"
+  },
+  "pixel_samples_from_frozen_dem": [
+    {
+      "row": 18,
+      "col": 45,
+      "local_xy_m": [
+        396.3195773329353,
+        142.87161182099953
+      ],
+      "H_EGM2008_m": 14.229999542236328
+    },
+    {
+      "row": 18,
+      "col": 46,
+      "local_xy_m": [
+        424.7814085428836,
+        143.31945107365027
+      ],
+      "H_EGM2008_m": 13.609999656677246
+    },
+    {
+      "row": 18,
+      "col": 47,
+      "local_xy_m": [
+        453.2432436060626,
+        143.7673446154222
+      ],
+      "H_EGM2008_m": 14.09000015258789
+    },
+    {
+      "row": 18,
+      "col": 48,
+      "local_xy_m": [
+        481.70508252317086,
+        144.2152924449183
+      ],
+      "H_EGM2008_m": 14.0600004196167
+    },
+    {
+      "row": 19,
+      "col": 45,
+      "local_xy_m": [
+        396.80366405670065,
+        112.10408294247463
+      ],
+      "H_EGM2008_m": 14.329999923706055
+    },
+    {
+      "row": 19,
+      "col": 48,
+      "local_xy_m": [
+        482.18934530450497,
+        113.44775106431916
+      ],
+      "H_EGM2008_m": 14.1899995803833
+    },
+    {
+      "row": 19,
+      "col": 49,
+      "local_xy_m": [
+        510.6512467643479,
+        113.89574901433662
+      ],
+      "H_EGM2008_m": 14.180000305175781
+    },
+    {
+      "row": 20,
+      "col": 45,
+      "local_xy_m": [
+        397.2877452643588,
+        81.33655497152358
+      ],
+      "H_EGM2008_m": 14.920000076293945
+    },
+    {
+      "row": 20,
+      "col": 48,
+      "local_xy_m": [
+        482.6736025674036,
+        82.68021059175953
+      ],
+      "H_EGM2008_m": 14.3100004196167
+    },
+    {
+      "row": 20,
+      "col": 49,
+      "local_xy_m": [
+        511.1355627125595,
+        83.12820437410846
+      ],
+      "H_EGM2008_m": 14.619999885559082
+    },
+    {
+      "row": 21,
+      "col": 45,
+      "local_xy_m": [
+        397.7718209554441,
+        50.569027909077704
+      ],
+      "H_EGM2008_m": 15.829999923706055
+    },
+    {
+      "row": 21,
+      "col": 46,
+      "local_xy_m": [
+        426.2338282207493,
+        51.01685466198251
+      ],
+      "H_EGM2008_m": 14.520000457763672
+    },
+    {
+      "row": 21,
+      "col": 47,
+      "local_xy_m": [
+        454.6958393394016,
+        51.464735702145845
+      ],
+      "H_EGM2008_m": 14.550000190734863
+    },
+    {
+      "row": 21,
+      "col": 48,
+      "local_xy_m": [
+        483.1578543119831,
+        51.912671028636396
+      ],
+      "H_EGM2008_m": 14.510000228881836
+    }
+  ]
+}

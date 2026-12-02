@@ -1,0 +1,746 @@
+{
+  "summary": {
+    "candidate_region": "B3A-01",
+    "active_display_profile": null,
+    "counts": {
+      "parts": 37,
+      "original_perimeter_pass": 6,
+      "conservative_perimeter_pass": 6,
+      "diagnosed_full_footprint": 6,
+      "approved_normal_3d_assembly": 0,
+      "strategy_A_screen_passed": 0,
+      "conservative_parts_with_any_samples_removed": 5
+    },
+    "native_mask": {
+      "full_native_cells": 2835,
+      "flags_are_independent_and_can_overlap": true,
+      "counts_by_flag": {
+        "confirmed_building": 923,
+        "potential_building": 247,
+        "water": 52,
+        "outside_campus": 1568,
+        "invalid": 0
+      },
+      "potential_only_new_unsuitable_cells": 88,
+      "outside_and_nodata_are_evaluated_even_when_other_flags_match": true,
+      "grid_is_not_resampled": true
+    },
+    "thresholds_perimeter_unchanged": {
+      "inner_radius_m": 35.0,
+      "outer_radius_m": 60.0,
+      "min_valid_native_pixels": 5,
+      "min_inner_support_if_using_outer": 2,
+      "min_quadrants": 3,
+      "max_iqr_m": 2.0,
+      "max_range_m": 5.0,
+      "max_inner_outer_median_difference_m": 1.5
+    },
+    "classes": {
+      "A": "小且符号稳定的正间隙，候选方案 A",
+      "B": "大正间隙，需查台基、平台和场地高差",
+      "C": "正负混合，停止自动填隙",
+      "D": "整体埋入，复核基底和地形",
+      "E": "采样不足或插值符号不稳定，待定"
+    },
+    "trial_large_gap_threshold_m": 1.0,
+    "isolated_000128_diagnostic": true
+  },
+  "parts": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000001",
+      "name": "英东体育馆",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000001-R001",
+      "source_id": "way/262345161",
+      "diagnostic_base_z_m": 15.459999561309814,
+      "conservative_candidate_H_m": 15.459999561309814,
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "base_status": "unapproved_conservative_preview",
+      "footprint_area_m2": 2272.1238590034814,
+      "footprint_clipped_to_sample_boundary": false,
+      "frozen_NW_SE": {
+        "terrain_min_max_z_m": [
+          15.448124229662287,
+          18.801000327240644
+        ],
+        "gap_min_max_m": [
+          -3.341000765930829,
+          0.011875331647527076
+        ],
+        "positive_gap_area_m2": 35.73657604284428,
+        "negative_gap_area_m2": 2236.387282960637,
+        "zero_gap_area_m2": 0.0,
+        "footprint_area_m2": 2272.1238590034814,
+        "maximum_clearance_m": 0.011875331647527076,
+        "maximum_burial_depth_m": 3.341000765930829,
+        "positive_gap_integral_preview_fill_m3": 0.14244071444613732,
+        "negative_gap_integral_m3": 2455.3104085956966,
+        "contact_sign": "mixed",
+        "estimation_method": "exact_clipped_triangles",
+        "positive_area_change_from_frozen_m2": 0.0,
+        "negative_area_change_from_frozen_m2": 0.0
+      },
+      "perimeter_slope_indicator": {
+        "outer_band_radius_m": 15.0,
+        "raw_triangle_facets": 22,
+        "reference_band_coverage_pct": 99.99999999999991,
+        "min_percent": 0.21481984441805574,
+        "max_percent": 15.176118162506425,
+        "area_weighted_median_percent": 6.630960921075991,
+        "area_weighted_p95_percent": 12.693936153433357,
+        "method": "gradient_of_frozen_facets_weighted_by_intersection_in_outer_band"
+      },
+      "adjacent_plan_checks": {
+        "search_distance_m": 25.0,
+        "nearest_by_type": {
+          "road_centerline": {
+            "id": "way/638998128",
+            "distance_m": 2.76583370111372
+          },
+          "water": {
+            "id": "way/262345157",
+            "distance_m": 124.87393949168714
+          },
+          "open_space": {
+            "id": "way/262345164",
+            "distance_m": 7.765162579534473
+          }
+        },
+        "nearby_by_type": {
+          "road_centerline": [
+            {
+              "id": "way/638998128",
+              "name": null,
+              "distance_from_footprint_m": 2.76583370111372,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/952731797",
+              "name": null,
+              "distance_from_footprint_m": 3.9405980291351796,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016481",
+              "name": "岭南路",
+              "distance_from_footprint_m": 19.978325699253997,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            }
+          ],
+          "water": [],
+          "open_space": [
+            {
+              "id": "way/262345164",
+              "name": null,
+              "distance_from_footprint_m": 7.765162579534473,
+              "intersection_measure": 0.0,
+              "measure_unit": "m2",
+              "land_use": "pitch",
+              "treatment": "plan_overlap_check_only"
+            },
+            {
+              "id": "way/262345165",
+              "name": null,
+              "distance_from_footprint_m": 8.10612756024196,
+              "intersection_measure": 0.0,
+              "measure_unit": "m2",
+              "land_use": "pitch",
+              "treatment": "plan_overlap_check_only"
+            }
+          ]
+        },
+        "plan_overlap_flags": {
+          "road_centerline_positive_length_overlap": [],
+          "water_positive_area_overlap": [],
+          "open_space_positive_area_overlap_review": []
+        },
+        "assessed_surface_scope": "building_footprint_at_full_source_extent",
+        "unknown_road_widths_and_site_levels": true
+      },
+      "grounding_class": "C",
+      "reasons": [
+        "positive_and_negative_clearance_on_frozen_terrain"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000059",
+      "name": "南校园建筑 059",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000059-R001",
+      "source_id": "way/301183603",
+      "diagnostic_base_z_m": 16.09000015258789,
+      "conservative_candidate_H_m": 16.09000015258789,
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "base_status": "unapproved_conservative_preview",
+      "footprint_area_m2": 349.95372330093454,
+      "footprint_clipped_to_sample_boundary": false,
+      "frozen_NW_SE": {
+        "terrain_min_max_z_m": [
+          15.964295931034595,
+          16.460891364495392
+        ],
+        "gap_min_max_m": [
+          -0.37089121190750163,
+          0.12570422155329553
+        ],
+        "positive_gap_area_m2": 80.90592961108177,
+        "negative_gap_area_m2": 269.04779368985254,
+        "zero_gap_area_m2": 0.0,
+        "footprint_area_m2": 349.95372330093437,
+        "maximum_clearance_m": 0.12570422155329553,
+        "maximum_burial_depth_m": 0.37089121190750163,
+        "positive_gap_integral_preview_fill_m3": 3.390072300268919,
+        "negative_gap_integral_m3": 35.13190876290621,
+        "contact_sign": "mixed",
+        "estimation_method": "exact_clipped_triangles",
+        "positive_area_change_from_frozen_m2": 0.0,
+        "negative_area_change_from_frozen_m2": 0.0
+      },
+      "perimeter_slope_indicator": {
+        "outer_band_radius_m": 15.0,
+        "raw_triangle_facets": 16,
+        "reference_band_coverage_pct": 99.99999999999997,
+        "min_percent": 0.2543510640926445,
+        "max_percent": 7.361636486162183,
+        "area_weighted_median_percent": 2.016644026664447,
+        "area_weighted_p95_percent": 4.821041741341251,
+        "method": "gradient_of_frozen_facets_weighted_by_intersection_in_outer_band"
+      },
+      "adjacent_plan_checks": {
+        "search_distance_m": 25.0,
+        "nearest_by_type": {
+          "road_centerline": {
+            "id": "way/301016466",
+            "distance_m": 6.622990508232556
+          },
+          "water": {
+            "id": "way/262345157",
+            "distance_m": 51.45183899217437
+          },
+          "open_space": {
+            "id": "way/658734217",
+            "distance_m": 62.017642549663776
+          }
+        },
+        "nearby_by_type": {
+          "road_centerline": [
+            {
+              "id": "way/301016466",
+              "name": null,
+              "distance_from_footprint_m": 6.622990508232556,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016547",
+              "name": "康乐路",
+              "distance_from_footprint_m": 8.46373731139076,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016519",
+              "name": null,
+              "distance_from_footprint_m": 10.248800920725163,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016542",
+              "name": "园东路",
+              "distance_from_footprint_m": 13.399194869076156,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            }
+          ],
+          "water": [],
+          "open_space": []
+        },
+        "plan_overlap_flags": {
+          "road_centerline_positive_length_overlap": [],
+          "water_positive_area_overlap": [],
+          "open_space_positive_area_overlap_review": []
+        },
+        "assessed_surface_scope": "building_footprint_at_full_source_extent",
+        "unknown_road_widths_and_site_levels": true
+      },
+      "grounding_class": "C",
+      "reasons": [
+        "positive_and_negative_clearance_on_frozen_terrain"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000107",
+      "name": "南校园建筑 107",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000107-R001",
+      "source_id": "way/301319508",
+      "diagnostic_base_z_m": 14.039999961853027,
+      "conservative_candidate_H_m": 14.039999961853027,
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "base_status": "unapproved_conservative_preview",
+      "footprint_area_m2": 310.7569916284812,
+      "footprint_clipped_to_sample_boundary": false,
+      "frozen_NW_SE": {
+        "terrain_min_max_z_m": [
+          10.729477892513428,
+          12.406482732790758
+        ],
+        "gap_min_max_m": [
+          1.633517229062269,
+          3.3105220693395996
+        ],
+        "positive_gap_area_m2": 310.7569916284811,
+        "negative_gap_area_m2": 0.0,
+        "zero_gap_area_m2": 0.0,
+        "footprint_area_m2": 310.7569916284811,
+        "maximum_clearance_m": 3.3105220693395996,
+        "maximum_burial_depth_m": 0.0,
+        "positive_gap_integral_preview_fill_m3": 799.4106919090144,
+        "negative_gap_integral_m3": 0.0,
+        "contact_sign": "fully_positive",
+        "estimation_method": "exact_clipped_triangles",
+        "positive_area_change_from_frozen_m2": 0.0,
+        "negative_area_change_from_frozen_m2": 0.0
+      },
+      "perimeter_slope_indicator": {
+        "outer_band_radius_m": 15.0,
+        "raw_triangle_facets": 8,
+        "reference_band_coverage_pct": 79.52093944904738,
+        "min_percent": 5.168219515995314,
+        "max_percent": 10.84869370305119,
+        "area_weighted_median_percent": 10.060786350739782,
+        "area_weighted_p95_percent": 10.84869370305119,
+        "method": "gradient_of_frozen_facets_weighted_by_intersection_in_outer_band"
+      },
+      "adjacent_plan_checks": {
+        "search_distance_m": 25.0,
+        "nearest_by_type": {
+          "road_centerline": {
+            "id": "way/301016548",
+            "distance_m": 1.0258722556774515
+          },
+          "water": {
+            "id": "way/300957326",
+            "distance_m": 218.43442395374558
+          },
+          "open_space": {
+            "id": "way/575238633",
+            "distance_m": 32.99899901819547
+          }
+        },
+        "nearby_by_type": {
+          "road_centerline": [
+            {
+              "id": "way/301016548",
+              "name": "松园路",
+              "distance_from_footprint_m": 1.0258722556774515,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016524",
+              "name": null,
+              "distance_from_footprint_m": 1.3449653797253496,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016498",
+              "name": null,
+              "distance_from_footprint_m": 3.0261165184980796,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016509",
+              "name": null,
+              "distance_from_footprint_m": 19.256902025943724,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            }
+          ],
+          "water": [],
+          "open_space": []
+        },
+        "plan_overlap_flags": {
+          "road_centerline_positive_length_overlap": [],
+          "water_positive_area_overlap": [],
+          "open_space_positive_area_overlap_review": []
+        },
+        "assessed_surface_scope": "building_footprint_at_full_source_extent",
+        "unknown_road_widths_and_site_levels": true
+      },
+      "grounding_class": "B",
+      "reasons": [
+        "positive_gap_exceeds_research_triage_threshold"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000118",
+      "name": "南校园建筑 118",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000118-R001",
+      "source_id": "way/301319523",
+      "diagnostic_base_z_m": 16.780000686645508,
+      "conservative_candidate_H_m": 16.780000686645508,
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "base_status": "unapproved_conservative_preview",
+      "footprint_area_m2": 235.26648113152868,
+      "footprint_clipped_to_sample_boundary": false,
+      "frozen_NW_SE": {
+        "terrain_min_max_z_m": [
+          17.24215557262506,
+          18.18000030517578
+        ],
+        "gap_min_max_m": [
+          -1.3999996185302734,
+          -0.462154885979551
+        ],
+        "positive_gap_area_m2": 0.0,
+        "negative_gap_area_m2": 235.26648113152842,
+        "zero_gap_area_m2": 0.0,
+        "footprint_area_m2": 235.26648113152842,
+        "maximum_clearance_m": 0.0,
+        "maximum_burial_depth_m": 1.3999996185302734,
+        "positive_gap_integral_preview_fill_m3": 0.0,
+        "negative_gap_integral_m3": 240.86770272176793,
+        "contact_sign": "fully_negative",
+        "estimation_method": "exact_clipped_triangles",
+        "positive_area_change_from_frozen_m2": 0.0,
+        "negative_area_change_from_frozen_m2": 0.0
+      },
+      "perimeter_slope_indicator": {
+        "outer_band_radius_m": 15.0,
+        "raw_triangle_facets": 9,
+        "reference_band_coverage_pct": 100.00000000000006,
+        "min_percent": 3.480115009416196,
+        "max_percent": 9.112010174996271,
+        "area_weighted_median_percent": 7.87584631035379,
+        "area_weighted_p95_percent": 8.792002940855213,
+        "method": "gradient_of_frozen_facets_weighted_by_intersection_in_outer_band"
+      },
+      "adjacent_plan_checks": {
+        "search_distance_m": 25.0,
+        "nearest_by_type": {
+          "road_centerline": {
+            "id": "way/301016533",
+            "distance_m": 4.537021229318607
+          },
+          "water": {
+            "id": "way/262345157",
+            "distance_m": 114.53608492729441
+          },
+          "open_space": {
+            "id": "way/300917753",
+            "distance_m": 9.408749307659582
+          }
+        },
+        "nearby_by_type": {
+          "road_centerline": [
+            {
+              "id": "way/301016533",
+              "name": null,
+              "distance_from_footprint_m": 4.537021229318607,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            }
+          ],
+          "water": [],
+          "open_space": [
+            {
+              "id": "way/300917753",
+              "name": null,
+              "distance_from_footprint_m": 9.408749307659582,
+              "intersection_measure": 0.0,
+              "measure_unit": "m2",
+              "land_use": "pitch",
+              "treatment": "plan_overlap_check_only"
+            }
+          ]
+        },
+        "plan_overlap_flags": {
+          "road_centerline_positive_length_overlap": [],
+          "water_positive_area_overlap": [],
+          "open_space_positive_area_overlap_review": []
+        },
+        "assessed_surface_scope": "building_footprint_at_full_source_extent",
+        "unknown_road_widths_and_site_levels": true
+      },
+      "grounding_class": "D",
+      "reasons": [
+        "entire_foundation_plane_below_frozen_terrain"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000128",
+      "name": "南校园建筑 128",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000128-R001",
+      "source_id": "way/301319539",
+      "diagnostic_base_z_m": 14.3100004196167,
+      "conservative_candidate_H_m": 14.3100004196167,
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "base_status": "unapproved_conservative_preview",
+      "footprint_area_m2": 314.8533657761694,
+      "footprint_clipped_to_sample_boundary": false,
+      "frozen_NW_SE": {
+        "terrain_min_max_z_m": [
+          13.807677846976356,
+          14.246378934366383
+        ],
+        "gap_min_max_m": [
+          0.06362148525031586,
+          0.5023225726403435
+        ],
+        "positive_gap_area_m2": 314.85336577616937,
+        "negative_gap_area_m2": 0.0,
+        "zero_gap_area_m2": 0.0,
+        "footprint_area_m2": 314.85336577616937,
+        "maximum_clearance_m": 0.5023225726403435,
+        "maximum_burial_depth_m": 0.0,
+        "positive_gap_integral_preview_fill_m3": 92.6595347534286,
+        "negative_gap_integral_m3": 0.0,
+        "contact_sign": "fully_positive",
+        "estimation_method": "exact_clipped_triangles",
+        "positive_area_change_from_frozen_m2": 0.0,
+        "negative_area_change_from_frozen_m2": 0.0
+      },
+      "perimeter_slope_indicator": {
+        "outer_band_radius_m": 15.0,
+        "raw_triangle_facets": 14,
+        "reference_band_coverage_pct": 100.00000000000013,
+        "min_percent": 0.34164069964102534,
+        "max_percent": 3.745416305136103,
+        "area_weighted_median_percent": 2.1196473516624024,
+        "area_weighted_p95_percent": 3.745416305136103,
+        "method": "gradient_of_frozen_facets_weighted_by_intersection_in_outer_band"
+      },
+      "adjacent_plan_checks": {
+        "search_distance_m": 25.0,
+        "nearest_by_type": {
+          "road_centerline": {
+            "id": "way/301016510",
+            "distance_m": 11.621739861064913
+          },
+          "water": {
+            "id": "way/262345157",
+            "distance_m": 159.571280142103
+          },
+          "open_space": {
+            "id": "way/575238633",
+            "distance_m": 0.0
+          }
+        },
+        "nearby_by_type": {
+          "road_centerline": [
+            {
+              "id": "way/301016510",
+              "name": null,
+              "distance_from_footprint_m": 11.621739861064913,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            }
+          ],
+          "water": [],
+          "open_space": [
+            {
+              "id": "way/575238633",
+              "name": null,
+              "distance_from_footprint_m": 0.0,
+              "intersection_measure": 314.8533657761694,
+              "measure_unit": "m2",
+              "land_use": "sports_centre",
+              "treatment": "plan_overlap_check_only"
+            },
+            {
+              "id": "relation/4006663",
+              "name": null,
+              "distance_from_footprint_m": 7.170704988514167,
+              "intersection_measure": 0.0,
+              "measure_unit": "m2",
+              "land_use": "swimming_pool",
+              "treatment": "plan_overlap_check_only"
+            }
+          ]
+        },
+        "plan_overlap_flags": {
+          "road_centerline_positive_length_overlap": [],
+          "water_positive_area_overlap": [],
+          "open_space_positive_area_overlap_review": [
+            "way/575238633"
+          ]
+        },
+        "assessed_surface_scope": "building_footprint_at_full_source_extent",
+        "unknown_road_widths_and_site_levels": true
+      },
+      "grounding_class": "E",
+      "reasons": [
+        "contact_sign_is_not_stable_across_interpolations"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000295",
+      "name": "熊德龙学生活动中心",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000295-R001",
+      "source_id": "relation/4005807",
+      "diagnostic_base_z_m": 15.640000343322754,
+      "conservative_candidate_H_m": 15.640000343322754,
+      "true_base_H_m": null,
+      "active_display_base_H_m": null,
+      "base_status": "unapproved_conservative_preview",
+      "footprint_area_m2": 1645.3980619209572,
+      "footprint_clipped_to_sample_boundary": false,
+      "frozen_NW_SE": {
+        "terrain_min_max_z_m": [
+          14.75244943254792,
+          15.799083625218255
+        ],
+        "gap_min_max_m": [
+          -0.15908328189550147,
+          0.8875509107748343
+        ],
+        "positive_gap_area_m2": 1558.9387907341388,
+        "negative_gap_area_m2": 86.45927118681891,
+        "zero_gap_area_m2": 0.0,
+        "footprint_area_m2": 1645.3980619209578,
+        "maximum_clearance_m": 0.8875509107748343,
+        "maximum_burial_depth_m": 0.15908328189550147,
+        "positive_gap_integral_preview_fill_m3": 797.5905123878571,
+        "negative_gap_integral_m3": 5.475374159336899,
+        "contact_sign": "mixed",
+        "estimation_method": "exact_clipped_triangles",
+        "positive_area_change_from_frozen_m2": 0.0,
+        "negative_area_change_from_frozen_m2": 0.0
+      },
+      "perimeter_slope_indicator": {
+        "outer_band_radius_m": 15.0,
+        "raw_triangle_facets": 21,
+        "reference_band_coverage_pct": 100.00000000000006,
+        "min_percent": 1.2211449827810488,
+        "max_percent": 5.0347270657100855,
+        "area_weighted_median_percent": 2.2967118665442166,
+        "area_weighted_p95_percent": 3.4174355706494763,
+        "method": "gradient_of_frozen_facets_weighted_by_intersection_in_outer_band"
+      },
+      "adjacent_plan_checks": {
+        "search_distance_m": 25.0,
+        "nearest_by_type": {
+          "road_centerline": {
+            "id": "way/301016481",
+            "distance_m": 6.987598021424685
+          },
+          "water": {
+            "id": "way/262345157",
+            "distance_m": 4.901359273007545
+          },
+          "open_space": {
+            "id": "way/638998130",
+            "distance_m": 16.829024501344836
+          }
+        },
+        "nearby_by_type": {
+          "road_centerline": [
+            {
+              "id": "way/301016481",
+              "name": "岭南路",
+              "distance_from_footprint_m": 6.987598021424685,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/638998131",
+              "name": null,
+              "distance_from_footprint_m": 7.475615004769304,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016542",
+              "name": "园东路",
+              "distance_from_footprint_m": 16.63229046406679,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016523",
+              "name": null,
+              "distance_from_footprint_m": 17.298193958373968,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            },
+            {
+              "id": "way/301016465",
+              "name": null,
+              "distance_from_footprint_m": 19.136839196799254,
+              "intersection_measure": 0.0,
+              "measure_unit": "m",
+              "land_use": null
+            }
+          ],
+          "water": [
+            {
+              "id": "way/262345157",
+              "name": "园东湖",
+              "distance_from_footprint_m": 4.901359273007545,
+              "intersection_measure": 0.0,
+              "measure_unit": "m2",
+              "land_use": null
+            }
+          ],
+          "open_space": [
+            {
+              "id": "way/638998130",
+              "name": null,
+              "distance_from_footprint_m": 16.829024501344836,
+              "intersection_measure": 0.0,
+              "measure_unit": "m2",
+              "land_use": "grass",
+              "treatment": "plan_overlap_check_only"
+            },
+            {
+              "id": "way/262345156",
+              "name": "亲新广场",
+              "distance_from_footprint_m": 23.751539770546373,
+              "intersection_measure": 0.0,
+              "measure_unit": "m2",
+              "land_use": "square",
+              "treatment": "plan_overlap_check_only"
+            }
+          ]
+        },
+        "plan_overlap_flags": {
+          "road_centerline_positive_length_overlap": [],
+          "water_positive_area_overlap": [],
+          "open_space_positive_area_overlap_review": []
+        },
+        "assessed_surface_scope": "building_footprint_at_full_source_extent",
+        "unknown_road_widths_and_site_levels": true
+      },
+      "grounding_class": "C",
+      "reasons": [
+        "positive_and_negative_clearance_on_frozen_terrain"
+      ]
+    }
+  ]
+}

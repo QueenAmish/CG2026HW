@@ -1,0 +1,48 @@
+{
+  "source": "https://ghzyj.gz.gov.cn/attachment/7/7204/7204772/8689540.jpg",
+  "preview_file_sha256": "e5b1cda259431c13ce9eb41be2110489e8bf250fa5447e5d79dcdba0b917ff4e",
+  "tolerance_proposed_m": 2.0,
+  "model": "2D similarity, image y down to UTM north",
+  "m_per_pixel": 0.37401516109374144,
+  "tie_points": [
+    {
+      "campus_label": "427",
+      "osm_source_id": "way/301426269",
+      "pixel": [
+        1011,
+        219
+      ],
+      "residual_m": 3.112172189502883,
+      "held_out_error_m": 6.624502836552718
+    },
+    {
+      "campus_label": "425",
+      "osm_source_id": "way/301426307",
+      "pixel": [
+        995,
+        375
+      ],
+      "residual_m": 2.8247783252432597,
+      "held_out_error_m": 7.298483403685099
+    },
+    {
+      "campus_label": "415",
+      "osm_source_id": "way/301426268",
+      "pixel": [
+        1262,
+        278
+      ],
+      "residual_m": 1.718024265487161,
+      "held_out_error_m": 12.000179507037965
+    }
+  ],
+  "rms_fit_m": 2.62148785366135,
+  "rms_held_out_m": 8.965790651628662,
+  "approximate_whole_outline_iou": 0.7963474564917038,
+  "labels_reviewed": [
+    "A1/A2 主体 H=19.95 m",
+    "中部二层屋面 H=8.90 m"
+  ],
+  "new_geometry_revision": null,
+  "conclusion": "批后总平仅用于图示高度定位。相似变换使用建筑质心粗控制，缺乏测绘控制及可确认的独立分部闭合线。"
+}

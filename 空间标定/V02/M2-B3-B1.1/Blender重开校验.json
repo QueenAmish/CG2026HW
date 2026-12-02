@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "blender": "5.2.3 LTS",
+  "original_reference_nodes_in_blend": 315,
+  "shared_camera": true,
+  "numeric_tolerance_m": 0.001,
+  "scenes": {
+    "REF": {
+      "object_count_excluding_native_terrain_and_camera": 2,
+      "max_world_xyz_error_m": 1.5023710489003861e-05
+    },
+    "A": {
+      "object_count_excluding_native_terrain_and_camera": 3,
+      "max_world_xyz_error_m": 1.5023710489003861e-05,
+      "native_support_max_vertical_residual_m": 4.6371429540670306e-07,
+      "flat_cap_max_vertical_residual_m": 3.051757815342171e-07
+    },
+    "B": {
+      "object_count_excluding_native_terrain_and_camera": 2,
+      "max_world_xyz_error_m": 1.5023710489003861e-05,
+      "native_support_max_vertical_residual_m": 4.6371429540670306e-07,
+      "flat_cap_max_vertical_residual_m": 3.662109371305178e-07
+    },
+    "C": {
+      "object_count_excluding_native_terrain_and_camera": 4,
+      "max_world_xyz_error_m": 1.5194888760561298e-05,
+      "outer_seam_max_vertical_residual_m": 4.6785594776110884e-07,
+      "inner_seam_max_vertical_residual_m": 3.051757815342171e-07,
+      "platform_body_contact_max_vertical_residual_m": 3.051757815342171e-07
+    }
+  }
+}

@@ -1,0 +1,639 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000135",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000135",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000135-R001",
+  "rights_notes": "原始照片、原始 XLS 和存档 PDF 仅用于本地取证，正式包保留网址与哈希。",
+  "sculpture_status": {
+    "name": "大堂梁銶琚半身铜像",
+    "status": "documented_legacy_position_same_object_image_not_verified",
+    "specialized_generation_input": null,
+    "source_id": "LQ-FOUNDER24"
+  },
+  "records": [
+    {
+      "id": "LQ-PROJECT",
+      "title": "冻结 R001 建筑输入与校园显示地形",
+      "publisher": "南校园 V01 与 V02 工程",
+      "url": "campus_input.json",
+      "kind": "frozen_project_geometry",
+      "era": "V01 至 V02",
+      "observations": [
+        "R001 主轮廓面积 2131.025 m²，EPSG:32649 平移坐标。",
+        "18.122 m 为校园体量推定相对高度，证据列表为空，真实高度和基底未知。",
+        "底稿 EGM2008 显示高程原点 0.0 m，冻结地形显示面可独立回读。"
+      ],
+      "limits": [
+        "建筑、屋面、门槛、平整地的绝对高程均未独立实测。"
+      ],
+      "archive": [
+        {
+          "sha256": "17009ce8fd1ea119417878ca32c6db698bc6cf01250b9f24736ae25726ba479b",
+          "bytes": 7283,
+          "path": "campus_input.json",
+          "redistribution": "project_input"
+        },
+        {
+          "sha256": "242eb952b4a302e3db6993ed08bb28dac4bf7fb7fcc69724a60681137ab1cdf4",
+          "bytes": 19650,
+          "path": "terrain_input.json.gz",
+          "redistribution": "project_input"
+        }
+      ]
+    },
+    {
+      "id": "LQ-GBA-FROZEN",
+      "title": "B1.1 冻结 GBA 估高记录 000145",
+      "publisher": "GlobalBuildingAtlas 与项目冻结配对",
+      "url": "../../../M2审查/osm_gba_matches_v01.json",
+      "kind": "unapproved_remote_sensing_relative_height",
+      "era": "项目 V01 配对",
+      "observations": [
+        "SYSU-SC-DRAFT-HEIGHT-000145，关联 R001，源 SRC/gba_v01/osm/301319556。",
+        "冻结值 20.27 m，几何 IoU 0.9999999999652482，raw_model_variance 7.8937。",
+        "B1.1 为 pending，原匹配 approved_for_blockout=false。"
+      ],
+      "limits": [
+        "GBA 以 osm 轮廓为母形，同形配对没有提供独立实测。相对标量无法分解西后场、观众厅和东厅屋面。",
+        "高度方差字段保留产品原值，不能从方差字段直接声称测绘精度。校园旧试显未引用这条证据。"
+      ],
+      "archive": [
+        {
+          "sha256": "9c77822053899f3626dbf9c296481c9081318f50645e2cea5320f3c1212df354",
+          "bytes": 217811,
+          "path": "../../../M2审查/osm_gba_matches_v01.json",
+          "redistribution": "project_input"
+        },
+        {
+          "sha256": "6f995f546840affc4418d0faef3d54d9fb704fcd388469d01e07a129e083e49b",
+          "bytes": 1097728,
+          "path": "../../../M2-B1/building_registry_b1_1_draft.sqlite",
+          "redistribution": "project_input"
+        }
+      ]
+    },
+    {
+      "id": "LQ-LOC",
+      "title": "中山大学考点地图和学院楼宇编号对应",
+      "publisher": "中山大学马克思主义学院、材料学院",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf#page=1",
+      "kind": "official_campus_map",
+      "era": "2025",
+      "observations": [
+        "校园图标 487 为 K.K. Leung Hall。建立 487 独立身份。",
+        "学院公告同时区分 486 张弼士堂、487、492 小礼堂、494 逸夫楼。"
+      ],
+      "limits": [
+        "校园示意图的中文写法可能受字形或转录影响，姓名用基金会与图则的銶字。"
+      ],
+      "corroboration": [
+        "https://sese.sysu.edu.cn/article/2719"
+      ]
+    },
+    {
+      "id": "LQ-HZ69",
+      "title": "海珠区传统风貌建筑保护利用图则 HZ_01_0067 第69页",
+      "publisher": "广州市海珠区规划和自然资源部门",
+      "url": "https://www.haizhu.gov.cn/gzhzgh/attachment/7/7431/7431216/9000395.pdf#page=69",
+      "kind": "official_protection_plan_with_photos",
+      "era": "2023 PDF 元数据；东向照片可见 2021 年百年主题横幅",
+      "observations": [
+        "地址西南区 487 号，有北向、图面标尺和核心保护范围。",
+        "四个方向的独立照片、主入口横向门窗、方柱及栏杆、休息露台、通风口、人字山墙、瓷砖墙及窗框近图均已实际读图。",
+        "钢筋混凝土，局部黄批荡，外部形制、构造、材料基本保持，内部分隔有调整。",
+        "西侧两角细小进出、西部和东首后退关系在图中可分辨，四面按独立关系处理。"
+      ],
+      "limits": [
+        "红色线为保护图示，其 20 m 标尺和 R001 不能直接拼合。比例对照使用东门两角和西墙中段锚点。",
+        "第 70 页为 415 栋生物楼，不能用其雕塑和墙体补 487。",
+        "未获得竣工立面、完整屋顶航测和尺寸图。"
+      ],
+      "archive": [
+        {
+          "sha256": "dcc8ea4e89de682185b2bdd206071adeb010fce393b063028dba08f1bce65723",
+          "bytes": 38256152,
+          "path": "取证暂存/海珠保护图则.pdf",
+          "redistribution": "reference_only"
+        }
+      ],
+      "rights": "公开可读，原图只作核证"
+    },
+    {
+      "id": "LQ-WESTROADS",
+      "title": "2024 年南校园西区道路维修施工范围示意",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2024-07/%E6%96%BD%E5%B7%A5%E8%8C%83%E5%9B%B4%E7%A4%BA%E6%84%8F%E5%9B%BE.pdf#page=1",
+      "kind": "official_works_plan",
+      "era": "2024",
+      "observations": [
+        "明确把 487 标记为学校新礼堂，旁边分列其他楼号和西区道路。"
+      ],
+      "limits": [
+        "区域施工范围示意没有礼堂墙脚点标高或门槛断面。"
+      ],
+      "archive": [
+        {
+          "sha256": "d9ae88b6708816734ce991ade94107c692da560b41a352a80e4b38dfd805e9d5",
+          "bytes": 2108895,
+          "path": "取证暂存/总务施工示意.pdf",
+          "redistribution": "reference_only"
+        }
+      ]
+    },
+    {
+      "id": "LQ-FOUNDER24",
+      "title": "基金会校史和捐赠题记",
+      "publisher": "中山大学教育发展基金会",
+      "url": "https://edf-edaao.sysu.edu.cn/article/585",
+      "kind": "official_history",
+      "era": "2024 报道回溯 1982–1984",
+      "observations": [
+        "香港实业家梁銶琚捐资，设计者林克明，报道有占地 9300 m²、建筑面积 4524 m²。",
+        "大堂正面墙嵌《梁銶琚堂记》，中部陈列梁銶琚半身铜像。"
+      ],
+      "limits": [
+        "9300 m² 为校史记载用地，4524 m² 为报道总建面。",
+        "正文没有铜像同件近景，关于竣工和典礼的具体月份以档案继续核对。"
+      ],
+      "archive": [
+        {
+          "sha256": "c009dabce9c394be36953ffb26b1942e52a4d2e8b5d095e17939fd99bca1dd65",
+          "bytes": 43701,
+          "path": "取证暂存/基金会585.html",
+          "redistribution": "reference_only"
+        }
+      ]
+    },
+    {
+      "id": "LQ-NEWS24",
+      "title": "百年新闻图片展开幕东正立面实景",
+      "publisher": "中山大学新闻网，崔润田摄",
+      "url": "https://sysu100.sysu.edu.cn/info/1101/9991.htm",
+      "kind": "official_photo",
+      "era": "2024-11-09",
+      "observations": [
+        "东面可见两道真实横排玻璃带、居中门牌、有柱出挑雨棚、宽台阶和雨棚下玻璃门。",
+        "通透玻璃后两端各见斜行梯段。校庆展新闻还明确 1F 大堂曾作为展览空间。"
+      ],
+      "limits": [
+        "红色横幅、室外临时活动座席和展板属于活动布置；楼号与铜像未出现在照片可核范围。"
+      ],
+      "frames": [
+        {
+          "media": "https://sysu100.sysu.edu.cn/__local/1/8B/D7/1C2711B5778479577CE27E1B86A_7346724F_36EB1.jpg",
+          "size": [
+            1330,
+            810
+          ],
+          "sha256": "9fc83879f62b55989a5b2990b8c57a90af220426175cf1f311dd834a88c40eab"
+        }
+      ],
+      "rights": "校方署名，原图只作核证"
+    },
+    {
+      "id": "LQ-DETAIL26",
+      "title": "梁銶琚堂东阶与檐口通风细部",
+      "publisher": "广州市规划和自然资源局海珠区分局",
+      "url": "https://ghzyj.gz.gov.cn/zwgk/xxgkml3/gzdt/content/post_10678213.html",
+      "kind": "official_photo_detail",
+      "era": "2026-02-06 公开，摄制时间未标",
+      "observations": [
+        "同栋东向可见连续台阶、藏于挑棚下的方柱和玻璃入口。细节图可分辨灰檐底下的竖向导风片、凸肋和相邻砖墙，每片有实际厚度。"
+      ],
+      "limits": [
+        "版式合图不提供通风口通深与孔径，历史横幅随事件变化。"
+      ],
+      "media_url": "https://ghzyj.gz.gov.cn/img/1/1572/1572683/10678213.png",
+      "archive": [
+        {
+          "sha256": "f9e75c92ba8b5fed0f9b43c1b7491b597e7c00eb6b09cfce6efb0807897770ea",
+          "bytes": 249067,
+          "path": "取证暂存/市保护照片2026.png",
+          "redistribution": "reference_only"
+        }
+      ]
+    },
+    {
+      "id": "LQ-PLAQUE14",
+      "title": "中大图志：建筑匾额与落成典礼",
+      "publisher": "中山大学新闻中心",
+      "url": "https://www.sysu.edu.cn/news/info/2161/637151.htm",
+      "kind": "official_archival_article",
+      "era": "2014-03-26",
+      "observations": [
+        "建筑匾额的梁銶琚堂四字为商承祚题秦隶。文章单列 1984-10-27 落成典礼，可与基金会所称春季工程竣工并存。"
+      ],
+      "limits": [
+        "正文没有本馆堂内半身像照片。专题旧地址无本文同楼匾额高清原件。"
+      ],
+      "archive": [
+        {
+          "sha256": "a6b9e6d148413138fd2ebe871fd8d603a2a2f754cd1a4a9cf932c58370538e32",
+          "bytes": 60969,
+          "path": "取证暂存/校匾额研究2014.html",
+          "redistribution": "reference_only"
+        }
+      ]
+    },
+    {
+      "id": "LQ-FACILITY26",
+      "title": "公共用房共享共用收费信息汇总表第 1 页",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2026-01/%E9%99%84%E4%BB%B61.%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%85%AC%E5%85%B1%E7%94%A8%E6%88%BF%E5%85%B1%E4%BA%AB%E5%85%B1%E7%94%A8%E6%94%B6%E8%B4%B9%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB%E8%A1%A8.pdf#page=1",
+      "kind": "official_operating_inventory",
+      "era": "2026-01-13",
+      "observations": [
+        "大礼堂总量栏为 1433 席。备注明确写 1L 981 席、2L 462 席，两层合计为 1443，与总栏差 10。主 LED 10×6 m，副 LED 两块各 3×1.68 m。",
+        "区分会议和演出状态；舞台 4 个座麦、4 个无线麦，舞台横幅长 14.8 m，楼座横幅长 26 m。",
+        "第一会议室总量栏 53，分布内 23 外 26 合计 49。第二会议室 38，内 20 外 18。",
+        "第一间会议平板 1、LED 2、电脑、20 个座麦和 1 个无线麦。第二间投影 1、9 个座麦和 1 个无线麦。"
+      ],
+      "limits": [
+        "礼堂和第一会议室均存在总量栏与分项之和不一致，保留两种口径。未发现 10 席差额的楼层或原因。屏幕长度不能给出房屋或通道的精确净宽。"
+      ],
+      "archive": [
+        {
+          "sha256": "cbb57d46f48482de2e2c28590270ecf8b3a4b856c8322396896884de6c76fead",
+          "bytes": 365019,
+          "path": "取证暂存/总务清单.pdf",
+          "redistribution": "reference_only"
+        }
+      ]
+    },
+    {
+      "id": "LQ-FACILITY-OLD",
+      "title": "旧版公共用房服务性收费公示",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/757",
+      "kind": "official_historic_operating_inventory",
+      "era": "早于 2026 年清单",
+      "observations": [
+        "旧公示大礼堂 1457，第一会议室 50，第二会议室 36。"
+      ],
+      "limits": [
+        "未分解旧 1457 总数的楼层或分排变化，不与 2026 运行清单相加。"
+      ]
+    },
+    {
+      "id": "LQ-DONATION24",
+      "title": "一楼六区官方认捐图及公开选座结构",
+      "publisher": "中山大学教育发展基金会",
+      "url": "https://giving.sysu.edu.cn/gm.action?id=61",
+      "kind": "primary_first_floor_campaign_seating_map",
+      "era": "2024 静态图；2026-12 查公开选座区",
+      "observations": [
+        "图示 A–F 六区、25 排。认捐选择系统 911 个可认捐类型，B 区第 1、7、8 排计划预留 18、21、21 共 60。",
+        "公开选择系统合计 971 个记录，静态图有 977 个画号格，差额是 C 区首排画出的 6 有号格。"
+      ],
+      "limits": [
+        "范围是活动一楼铭牌选择。公开代码的缺项和物理撤椅关联未核，不能用来裁定 2026 容量；971+462=1433 只是跨版本可能口径。"
+      ],
+      "media_url": "https://giving.sysu.edu.cn/admin/upload/image/20240613/20240613162004_660.jpg",
+      "archive": [
+        {
+          "sha256": "c44fb1c3e1973b50078357e1bc7516bc55e6184915a13c89e49907c6bb2122eb",
+          "bytes": 756137,
+          "path": "取证暂存/2024基金会_礼堂一楼座区原图.jpg",
+          "redistribution": "reference_only"
+        },
+        {
+          "sha256": "a4a38d4e7983dde25b9e738250e7a19b6d18f2c1bce210deeb8bd6a2339c12d9",
+          "bytes": 10852,
+          "path": "取证暂存/基金会公开选座结构汇总.json",
+          "redistribution": "reference_only"
+        }
+      ],
+      "derived_file": "礼堂容量来源复核.json"
+    },
+    {
+      "id": "LQ-SEAT18",
+      "title": "中文系 2018 年毕业礼座位表原始 XLS",
+      "publisher": "中山大学中文系",
+      "url": "https://chinese.sysu.edu.cn/node/157",
+      "kind": "official_historic_seating_plan",
+      "era": "2018-06",
+      "observations": [
+        "只读打开原 XLS 并导出视觉检查，第一层 25 排、各排分三座区。",
+        "第 15 排与第 16 排之间为横向中间走廊。纵向左右分隔三座区。",
+        "楼座 12 排，左右两侧场内楼梯各开一个明确缺口。旧楼座前 3 排和末 4 排各 43 个印号格，梯口影响的第4–8排各35；历史表印号格合计476。"
+      ],
+      "limits": [
+        "表格同时是一次活动的人员安排，无法把历史逐排座数直接当作 2026 年配置或精确平面。未提取人员信息。"
+      ],
+      "media_url": "https://chinese.sysu.edu.cn/sites/default/files/2018-06/%E9%99%84%E4%BB%B61%EF%BC%9A%E6%A2%81%E9%8A%B6%E7%90%9A%E5%A0%82%E5%BA%A7%E4%BD%8D%E5%AE%89%E6%8E%92%E8%A1%A8%EF%BC%88%E4%B8%AD%E6%96%87%E7%B3%BB%E8%AF%A6%E7%BB%86%E5%BA%A7%E4%BD%8D%EF%BC%89.xls",
+      "archive": [
+        {
+          "sha256": "af0fd7194897afb2c928e7e51b85ba817f537cdeb8c88d41ed446f0fb239ccc6",
+          "bytes": 68096,
+          "path": "取证暂存/2018附件_结构阅读1.xls",
+          "redistribution": "reference_only"
+        }
+      ]
+    },
+    {
+      "id": "LQ-ROUTE18",
+      "title": "2018 梁銶琚堂学位授予仪式走位图原始 XLS",
+      "publisher": "中山大学中文系",
+      "url": "https://chinese.sysu.edu.cn/node/157",
+      "kind": "official_historic_circulation_plan",
+      "era": "2018-06",
+      "observations": [
+        "第二份原始附件上可辨主席台、台前走廊、双侧上下台、双纵向走廊和中间横向走廊。",
+        "面对主席台有左右走位安排，活动时单向路权只是运营例。"
+      ],
+      "limits": [
+        "未给每个门洞尺寸、室外连接标高或日常运行；不把活动的人流线写为法定疏散结论。"
+      ],
+      "media_url": "https://chinese.sysu.edu.cn/sites/default/files/2018-06/%E9%99%84%E4%BB%B63%EF%BC%9A2018%E5%B9%B4%E6%A2%81%E9%8A%B6%E7%90%9A%E5%A0%82%E5%AD%A6%E4%BD%8D%E6%8E%88%E4%BA%88%E4%BB%AA%E5%BC%8F%E8%B5%B0%E4%BD%8D%E5%9B%BE.xls",
+      "archive": [
+        {
+          "sha256": "d66c0707f209917566ab5817c4116e9e0de172c357bf625af2b18e82f4ceb647",
+          "bytes": 73728,
+          "path": "取证暂存/2018附件_结构阅读2.xls",
+          "redistribution": "reference_only"
+        }
+      ]
+    },
+    {
+      "id": "LQ-HEALTH26",
+      "title": "2026 年南校园体检地点示意原第 3 页",
+      "publisher": "中山大学孙逸仙纪念医院南校园门诊部、管理学院",
+      "url": "https://bus.sysu.edu.cn/mba/sites/default/files/2026-08/%E9%99%84%E4%BB%B6-2026%E5%B9%B4%E6%96%B0%E7%94%9F%E5%85%A5%E5%AD%A6%E4%BD%93%E6%A3%80%E9%A1%BB%E7%9F%A5%EF%BC%88%E5%8D%97%E6%A0%A1%E5%9B%AD%E3%80%81%E4%B8%9C%E6%A0%A1%E5%9B%AD%EF%BC%89.pdf#page=3",
+      "kind": "official_location_table",
+      "era": "2026-08",
+      "observations": [
+        "渲染原页核对男女外科第二日分别在二楼第一、第二会议室，各自层位已核。",
+        "一楼舞台左右内侧、大堂、一楼礼堂中段、二楼通道和一楼北侧公厕均确认为楼内实际位置类型。"
+      ],
+      "limits": [
+        "体检点人员安排是临时使用；示意图未画会议室在南北哪一端。图像转录混淆第一与第二，已按原页纠正。"
+      ],
+      "archive": [
+        {
+          "sha256": "151b47a527d5c93bc52d8131a622e6fe3975406e7e016874f3b88a4a80510cfb",
+          "bytes": 627986,
+          "path": "取证暂存/2026南校园体检指南.pdf",
+          "redistribution": "reference_only"
+        }
+      ]
+    },
+    {
+      "id": "LQ-STAGE24",
+      "title": "校基金会报道内公开校庆、讲座和演出实景",
+      "publisher": "中山大学教育发展基金会",
+      "url": "https://edf-edaao.sysu.edu.cn/article/585",
+      "kind": "official_photos_stage_and_stalls",
+      "era": "多时段照片，2024 年发布",
+      "observations": [
+        "分别查看 seat-to-stage 广角、低机位与台口近景。两纵走道、三座区阶升趋势、浅镜框、圆孔式照明、分块吸声墙和左右副屏确实可见。",
+        "上下台踏步、屋内挑空、主台前口、侧幕和灯具骨架用于建模。"
+      ],
+      "limits": [
+        "舞台临时背景、临时加宽地台、节庆道具及原始旧椅面不能直接用于当前永久配置。"
+      ],
+      "frames": [
+        {
+          "id": "foundation_01",
+          "url": "https://edf-edaao.sysu.edu.cn/sites/default/files/inline-images/20240604225822309131.png",
+          "file": "foundation_01.png",
+          "size": [
+            1080,
+            721
+          ],
+          "sha256": "6ce06dd9518e0c8f0954729fd23a50d5a384344ff0dcdd217dfe0c649cf52e62"
+        },
+        {
+          "id": "foundation_03",
+          "url": "https://edf-edaao.sysu.edu.cn/sites/default/files/inline-images/20240604225913463418.jpeg",
+          "file": "foundation_03.jpeg",
+          "size": [
+            580,
+            389
+          ],
+          "sha256": "96a8c3d5823f01dde454ded6fe71ac62b633bc3376b3318ce56893f20a8ac429"
+        },
+        {
+          "id": "foundation_23",
+          "url": "https://edf-edaao.sysu.edu.cn/sites/default/files/inline-images/20240604230615775105.png",
+          "file": "foundation_23.png",
+          "size": [
+            748,
+            495
+          ],
+          "sha256": "63b8c72ad28e5174f04c69393812bebfb7e0808853e8a5e1fc27d3c7c8d72ac8"
+        }
+      ],
+      "rights": "校方公开，原图只作核证"
+    },
+    {
+      "id": "LQ-BALC24",
+      "title": "生物学科百年大会由台口回望二层楼座",
+      "publisher": "中山大学新闻网、生命科学学院",
+      "url": "https://www.sysu.edu.cn/news/info/2161/1330091.htm",
+      "kind": "official_photo_balcony",
+      "era": "2024-11-03",
+      "observations": [
+        "台口反打看清楼座位于东侧、连续宽前沿、深浅不同的声学墙体分块和近侧大空间吊顶照明。"
+      ],
+      "limits": [
+        "发布图带校方标识并由观众遮挡后部，无法从照片独立数楼座排数。"
+      ],
+      "frames": [
+        {
+          "media": "https://www.sysu.edu.cn/__local/C/DE/A0/59D22FA515F67781983C2EE0BDD_71274806_D77F.jpg",
+          "size": [
+            554,
+            370
+          ],
+          "sha256": "bc57b3189fc939eb22d7a62f18d0b2365056e3d802e175872b1e928d09689bd4"
+        }
+      ],
+      "rights": "仅核证，原图有校方版式"
+    },
+    {
+      "id": "LQ-CHAIR24",
+      "title": "百年换装及座椅捐赠铭牌施工实景",
+      "publisher": "中山大学教育发展基金会",
+      "url": "https://edf-edaao.sysu.edu.cn/article/601",
+      "kind": "official_photos_seats",
+      "era": "2024-11",
+      "observations": [
+        "实际照片可辨软包靠背、分体外壳、实体扶手、翻座轮廓、螺接或固定形式和背面号牌。",
+        "证实旧照片的座席样式与近期存在变化。"
+      ],
+      "limits": [
+        "照片不测量椅宽；铭牌广告和捐赠者文字不进入白模。"
+      ],
+      "frames": [
+        {
+          "media": "https://edf-edaao.sysu.edu.cn/sites/default/files/inline-images/20241118191509252133.png",
+          "size": [
+            831,
+            468
+          ],
+          "sha256": "160cb01ebd66b498195d2c93187ffa456cc66708cd4f9899a1bdedc0956bcdc8"
+        },
+        {
+          "media": "https://edf-edaao.sysu.edu.cn/sites/default/files/inline-images/20241118191537030241.png",
+          "size": [
+            831,
+            468
+          ],
+          "sha256": "a4de27fafd28aa2151fa2b72c18b970d9fcd0dd99a169a88df053b5f58ade963"
+        },
+        {
+          "media": "https://edf-edaao.sysu.edu.cn/sites/default/files/inline-images/20241118191602797364.png",
+          "size": [
+            831,
+            468
+          ],
+          "sha256": "bac8e24a3571e5f98393889ba0cd61f91c320589dfd9626f2bf3a54582bfd353"
+        },
+        {
+          "media": "https://edf-edaao.sysu.edu.cn/sites/default/files/inline-images/20241118191624853469.png",
+          "size": [
+            831,
+            468
+          ],
+          "sha256": "7355ffa88e693cb6f794def4de976ddf48e05041e02defaca9281f961b0aa04b"
+        }
+      ],
+      "rights": "原图只作核证"
+    },
+    {
+      "id": "LQ-NOPIT18",
+      "title": "《笃行》艺术主创谈原台与临时前伸",
+      "publisher": "中山大学数字报；导演毛尔南访谈",
+      "url": "https://xiaobao.sysu.edu.cn/index.aspx?conid=3900",
+      "kind": "primary_theatre_design_interview",
+      "era": "2018",
+      "observations": [
+        "主创直接见证原有舞台偏浅，无乐池；大型演出临时向观众方向延伸舞台。"
+      ],
+      "limits": [
+        "没有永久台口或台后尺寸；演出搭建的多层台是作品布景。"
+      ],
+      "archive": [
+        {
+          "sha256": "7e971db800652701322d6dc326b00e87d660c4655071fd8553179a92345ad79c",
+          "bytes": 72632,
+          "path": "取证暂存/艺术访谈3900.html",
+          "redistribution": "reference_only"
+        }
+      ]
+    },
+    {
+      "id": "LQ-CONF1-18",
+      "title": "第一会议室教育部检查组会场",
+      "publisher": "中山大学新闻网、设备与实验室管理处",
+      "url": "https://www.sysu.edu.cn/news/info/2161/543401.htm",
+      "kind": "official_photo_conference_room_1",
+      "era": "2018-11",
+      "observations": [
+        "第一会议室。连续长桌、外圈桌椅、侧窗投影和吊顶。"
+      ],
+      "limits": [
+        "视角不能给房间在楼内的准确朝向和外窗归属。"
+      ],
+      "frames": [
+        {
+          "media": "https://www.sysu.edu.cn/__local/9/4E/77/5AD540BA92DE2C7CC9FDCDB7673_D1F6227F_CF40.jpg?e=.jpg",
+          "size": [
+            580,
+            387
+          ],
+          "sha256": "590aefae6e46c0568da8cf3df06f9edd3bcef57630f8a2a460069bce612ab3ce"
+        }
+      ],
+      "rights": "原图只作核证"
+    },
+    {
+      "id": "LQ-CONF1-20",
+      "title": "总务部第一会议室会场近正面",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/node/411",
+      "kind": "official_photo_conference_room_1",
+      "era": "2020-10",
+      "observations": [
+        "完整厚长桌、台面麦克风、两侧会议椅、外围副桌、长侧窗帘、顶投影和灯盘。"
+      ],
+      "limits": [
+        "此时采用放下投影幕；与 2026 会议平板及双 LED 清单同时保留年份。"
+      ],
+      "frames": [
+        {
+          "media": "https://zwc.sysu.edu.cn/sites/default/files/inline-images/%E8%B0%83%E7%A0%94.jpg",
+          "size": [
+            1000,
+            750
+          ],
+          "sha256": "dc2d99a478ce271eb5cd58fe680e991822d15c191590da75df2d610547bda9cb"
+        }
+      ],
+      "rights": "原图只作核证"
+    },
+    {
+      "id": "LQ-CONF1-21",
+      "title": "博雅学院第一会议室多角度会场与东门",
+      "publisher": "中山大学博雅学院",
+      "url": "https://lac.sysu.edu.cn/news/1386836.htm",
+      "kind": "official_photo_conference_room_1",
+      "era": "2021-03",
+      "observations": [
+        "多照验证第一会议室长条一体会议桌、灯盘、主视觉墙和侧侧窗。对应集体合影验证东门宽阶、玻璃和雨棚。"
+      ],
+      "limits": [
+        "室内角度没有验证会议室在二楼的南北端，另一房间应独立补足。"
+      ],
+      "frames": [
+        {
+          "media": "https://lac.sysu.edu.cn/images/content/2021-03/20210329140752484456.jpg",
+          "size": [
+            1269,
+            952
+          ],
+          "sha256": "a2c85b4e9b5ae203cb63cf65a8951bca0c2b83054d549e6e721da44e61537e4d"
+        },
+        {
+          "media": "https://lac.sysu.edu.cn/images/content/2021-03/20210329140958497635.jpg",
+          "size": [
+            1269,
+            818
+          ],
+          "sha256": "cdc8cbc4ebf8c78d4725ac4625ca08d497fb1639e61c802f0ac75b61e8cf3898"
+        },
+        {
+          "media": "https://lac.sysu.edu.cn/images/content/2021-03/20210329141039052838.jpg",
+          "size": [
+            1269,
+            839
+          ],
+          "sha256": "7326846f5cb65430e8a15ea10b7bb1a5343de339dd9d600308b77bde4c7361f2"
+        },
+        {
+          "media": "https://lac.sysu.edu.cn/images/content/2021-03/20210329140934538589.jpg",
+          "size": [
+            1269,
+            810
+          ],
+          "sha256": "affe5766fd04a613de5a2c79db26cd3dbbe7a0178aa6e3c9872d6b6574c43f72"
+        }
+      ],
+      "rights": "原图只作核证"
+    },
+    {
+      "id": "LQ-OSM",
+      "title": "梁銶琚堂 OSM 冻结身份",
+      "publisher": "OpenStreetMap contributors",
+      "url": "https://www.openstreetmap.org/way/301319556",
+      "kind": "frozen_object_reference",
+      "era": "V01 快照",
+      "observations": [
+        "项目快照源键 SRC/osm_v01/way/301319556，兼容稳定部件标识。"
+      ],
+      "limits": [
+        "当前网页可更新；本轮不以网页实时轮廓替换 R001。"
+      ],
+      "rights": "ODbL attribution"
+    }
+  ]
+}

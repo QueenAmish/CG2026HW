@@ -1,0 +1,106 @@
+{
+  "policy_id": "M2-B2-draft-1",
+  "study_bounds_crs84": [113.284, 23.0935, 113.301, 23.1057],
+  "gba_review": {
+    "minimum_iou": 0.75,
+    "strong_iou": 0.95,
+    "comparison_iou": 0.5,
+    "comparison_cover": 0.5,
+    "minimum_height_m": 2.0,
+    "maximum_height_m": 100.0,
+    "small_area_m2": 75.0,
+    "variance_warning_quantile": 0.80,
+    "variance_review_quantile": 0.97,
+    "area_height_warning_z": 2.0,
+    "area_height_review_z": 3.0,
+    "height_upper_review_quantile": 0.985,
+    "height_lower_warning_quantile": 0.025,
+    "difference_warning_m": 5.0,
+    "difference_warning_ratio": 0.25,
+    "difference_review_m": 8.0,
+    "difference_review_ratio": 0.40,
+    "floor_ratio_warning_m": [1.8, 6.0],
+    "floor_ratio_review_m": [1.4, 8.0],
+    "preview_half_width_a": [3.0, 0.20],
+    "preview_half_width_b": [5.0, 0.35]
+  },
+  "floor_model": {
+    "minimum_training_pairs": 8,
+    "minimum_type_pairs": 8,
+    "minimum_distinct_levels": 3,
+    "residual_quantile": 0.90,
+    "minimum_half_width_m": 3.0,
+    "extrapolation_extra_per_floor_m": 1.0,
+    "scope_proxy_extra_m": 2.0
+  },
+  "type_prior": {
+    "minimum_type_pairs": 8,
+    "bounds_quantiles": [0.10, 0.90],
+    "footprint_band_cut_quantiles": [0.3333333333333333, 0.6666666666666666],
+    "known_use_classes": ["dormitory", "teaching_research", "public", "dining", "commercial"]
+  },
+  "special_cases": {
+    "way/301319465": {
+      "role": "track_west",
+      "mode": "placeholder",
+      "value_m": 4.0,
+      "range_m": [2.0, 8.0],
+      "reason": "田径场南缘西段的现状构件待现场辨认。GBA 9.095 米旧面零交叠。"
+    },
+    "way/301319479": {
+      "role": "track_east",
+      "mode": "placeholder",
+      "value_m": 4.0,
+      "range_m": [2.0, 8.0],
+      "reason": "田径场南缘东段的现状构件待现场辨认。GBA 3.741 米旧面零交叠，CMAB 相交源面主要属于中段。"
+    },
+    "way/301319525": {
+      "role": "track_middle",
+      "mode": "placeholder",
+      "value_m": 5.0,
+      "range_m": [2.0, 10.0],
+      "reason": "田径场南缘中段的同一实体与取高部位待核，CMAB 16.34 米列为可切换的待审预览，3D-GloBFP 8.60 米仅作差异对照。"
+    },
+    "way/952731576": {
+      "role": "canteen_109",
+      "mode": "floor",
+      "floor_reference": "osm_building_levels_tag",
+      "context_source_record_ids": ["SRC/food_service/109", "SRC/campus_net/109"],
+      "reason": "学校记载一、二楼为餐饮，OSM 饭堂面为两层。显示估计仅用于饭堂部件。"
+    },
+    "way/301183606": {
+      "role": "dorm_109",
+      "mode": "separate_gba_preview",
+      "context_source_record_ids": ["SRC/campus_net/109"],
+      "reason": "20.473 米估高归宿舍原部件，单独预览。与饭堂的分部及竖向关系继续待审。"
+    },
+    "way/1415928029": {
+      "role": "dorm_162",
+      "mode": "floor",
+      "floor_reference": "permitted_above_ground_storeys",
+      "reason": "162 栋对应自编号 1 幢，使用许可 13 层作米制预览推断。"
+    },
+    "way/1415928030": {
+      "role": "dorm_161",
+      "mode": "floor",
+      "floor_reference": "permitted_above_ground_storeys",
+      "reason": "161 栋对应自编号 2 幢，使用许可 13 层作米制预览推断。"
+    },
+    "way/1554041545": {
+      "role": "science_1",
+      "mode": "floor_proxy",
+      "floor_reference": "annotated_above_ground_storeys",
+      "reason": "四层主体作为整体来源面的粗体量代理。A1/A2 与中部低屋面图示米数单列，分部轮廓待核。"
+    },
+    "way/1554041547": {
+      "role": "building_398",
+      "mode": "placeholder",
+      "value_m": 3.0,
+      "range_m": [2.0, 5.0],
+      "floor_reference": "osm_building_levels_tag",
+      "reason": "小体块用途未核实，OSM 一层仅作低置信占位背景。"
+    }
+  },
+  "generic_placeholder_m": 6.0,
+  "generic_placeholder_range_m": [3.0, 12.0]
+}

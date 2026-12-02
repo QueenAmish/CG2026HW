@@ -1,0 +1,967 @@
+{
+  "method_origin": {
+    "dataset": "FABDEM v1.2",
+    "native_horizontal_crs": "EPSG:4326",
+    "vertical_datum": "EGM2008",
+    "native_affine": [
+      0.0002777777777777778,
+      0.0,
+      113.28375000000001,
+      0.0,
+      -0.0002777777777777778,
+      23.10597222222222
+    ],
+    "native_raster_shape_rows_cols": [
+      45,
+      63
+    ],
+    "native_window_col_row_width_height": [
+      39,
+      16,
+      21,
+      15
+    ],
+    "grid_degrees_per_pixel": [
+      0.0002777777777777778,
+      0.0002777777777777778
+    ],
+    "h0_display_m": 0.0,
+    "nodata_cells_in_window": 0,
+    "diagonal": "northwest_to_southeast",
+    "z_rule": "Z_display = H_EGM2008 - H0_display"
+  },
+  "same_unaltered_native_node_count": 315,
+  "max_bilinear_difference_at_native_node_centres_m": 3.4924596548080444e-10,
+  "parts": {
+    "SYSU-SC-DRAFT-PART-000001": {
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000001-R001",
+      "base_status": "unapproved_conservative_preview",
+      "by_method": {
+        "frozen_NW_SE": {
+          "terrain_min_max_z_m": [
+            15.448124229662287,
+            18.801000327240644
+          ],
+          "gap_min_max_m": [
+            -3.341000765930829,
+            0.011875331647527076
+          ],
+          "positive_gap_area_m2": 35.73657604284428,
+          "negative_gap_area_m2": 2236.387282960637,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 2272.1238590034814,
+          "maximum_clearance_m": 0.011875331647527076,
+          "maximum_burial_depth_m": 3.341000765930829,
+          "positive_gap_integral_preview_fill_m3": 0.14244071444613732,
+          "negative_gap_integral_m3": 2455.3104085956966,
+          "contact_sign": "mixed",
+          "estimation_method": "exact_clipped_triangles",
+          "positive_area_change_from_frozen_m2": 0.0,
+          "negative_area_change_from_frozen_m2": 0.0
+        },
+        "opposite_NE_SW": {
+          "terrain_min_max_z_m": [
+            15.444647722579468,
+            19.13909310000479
+          ],
+          "gap_min_max_m": [
+            -3.679093538694975,
+            0.015351838730346401
+          ],
+          "positive_gap_area_m2": 42.357894445141426,
+          "negative_gap_area_m2": 2229.76596455834,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 2272.123859003482,
+          "maximum_clearance_m": 0.015351838730346401,
+          "maximum_burial_depth_m": 3.679093538694975,
+          "positive_gap_integral_preview_fill_m3": 0.21754734250375757,
+          "negative_gap_integral_m3": 2400.7526162370896,
+          "contact_sign": "mixed",
+          "estimation_method": "exact_clipped_triangles",
+          "exact_maximum_abs_difference_from_frozen_m": 1.2349975724071633,
+          "positive_area_change_from_frozen_m2": 6.621318402297149,
+          "negative_area_change_from_frozen_m2": -6.62131840229722
+        },
+        "native_bilinear": {
+          "terrain_min_max_z_m": [
+            15.445890379251065,
+            19.06975694869293
+          ],
+          "gap_min_max_m": [
+            -3.609757387383116,
+            0.01410918205874978
+          ],
+          "positive_gap_area_m2": 40.747102323525915,
+          "negative_gap_area_m2": 2231.376756679956,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 2272.123859003482,
+          "maximum_clearance_m": 0.01410918205874978,
+          "maximum_burial_depth_m": 3.609757387383116,
+          "positive_gap_integral_preview_fill_m3": 0.19377743849261306,
+          "negative_gap_integral_m3": 2432.1996249265876,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.6174878435659714,
+          "triangle_count": 81920,
+          "estimation_method": "bilinear_native_samples_with_piecewise_linear_contour_integration",
+          "subdivision_levels_tested": [
+            4,
+            5,
+            6
+          ],
+          "last_refinement_absolute_differences": {
+            "positive_gap_area_m2": 0.00032647523526208033,
+            "negative_gap_area_m2": 0.0003264752349423361,
+            "positive_gap_integral_preview_fill_m3": 2.7823524850478787e-06,
+            "maximum_clearance_m": 0.0,
+            "maximum_burial_depth_m": 0.0,
+            "maximum_sampled_abs_difference_from_frozen_m": 0.0
+          },
+          "positive_area_change_from_frozen_m2": 5.010526280681638,
+          "negative_area_change_from_frozen_m2": -5.010526280681006
+        }
+      },
+      "triangle_diagonal_changes_contact_sign": false,
+      "any_interpolation_changes_contact_sign": false,
+      "bilinear_refinement": {
+        "4": {
+          "terrain_min_max_z_m": [
+            15.445890379251065,
+            19.06975694869293
+          ],
+          "gap_min_max_m": [
+            -3.609757387383116,
+            0.01410918205874978
+          ],
+          "positive_gap_area_m2": 40.74557217030282,
+          "negative_gap_area_m2": 2231.378286833179,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 2272.123859003482,
+          "maximum_clearance_m": 0.01410918205874978,
+          "maximum_burial_depth_m": 3.609757387383116,
+          "positive_gap_integral_preview_fill_m3": 0.19376348253195302,
+          "negative_gap_integral_m3": 2432.0997038490464,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.6174878435659714,
+          "triangle_count": 5120
+        },
+        "5": {
+          "terrain_min_max_z_m": [
+            15.445890379251065,
+            19.06975694869293
+          ],
+          "gap_min_max_m": [
+            -3.609757387383116,
+            0.01410918205874978
+          ],
+          "positive_gap_area_m2": 40.74677584829065,
+          "negative_gap_area_m2": 2231.377083155191,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 2272.123859003482,
+          "maximum_clearance_m": 0.01410918205874978,
+          "maximum_burial_depth_m": 3.609757387383116,
+          "positive_gap_integral_preview_fill_m3": 0.193774656140128,
+          "negative_gap_integral_m3": 2432.179641071937,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.6174878435659714,
+          "triangle_count": 20480
+        },
+        "6": {
+          "terrain_min_max_z_m": [
+            15.445890379251065,
+            19.06975694869293
+          ],
+          "gap_min_max_m": [
+            -3.609757387383116,
+            0.01410918205874978
+          ],
+          "positive_gap_area_m2": 40.747102323525915,
+          "negative_gap_area_m2": 2231.376756679956,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 2272.123859003482,
+          "maximum_clearance_m": 0.01410918205874978,
+          "maximum_burial_depth_m": 3.609757387383116,
+          "positive_gap_integral_preview_fill_m3": 0.19377743849261306,
+          "negative_gap_integral_m3": 2432.1996249265876,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.6174878435659714,
+          "triangle_count": 81920
+        }
+      }
+    },
+    "SYSU-SC-DRAFT-PART-000059": {
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000059-R001",
+      "base_status": "unapproved_conservative_preview",
+      "by_method": {
+        "frozen_NW_SE": {
+          "terrain_min_max_z_m": [
+            15.964295931034595,
+            16.460891364495392
+          ],
+          "gap_min_max_m": [
+            -0.37089121190750163,
+            0.12570422155329553
+          ],
+          "positive_gap_area_m2": 80.90592961108177,
+          "negative_gap_area_m2": 269.04779368985254,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 349.95372330093437,
+          "maximum_clearance_m": 0.12570422155329553,
+          "maximum_burial_depth_m": 0.37089121190750163,
+          "positive_gap_integral_preview_fill_m3": 3.390072300268919,
+          "negative_gap_integral_m3": 35.13190876290621,
+          "contact_sign": "mixed",
+          "estimation_method": "exact_clipped_triangles",
+          "positive_area_change_from_frozen_m2": 0.0,
+          "negative_area_change_from_frozen_m2": 0.0
+        },
+        "opposite_NE_SW": {
+          "terrain_min_max_z_m": [
+            15.941230408487579,
+            16.44363292567242
+          ],
+          "gap_min_max_m": [
+            -0.3536327730845308,
+            0.14876974410031174
+          ],
+          "positive_gap_area_m2": 175.13601790484162,
+          "negative_gap_area_m2": 174.81770539609266,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 349.95372330093426,
+          "maximum_clearance_m": 0.14876974410031174,
+          "maximum_burial_depth_m": 0.3536327730845308,
+          "positive_gap_integral_preview_fill_m3": 11.307464415661368,
+          "negative_gap_integral_m3": 21.242530213274275,
+          "contact_sign": "mixed",
+          "estimation_method": "exact_clipped_triangles",
+          "exact_maximum_abs_difference_from_frozen_m": 0.18733701381297152,
+          "positive_area_change_from_frozen_m2": 94.23008829375985,
+          "negative_area_change_from_frozen_m2": -94.23008829375988
+        },
+        "native_bilinear": {
+          "terrain_min_max_z_m": [
+            15.964295933580063,
+            16.449611186030513
+          ],
+          "gap_min_max_m": [
+            -0.35961103344262213,
+            0.1257042190078277
+          ],
+          "positive_gap_area_m2": 139.40163772127173,
+          "negative_gap_area_m2": 210.55208557966256,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 349.9537233009343,
+          "maximum_clearance_m": 0.1257042190078277,
+          "maximum_burial_depth_m": 0.35961103344262213,
+          "positive_gap_integral_preview_fill_m3": 5.964113333082146,
+          "negative_gap_integral_m3": 26.521133469201082,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.10164010770423815,
+          "triangle_count": 32768,
+          "estimation_method": "bilinear_native_samples_with_piecewise_linear_contour_integration",
+          "subdivision_levels_tested": [
+            4,
+            5,
+            6
+          ],
+          "last_refinement_absolute_differences": {
+            "positive_gap_area_m2": 0.004180288473691007,
+            "negative_gap_area_m2": 0.004180288473691007,
+            "positive_gap_integral_preview_fill_m3": 0.0003172393040191679,
+            "maximum_clearance_m": 0.0,
+            "maximum_burial_depth_m": 0.0,
+            "maximum_sampled_abs_difference_from_frozen_m": 0.0
+          },
+          "positive_area_change_from_frozen_m2": 58.49570811018995,
+          "negative_area_change_from_frozen_m2": -58.49570811018998
+        }
+      },
+      "triangle_diagonal_changes_contact_sign": false,
+      "any_interpolation_changes_contact_sign": false,
+      "bilinear_refinement": {
+        "4": {
+          "terrain_min_max_z_m": [
+            15.964295933580063,
+            16.449611186030513
+          ],
+          "gap_min_max_m": [
+            -0.35961103344262213,
+            0.1257042190078277
+          ],
+          "positive_gap_area_m2": 139.42262090029323,
+          "negative_gap_area_m2": 210.53110240064106,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 349.95372330093426,
+          "maximum_clearance_m": 0.1257042190078277,
+          "maximum_burial_depth_m": 0.35961103344262213,
+          "positive_gap_integral_preview_fill_m3": 5.9657014389011636,
+          "negative_gap_integral_m3": 26.52062108370029,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.10164010770423815,
+          "triangle_count": 2048
+        },
+        "5": {
+          "terrain_min_max_z_m": [
+            15.964295933580063,
+            16.449611186030513
+          ],
+          "gap_min_max_m": [
+            -0.35961103344262213,
+            0.1257042190078277
+          ],
+          "positive_gap_area_m2": 139.40581800974542,
+          "negative_gap_area_m2": 210.54790529118887,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 349.95372330093426,
+          "maximum_clearance_m": 0.1257042190078277,
+          "maximum_burial_depth_m": 0.35961103344262213,
+          "positive_gap_integral_preview_fill_m3": 5.964430572386165,
+          "negative_gap_integral_m3": 26.521030613840438,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.10164010770423815,
+          "triangle_count": 8192
+        },
+        "6": {
+          "terrain_min_max_z_m": [
+            15.964295933580063,
+            16.449611186030513
+          ],
+          "gap_min_max_m": [
+            -0.35961103344262213,
+            0.1257042190078277
+          ],
+          "positive_gap_area_m2": 139.40163772127173,
+          "negative_gap_area_m2": 210.55208557966256,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 349.9537233009343,
+          "maximum_clearance_m": 0.1257042190078277,
+          "maximum_burial_depth_m": 0.35961103344262213,
+          "positive_gap_integral_preview_fill_m3": 5.964113333082146,
+          "negative_gap_integral_m3": 26.521133469201082,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.10164010770423815,
+          "triangle_count": 32768
+        }
+      }
+    },
+    "SYSU-SC-DRAFT-PART-000107": {
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000107-R001",
+      "base_status": "unapproved_conservative_preview",
+      "by_method": {
+        "frozen_NW_SE": {
+          "terrain_min_max_z_m": [
+            10.729477892513428,
+            12.406482732790758
+          ],
+          "gap_min_max_m": [
+            1.633517229062269,
+            3.3105220693395996
+          ],
+          "positive_gap_area_m2": 310.7569916284811,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 310.7569916284811,
+          "maximum_clearance_m": 3.3105220693395996,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 799.4106919090144,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "estimation_method": "exact_clipped_triangles",
+          "positive_area_change_from_frozen_m2": 0.0,
+          "negative_area_change_from_frozen_m2": 0.0
+        },
+        "opposite_NE_SW": {
+          "terrain_min_max_z_m": [
+            11.09000015258789,
+            12.288789154590866
+          ],
+          "gap_min_max_m": [
+            1.7512108072621615,
+            2.9499998092651367
+          ],
+          "positive_gap_area_m2": 310.75699162848093,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 310.75699162848093,
+          "maximum_clearance_m": 2.9499998092651367,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 770.5162304288817,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "estimation_method": "exact_clipped_triangles",
+          "exact_maximum_abs_difference_from_frozen_m": 0.8692034643935571,
+          "positive_area_change_from_frozen_m2": -1.7053025658242404e-13,
+          "negative_area_change_from_frozen_m2": 0.0
+        },
+        "native_bilinear": {
+          "terrain_min_max_z_m": [
+            11.09000015258789,
+            12.327082028326252
+          ],
+          "gap_min_max_m": [
+            1.712917933526775,
+            2.9499998092651367
+          ],
+          "positive_gap_area_m2": 310.75699162848105,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 310.75699162848105,
+          "maximum_clearance_m": 2.9499998092651367,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 779.336224023223,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.6545687276669323,
+          "triangle_count": 49152,
+          "estimation_method": "bilinear_native_samples_with_piecewise_linear_contour_integration",
+          "subdivision_levels_tested": [
+            4,
+            5,
+            6
+          ],
+          "last_refinement_absolute_differences": {
+            "positive_gap_area_m2": 0.0,
+            "negative_gap_area_m2": 0.0,
+            "positive_gap_integral_preview_fill_m3": 0.001649224915013292,
+            "maximum_clearance_m": 0.0,
+            "maximum_burial_depth_m": 0.0,
+            "maximum_sampled_abs_difference_from_frozen_m": 0.0
+          },
+          "positive_area_change_from_frozen_m2": -5.684341886080802e-14,
+          "negative_area_change_from_frozen_m2": 0.0
+        }
+      },
+      "triangle_diagonal_changes_contact_sign": false,
+      "any_interpolation_changes_contact_sign": false,
+      "bilinear_refinement": {
+        "4": {
+          "terrain_min_max_z_m": [
+            11.09000015258789,
+            12.327082028326252
+          ],
+          "gap_min_max_m": [
+            1.712917933526775,
+            2.9499998092651367
+          ],
+          "positive_gap_area_m2": 310.75699162848105,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 310.75699162848105,
+          "maximum_clearance_m": 2.9499998092651367,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 779.3279780968217,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.6545687276669323,
+          "triangle_count": 3072
+        },
+        "5": {
+          "terrain_min_max_z_m": [
+            11.09000015258789,
+            12.327082028326252
+          ],
+          "gap_min_max_m": [
+            1.712917933526775,
+            2.9499998092651367
+          ],
+          "positive_gap_area_m2": 310.75699162848105,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 310.75699162848105,
+          "maximum_clearance_m": 2.9499998092651367,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 779.334574798308,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.6545687276669323,
+          "triangle_count": 12288
+        },
+        "6": {
+          "terrain_min_max_z_m": [
+            11.09000015258789,
+            12.327082028326252
+          ],
+          "gap_min_max_m": [
+            1.712917933526775,
+            2.9499998092651367
+          ],
+          "positive_gap_area_m2": 310.75699162848105,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 310.75699162848105,
+          "maximum_clearance_m": 2.9499998092651367,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 779.336224023223,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.6545687276669323,
+          "triangle_count": 49152
+        }
+      }
+    },
+    "SYSU-SC-DRAFT-PART-000118": {
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000118-R001",
+      "base_status": "unapproved_conservative_preview",
+      "by_method": {
+        "frozen_NW_SE": {
+          "terrain_min_max_z_m": [
+            17.24215557262506,
+            18.18000030517578
+          ],
+          "gap_min_max_m": [
+            -1.3999996185302734,
+            -0.462154885979551
+          ],
+          "positive_gap_area_m2": 0.0,
+          "negative_gap_area_m2": 235.26648113152842,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 235.26648113152842,
+          "maximum_clearance_m": 0.0,
+          "maximum_burial_depth_m": 1.3999996185302734,
+          "positive_gap_integral_preview_fill_m3": 0.0,
+          "negative_gap_integral_m3": 240.86770272176793,
+          "contact_sign": "fully_negative",
+          "estimation_method": "exact_clipped_triangles",
+          "positive_area_change_from_frozen_m2": 0.0,
+          "negative_area_change_from_frozen_m2": 0.0
+        },
+        "opposite_NE_SW": {
+          "terrain_min_max_z_m": [
+            17.225545506317765,
+            18.18000030517578
+          ],
+          "gap_min_max_m": [
+            -1.3999996185302734,
+            -0.4455448196722571
+          ],
+          "positive_gap_area_m2": 0.0,
+          "negative_gap_area_m2": 235.26648113152834,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 235.26648113152834,
+          "maximum_clearance_m": 0.0,
+          "maximum_burial_depth_m": 1.3999996185302734,
+          "positive_gap_integral_preview_fill_m3": 0.0,
+          "negative_gap_integral_m3": 244.40295232814265,
+          "contact_sign": "fully_negative",
+          "estimation_method": "exact_clipped_triangles",
+          "exact_maximum_abs_difference_from_frozen_m": 0.24993679080051479,
+          "positive_area_change_from_frozen_m2": 0.0,
+          "negative_area_change_from_frozen_m2": -8.526512829121202e-14
+        },
+        "native_bilinear": {
+          "terrain_min_max_z_m": [
+            17.237606037679647,
+            18.18000030514493
+          ],
+          "gap_min_max_m": [
+            -1.3999996184994217,
+            -0.4576053510341396
+          ],
+          "positive_gap_area_m2": 0.0,
+          "negative_gap_area_m2": 235.26648113152865,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 235.26648113152865,
+          "maximum_clearance_m": 0.0,
+          "maximum_burial_depth_m": 1.3999996184994217,
+          "positive_gap_integral_preview_fill_m3": 0.0,
+          "negative_gap_integral_m3": 240.88944361544213,
+          "contact_sign": "fully_negative",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.1107520624785181,
+          "triangle_count": 40960,
+          "estimation_method": "bilinear_native_samples_with_piecewise_linear_contour_integration",
+          "subdivision_levels_tested": [
+            4,
+            5,
+            6
+          ],
+          "last_refinement_absolute_differences": {
+            "positive_gap_area_m2": 0.0,
+            "negative_gap_area_m2": 2.842170943040401e-14,
+            "positive_gap_integral_preview_fill_m3": 0.0,
+            "maximum_clearance_m": 0.0,
+            "maximum_burial_depth_m": 0.0,
+            "maximum_sampled_abs_difference_from_frozen_m": 0.0
+          },
+          "positive_area_change_from_frozen_m2": 0.0,
+          "negative_area_change_from_frozen_m2": 2.2737367544323206e-13
+        }
+      },
+      "triangle_diagonal_changes_contact_sign": false,
+      "any_interpolation_changes_contact_sign": false,
+      "bilinear_refinement": {
+        "4": {
+          "terrain_min_max_z_m": [
+            17.237606037679647,
+            18.18000030514493
+          ],
+          "gap_min_max_m": [
+            -1.3999996184994217,
+            -0.4576053510341396
+          ],
+          "positive_gap_area_m2": 0.0,
+          "negative_gap_area_m2": 235.26648113152868,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 235.26648113152868,
+          "maximum_clearance_m": 0.0,
+          "maximum_burial_depth_m": 1.3999996184994217,
+          "positive_gap_integral_preview_fill_m3": 0.0,
+          "negative_gap_integral_m3": 240.891324269596,
+          "contact_sign": "fully_negative",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.1107520624785181,
+          "triangle_count": 2560
+        },
+        "5": {
+          "terrain_min_max_z_m": [
+            17.237606037679647,
+            18.18000030514493
+          ],
+          "gap_min_max_m": [
+            -1.3999996184994217,
+            -0.4576053510341396
+          ],
+          "positive_gap_area_m2": 0.0,
+          "negative_gap_area_m2": 235.26648113152862,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 235.26648113152862,
+          "maximum_clearance_m": 0.0,
+          "maximum_burial_depth_m": 1.3999996184994217,
+          "positive_gap_integral_preview_fill_m3": 0.0,
+          "negative_gap_integral_m3": 240.88981963754316,
+          "contact_sign": "fully_negative",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.1107520624785181,
+          "triangle_count": 10240
+        },
+        "6": {
+          "terrain_min_max_z_m": [
+            17.237606037679647,
+            18.18000030514493
+          ],
+          "gap_min_max_m": [
+            -1.3999996184994217,
+            -0.4576053510341396
+          ],
+          "positive_gap_area_m2": 0.0,
+          "negative_gap_area_m2": 235.26648113152865,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 235.26648113152865,
+          "maximum_clearance_m": 0.0,
+          "maximum_burial_depth_m": 1.3999996184994217,
+          "positive_gap_integral_preview_fill_m3": 0.0,
+          "negative_gap_integral_m3": 240.88944361544213,
+          "contact_sign": "fully_negative",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.1107520624785181,
+          "triangle_count": 40960
+        }
+      }
+    },
+    "SYSU-SC-DRAFT-PART-000128": {
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000128-R001",
+      "base_status": "unapproved_conservative_preview",
+      "by_method": {
+        "frozen_NW_SE": {
+          "terrain_min_max_z_m": [
+            13.807677846976356,
+            14.246378934366383
+          ],
+          "gap_min_max_m": [
+            0.06362148525031586,
+            0.5023225726403435
+          ],
+          "positive_gap_area_m2": 314.85336577616937,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 314.85336577616937,
+          "maximum_clearance_m": 0.5023225726403435,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 92.6595347534286,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "estimation_method": "exact_clipped_triangles",
+          "positive_area_change_from_frozen_m2": 0.0,
+          "negative_area_change_from_frozen_m2": 0.0
+        },
+        "opposite_NE_SW": {
+          "terrain_min_max_z_m": [
+            13.87655006193392,
+            14.356102886636585
+          ],
+          "gap_min_max_m": [
+            -0.046102467019885296,
+            0.43345035768277995
+          ],
+          "positive_gap_area_m2": 289.22208946508187,
+          "negative_gap_area_m2": 25.631276311087483,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 314.85336577616937,
+          "maximum_clearance_m": 0.43345035768277995,
+          "maximum_burial_depth_m": 0.046102467019885296,
+          "positive_gap_integral_preview_fill_m3": 68.12569303940823,
+          "negative_gap_integral_m3": 0.5557224871828201,
+          "contact_sign": "mixed",
+          "estimation_method": "exact_clipped_triangles",
+          "exact_maximum_abs_difference_from_frozen_m": 0.32685627632610803,
+          "positive_area_change_from_frozen_m2": -25.631276311087504,
+          "negative_area_change_from_frozen_m2": 25.631276311087483
+        },
+        "native_bilinear": {
+          "terrain_min_max_z_m": [
+            13.865222531399947,
+            14.231750030907326
+          ],
+          "gap_min_max_m": [
+            0.07825038870937284,
+            0.4447778882167519
+          ],
+          "positive_gap_area_m2": 314.85336577616926,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 314.85336577616926,
+          "maximum_clearance_m": 0.4447778882167519,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 81.04183352899152,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.1672918226188962,
+          "triangle_count": 53248,
+          "estimation_method": "bilinear_native_samples_with_piecewise_linear_contour_integration",
+          "subdivision_levels_tested": [
+            4,
+            5,
+            6
+          ],
+          "last_refinement_absolute_differences": {
+            "positive_gap_area_m2": 0.0,
+            "negative_gap_area_m2": 0.0,
+            "positive_gap_integral_preview_fill_m3": 0.00026250975767538876,
+            "maximum_clearance_m": 0.0,
+            "maximum_burial_depth_m": 0.0,
+            "maximum_sampled_abs_difference_from_frozen_m": 0.0
+          },
+          "positive_area_change_from_frozen_m2": -1.1368683772161603e-13,
+          "negative_area_change_from_frozen_m2": 0.0
+        }
+      },
+      "triangle_diagonal_changes_contact_sign": true,
+      "any_interpolation_changes_contact_sign": true,
+      "bilinear_refinement": {
+        "4": {
+          "terrain_min_max_z_m": [
+            13.865222531399947,
+            14.231750030907326
+          ],
+          "gap_min_max_m": [
+            0.07825038870937284,
+            0.4447778882167519
+          ],
+          "positive_gap_area_m2": 314.85336577616926,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 314.85336577616926,
+          "maximum_clearance_m": 0.4447778882167519,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 81.04052099806034,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.1672918226188962,
+          "triangle_count": 3328
+        },
+        "5": {
+          "terrain_min_max_z_m": [
+            13.865222531399947,
+            14.231750030907326
+          ],
+          "gap_min_max_m": [
+            0.07825038870937284,
+            0.4447778882167519
+          ],
+          "positive_gap_area_m2": 314.85336577616926,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 314.85336577616926,
+          "maximum_clearance_m": 0.4447778882167519,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 81.04157101923384,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.1672918226188962,
+          "triangle_count": 13312
+        },
+        "6": {
+          "terrain_min_max_z_m": [
+            13.865222531399947,
+            14.231750030907326
+          ],
+          "gap_min_max_m": [
+            0.07825038870937284,
+            0.4447778882167519
+          ],
+          "positive_gap_area_m2": 314.85336577616926,
+          "negative_gap_area_m2": 0.0,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 314.85336577616926,
+          "maximum_clearance_m": 0.4447778882167519,
+          "maximum_burial_depth_m": 0.0,
+          "positive_gap_integral_preview_fill_m3": 81.04183352899152,
+          "negative_gap_integral_m3": 0.0,
+          "contact_sign": "fully_positive",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.1672918226188962,
+          "triangle_count": 53248
+        }
+      }
+    },
+    "SYSU-SC-DRAFT-PART-000295": {
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000295-R001",
+      "base_status": "unapproved_conservative_preview",
+      "by_method": {
+        "frozen_NW_SE": {
+          "terrain_min_max_z_m": [
+            14.75244943254792,
+            15.799083625218255
+          ],
+          "gap_min_max_m": [
+            -0.15908328189550147,
+            0.8875509107748343
+          ],
+          "positive_gap_area_m2": 1558.9387907341388,
+          "negative_gap_area_m2": 86.45927118681891,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 1645.3980619209578,
+          "maximum_clearance_m": 0.8875509107748343,
+          "maximum_burial_depth_m": 0.15908328189550147,
+          "positive_gap_integral_preview_fill_m3": 797.5905123878571,
+          "negative_gap_integral_m3": 5.475374159336899,
+          "contact_sign": "mixed",
+          "estimation_method": "exact_clipped_triangles",
+          "positive_area_change_from_frozen_m2": 0.0,
+          "negative_area_change_from_frozen_m2": 0.0
+        },
+        "opposite_NE_SW": {
+          "terrain_min_max_z_m": [
+            14.717394390147316,
+            15.760288688381358
+          ],
+          "gap_min_max_m": [
+            -0.1202883450586043,
+            0.922605953175438
+          ],
+          "positive_gap_area_m2": 1610.020644570984,
+          "negative_gap_area_m2": 35.37741734997299,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 1645.3980619209572,
+          "maximum_clearance_m": 0.922605953175438,
+          "maximum_burial_depth_m": 0.1202883450586043,
+          "positive_gap_integral_preview_fill_m3": 829.271081922995,
+          "negative_gap_integral_m3": 1.6773683291751933,
+          "contact_sign": "mixed",
+          "estimation_method": "exact_clipped_triangles",
+          "exact_maximum_abs_difference_from_frozen_m": 0.18241320159802576,
+          "positive_area_change_from_frozen_m2": 51.081853836845085,
+          "negative_area_change_from_frozen_m2": -51.08185383684592
+        },
+        "native_bilinear": {
+          "terrain_min_max_z_m": [
+            14.752449443998103,
+            15.776485181576259
+          ],
+          "gap_min_max_m": [
+            -0.1364848382535051,
+            0.8875508993246513
+          ],
+          "positive_gap_area_m2": 1582.8234866508024,
+          "negative_gap_area_m2": 62.57457527015478,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 1645.3980619209574,
+          "maximum_clearance_m": 0.8875508993246513,
+          "maximum_burial_depth_m": 0.1364848382535051,
+          "positive_gap_integral_preview_fill_m3": 812.9431507230322,
+          "negative_gap_integral_m3": 3.3539262196860067,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.09866981689273935,
+          "triangle_count": 233472,
+          "estimation_method": "bilinear_native_samples_with_piecewise_linear_contour_integration",
+          "subdivision_levels_tested": [
+            4,
+            5,
+            6
+          ],
+          "last_refinement_absolute_differences": {
+            "positive_gap_area_m2": 0.004502440145188302,
+            "negative_gap_area_m2": 0.004502440145039088,
+            "positive_gap_integral_preview_fill_m3": 0.0010958305961139558,
+            "maximum_clearance_m": 0.0,
+            "maximum_burial_depth_m": 0.0,
+            "maximum_sampled_abs_difference_from_frozen_m": 0.0
+          },
+          "positive_area_change_from_frozen_m2": 23.88469591666353,
+          "negative_area_change_from_frozen_m2": -23.88469591666413
+        }
+      },
+      "triangle_diagonal_changes_contact_sign": false,
+      "any_interpolation_changes_contact_sign": false,
+      "bilinear_refinement": {
+        "4": {
+          "terrain_min_max_z_m": [
+            14.752449443998103,
+            15.776485181576259
+          ],
+          "gap_min_max_m": [
+            -0.1364848382535051,
+            0.8875508993246513
+          ],
+          "positive_gap_area_m2": 1582.847413588875,
+          "negative_gap_area_m2": 62.55064833208214,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 1645.3980619209572,
+          "maximum_clearance_m": 0.8875508993246513,
+          "maximum_burial_depth_m": 0.1364848382535051,
+          "positive_gap_integral_preview_fill_m3": 812.9486308271468,
+          "negative_gap_integral_m3": 3.3525612755544145,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.09866981689273935,
+          "triangle_count": 14592
+        },
+        "5": {
+          "terrain_min_max_z_m": [
+            14.752449443998103,
+            15.776485181576259
+          ],
+          "gap_min_max_m": [
+            -0.1364848382535051,
+            0.8875508993246513
+          ],
+          "positive_gap_area_m2": 1582.8279890909475,
+          "negative_gap_area_m2": 62.57007283000974,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 1645.3980619209572,
+          "maximum_clearance_m": 0.8875508993246513,
+          "maximum_burial_depth_m": 0.1364848382535051,
+          "positive_gap_integral_preview_fill_m3": 812.9442465536283,
+          "negative_gap_integral_m3": 3.3536530655940027,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.09866981689273935,
+          "triangle_count": 58368
+        },
+        "6": {
+          "terrain_min_max_z_m": [
+            14.752449443998103,
+            15.776485181576259
+          ],
+          "gap_min_max_m": [
+            -0.1364848382535051,
+            0.8875508993246513
+          ],
+          "positive_gap_area_m2": 1582.8234866508024,
+          "negative_gap_area_m2": 62.57457527015478,
+          "zero_gap_area_m2": 0.0,
+          "footprint_area_m2": 1645.3980619209574,
+          "maximum_clearance_m": 0.8875508993246513,
+          "maximum_burial_depth_m": 0.1364848382535051,
+          "positive_gap_integral_preview_fill_m3": 812.9431507230322,
+          "negative_gap_integral_m3": 3.3539262196860067,
+          "contact_sign": "mixed",
+          "maximum_sampled_abs_difference_from_frozen_m": 0.09866981689273935,
+          "triangle_count": 233472
+        }
+      }
+    }
+  }
+}

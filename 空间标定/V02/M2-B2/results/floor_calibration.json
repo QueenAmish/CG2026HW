@@ -1,0 +1,513 @@
+{
+  "study_target": "GBA 相对估高参考，非实测",
+  "equation": "height = floors * median(training GBA height / floor count)",
+  "cross_validation": "leave-one-entity-out; fit coefficients afresh in every fold",
+  "training_count": 14,
+  "pooled_m_per_floor": 3.5798958333333335,
+  "pooled_floor_range": [
+    2,
+    9
+  ],
+  "groups": {
+    "campus_unspecified": {
+      "n": 5,
+      "distinct_levels": 3,
+      "floor_range": [
+        5,
+        9
+      ],
+      "observed_m_per_floor": {
+        "min": 2.6372222222222224,
+        "p10": 3.0139833333333335,
+        "p50": 3.5806666666666667,
+        "p90": 6.210120000000001,
+        "max": 7.416200000000001
+      },
+      "supported_separate_slope": false
+    },
+    "dining": {
+      "n": 1,
+      "distinct_levels": 1,
+      "floor_range": [
+        2,
+        2
+      ],
+      "observed_m_per_floor": {
+        "min": 4.862,
+        "p10": 4.862,
+        "p50": 4.862,
+        "p90": 4.862,
+        "max": 4.862
+      },
+      "supported_separate_slope": false
+    },
+    "dormitory": {
+      "n": 3,
+      "distinct_levels": 2,
+      "floor_range": [
+        8,
+        9
+      ],
+      "observed_m_per_floor": {
+        "min": 3.39225,
+        "p10": 3.4160444444444447,
+        "p50": 3.511222222222222,
+        "p90": 4.290422222222222,
+        "max": 4.485222222222222
+      },
+      "supported_separate_slope": false
+    },
+    "public": {
+      "n": 3,
+      "distinct_levels": 3,
+      "floor_range": [
+        3,
+        6
+      ],
+      "observed_m_per_floor": {
+        "min": 3.3640000000000003,
+        "p10": 3.5139000000000005,
+        "p50": 4.1135,
+        "p90": 5.335100000000001,
+        "max": 5.6405
+      },
+      "supported_separate_slope": false
+    },
+    "teaching_research": {
+      "n": 2,
+      "distinct_levels": 2,
+      "floor_range": [
+        6,
+        9
+      ],
+      "observed_m_per_floor": {
+        "min": 1.9416666666666667,
+        "p10": 1.9723888888888887,
+        "p50": 2.0952777777777776,
+        "p90": 2.2181666666666664,
+        "max": 2.2488888888888887
+      },
+      "supported_separate_slope": false
+    }
+  },
+  "mae_m": 5.789449404761904,
+  "rmse_m": 7.920213579081619,
+  "pooled_mae_m": 5.789449404761904,
+  "residual_quantile": 0.9,
+  "residual_half_width_m": 11.340400000000002,
+  "out_of_fold": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000047",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000047",
+      "name": "南草坪咖啡厅",
+      "osm_source_id": "way/301102117",
+      "floors": 2,
+      "height_m": 9.724,
+      "use_class": "dining",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000049",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000048",
+      "prediction_m": 7.15825,
+      "residual_m": 2.5657500000000004,
+      "pooled_prediction_m": 7.15825,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000065",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000065",
+      "name": "东区173",
+      "osm_source_id": "way/301183612",
+      "floors": 8,
+      "height_m": 27.138,
+      "use_class": "dormitory",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000071",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000070",
+      "prediction_m": 28.645333333333333,
+      "residual_m": -1.5073333333333316,
+      "pooled_prediction_m": 28.645333333333333,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000066",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000066",
+      "name": "东区180",
+      "osm_source_id": "way/301183613",
+      "floors": 8,
+      "height_m": 28.633,
+      "use_class": "campus_unspecified",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000073",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000072",
+      "prediction_m": 28.645333333333333,
+      "residual_m": -0.012333333333334195,
+      "pooled_prediction_m": 28.645333333333333,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000075",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000075",
+      "name": "532",
+      "osm_source_id": "way/301319442",
+      "floors": 9,
+      "height_m": 23.735,
+      "use_class": "campus_unspecified",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000083",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000082",
+      "prediction_m": 32.226,
+      "residual_m": -8.491,
+      "pooled_prediction_m": 32.226,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000076",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000076",
+      "name": "533",
+      "osm_source_id": "way/301319448",
+      "floors": 9,
+      "height_m": 32.226,
+      "use_class": "campus_unspecified",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000085",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000084",
+      "prediction_m": 32.212125,
+      "residual_m": 0.01387499999999875,
+      "pooled_prediction_m": 32.212125,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000133",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000133",
+      "name": "南校园建筑 133",
+      "osm_source_id": "way/301319552",
+      "floors": 9,
+      "height_m": 40.367,
+      "use_class": "dormitory",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000142",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000141",
+      "prediction_m": 32.212125,
+      "residual_m": 8.154874999999997,
+      "pooled_prediction_m": 32.212125,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000134",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000134",
+      "name": "南校园建筑 134",
+      "osm_source_id": "way/301319554",
+      "floors": 9,
+      "height_m": 31.601,
+      "use_class": "dormitory",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000144",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000143",
+      "prediction_m": 32.226,
+      "residual_m": -0.625,
+      "pooled_prediction_m": 32.226,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000266",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000266",
+      "name": "老年人活动中心",
+      "osm_source_id": "way/301470899",
+      "floors": 3,
+      "height_m": 10.092,
+      "use_class": "public",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000277",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000276",
+      "prediction_m": 10.742,
+      "residual_m": -0.6500000000000004,
+      "pooled_prediction_m": 10.742,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000268",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000268",
+      "name": "新数学楼",
+      "osm_source_id": "way/301470901",
+      "floors": 9,
+      "height_m": 20.24,
+      "use_class": "teaching_research",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000280",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000279",
+      "prediction_m": 32.226,
+      "residual_m": -11.986,
+      "pooled_prediction_m": 32.226,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000277",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000277",
+      "name": "新体育馆",
+      "osm_source_id": "way/947167402",
+      "floors": 4,
+      "height_m": 22.562,
+      "use_class": "public",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000290",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000289",
+      "prediction_m": 14.3165,
+      "residual_m": 8.245500000000002,
+      "pooled_prediction_m": 14.3165,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000286",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000286",
+      "name": "叶保定堂",
+      "osm_source_id": "relation/4003088",
+      "floors": 5,
+      "height_m": 37.081,
+      "use_class": "campus_unspecified",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000300",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000299",
+      "prediction_m": 17.895625,
+      "residual_m": 19.185375000000004,
+      "pooled_prediction_m": 17.895625,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000288",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000288",
+      "name": "南校园图书馆",
+      "osm_source_id": "relation/4003340",
+      "floors": 6,
+      "height_m": 24.681,
+      "use_class": "public",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000303",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000302",
+      "prediction_m": 21.47475,
+      "residual_m": 3.2062500000000007,
+      "pooled_prediction_m": 21.47475,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000291",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000291",
+      "name": "第一教学楼",
+      "osm_source_id": "relation/4003907",
+      "floors": 6,
+      "height_m": 11.65,
+      "use_class": "teaching_research",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000308",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000307",
+      "prediction_m": 21.484,
+      "residual_m": -9.834000000000001,
+      "pooled_prediction_m": 21.484,
+      "used_separate_slope": false
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000293",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000293",
+      "name": "南校园建筑 293",
+      "osm_source_id": "relation/4005805",
+      "floors": 8,
+      "height_m": 35.208,
+      "use_class": "campus_unspecified",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000311",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000310",
+      "prediction_m": 28.633,
+      "residual_m": 6.574999999999999,
+      "pooled_prediction_m": 28.633,
+      "used_separate_slope": false
+    }
+  ],
+  "pair_count_before_screening": 26,
+  "excluded_pairs": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000003",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000003",
+      "name": "格兰堂",
+      "osm_source_id": "way/300957327",
+      "floors": 3,
+      "height_m": 7.159,
+      "use_class": "campus_unspecified",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000004",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000003",
+      "grade": "C",
+      "reasons": [
+        "cmab_v7 高度差达到复核门槛"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000049",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000049",
+      "name": "中大学人馆",
+      "osm_source_id": "way/301102119",
+      "floors": 16,
+      "height_m": 61.241,
+      "use_class": "commercial",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000052",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000051",
+      "grade": "C",
+      "reasons": [
+        "原模型方差位于高尾",
+        "高度位于校园样本上尾"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000051",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000051",
+      "name": "荣光堂",
+      "osm_source_id": "way/301102121",
+      "floors": 4,
+      "height_m": 8.386,
+      "use_class": "campus_unspecified",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000055",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000054",
+      "grade": "C",
+      "reasons": [
+        "cmab_v7 高度差达到复核门槛"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000062",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000279",
+      "name": "109 栋学五饭堂与宿舍",
+      "osm_source_id": "way/301183606",
+      "floors": 9,
+      "height_m": 20.473,
+      "use_class": "dormitory",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000067",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000066",
+      "grade": "C",
+      "reasons": [
+        "部件重叠或实体归属待审"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000102",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000102",
+      "name": "中大科技园一期",
+      "osm_source_id": "way/301319499",
+      "floors": 16,
+      "height_m": 51.267,
+      "use_class": "campus_unspecified",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000110",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000109",
+      "grade": "C",
+      "reasons": [
+        "原模型方差位于高尾",
+        "高度位于校园样本上尾"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000113",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000113",
+      "name": "中大科技园二期",
+      "osm_source_id": "way/301319517",
+      "floors": 18,
+      "height_m": 69.505,
+      "use_class": "campus_unspecified",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000122",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000121",
+      "grade": "C",
+      "reasons": [
+        "globfp_2264 高度差达到复核门槛",
+        "原模型方差位于高尾",
+        "高度位于校园样本上尾"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000278",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000278",
+      "name": "松涛园",
+      "osm_source_id": "way/947167551",
+      "floors": 5,
+      "height_m": 37.142,
+      "use_class": "unknown",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000292",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000291",
+      "grade": "C",
+      "reasons": [
+        "cmab_v7 高度差达到复核门槛"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000280",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000280",
+      "name": "五月餐厅",
+      "osm_source_id": "way/952731604",
+      "floors": 1,
+      "height_m": 18.226,
+      "use_class": "dining",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000295",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000294",
+      "grade": "C",
+      "reasons": [
+        "层数与估高差别大，口径待核"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000281",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000281",
+      "name": "南校园建筑 281",
+      "osm_source_id": "way/977869352",
+      "floors": 3,
+      "height_m": 13.703,
+      "use_class": "unknown",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000297",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000296",
+      "grade": "C",
+      "reasons": [
+        "部件重叠或实体归属待审"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000289",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000289",
+      "name": "地环大楼",
+      "osm_source_id": "relation/4003341",
+      "floors": 6,
+      "height_m": 44.421,
+      "use_class": "teaching_research",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000305",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000304",
+      "grade": "C",
+      "reasons": [
+        "原模型方差位于高尾"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000295",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000295",
+      "name": "熊德龙学生活动中心",
+      "osm_source_id": "relation/4005807",
+      "floors": 3,
+      "height_m": 22.142,
+      "use_class": "public",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000314",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000313",
+      "grade": "C",
+      "reasons": [
+        "cmab_v7 高度差达到复核门槛"
+      ]
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000296",
+      "entity_id": "SYSU-SC-DRAFT-BLDG-000296",
+      "name": "逸夫文化艺术中心",
+      "osm_source_id": "relation/4005809",
+      "floors": 6,
+      "height_m": 10.629,
+      "use_class": "public",
+      "gba_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000316",
+      "floor_evidence_id": "SYSU-SC-DRAFT-HEIGHT-000315",
+      "grade": "C",
+      "reasons": [
+        "globfp_2264 高度差达到复核门槛"
+      ]
+    }
+  ],
+  "training_part_ids": [
+    "SYSU-SC-DRAFT-PART-000047",
+    "SYSU-SC-DRAFT-PART-000065",
+    "SYSU-SC-DRAFT-PART-000066",
+    "SYSU-SC-DRAFT-PART-000075",
+    "SYSU-SC-DRAFT-PART-000076",
+    "SYSU-SC-DRAFT-PART-000133",
+    "SYSU-SC-DRAFT-PART-000134",
+    "SYSU-SC-DRAFT-PART-000266",
+    "SYSU-SC-DRAFT-PART-000268",
+    "SYSU-SC-DRAFT-PART-000277",
+    "SYSU-SC-DRAFT-PART-000286",
+    "SYSU-SC-DRAFT-PART-000288",
+    "SYSU-SC-DRAFT-PART-000291",
+    "SYSU-SC-DRAFT-PART-000293"
+  ]
+}

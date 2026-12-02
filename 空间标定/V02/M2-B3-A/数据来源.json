@@ -1,0 +1,79 @@
+{
+  "osm": {
+    "snapshot": "南校园_OSM快照_2026-11-30.json.gz",
+    "source": "https://api.openstreetmap.org/api/0.6/map.json?bbox=113.2840,23.0935,113.3010,23.1057",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "campus_boundary_osm_id": "way/300917756"
+  },
+  "archive": "南校园_空间标定补充数据.zip",
+  "members": {
+    "south-campus-osm-boundary.geojson": {
+      "title": "OpenStreetMap 南校园提取边界",
+      "url": "https://www.openstreetmap.org/way/300917756",
+      "credits": "© OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "license_url": "https://www.openstreetmap.org/copyright",
+      "crs": "OGC:CRS84，经度在前",
+      "method": "从 API 返回的 way 节点坐标组装",
+      "scope": "用于本次空间裁切和数据比对。权属和校方用地范围另行核实。",
+      "sha256": "0f509d79f2ef35105f6d87582f700e5aceb49c8efc3b6a8e98b9072e5abc568f"
+    },
+    "south-campus-fabdem-v1-2.tif": {
+      "title": "FABDEM v1.2 地面高程估计",
+      "url": "https://data.bris.ac.uk/data/dataset/s5hqmjcdj8yo2ibzi9b4ew3sn",
+      "source_tile": "https://huggingface.co/buckets/links-ads/fabdem/resolve/tiles/N20E110-N30E120_FABDEM_V1-2/N23E113_FABDEM_V1-2.tif",
+      "credits": "Hawker et al., University of Bristol FABDEM v1.2, derived from Copernicus WorldDEM-30. COG repack by Fondazione LINKS.",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/license.txt",
+      "horizontal_crs": "EPSG:4326",
+      "vertical_datum": "EGM2008",
+      "unit": "metre",
+      "method": "按南校园矩形范围裁切，保留约 30 米原始网格",
+      "scope": "估算去除树木和建筑后的场地起伏。路缘、台阶、入口、水岸及真实水准仍需实测核验。",
+      "sha256": "cca3539a360d5e5e7cca2f7847e03742de5a1a3c27043777b842ab29fa1b28f5"
+    },
+    "south-campus-esa-worldcover-2021.tif": {
+      "title": "ESA WorldCover 2021 v200 土地覆盖",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "source_tile": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N21E111_Map.tif",
+      "reference": "https://doi.org/10.5281/zenodo.7254221",
+      "credits": "ESA WorldCover project 2021 / Zanaga et al.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "horizontal_crs": "EPSG:4326",
+      "classes": {
+        "10": "树木覆盖",
+        "20": "灌木地",
+        "30": "草地",
+        "40": "耕地",
+        "50": "建成区",
+        "60": "裸地或稀疏植被",
+        "70": "冰雪",
+        "80": "永久水体",
+        "90": "草本湿地",
+        "95": "红树林",
+        "100": "苔藓地衣"
+      },
+      "method": "按南校园矩形范围裁切，保留约 10 米原始网格",
+      "scope": "水面、树木覆盖和建成区等分布概览。用于辅助校核功能分区。",
+      "sha256": "1c79377b89e87b411e9da11e35c2a3c73342a46ac66754985ddde44a0e84e550"
+    },
+    "south-campus-meta-wri-canopy-height.tif": {
+      "title": "Meta/WRI Canopy Height v1",
+      "url": "https://registry.opendata.aws/dataforgood-fb-forests/",
+      "source_tile": "https://dataforgood-fb-data.s3.amazonaws.com/forests/v1/alsgedi_global_v6_float/chm/132122221.tif",
+      "credits": "Meta and World Resources Institute，飞行与遥感估算。Source imagery for CHM © 2016 Maxar.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "horizontal_crs": "EPSG:3857",
+      "height_type": "估算树冠离地高度，单位米",
+      "method": "按南校园矩形范围裁切，保留约 1 米级原始图层，有限值包括高度为零的有效像元",
+      "scope": "树冠范围和高度的影像估计。树干位置与单木属性需校内点云或现场核对。",
+      "sha256": "c320bf413ed660ec8204cacfba536b31d4927612356db6f57363e4f6011026a3"
+    }
+  },
+  "building_registry": "building_registry_b1_1_draft.sqlite",
+  "height_preview": "display_preview.json",
+  "geometry_review": "几何误差详情.json"
+}
