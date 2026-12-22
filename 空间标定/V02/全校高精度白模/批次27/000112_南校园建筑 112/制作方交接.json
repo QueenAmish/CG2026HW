@@ -1,0 +1,80 @@
+{
+  "display": "B27-MG-R3",
+  "part_id": "SYSU-SC-DRAFT-PART-000112",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000112",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000112-R001",
+  "school": 328,
+  "status": "maker_verified_review_separate",
+  "model_sha256": "fcac6b9c05fe2d572d604b01aeaeb55970c155543e9bb14b45e855eb7760b530",
+  "scene_sha256": "dc20f9f83e31693063be089c7d8a7afe333937c237678792d643a18ca956f79f",
+  "collections": [
+    "R172_Out_000112",
+    "R172_In_000112"
+  ],
+  "levels": 5,
+  "functional_rooms": 32,
+  "fixtures": 196,
+  "meshes": 480,
+  "clear_routes": 43,
+  "base_geometry_identity": true,
+  "min_throat_m": 0.8429855108261108,
+  "min_head_m": 2.017999316215515,
+  "closed_to_open_states": 31,
+  "leaves": 43,
+  "survey_sites": 4704,
+  "foot_max_error_m": 0.014003753662109375,
+  "peak_roof_m": 32.42100143432617,
+  "images": {
+    "white": 37,
+    "comparison": 4,
+    "prepipe": 6,
+    "colour": 3
+  },
+  "input_references": {
+    "contact": "0a92172149102c6801925947ad0d0fcf98b02b5ed3d337ecc3ad8b16c3741271",
+    "outline": "e8a4e0be9d5a8f6f4727771670d6e8a5173bd8a0707fc1e3efb96b07e892f854"
+  },
+  "contact_thresholds": {
+    "N": [
+      331.05677498590575,
+      219.18739553938755,
+      18.197
+    ]
+  },
+  "adjacent": {
+    "school": 327,
+    "part_id": "SYSU-SC-DRAFT-PART-000054",
+    "separation_m": 6.893875642898766,
+    "own_xy": [
+      343.2245178222656,
+      215.2618865966797
+    ],
+    "neighbour_xy": [
+      349.8176950702934,
+      217.27572252739557
+    ]
+  },
+  "attendance_sec": {
+    "build": 11.792,
+    "audit": 20.576,
+    "joints": 22.437,
+    "white": 58.355,
+    "color": 436.424,
+    "retake": 5.777,
+    "before": 3.225,
+    "formal": 6.822,
+    "fine": 12.368,
+    "finecheck": 5.134,
+    "prepipe": 6.451
+  },
+  "source_record": "evidence.json",
+  "maker_verifications": [
+    "共享自检.json",
+    "正立面与屋面实测.json",
+    "保存版原位复核.json",
+    "门扇与节点实网.json",
+    "细杆实网复验.json",
+    "补地后全边与首级.json",
+    "图像与保存版.json"
+  ]
+}

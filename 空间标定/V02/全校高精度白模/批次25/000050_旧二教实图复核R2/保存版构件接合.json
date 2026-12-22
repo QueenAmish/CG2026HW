@@ -1,0 +1,2511 @@
+{
+  "white_sha256": "9f7f85fd10f83709345b9fc32028d995e40d61824e0f6556947f9c7cb4edebaa",
+  "audited_meshes": 337,
+  "boundary_edge_alerts": [],
+  "inverted_volume_alerts": [],
+  "chair_footpads_checked_elsewhere": 960,
+  "checked_nonchair_instances": 336,
+  "graph_contact_tolerance_m": 0.0015,
+  "unconnected_to_structure": [],
+  "scope": "按对象核外表接触与最近点。整件相接不能推出其内部所有小零件均已逐件检查。座椅单列在原位专项。",
+  "contacts": {
+    "L1.lining.E": [
+      "L1.lining.N",
+      "bond.shoulder.east",
+      "fabric.E",
+      "fabric.N",
+      "fabric.shoulder.east",
+      "sash.E.01",
+      "sash.E.02",
+      "sash.E.03",
+      "sash.E.04",
+      "sash.E.05",
+      "sash.E.06"
+    ],
+    "L1.lining.N": [
+      "L1.lining.E",
+      "L1.lining.W",
+      "ac.floor.+1",
+      "ac.floor.-1",
+      "fabric.E",
+      "fabric.N",
+      "fabric.W",
+      "stage.deck"
+    ],
+    "L1.lining.S": [
+      "fabric.S",
+      "fabric.shoulder.east",
+      "fabric.shoulder.west",
+      "sash.S.01",
+      "sash.S.02",
+      "sash.S.03",
+      "sash.S.04"
+    ],
+    "L1.lining.W": [
+      "L1.lining.N",
+      "bond.shoulder.west",
+      "fabric.N",
+      "fabric.W",
+      "fabric.shoulder.west",
+      "sash.W.01",
+      "sash.W.02",
+      "sash.W.03",
+      "sash.W.04",
+      "sash.W.05",
+      "sash.W.06"
+    ],
+    "L1.slab": [
+      "ac.floor.+1",
+      "ac.floor.-1",
+      "bearing.bed",
+      "bearing.south",
+      "fabric.E",
+      "fabric.N",
+      "fabric.S",
+      "fabric.W",
+      "fabric.shoulder.east",
+      "fabric.shoulder.west",
+      "stage.deck",
+      "stage.halfstep.+1",
+      "stage.halfstep.-1",
+      "threshold.E",
+      "threshold.S",
+      "threshold.W"
+    ],
+    "L1.suspended.grid": [
+      "ceiling.fan.0.0",
+      "ceiling.fan.0.1",
+      "ceiling.fan.1.0",
+      "ceiling.fan.1.1",
+      "ceiling.fan.2.0",
+      "ceiling.fan.2.1",
+      "ceiling.fan.3.0",
+      "ceiling.fan.3.1",
+      "ceiling.lamp.0.0",
+      "ceiling.lamp.0.1",
+      "ceiling.lamp.0.2",
+      "ceiling.lamp.0.3",
+      "ceiling.lamp.0.4",
+      "ceiling.lamp.0.5",
+      "ceiling.lamp.1.0",
+      "ceiling.lamp.1.1",
+      "ceiling.lamp.1.2",
+      "ceiling.lamp.1.3",
+      "ceiling.lamp.1.4",
+      "ceiling.lamp.1.5",
+      "ceiling.lamp.2.0",
+      "ceiling.lamp.2.1",
+      "ceiling.lamp.2.2",
+      "ceiling.lamp.2.3",
+      "ceiling.lamp.2.4",
+      "ceiling.lamp.2.5",
+      "ceiling.lamp.3.0",
+      "ceiling.lamp.3.1",
+      "ceiling.lamp.3.2",
+      "ceiling.lamp.3.3",
+      "ceiling.lamp.3.4",
+      "ceiling.lamp.3.5",
+      "ceiling.lamp.4.0",
+      "ceiling.lamp.4.1",
+      "ceiling.lamp.4.2",
+      "ceiling.lamp.4.3",
+      "ceiling.lamp.4.4",
+      "ceiling.lamp.4.5",
+      "ceiling.lamp.5.0",
+      "ceiling.lamp.5.1",
+      "ceiling.lamp.5.2",
+      "ceiling.lamp.5.3",
+      "ceiling.lamp.5.4",
+      "ceiling.lamp.5.5",
+      "ceiling.vent.0",
+      "ceiling.vent.1",
+      "ceiling.vent.2",
+      "ceiling.vent.3",
+      "eave.south_shoulder",
+      "fabric.E",
+      "fabric.N",
+      "fabric.W",
+      "fabric.shoulder.east",
+      "fabric.shoulder.west",
+      "teaching.projector",
+      "truss.01",
+      "truss.02",
+      "truss.03",
+      "truss.04",
+      "truss.05",
+      "truss.06",
+      "truss.07",
+      "truss.08"
+    ],
+    "ac.floor.+1": [
+      "L1.lining.N",
+      "L1.slab",
+      "fabric.N"
+    ],
+    "ac.floor.-1": [
+      "L1.lining.N",
+      "L1.slab",
+      "fabric.N"
+    ],
+    "ac.outdoor.+1": [
+      "bond.N",
+      "dressed.base.N",
+      "fabric.N"
+    ],
+    "ac.outdoor.-1": [
+      "bond.N",
+      "dressed.base.N",
+      "fabric.N"
+    ],
+    "bearing.bed": [
+      "L1.slab",
+      "bearing.south",
+      "bearing.toe.E0",
+      "bearing.toe.E1",
+      "bearing.toe.N0",
+      "bearing.toe.RE0",
+      "bearing.toe.RW0",
+      "bearing.toe.SE0",
+      "bearing.toe.SW0",
+      "bearing.toe.W0",
+      "bearing.toe.W1",
+      "bond.shoulder.east",
+      "bond.shoulder.west",
+      "dressed.base.E",
+      "dressed.base.N",
+      "dressed.base.W",
+      "east.granite.06",
+      "fabric.E",
+      "fabric.N",
+      "fabric.W",
+      "fabric.shoulder.east",
+      "fabric.shoulder.west",
+      "fallpipe.E.+1",
+      "fallpipe.E.-1",
+      "fallpipe.W.+1",
+      "fallpipe.W.-1",
+      "threshold.E",
+      "threshold.W",
+      "west.granite.07"
+    ],
+    "bearing.south": [
+      "L1.slab",
+      "bearing.bed",
+      "bearing.toe.RE0",
+      "bearing.toe.RW0",
+      "bearing.toe.S0",
+      "bearing.toe.S1",
+      "bond.shoulder.east",
+      "bond.shoulder.west",
+      "dressed.base.S",
+      "fabric.S",
+      "fabric.shoulder.east",
+      "fabric.shoulder.west",
+      "gallery.pavement",
+      "threshold.S"
+    ],
+    "bearing.toe.E0": [
+      "bearing.bed",
+      "bearing.toe.SE0",
+      "bond.shoulder.east",
+      "dressed.base.E",
+      "east.granite.06",
+      "fallpipe.E.-1",
+      "pier.E.-0.90",
+      "pier.E.-3.79",
+      "pier.E.-6.51",
+      "pier.E.-9.54"
+    ],
+    "bearing.toe.E1": [
+      "bearing.bed",
+      "bearing.toe.N0",
+      "dressed.base.E",
+      "dressed.base.N",
+      "east.granite.06",
+      "fallpipe.E.+1",
+      "pier.E.+2.03",
+      "pier.E.+4.63",
+      "pier.E.+7.40",
+      "pier.E.+9.52"
+    ],
+    "bearing.toe.N0": [
+      "bearing.bed",
+      "bearing.toe.E1",
+      "bearing.toe.W1",
+      "dressed.base.E",
+      "dressed.base.N",
+      "pier.N.+2.02",
+      "pier.N.+5.03",
+      "pier.N.+8.89",
+      "pier.N.-2.02",
+      "pier.N.-5.03",
+      "pier.N.-8.89"
+    ],
+    "bearing.toe.RE0": [
+      "bearing.bed",
+      "bearing.south",
+      "bearing.toe.S1",
+      "bearing.toe.SE0",
+      "bond.shoulder.east",
+      "dressed.base.S"
+    ],
+    "bearing.toe.RW0": [
+      "bearing.bed",
+      "bearing.south",
+      "bearing.toe.S0",
+      "bearing.toe.SW0",
+      "bond.shoulder.west",
+      "dressed.base.S"
+    ],
+    "bearing.toe.S0": [
+      "bearing.south",
+      "bearing.toe.RW0",
+      "dressed.base.S",
+      "gallery.pavement",
+      "pier.S.-1.45",
+      "pier.S.-4.36",
+      "pier.S.-6.98"
+    ],
+    "bearing.toe.S1": [
+      "bearing.south",
+      "bearing.toe.RE0",
+      "bond.shoulder.east",
+      "dressed.base.S",
+      "gallery.pavement",
+      "pier.S.+1.45",
+      "pier.S.+4.36",
+      "pier.S.+6.98"
+    ],
+    "bearing.toe.SE0": [
+      "bearing.bed",
+      "bearing.toe.E0",
+      "bearing.toe.RE0",
+      "bond.shoulder.east",
+      "dressed.base.E"
+    ],
+    "bearing.toe.SW0": [
+      "bearing.bed",
+      "bearing.toe.RW0",
+      "bearing.toe.W0",
+      "bond.shoulder.west",
+      "dressed.base.W"
+    ],
+    "bearing.toe.W0": [
+      "bearing.bed",
+      "bearing.toe.SW0",
+      "bond.shoulder.west",
+      "dressed.base.W",
+      "fallpipe.W.-1",
+      "pier.W.-0.82",
+      "pier.W.-3.58",
+      "pier.W.-6.43",
+      "pier.W.-9.54",
+      "west.granite.07"
+    ],
+    "bearing.toe.W1": [
+      "bearing.bed",
+      "bearing.toe.N0",
+      "dressed.base.N",
+      "dressed.base.W",
+      "fallpipe.W.+1",
+      "pier.W.+2.53",
+      "pier.W.+5.31",
+      "pier.W.+9.54",
+      "west.granite.07"
+    ],
+    "bond.E": [
+      "fabric.E",
+      "fabric.N",
+      "fallpipe.E.+1",
+      "fallpipe.E.-1",
+      "pier.E.+2.03",
+      "pier.E.+4.63",
+      "pier.E.+7.40",
+      "pier.E.+9.52",
+      "pier.E.-0.90",
+      "pier.E.-3.79",
+      "pier.E.-6.51",
+      "pier.E.-9.54",
+      "porch.E",
+      "sash.E.01",
+      "sash.E.02",
+      "sash.E.03",
+      "sash.E.04",
+      "sash.E.05",
+      "sash.E.06",
+      "surround.E"
+    ],
+    "bond.N": [
+      "ac.outdoor.+1",
+      "ac.outdoor.-1",
+      "fabric.N",
+      "pier.N.+2.02",
+      "pier.N.+5.03",
+      "pier.N.+8.89",
+      "pier.N.-2.02",
+      "pier.N.-5.03",
+      "pier.N.-8.89",
+      "sash.N.01",
+      "sash.N.02"
+    ],
+    "bond.S": [
+      "fabric.S",
+      "gallery.beams",
+      "gallery.cover",
+      "pier.S.+1.45",
+      "pier.S.+4.36",
+      "pier.S.+6.98",
+      "pier.S.-1.45",
+      "pier.S.-4.36",
+      "pier.S.-6.98",
+      "sash.S.01",
+      "sash.S.02",
+      "sash.S.03",
+      "sash.S.04",
+      "surround.S"
+    ],
+    "bond.W": [
+      "fabric.N",
+      "fabric.W",
+      "fallpipe.W.+1",
+      "fallpipe.W.-1",
+      "pier.W.+2.53",
+      "pier.W.+5.31",
+      "pier.W.+9.54",
+      "pier.W.-0.82",
+      "pier.W.-3.58",
+      "pier.W.-6.43",
+      "pier.W.-9.54",
+      "porch.W",
+      "sash.W.01",
+      "sash.W.02",
+      "sash.W.03",
+      "sash.W.04",
+      "sash.W.05",
+      "sash.W.06",
+      "surround.W"
+    ],
+    "bond.shoulder.east": [
+      "L1.lining.E",
+      "bearing.bed",
+      "bearing.south",
+      "bearing.toe.E0",
+      "bearing.toe.RE0",
+      "bearing.toe.S1",
+      "bearing.toe.SE0",
+      "dressed.base.E",
+      "dressed.base.S",
+      "eave.soffit.E",
+      "eave.soffit.S",
+      "eave.south_shoulder",
+      "fabric.E",
+      "fabric.S",
+      "fabric.shoulder.east",
+      "wallplate.E",
+      "wallplate.S"
+    ],
+    "bond.shoulder.west": [
+      "L1.lining.W",
+      "bearing.bed",
+      "bearing.south",
+      "bearing.toe.RW0",
+      "bearing.toe.SW0",
+      "bearing.toe.W0",
+      "dressed.base.S",
+      "dressed.base.W",
+      "eave.soffit.S",
+      "eave.soffit.W",
+      "eave.south_shoulder",
+      "fabric.S",
+      "fabric.W",
+      "fabric.shoulder.west",
+      "wallplate.S",
+      "wallplate.W"
+    ],
+    "ceiling.fan.0.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.fan.0.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.fan.1.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.fan.1.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.fan.2.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.fan.2.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.fan.3.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.fan.3.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.0.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.0.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.0.2": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.0.3": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.0.4": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.0.5": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.1.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.1.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.1.2": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.1.3": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.1.4": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.1.5": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.2.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.2.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.2.2": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.2.3": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.2.4": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.2.5": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.3.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.3.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.3.2": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.3.3": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.3.4": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.3.5": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.4.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.4.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.4.2": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.4.3": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.4.4": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.4.5": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.5.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.5.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.5.2": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.5.3": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.5.4": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.lamp.5.5": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.vent.0": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.vent.1": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.vent.2": [
+      "L1.suspended.grid"
+    ],
+    "ceiling.vent.3": [
+      "L1.suspended.grid"
+    ],
+    "curtain.E.00": [
+      "fabric.E"
+    ],
+    "curtain.E.01": [
+      "fabric.E"
+    ],
+    "curtain.E.02": [
+      "fabric.E"
+    ],
+    "curtain.E.03": [
+      "fabric.E"
+    ],
+    "curtain.E.04": [
+      "fabric.E"
+    ],
+    "curtain.E.05": [
+      "fabric.E"
+    ],
+    "curtain.S.00": [
+      "fabric.S"
+    ],
+    "curtain.S.01": [
+      "fabric.S"
+    ],
+    "curtain.S.02": [
+      "fabric.S"
+    ],
+    "curtain.S.03": [
+      "fabric.S"
+    ],
+    "curtain.W.00": [
+      "fabric.W"
+    ],
+    "curtain.W.01": [
+      "fabric.W"
+    ],
+    "curtain.W.02": [
+      "fabric.W"
+    ],
+    "curtain.W.03": [
+      "fabric.W"
+    ],
+    "curtain.W.04": [
+      "fabric.W"
+    ],
+    "curtain.W.05": [
+      "fabric.W"
+    ],
+    "dressed.base.E": [
+      "bearing.bed",
+      "bearing.toe.E0",
+      "bearing.toe.E1",
+      "bearing.toe.N0",
+      "bearing.toe.SE0",
+      "bond.shoulder.east",
+      "dressed.base.N",
+      "east.granite.06",
+      "fabric.E",
+      "fabric.N",
+      "fallpipe.E.+1",
+      "fallpipe.E.-1",
+      "pier.E.+2.03",
+      "pier.E.+4.63",
+      "pier.E.+7.40",
+      "pier.E.+9.52",
+      "pier.E.-0.90",
+      "pier.E.-3.79",
+      "pier.E.-6.51",
+      "pier.E.-9.54",
+      "surround.E",
+      "threshold.E"
+    ],
+    "dressed.base.N": [
+      "ac.outdoor.+1",
+      "ac.outdoor.-1",
+      "bearing.bed",
+      "bearing.toe.E1",
+      "bearing.toe.N0",
+      "bearing.toe.W1",
+      "dressed.base.E",
+      "dressed.base.W",
+      "fabric.N",
+      "pier.N.+2.02",
+      "pier.N.+5.03",
+      "pier.N.+8.89",
+      "pier.N.-2.02",
+      "pier.N.-5.03",
+      "pier.N.-8.89"
+    ],
+    "dressed.base.S": [
+      "bearing.south",
+      "bearing.toe.RE0",
+      "bearing.toe.RW0",
+      "bearing.toe.S0",
+      "bearing.toe.S1",
+      "bond.shoulder.east",
+      "bond.shoulder.west",
+      "fabric.S",
+      "gallery.pavement",
+      "pier.S.+1.45",
+      "pier.S.+4.36",
+      "pier.S.+6.98",
+      "pier.S.-1.45",
+      "pier.S.-4.36",
+      "pier.S.-6.98",
+      "surround.S",
+      "threshold.S"
+    ],
+    "dressed.base.W": [
+      "bearing.bed",
+      "bearing.toe.SW0",
+      "bearing.toe.W0",
+      "bearing.toe.W1",
+      "bond.shoulder.west",
+      "dressed.base.N",
+      "fabric.N",
+      "fabric.W",
+      "fallpipe.W.+1",
+      "fallpipe.W.-1",
+      "pier.W.+2.53",
+      "pier.W.+5.31",
+      "pier.W.+9.54",
+      "pier.W.-0.82",
+      "pier.W.-3.58",
+      "pier.W.-6.43",
+      "pier.W.-9.54",
+      "surround.W",
+      "threshold.W",
+      "west.granite.07"
+    ],
+    "east.granite.01": [
+      "east.granite.01.C-1",
+      "east.granite.01.C1",
+      "east.granite.02",
+      "east.granite.02.C-1",
+      "east.granite.02.C1"
+    ],
+    "east.granite.01.C-1": [
+      "east.granite.01",
+      "east.granite.02",
+      "east.granite.02.C-1",
+      "grip.E"
+    ],
+    "east.granite.01.C1": [
+      "east.granite.01",
+      "east.granite.02",
+      "east.granite.02.C1",
+      "grip.E"
+    ],
+    "east.granite.02": [
+      "east.granite.01",
+      "east.granite.01.C-1",
+      "east.granite.01.C1",
+      "east.granite.02.C-1",
+      "east.granite.02.C1",
+      "east.granite.03",
+      "east.granite.03.C-1",
+      "east.granite.03.C1"
+    ],
+    "east.granite.02.C-1": [
+      "east.granite.01",
+      "east.granite.01.C-1",
+      "east.granite.02",
+      "east.granite.03",
+      "east.granite.03.C-1"
+    ],
+    "east.granite.02.C1": [
+      "east.granite.01",
+      "east.granite.01.C1",
+      "east.granite.02",
+      "east.granite.03",
+      "east.granite.03.C1"
+    ],
+    "east.granite.03": [
+      "east.granite.02",
+      "east.granite.02.C-1",
+      "east.granite.02.C1",
+      "east.granite.03.C-1",
+      "east.granite.03.C1",
+      "east.granite.04",
+      "east.granite.04.C-1",
+      "east.granite.04.C1"
+    ],
+    "east.granite.03.C-1": [
+      "east.granite.02",
+      "east.granite.02.C-1",
+      "east.granite.03",
+      "east.granite.04",
+      "east.granite.04.C-1",
+      "grip.E"
+    ],
+    "east.granite.03.C1": [
+      "east.granite.02",
+      "east.granite.02.C1",
+      "east.granite.03",
+      "east.granite.04",
+      "east.granite.04.C1",
+      "grip.E"
+    ],
+    "east.granite.04": [
+      "east.granite.03",
+      "east.granite.03.C-1",
+      "east.granite.03.C1",
+      "east.granite.04.C-1",
+      "east.granite.04.C1",
+      "east.granite.05",
+      "east.granite.05.C-1",
+      "east.granite.05.C1"
+    ],
+    "east.granite.04.C-1": [
+      "east.granite.03",
+      "east.granite.03.C-1",
+      "east.granite.04",
+      "east.granite.05",
+      "east.granite.05.C-1"
+    ],
+    "east.granite.04.C1": [
+      "east.granite.03",
+      "east.granite.03.C1",
+      "east.granite.04",
+      "east.granite.05",
+      "east.granite.05.C1"
+    ],
+    "east.granite.05": [
+      "east.granite.04",
+      "east.granite.04.C-1",
+      "east.granite.04.C1",
+      "east.granite.05.C-1",
+      "east.granite.05.C1",
+      "east.granite.06",
+      "east.granite.06.out"
+    ],
+    "east.granite.05.C-1": [
+      "east.granite.04",
+      "east.granite.04.C-1",
+      "east.granite.05",
+      "east.granite.06",
+      "grip.E"
+    ],
+    "east.granite.05.C1": [
+      "east.granite.04",
+      "east.granite.04.C1",
+      "east.granite.05",
+      "east.granite.06",
+      "east.granite.06.out",
+      "grip.E"
+    ],
+    "east.granite.06": [
+      "bearing.bed",
+      "bearing.toe.E0",
+      "bearing.toe.E1",
+      "dressed.base.E",
+      "east.granite.05",
+      "east.granite.05.C-1",
+      "east.granite.05.C1",
+      "east.granite.06.out",
+      "fabric.E",
+      "grip.E",
+      "surround.E",
+      "threshold.E"
+    ],
+    "east.granite.06.out": [
+      "east.granite.05",
+      "east.granite.05.C1",
+      "east.granite.06",
+      "grip.E"
+    ],
+    "eave.soffit.E": [
+      "bond.shoulder.east",
+      "eave.soffit.N",
+      "eave.soffit.S",
+      "eave.south_shoulder",
+      "fabric.E",
+      "fabric.N",
+      "gutter.E",
+      "ridge.turn.+1.+1",
+      "ridge.turn.+1.-1",
+      "roof.bed.E",
+      "roof.bed.N",
+      "roof.bed.S",
+      "tiles.E.00",
+      "tiles.N.00",
+      "tiles.S.00",
+      "wallplate.E",
+      "wallplate.N"
+    ],
+    "eave.soffit.N": [
+      "eave.soffit.E",
+      "eave.soffit.W",
+      "fabric.N",
+      "gutter.N",
+      "ridge.turn.+1.+1",
+      "ridge.turn.-1.+1",
+      "roof.bed.E",
+      "roof.bed.N",
+      "roof.bed.W",
+      "tiles.E.00",
+      "tiles.N.00",
+      "tiles.W.00",
+      "wallplate.E",
+      "wallplate.N",
+      "wallplate.W"
+    ],
+    "eave.soffit.S": [
+      "bond.shoulder.east",
+      "bond.shoulder.west",
+      "eave.soffit.E",
+      "eave.soffit.W",
+      "eave.south_shoulder",
+      "fabric.S",
+      "gutter.S",
+      "ridge.turn.+1.-1",
+      "ridge.turn.-1.-1",
+      "roof.bed.E",
+      "roof.bed.S",
+      "roof.bed.W",
+      "tiles.E.00",
+      "tiles.S.00",
+      "tiles.W.00",
+      "wallplate.S"
+    ],
+    "eave.soffit.W": [
+      "bond.shoulder.west",
+      "eave.soffit.N",
+      "eave.soffit.S",
+      "eave.south_shoulder",
+      "fabric.N",
+      "fabric.W",
+      "gutter.W",
+      "ridge.turn.-1.+1",
+      "ridge.turn.-1.-1",
+      "roof.bed.N",
+      "roof.bed.S",
+      "roof.bed.W",
+      "tiles.N.00",
+      "tiles.S.00",
+      "tiles.W.00",
+      "wallplate.N",
+      "wallplate.W"
+    ],
+    "eave.south_shoulder": [
+      "L1.suspended.grid",
+      "bond.shoulder.east",
+      "bond.shoulder.west",
+      "eave.soffit.E",
+      "eave.soffit.S",
+      "eave.soffit.W",
+      "fabric.E",
+      "fabric.S",
+      "fabric.W",
+      "fabric.shoulder.east",
+      "fabric.shoulder.west",
+      "gable.S",
+      "gutter.E",
+      "gutter.W",
+      "roof.bed.E",
+      "roof.bed.W",
+      "wallplate.E",
+      "wallplate.W"
+    ],
+    "entry.letters": [
+      "surround.W"
+    ],
+    "fabric.E": [
+      "L1.lining.E",
+      "L1.lining.N",
+      "L1.slab",
+      "L1.suspended.grid",
+      "bearing.bed",
+      "bond.E",
+      "bond.shoulder.east",
+      "curtain.E.00",
+      "curtain.E.01",
+      "curtain.E.02",
+      "curtain.E.03",
+      "curtain.E.04",
+      "curtain.E.05",
+      "dressed.base.E",
+      "east.granite.06",
+      "eave.soffit.E",
+      "eave.south_shoulder",
+      "fabric.N",
+      "fabric.shoulder.east",
+      "fallpipe.E.+1",
+      "fallpipe.E.-1",
+      "indicator.E",
+      "porch.E",
+      "sash.E.01",
+      "sash.E.02",
+      "sash.E.03",
+      "sash.E.04",
+      "sash.E.05",
+      "sash.E.06",
+      "surround.E",
+      "threshold.E",
+      "truss.01",
+      "truss.02",
+      "truss.03",
+      "truss.04",
+      "truss.05",
+      "truss.06",
+      "truss.07",
+      "truss.08",
+      "wallplate.E"
+    ],
+    "fabric.N": [
+      "L1.lining.E",
+      "L1.lining.N",
+      "L1.lining.W",
+      "L1.slab",
+      "L1.suspended.grid",
+      "ac.floor.+1",
+      "ac.floor.-1",
+      "ac.outdoor.+1",
+      "ac.outdoor.-1",
+      "bearing.bed",
+      "bond.E",
+      "bond.N",
+      "bond.W",
+      "dressed.base.E",
+      "dressed.base.N",
+      "dressed.base.W",
+      "eave.soffit.E",
+      "eave.soffit.N",
+      "eave.soffit.W",
+      "fabric.E",
+      "fabric.W",
+      "gable.N",
+      "sash.N.01",
+      "sash.N.02",
+      "speaker.+1",
+      "speaker.-1",
+      "stage.blackboard",
+      "stage.deck",
+      "stage.screen",
+      "wallplate.E",
+      "wallplate.N",
+      "wallplate.W"
+    ],
+    "fabric.S": [
+      "L1.lining.S",
+      "L1.slab",
+      "bearing.south",
+      "bond.S",
+      "bond.shoulder.east",
+      "bond.shoulder.west",
+      "curtain.S.00",
+      "curtain.S.01",
+      "curtain.S.02",
+      "curtain.S.03",
+      "dressed.base.S",
+      "eave.soffit.S",
+      "eave.south_shoulder",
+      "fabric.shoulder.east",
+      "fabric.shoulder.west",
+      "gallery.beams",
+      "gallery.cover",
+      "gallery.pavement",
+      "indicator.S",
+      "rear.clock",
+      "sash.S.01",
+      "sash.S.02",
+      "sash.S.03",
+      "sash.S.04",
+      "surround.S",
+      "threshold.S",
+      "wallplate.S"
+    ],
+    "fabric.W": [
+      "L1.lining.N",
+      "L1.lining.W",
+      "L1.slab",
+      "L1.suspended.grid",
+      "bearing.bed",
+      "bond.W",
+      "bond.shoulder.west",
+      "curtain.W.00",
+      "curtain.W.01",
+      "curtain.W.02",
+      "curtain.W.03",
+      "curtain.W.04",
+      "curtain.W.05",
+      "dressed.base.W",
+      "eave.soffit.W",
+      "eave.south_shoulder",
+      "fabric.N",
+      "fabric.shoulder.west",
+      "fallpipe.W.+1",
+      "fallpipe.W.-1",
+      "indicator.W",
+      "porch.W",
+      "sash.W.01",
+      "sash.W.02",
+      "sash.W.03",
+      "sash.W.04",
+      "sash.W.05",
+      "sash.W.06",
+      "surround.W",
+      "threshold.W",
+      "truss.01",
+      "truss.02",
+      "truss.03",
+      "truss.04",
+      "truss.05",
+      "truss.06",
+      "truss.07",
+      "truss.08",
+      "wallplate.W",
+      "west.granite.07"
+    ],
+    "fabric.shoulder.east": [
+      "L1.lining.E",
+      "L1.lining.S",
+      "L1.slab",
+      "L1.suspended.grid",
+      "bearing.bed",
+      "bearing.south",
+      "bond.shoulder.east",
+      "eave.south_shoulder",
+      "fabric.E",
+      "fabric.S",
+      "gable.S"
+    ],
+    "fabric.shoulder.west": [
+      "L1.lining.S",
+      "L1.lining.W",
+      "L1.slab",
+      "L1.suspended.grid",
+      "bearing.bed",
+      "bearing.south",
+      "bond.shoulder.west",
+      "eave.south_shoulder",
+      "fabric.S",
+      "fabric.W",
+      "gable.S"
+    ],
+    "fallpipe.E.+1": [
+      "bearing.bed",
+      "bearing.toe.E1",
+      "bond.E",
+      "dressed.base.E",
+      "fabric.E",
+      "gutter.E"
+    ],
+    "fallpipe.E.-1": [
+      "bearing.bed",
+      "bearing.toe.E0",
+      "bond.E",
+      "dressed.base.E",
+      "fabric.E",
+      "gutter.E"
+    ],
+    "fallpipe.W.+1": [
+      "bearing.bed",
+      "bearing.toe.W1",
+      "bond.W",
+      "dressed.base.W",
+      "fabric.W",
+      "gutter.W"
+    ],
+    "fallpipe.W.-1": [
+      "bearing.bed",
+      "bearing.toe.W0",
+      "bond.W",
+      "dressed.base.W",
+      "fabric.W",
+      "gutter.W"
+    ],
+    "gable.N": [
+      "fabric.N",
+      "ridge.long",
+      "ridge.turn.+1.+1",
+      "ridge.turn.-1.+1",
+      "roof.bed.E",
+      "roof.bed.N",
+      "roof.bed.W",
+      "roof.purlins",
+      "tiles.E.00",
+      "tiles.E.05",
+      "tiles.E.10",
+      "tiles.E.15",
+      "tiles.E.20",
+      "tiles.E.25",
+      "tiles.E.30",
+      "tiles.E.35",
+      "tiles.N.00",
+      "tiles.W.00",
+      "tiles.W.05",
+      "tiles.W.10",
+      "tiles.W.15",
+      "tiles.W.20",
+      "tiles.W.25",
+      "tiles.W.30",
+      "tiles.W.35"
+    ],
+    "gable.S": [
+      "eave.south_shoulder",
+      "fabric.shoulder.east",
+      "fabric.shoulder.west",
+      "ridge.long",
+      "ridge.turn.+1.-1",
+      "ridge.turn.-1.-1",
+      "roof.bed.E",
+      "roof.bed.S",
+      "roof.bed.W",
+      "roof.purlins",
+      "tiles.E.00",
+      "tiles.E.05",
+      "tiles.E.10",
+      "tiles.E.15",
+      "tiles.E.20",
+      "tiles.E.25",
+      "tiles.E.30",
+      "tiles.E.35",
+      "tiles.S.00",
+      "tiles.W.00",
+      "tiles.W.05",
+      "tiles.W.10",
+      "tiles.W.15",
+      "tiles.W.20",
+      "tiles.W.25",
+      "tiles.W.30",
+      "tiles.W.35"
+    ],
+    "gallery.beams": [
+      "bond.S",
+      "fabric.S",
+      "gallery.columns",
+      "gallery.cover",
+      "pier.S.+1.45",
+      "pier.S.-1.45"
+    ],
+    "gallery.columns": [
+      "gallery.beams",
+      "gallery.pavement"
+    ],
+    "gallery.cover": [
+      "bond.S",
+      "fabric.S",
+      "gallery.beams",
+      "gallery.wall_light",
+      "pier.S.+1.45",
+      "pier.S.-1.45"
+    ],
+    "gallery.pavement": [
+      "bearing.south",
+      "bearing.toe.S0",
+      "bearing.toe.S1",
+      "dressed.base.S",
+      "fabric.S",
+      "gallery.columns",
+      "gallery.rear_joint",
+      "pier.S.+1.45",
+      "pier.S.-1.45",
+      "south_east.granite.04",
+      "south_east.granite.04.C-1",
+      "south_east.granite.04.C1",
+      "south_west.granite.06",
+      "south_west.granite.06.C-1",
+      "south_west.granite.06.C1",
+      "surround.S",
+      "threshold.S"
+    ],
+    "gallery.rear_joint": [
+      "gallery.pavement"
+    ],
+    "gallery.wall_light": [
+      "gallery.cover"
+    ],
+    "grip.E": [
+      "east.granite.01.C-1",
+      "east.granite.01.C1",
+      "east.granite.03.C-1",
+      "east.granite.03.C1",
+      "east.granite.05.C-1",
+      "east.granite.05.C1",
+      "east.granite.06",
+      "east.granite.06.out"
+    ],
+    "grip.S-E": [
+      "south_east.granite.01.C-1",
+      "south_east.granite.01.C1",
+      "south_east.granite.03.C-1",
+      "south_east.granite.03.C1",
+      "south_east.granite.04.C-1",
+      "south_east.granite.04.C1"
+    ],
+    "grip.S-W": [
+      "south_west.granite.01.C-1",
+      "south_west.granite.01.C1",
+      "south_west.granite.04.C-1",
+      "south_west.granite.04.C1",
+      "south_west.granite.06.C-1",
+      "south_west.granite.06.C1"
+    ],
+    "grip.W": [
+      "west.granite.01.C-1",
+      "west.granite.01.C1",
+      "west.granite.03.C-1",
+      "west.granite.03.C1",
+      "west.granite.05.C-1",
+      "west.granite.05.C1",
+      "west.granite.07",
+      "west.granite.07.out"
+    ],
+    "gutter.E": [
+      "eave.soffit.E",
+      "eave.south_shoulder",
+      "fallpipe.E.+1",
+      "fallpipe.E.-1",
+      "gutter.N",
+      "gutter.S"
+    ],
+    "gutter.N": [
+      "eave.soffit.N",
+      "gutter.E",
+      "gutter.W"
+    ],
+    "gutter.S": [
+      "eave.soffit.S",
+      "gutter.E",
+      "gutter.W"
+    ],
+    "gutter.W": [
+      "eave.soffit.W",
+      "eave.south_shoulder",
+      "fallpipe.W.+1",
+      "fallpipe.W.-1",
+      "gutter.N",
+      "gutter.S"
+    ],
+    "indicator.E": [
+      "fabric.E",
+      "sign.E"
+    ],
+    "indicator.S": [
+      "fabric.S",
+      "sign.S"
+    ],
+    "indicator.W": [
+      "fabric.W",
+      "sign.W"
+    ],
+    "leaf.E.L": [
+      "surround.E"
+    ],
+    "leaf.E.R": [
+      "surround.E"
+    ],
+    "leaf.S.L": [
+      "surround.S"
+    ],
+    "leaf.S.R": [
+      "surround.S"
+    ],
+    "leaf.W.L": [
+      "surround.W"
+    ],
+    "leaf.W.R": [
+      "surround.W"
+    ],
+    "pier.E.+2.03": [
+      "bearing.toe.E1",
+      "bond.E",
+      "dressed.base.E",
+      "porch.E"
+    ],
+    "pier.E.+4.63": [
+      "bearing.toe.E1",
+      "bond.E",
+      "dressed.base.E"
+    ],
+    "pier.E.+7.40": [
+      "bearing.toe.E1",
+      "bond.E",
+      "dressed.base.E"
+    ],
+    "pier.E.+9.52": [
+      "bearing.toe.E1",
+      "bond.E",
+      "dressed.base.E"
+    ],
+    "pier.E.-0.90": [
+      "bearing.toe.E0",
+      "bond.E",
+      "dressed.base.E",
+      "porch.E"
+    ],
+    "pier.E.-3.79": [
+      "bearing.toe.E0",
+      "bond.E",
+      "dressed.base.E"
+    ],
+    "pier.E.-6.51": [
+      "bearing.toe.E0",
+      "bond.E",
+      "dressed.base.E"
+    ],
+    "pier.E.-9.54": [
+      "bearing.toe.E0",
+      "bond.E",
+      "dressed.base.E"
+    ],
+    "pier.N.+2.02": [
+      "bearing.toe.N0",
+      "bond.N",
+      "dressed.base.N"
+    ],
+    "pier.N.+5.03": [
+      "bearing.toe.N0",
+      "bond.N",
+      "dressed.base.N"
+    ],
+    "pier.N.+8.89": [
+      "bearing.toe.N0",
+      "bond.N",
+      "dressed.base.N"
+    ],
+    "pier.N.-2.02": [
+      "bearing.toe.N0",
+      "bond.N",
+      "dressed.base.N"
+    ],
+    "pier.N.-5.03": [
+      "bearing.toe.N0",
+      "bond.N",
+      "dressed.base.N"
+    ],
+    "pier.N.-8.89": [
+      "bearing.toe.N0",
+      "bond.N",
+      "dressed.base.N"
+    ],
+    "pier.S.+1.45": [
+      "bearing.toe.S1",
+      "bond.S",
+      "dressed.base.S",
+      "gallery.beams",
+      "gallery.cover",
+      "gallery.pavement"
+    ],
+    "pier.S.+4.36": [
+      "bearing.toe.S1",
+      "bond.S",
+      "dressed.base.S"
+    ],
+    "pier.S.+6.98": [
+      "bearing.toe.S1",
+      "bond.S",
+      "dressed.base.S"
+    ],
+    "pier.S.-1.45": [
+      "bearing.toe.S0",
+      "bond.S",
+      "dressed.base.S",
+      "gallery.beams",
+      "gallery.cover",
+      "gallery.pavement"
+    ],
+    "pier.S.-4.36": [
+      "bearing.toe.S0",
+      "bond.S",
+      "dressed.base.S"
+    ],
+    "pier.S.-6.98": [
+      "bearing.toe.S0",
+      "bond.S",
+      "dressed.base.S"
+    ],
+    "pier.W.+2.53": [
+      "bearing.toe.W1",
+      "bond.W",
+      "dressed.base.W",
+      "porch.W"
+    ],
+    "pier.W.+5.31": [
+      "bearing.toe.W1",
+      "bond.W",
+      "dressed.base.W"
+    ],
+    "pier.W.+9.54": [
+      "bearing.toe.W1",
+      "bond.W",
+      "dressed.base.W"
+    ],
+    "pier.W.-0.82": [
+      "bearing.toe.W0",
+      "bond.W",
+      "dressed.base.W"
+    ],
+    "pier.W.-3.58": [
+      "bearing.toe.W0",
+      "bond.W",
+      "dressed.base.W"
+    ],
+    "pier.W.-6.43": [
+      "bearing.toe.W0",
+      "bond.W",
+      "dressed.base.W"
+    ],
+    "pier.W.-9.54": [
+      "bearing.toe.W0",
+      "bond.W",
+      "dressed.base.W"
+    ],
+    "porch.E": [
+      "bond.E",
+      "fabric.E",
+      "pier.E.+2.03",
+      "pier.E.-0.90",
+      "porch.lamp.E",
+      "surround.E"
+    ],
+    "porch.W": [
+      "bond.W",
+      "fabric.W",
+      "pier.W.+2.53",
+      "porch.lamp.W",
+      "surround.W"
+    ],
+    "porch.lamp.E": [
+      "porch.E"
+    ],
+    "porch.lamp.W": [
+      "porch.W"
+    ],
+    "rear.clock": [
+      "fabric.S"
+    ],
+    "ridge.long": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.E",
+      "roof.bed.W",
+      "tiles.E.35",
+      "tiles.W.35"
+    ],
+    "ridge.turn.+1.+1": [
+      "eave.soffit.E",
+      "eave.soffit.N",
+      "gable.N",
+      "roof.bed.E",
+      "roof.bed.N",
+      "tiles.E.00",
+      "tiles.N.00"
+    ],
+    "ridge.turn.+1.-1": [
+      "eave.soffit.E",
+      "eave.soffit.S",
+      "gable.S",
+      "roof.bed.E",
+      "roof.bed.S",
+      "tiles.E.00",
+      "tiles.S.00"
+    ],
+    "ridge.turn.-1.+1": [
+      "eave.soffit.N",
+      "eave.soffit.W",
+      "gable.N",
+      "roof.bed.N",
+      "roof.bed.W",
+      "tiles.N.00",
+      "tiles.W.00"
+    ],
+    "ridge.turn.-1.-1": [
+      "eave.soffit.S",
+      "eave.soffit.W",
+      "gable.S",
+      "roof.bed.S",
+      "roof.bed.W",
+      "tiles.S.00",
+      "tiles.W.00"
+    ],
+    "roof.bed.E": [
+      "eave.soffit.E",
+      "eave.soffit.N",
+      "eave.soffit.S",
+      "eave.south_shoulder",
+      "gable.N",
+      "gable.S",
+      "ridge.long",
+      "ridge.turn.+1.+1",
+      "ridge.turn.+1.-1",
+      "roof.bed.N",
+      "roof.bed.S",
+      "roof.bed.W",
+      "roof.purlins",
+      "tiles.E.00",
+      "tiles.E.05",
+      "tiles.E.10",
+      "tiles.E.15",
+      "tiles.E.20",
+      "tiles.E.25",
+      "tiles.E.30",
+      "tiles.E.35",
+      "tiles.N.00",
+      "tiles.S.00",
+      "tiles.W.35"
+    ],
+    "roof.bed.N": [
+      "eave.soffit.E",
+      "eave.soffit.N",
+      "eave.soffit.W",
+      "gable.N",
+      "ridge.turn.+1.+1",
+      "ridge.turn.-1.+1",
+      "roof.bed.E",
+      "roof.bed.W",
+      "tiles.E.00",
+      "tiles.N.00",
+      "tiles.W.00"
+    ],
+    "roof.bed.S": [
+      "eave.soffit.E",
+      "eave.soffit.S",
+      "eave.soffit.W",
+      "gable.S",
+      "ridge.turn.+1.-1",
+      "ridge.turn.-1.-1",
+      "roof.bed.E",
+      "roof.bed.W",
+      "tiles.E.00",
+      "tiles.S.00",
+      "tiles.W.00"
+    ],
+    "roof.bed.W": [
+      "eave.soffit.N",
+      "eave.soffit.S",
+      "eave.soffit.W",
+      "eave.south_shoulder",
+      "gable.N",
+      "gable.S",
+      "ridge.long",
+      "ridge.turn.-1.+1",
+      "ridge.turn.-1.-1",
+      "roof.bed.E",
+      "roof.bed.N",
+      "roof.bed.S",
+      "roof.purlins",
+      "tiles.E.35",
+      "tiles.N.00",
+      "tiles.S.00",
+      "tiles.W.00",
+      "tiles.W.05",
+      "tiles.W.10",
+      "tiles.W.15",
+      "tiles.W.20",
+      "tiles.W.25",
+      "tiles.W.30",
+      "tiles.W.35"
+    ],
+    "roof.purlins": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.E",
+      "roof.bed.W",
+      "truss.01",
+      "truss.02",
+      "truss.03",
+      "truss.04",
+      "truss.05",
+      "truss.06",
+      "truss.07",
+      "truss.08"
+    ],
+    "sash.E.01": [
+      "L1.lining.E",
+      "bond.E",
+      "fabric.E",
+      "sash.E.01.lights"
+    ],
+    "sash.E.01.lights": [
+      "sash.E.01"
+    ],
+    "sash.E.02": [
+      "L1.lining.E",
+      "bond.E",
+      "fabric.E",
+      "sash.E.02.lights"
+    ],
+    "sash.E.02.lights": [
+      "sash.E.02"
+    ],
+    "sash.E.03": [
+      "L1.lining.E",
+      "bond.E",
+      "fabric.E",
+      "sash.E.03.lights"
+    ],
+    "sash.E.03.lights": [
+      "sash.E.03"
+    ],
+    "sash.E.04": [
+      "L1.lining.E",
+      "bond.E",
+      "fabric.E",
+      "sash.E.04.lights"
+    ],
+    "sash.E.04.lights": [
+      "sash.E.04"
+    ],
+    "sash.E.05": [
+      "L1.lining.E",
+      "bond.E",
+      "fabric.E",
+      "sash.E.05.lights"
+    ],
+    "sash.E.05.lights": [
+      "sash.E.05"
+    ],
+    "sash.E.06": [
+      "L1.lining.E",
+      "bond.E",
+      "fabric.E",
+      "sash.E.06.lights"
+    ],
+    "sash.E.06.lights": [
+      "sash.E.06"
+    ],
+    "sash.N.01": [
+      "bond.N",
+      "fabric.N",
+      "sash.N.01.lights"
+    ],
+    "sash.N.01.lights": [
+      "sash.N.01"
+    ],
+    "sash.N.02": [
+      "bond.N",
+      "fabric.N",
+      "sash.N.02.lights"
+    ],
+    "sash.N.02.lights": [
+      "sash.N.02"
+    ],
+    "sash.S.01": [
+      "L1.lining.S",
+      "bond.S",
+      "fabric.S",
+      "sash.S.01.lights"
+    ],
+    "sash.S.01.lights": [
+      "sash.S.01"
+    ],
+    "sash.S.02": [
+      "L1.lining.S",
+      "bond.S",
+      "fabric.S",
+      "sash.S.02.lights"
+    ],
+    "sash.S.02.lights": [
+      "sash.S.02"
+    ],
+    "sash.S.03": [
+      "L1.lining.S",
+      "bond.S",
+      "fabric.S",
+      "sash.S.03.lights"
+    ],
+    "sash.S.03.lights": [
+      "sash.S.03"
+    ],
+    "sash.S.04": [
+      "L1.lining.S",
+      "bond.S",
+      "fabric.S",
+      "sash.S.04.lights"
+    ],
+    "sash.S.04.lights": [
+      "sash.S.04"
+    ],
+    "sash.W.01": [
+      "L1.lining.W",
+      "bond.W",
+      "fabric.W",
+      "sash.W.01.lights"
+    ],
+    "sash.W.01.lights": [
+      "sash.W.01"
+    ],
+    "sash.W.02": [
+      "L1.lining.W",
+      "bond.W",
+      "fabric.W",
+      "sash.W.02.lights"
+    ],
+    "sash.W.02.lights": [
+      "sash.W.02"
+    ],
+    "sash.W.03": [
+      "L1.lining.W",
+      "bond.W",
+      "fabric.W",
+      "sash.W.03.lights"
+    ],
+    "sash.W.03.lights": [
+      "sash.W.03"
+    ],
+    "sash.W.04": [
+      "L1.lining.W",
+      "bond.W",
+      "fabric.W",
+      "sash.W.04.lights"
+    ],
+    "sash.W.04.lights": [
+      "sash.W.04"
+    ],
+    "sash.W.05": [
+      "L1.lining.W",
+      "bond.W",
+      "fabric.W",
+      "sash.W.05.lights"
+    ],
+    "sash.W.05.lights": [
+      "sash.W.05"
+    ],
+    "sash.W.06": [
+      "L1.lining.W",
+      "bond.W",
+      "fabric.W",
+      "sash.W.06.lights"
+    ],
+    "sash.W.06.lights": [
+      "sash.W.06"
+    ],
+    "side.letters.E": [
+      "surround.E"
+    ],
+    "side.letters.S": [
+      "surround.S"
+    ],
+    "sign.E": [
+      "indicator.E"
+    ],
+    "sign.S": [
+      "indicator.S"
+    ],
+    "sign.W": [
+      "indicator.W"
+    ],
+    "south_east.granite.01": [
+      "south_east.granite.01.C-1",
+      "south_east.granite.01.C1",
+      "south_east.granite.02",
+      "south_east.granite.02.C-1",
+      "south_east.granite.02.C1"
+    ],
+    "south_east.granite.01.C-1": [
+      "grip.S-E",
+      "south_east.granite.01",
+      "south_east.granite.02",
+      "south_east.granite.02.C-1"
+    ],
+    "south_east.granite.01.C1": [
+      "grip.S-E",
+      "south_east.granite.01",
+      "south_east.granite.02",
+      "south_east.granite.02.C1"
+    ],
+    "south_east.granite.02": [
+      "south_east.granite.01",
+      "south_east.granite.01.C-1",
+      "south_east.granite.01.C1",
+      "south_east.granite.02.C-1",
+      "south_east.granite.02.C1",
+      "south_east.granite.03",
+      "south_east.granite.03.C-1",
+      "south_east.granite.03.C1"
+    ],
+    "south_east.granite.02.C-1": [
+      "south_east.granite.01",
+      "south_east.granite.01.C-1",
+      "south_east.granite.02",
+      "south_east.granite.03",
+      "south_east.granite.03.C-1"
+    ],
+    "south_east.granite.02.C1": [
+      "south_east.granite.01",
+      "south_east.granite.01.C1",
+      "south_east.granite.02",
+      "south_east.granite.03",
+      "south_east.granite.03.C1"
+    ],
+    "south_east.granite.03": [
+      "south_east.granite.02",
+      "south_east.granite.02.C-1",
+      "south_east.granite.02.C1",
+      "south_east.granite.03.C-1",
+      "south_east.granite.03.C1",
+      "south_east.granite.04",
+      "south_east.granite.04.C-1",
+      "south_east.granite.04.C1"
+    ],
+    "south_east.granite.03.C-1": [
+      "grip.S-E",
+      "south_east.granite.02",
+      "south_east.granite.02.C-1",
+      "south_east.granite.03",
+      "south_east.granite.04",
+      "south_east.granite.04.C-1"
+    ],
+    "south_east.granite.03.C1": [
+      "grip.S-E",
+      "south_east.granite.02",
+      "south_east.granite.02.C1",
+      "south_east.granite.03",
+      "south_east.granite.04",
+      "south_east.granite.04.C1"
+    ],
+    "south_east.granite.04": [
+      "gallery.pavement",
+      "south_east.granite.03",
+      "south_east.granite.03.C-1",
+      "south_east.granite.03.C1",
+      "south_east.granite.04.C-1",
+      "south_east.granite.04.C1"
+    ],
+    "south_east.granite.04.C-1": [
+      "gallery.pavement",
+      "grip.S-E",
+      "south_east.granite.03",
+      "south_east.granite.03.C-1",
+      "south_east.granite.04"
+    ],
+    "south_east.granite.04.C1": [
+      "gallery.pavement",
+      "grip.S-E",
+      "south_east.granite.03",
+      "south_east.granite.03.C1",
+      "south_east.granite.04"
+    ],
+    "south_west.granite.01": [
+      "south_west.granite.01.C-1",
+      "south_west.granite.01.C1",
+      "south_west.granite.02",
+      "south_west.granite.02.C-1",
+      "south_west.granite.02.C1"
+    ],
+    "south_west.granite.01.C-1": [
+      "grip.S-W",
+      "south_west.granite.01",
+      "south_west.granite.02",
+      "south_west.granite.02.C-1"
+    ],
+    "south_west.granite.01.C1": [
+      "grip.S-W",
+      "south_west.granite.01",
+      "south_west.granite.02",
+      "south_west.granite.02.C1"
+    ],
+    "south_west.granite.02": [
+      "south_west.granite.01",
+      "south_west.granite.01.C-1",
+      "south_west.granite.01.C1",
+      "south_west.granite.02.C-1",
+      "south_west.granite.02.C1",
+      "south_west.granite.03",
+      "south_west.granite.03.C-1",
+      "south_west.granite.03.C1"
+    ],
+    "south_west.granite.02.C-1": [
+      "south_west.granite.01",
+      "south_west.granite.01.C-1",
+      "south_west.granite.02",
+      "south_west.granite.03",
+      "south_west.granite.03.C-1"
+    ],
+    "south_west.granite.02.C1": [
+      "south_west.granite.01",
+      "south_west.granite.01.C1",
+      "south_west.granite.02",
+      "south_west.granite.03",
+      "south_west.granite.03.C1"
+    ],
+    "south_west.granite.03": [
+      "south_west.granite.02",
+      "south_west.granite.02.C-1",
+      "south_west.granite.02.C1",
+      "south_west.granite.03.C-1",
+      "south_west.granite.03.C1",
+      "south_west.granite.04",
+      "south_west.granite.04.C-1",
+      "south_west.granite.04.C1"
+    ],
+    "south_west.granite.03.C-1": [
+      "south_west.granite.02",
+      "south_west.granite.02.C-1",
+      "south_west.granite.03",
+      "south_west.granite.04",
+      "south_west.granite.04.C-1"
+    ],
+    "south_west.granite.03.C1": [
+      "south_west.granite.02",
+      "south_west.granite.02.C1",
+      "south_west.granite.03",
+      "south_west.granite.04",
+      "south_west.granite.04.C1"
+    ],
+    "south_west.granite.04": [
+      "south_west.granite.03",
+      "south_west.granite.03.C-1",
+      "south_west.granite.03.C1",
+      "south_west.granite.04.C-1",
+      "south_west.granite.04.C1",
+      "south_west.granite.05",
+      "south_west.granite.05.C-1",
+      "south_west.granite.05.C1"
+    ],
+    "south_west.granite.04.C-1": [
+      "grip.S-W",
+      "south_west.granite.03",
+      "south_west.granite.03.C-1",
+      "south_west.granite.04",
+      "south_west.granite.05",
+      "south_west.granite.05.C-1"
+    ],
+    "south_west.granite.04.C1": [
+      "grip.S-W",
+      "south_west.granite.03",
+      "south_west.granite.03.C1",
+      "south_west.granite.04",
+      "south_west.granite.05",
+      "south_west.granite.05.C1"
+    ],
+    "south_west.granite.05": [
+      "south_west.granite.04",
+      "south_west.granite.04.C-1",
+      "south_west.granite.04.C1",
+      "south_west.granite.05.C-1",
+      "south_west.granite.05.C1",
+      "south_west.granite.06",
+      "south_west.granite.06.C-1",
+      "south_west.granite.06.C1"
+    ],
+    "south_west.granite.05.C-1": [
+      "south_west.granite.04",
+      "south_west.granite.04.C-1",
+      "south_west.granite.05",
+      "south_west.granite.06",
+      "south_west.granite.06.C-1"
+    ],
+    "south_west.granite.05.C1": [
+      "south_west.granite.04",
+      "south_west.granite.04.C1",
+      "south_west.granite.05",
+      "south_west.granite.06",
+      "south_west.granite.06.C1"
+    ],
+    "south_west.granite.06": [
+      "gallery.pavement",
+      "south_west.granite.05",
+      "south_west.granite.05.C-1",
+      "south_west.granite.05.C1",
+      "south_west.granite.06.C-1",
+      "south_west.granite.06.C1"
+    ],
+    "south_west.granite.06.C-1": [
+      "gallery.pavement",
+      "grip.S-W",
+      "south_west.granite.05",
+      "south_west.granite.05.C-1",
+      "south_west.granite.06"
+    ],
+    "south_west.granite.06.C1": [
+      "gallery.pavement",
+      "grip.S-W",
+      "south_west.granite.05",
+      "south_west.granite.05.C1",
+      "south_west.granite.06"
+    ],
+    "speaker.+1": [
+      "fabric.N"
+    ],
+    "speaker.-1": [
+      "fabric.N"
+    ],
+    "stage.blackboard": [
+      "fabric.N",
+      "stage.chalk",
+      "stage.formula"
+    ],
+    "stage.chalk": [
+      "stage.blackboard"
+    ],
+    "stage.deck": [
+      "L1.lining.N",
+      "L1.slab",
+      "fabric.N",
+      "stage.halfstep.+1",
+      "stage.halfstep.-1",
+      "teaching.console"
+    ],
+    "stage.formula": [
+      "stage.blackboard"
+    ],
+    "stage.halfstep.+1": [
+      "L1.slab",
+      "stage.deck"
+    ],
+    "stage.halfstep.-1": [
+      "L1.slab",
+      "stage.deck"
+    ],
+    "stage.screen": [
+      "fabric.N"
+    ],
+    "surround.E": [
+      "bond.E",
+      "dressed.base.E",
+      "east.granite.06",
+      "fabric.E",
+      "leaf.E.L",
+      "leaf.E.R",
+      "porch.E",
+      "side.letters.E",
+      "threshold.E"
+    ],
+    "surround.S": [
+      "bond.S",
+      "dressed.base.S",
+      "fabric.S",
+      "gallery.pavement",
+      "leaf.S.L",
+      "leaf.S.R",
+      "side.letters.S",
+      "threshold.S"
+    ],
+    "surround.W": [
+      "bond.W",
+      "dressed.base.W",
+      "entry.letters",
+      "fabric.W",
+      "leaf.W.L",
+      "leaf.W.R",
+      "porch.W",
+      "threshold.W",
+      "west.granite.07"
+    ],
+    "teaching.av": [
+      "teaching.console"
+    ],
+    "teaching.console": [
+      "stage.deck",
+      "teaching.av"
+    ],
+    "teaching.projector": [
+      "L1.suspended.grid"
+    ],
+    "threshold.E": [
+      "L1.slab",
+      "bearing.bed",
+      "dressed.base.E",
+      "east.granite.06",
+      "fabric.E",
+      "surround.E"
+    ],
+    "threshold.S": [
+      "L1.slab",
+      "bearing.south",
+      "dressed.base.S",
+      "fabric.S",
+      "gallery.pavement",
+      "surround.S"
+    ],
+    "threshold.W": [
+      "L1.slab",
+      "bearing.bed",
+      "dressed.base.W",
+      "fabric.W",
+      "surround.W",
+      "west.granite.07"
+    ],
+    "tiles.E.00": [
+      "eave.soffit.E",
+      "eave.soffit.N",
+      "eave.soffit.S",
+      "gable.N",
+      "gable.S",
+      "ridge.turn.+1.+1",
+      "ridge.turn.+1.-1",
+      "roof.bed.E",
+      "roof.bed.N",
+      "roof.bed.S",
+      "tiles.N.00",
+      "tiles.S.00"
+    ],
+    "tiles.E.05": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.E"
+    ],
+    "tiles.E.10": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.E"
+    ],
+    "tiles.E.15": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.E"
+    ],
+    "tiles.E.20": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.E"
+    ],
+    "tiles.E.25": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.E"
+    ],
+    "tiles.E.30": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.E"
+    ],
+    "tiles.E.35": [
+      "gable.N",
+      "gable.S",
+      "ridge.long",
+      "roof.bed.E",
+      "roof.bed.W"
+    ],
+    "tiles.N.00": [
+      "eave.soffit.E",
+      "eave.soffit.N",
+      "eave.soffit.W",
+      "gable.N",
+      "ridge.turn.+1.+1",
+      "ridge.turn.-1.+1",
+      "roof.bed.E",
+      "roof.bed.N",
+      "roof.bed.W",
+      "tiles.E.00",
+      "tiles.W.00"
+    ],
+    "tiles.S.00": [
+      "eave.soffit.E",
+      "eave.soffit.S",
+      "eave.soffit.W",
+      "gable.S",
+      "ridge.turn.+1.-1",
+      "ridge.turn.-1.-1",
+      "roof.bed.E",
+      "roof.bed.S",
+      "roof.bed.W",
+      "tiles.E.00",
+      "tiles.W.00"
+    ],
+    "tiles.W.00": [
+      "eave.soffit.N",
+      "eave.soffit.S",
+      "eave.soffit.W",
+      "gable.N",
+      "gable.S",
+      "ridge.turn.-1.+1",
+      "ridge.turn.-1.-1",
+      "roof.bed.N",
+      "roof.bed.S",
+      "roof.bed.W",
+      "tiles.N.00",
+      "tiles.S.00"
+    ],
+    "tiles.W.05": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.W"
+    ],
+    "tiles.W.10": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.W"
+    ],
+    "tiles.W.15": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.W"
+    ],
+    "tiles.W.20": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.W"
+    ],
+    "tiles.W.25": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.W"
+    ],
+    "tiles.W.30": [
+      "gable.N",
+      "gable.S",
+      "roof.bed.W"
+    ],
+    "tiles.W.35": [
+      "gable.N",
+      "gable.S",
+      "ridge.long",
+      "roof.bed.E",
+      "roof.bed.W"
+    ],
+    "truss.01": [
+      "L1.suspended.grid",
+      "fabric.E",
+      "fabric.W",
+      "roof.purlins"
+    ],
+    "truss.02": [
+      "L1.suspended.grid",
+      "fabric.E",
+      "fabric.W",
+      "roof.purlins"
+    ],
+    "truss.03": [
+      "L1.suspended.grid",
+      "fabric.E",
+      "fabric.W",
+      "roof.purlins"
+    ],
+    "truss.04": [
+      "L1.suspended.grid",
+      "fabric.E",
+      "fabric.W",
+      "roof.purlins"
+    ],
+    "truss.05": [
+      "L1.suspended.grid",
+      "fabric.E",
+      "fabric.W",
+      "roof.purlins"
+    ],
+    "truss.06": [
+      "L1.suspended.grid",
+      "fabric.E",
+      "fabric.W",
+      "roof.purlins"
+    ],
+    "truss.07": [
+      "L1.suspended.grid",
+      "fabric.E",
+      "fabric.W",
+      "roof.purlins"
+    ],
+    "truss.08": [
+      "L1.suspended.grid",
+      "fabric.E",
+      "fabric.W",
+      "roof.purlins"
+    ],
+    "wallplate.E": [
+      "bond.shoulder.east",
+      "eave.soffit.E",
+      "eave.soffit.N",
+      "eave.south_shoulder",
+      "fabric.E",
+      "fabric.N",
+      "wallplate.N"
+    ],
+    "wallplate.N": [
+      "eave.soffit.E",
+      "eave.soffit.N",
+      "eave.soffit.W",
+      "fabric.N",
+      "wallplate.E",
+      "wallplate.W"
+    ],
+    "wallplate.S": [
+      "bond.shoulder.east",
+      "bond.shoulder.west",
+      "eave.soffit.S",
+      "fabric.S"
+    ],
+    "wallplate.W": [
+      "bond.shoulder.west",
+      "eave.soffit.N",
+      "eave.soffit.W",
+      "eave.south_shoulder",
+      "fabric.N",
+      "fabric.W",
+      "wallplate.N"
+    ],
+    "west.granite.01": [
+      "west.granite.01.C-1",
+      "west.granite.01.C1",
+      "west.granite.02",
+      "west.granite.02.C-1",
+      "west.granite.02.C1"
+    ],
+    "west.granite.01.C-1": [
+      "grip.W",
+      "west.granite.01",
+      "west.granite.02",
+      "west.granite.02.C-1"
+    ],
+    "west.granite.01.C1": [
+      "grip.W",
+      "west.granite.01",
+      "west.granite.02",
+      "west.granite.02.C1"
+    ],
+    "west.granite.02": [
+      "west.granite.01",
+      "west.granite.01.C-1",
+      "west.granite.01.C1",
+      "west.granite.02.C-1",
+      "west.granite.02.C1",
+      "west.granite.03",
+      "west.granite.03.C-1",
+      "west.granite.03.C1"
+    ],
+    "west.granite.02.C-1": [
+      "west.granite.01",
+      "west.granite.01.C-1",
+      "west.granite.02",
+      "west.granite.03",
+      "west.granite.03.C-1"
+    ],
+    "west.granite.02.C1": [
+      "west.granite.01",
+      "west.granite.01.C1",
+      "west.granite.02",
+      "west.granite.03",
+      "west.granite.03.C1"
+    ],
+    "west.granite.03": [
+      "west.granite.02",
+      "west.granite.02.C-1",
+      "west.granite.02.C1",
+      "west.granite.03.C-1",
+      "west.granite.03.C1",
+      "west.granite.04",
+      "west.granite.04.C-1",
+      "west.granite.04.C1"
+    ],
+    "west.granite.03.C-1": [
+      "grip.W",
+      "west.granite.02",
+      "west.granite.02.C-1",
+      "west.granite.03",
+      "west.granite.04",
+      "west.granite.04.C-1"
+    ],
+    "west.granite.03.C1": [
+      "grip.W",
+      "west.granite.02",
+      "west.granite.02.C1",
+      "west.granite.03",
+      "west.granite.04",
+      "west.granite.04.C1"
+    ],
+    "west.granite.04": [
+      "west.granite.03",
+      "west.granite.03.C-1",
+      "west.granite.03.C1",
+      "west.granite.04.C-1",
+      "west.granite.04.C1",
+      "west.granite.05",
+      "west.granite.05.C-1",
+      "west.granite.05.C1"
+    ],
+    "west.granite.04.C-1": [
+      "west.granite.03",
+      "west.granite.03.C-1",
+      "west.granite.04",
+      "west.granite.05",
+      "west.granite.05.C-1"
+    ],
+    "west.granite.04.C1": [
+      "west.granite.03",
+      "west.granite.03.C1",
+      "west.granite.04",
+      "west.granite.05",
+      "west.granite.05.C1"
+    ],
+    "west.granite.05": [
+      "west.granite.04",
+      "west.granite.04.C-1",
+      "west.granite.04.C1",
+      "west.granite.05.C-1",
+      "west.granite.05.C1",
+      "west.granite.06",
+      "west.granite.06.C-1",
+      "west.granite.06.C1"
+    ],
+    "west.granite.05.C-1": [
+      "grip.W",
+      "west.granite.04",
+      "west.granite.04.C-1",
+      "west.granite.05",
+      "west.granite.06",
+      "west.granite.06.C-1"
+    ],
+    "west.granite.05.C1": [
+      "grip.W",
+      "west.granite.04",
+      "west.granite.04.C1",
+      "west.granite.05",
+      "west.granite.06",
+      "west.granite.06.C1"
+    ],
+    "west.granite.06": [
+      "west.granite.05",
+      "west.granite.05.C-1",
+      "west.granite.05.C1",
+      "west.granite.06.C-1",
+      "west.granite.06.C1",
+      "west.granite.07",
+      "west.granite.07.out"
+    ],
+    "west.granite.06.C-1": [
+      "west.granite.05",
+      "west.granite.05.C-1",
+      "west.granite.06",
+      "west.granite.07",
+      "west.granite.07.out"
+    ],
+    "west.granite.06.C1": [
+      "west.granite.05",
+      "west.granite.05.C1",
+      "west.granite.06",
+      "west.granite.07"
+    ],
+    "west.granite.07": [
+      "bearing.bed",
+      "bearing.toe.W0",
+      "bearing.toe.W1",
+      "dressed.base.W",
+      "fabric.W",
+      "grip.W",
+      "surround.W",
+      "threshold.W",
+      "west.granite.06",
+      "west.granite.06.C-1",
+      "west.granite.06.C1",
+      "west.granite.07.out"
+    ],
+    "west.granite.07.out": [
+      "grip.W",
+      "west.granite.06",
+      "west.granite.06.C-1",
+      "west.granite.07"
+    ]
+  }
+}

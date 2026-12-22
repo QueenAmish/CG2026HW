@@ -1,0 +1,1793 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000001",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000001",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000001-R001",
+  "proposal_geometry_revision": "302-EGYM-R01",
+  "approval_state": "待主审预审，无生产网格",
+  "project_coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "axis_anchor_xy_m": [
+    323.0,
+    -66.9
+  ],
+  "axis_rotation_from_east_deg": 1.22,
+  "position_uncertainty_m": 2.0,
+  "transform": "XY = anchor + u·Uhat + v·Vhat，u近东、v近北。地貌高程采用V01显示参考。",
+  "frozen_sources": [
+    "SRC/osm_v01/way/262345161",
+    "SYSU-SC-DRAFT-GEOM-000001-R001",
+    "V01/校园显示地形"
+  ],
+  "outline_metrics": {
+    "frozen_plan_area_m2": 2272.124,
+    "candidate_wall_area_m2": 2023.301,
+    "plan_intersection_m2": 1893.761,
+    "frozen_only_m2": 378.362,
+    "proposal_only_m2": 129.54,
+    "overlap_iou": 0.7885,
+    "frozen_roof_z_m": 34.55183278389174,
+    "frozen_bounds_m": [
+      289.3704,
+      -85.9294,
+      352.8512,
+      -47.1443
+    ],
+    "candidate_bounds_m": [
+      292.5279,
+      -82.9884,
+      353.4721,
+      -43.1586
+    ]
+  },
+  "proposal_wall_outline_uv_m": [
+    [
+      -30.15,
+      -15.45
+    ],
+    [
+      30.15,
+      -15.45
+    ],
+    [
+      30.15,
+      15.45
+    ],
+    [
+      12.89,
+      15.45
+    ],
+    [
+      12.89,
+      17.15
+    ],
+    [
+      8.77,
+      17.15
+    ],
+    [
+      8.77,
+      23.56
+    ],
+    [
+      -9.25,
+      23.56
+    ],
+    [
+      -9.25,
+      17.15
+    ],
+    [
+      -13.3,
+      17.15
+    ],
+    [
+      -13.3,
+      15.45
+    ],
+    [
+      -30.15,
+      15.45
+    ]
+  ],
+  "proposed_wall_outline_xy_m": [
+    [
+      293.18579,
+      -82.98843
+    ],
+    [
+      353.47212,
+      -81.70456
+    ],
+    [
+      352.81421,
+      -50.81157
+    ],
+    [
+      335.55813,
+      -51.17906
+    ],
+    [
+      335.52193,
+      -49.47944
+    ],
+    [
+      331.40286,
+      -49.56716
+    ],
+    [
+      331.26639,
+      -43.15862
+    ],
+    [
+      313.25047,
+      -43.54229
+    ],
+    [
+      313.38695,
+      -49.95083
+    ],
+    [
+      309.33787,
+      -50.03706
+    ],
+    [
+      309.37406,
+      -51.73668
+    ],
+    [
+      292.52788,
+      -52.09544
+    ],
+    [
+      293.18579,
+      -82.98843
+    ]
+  ],
+  "source_dimensions": {
+    "estimated_scale_m_per_pdf_pt": 0.10745088,
+    "official_drawing_calibration": {
+      "dimension_pt": [
+        760.36,
+        880.48
+      ],
+      "dimension_value_mm": 12907,
+      "feature": "南圆草坪标注"
+    },
+    "principal_wall_dimensions_m": [
+      36.38,
+      30.9
+    ],
+    "rectangular_hull_dimensions_m": [
+      60.3,
+      30.9
+    ],
+    "west_wing_width_m": 11.96,
+    "east_wing_width_m": 11.96,
+    "north_body_projection_m": 8.11,
+    "north_body_width_m": 18.02,
+    "north_neck_width_m": 26.19,
+    "south_island_world_anchor_xy_m": [
+      323.087,
+      -100.016
+    ],
+    "cad_island_to_main_center_m": 35.3,
+    "ortho_island_to_main_center_m": 33.76,
+    "ortho_roof_center_xy_m": [
+      323.106,
+      -66.258
+    ],
+    "ortho_east_tennis_fence_xy_m": [
+      363.466,
+      -80.52
+    ],
+    "ortho_outer_SW_SE_NE_NW_xy_m": [
+      [
+        293.247,
+        -81.625
+      ],
+      [
+        353.02,
+        -80.548
+      ],
+      [
+        352.676,
+        -49.939
+      ],
+      [
+        291.657,
+        -50.489
+      ]
+    ],
+    "original_drawing_height_datum": null,
+    "ground_design_datum_note": "施工图点标高看相对关系，测量基准待查。所列Z为V01工程显示目标。"
+  },
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 16.6,
+      "state": "inferred",
+      "spaces": "通高馆地坪、侧翼底层、北侧副翼",
+      "source_ids": [
+        "CAD-24",
+        "FAC-PORT24",
+        "INT-26-V",
+        "FZ-V01"
+      ]
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 20.2,
+      "state": "inferred",
+      "spaces": "两翼二层及各自梯厅",
+      "source_ids": [
+        "CAD-24",
+        "INT-26-PP",
+        "USE-SPORT"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L1-HALL",
+      "level": "L1",
+      "name": "排球／多功能主厅",
+      "use": "multi_sport",
+      "uv_box_m": [
+        -17.93,
+        17.93,
+        -15.11,
+        15.11
+      ],
+      "use_state": "documented",
+      "location_state": "photo_estimated",
+      "source_ids": [
+        "INT-25-V",
+        "INT-25-W",
+        "INT-26-V"
+      ],
+      "fixture_plan": [
+        "两片18×9场线、球网网柱、防撞包、裁判梯椅",
+        "可调篮架、看球活动椅、长凳、计分器",
+        "带两段材质的吊帘、上架钢索、屋架、照明",
+        "运球篮、器材架、墙面软包、席旁通道"
+      ],
+      "doors_uv_m": [
+        [
+          -18.19,
+          -11.63,
+          2.15
+        ],
+        [
+          18.19,
+          -11.65,
+          2.3
+        ],
+        [
+          -18.19,
+          7.3,
+          1.85
+        ],
+        [
+          18.19,
+          7.73,
+          1.85
+        ],
+        [
+          0,
+          15.45,
+          2.3
+        ]
+      ]
+    },
+    {
+      "id": "L1-E-FOY",
+      "level": "L1",
+      "name": "东门厅／验卡服务",
+      "use": "lobby",
+      "uv_box_m": [
+        18.19,
+        29.84,
+        -15.11,
+        -9.43
+      ],
+      "use_state": "documented",
+      "location_state": "inferred",
+      "source_ids": [
+        "USE-DESK",
+        "FAC-PORT24",
+        "FAC-HIST"
+      ],
+      "fixture_plan": [
+        "刷卡闸旁开放通行位、短柜台、坐凳与告示栏"
+      ],
+      "doors_uv_m": [
+        [
+          22.0,
+          -15.45,
+          2.72
+        ]
+      ]
+    },
+    {
+      "id": "L1-E-LINK",
+      "level": "L1",
+      "name": "东翼走廊",
+      "use": "circulation",
+      "uv_box_m": [
+        18.19,
+        21.12,
+        -9.43,
+        15.04
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "门牌、消防器箱、扶手与短候场凳"
+      ]
+    },
+    {
+      "id": "L1-E-STAIR",
+      "level": "L1",
+      "name": "东内梯",
+      "use": "circulation",
+      "uv_box_m": [
+        21.12,
+        29.84,
+        -9.43,
+        -4.22
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "CAD-24",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "折返楼梯、平台、扶手"
+      ],
+      "doors_uv_m": [
+        [
+          21.12,
+          -6.83,
+          1.3
+        ]
+      ]
+    },
+    {
+      "id": "L1-E-KIT",
+      "level": "L1",
+      "name": "东体育器材库",
+      "use": "storage",
+      "uv_box_m": [
+        21.12,
+        29.84,
+        -4.22,
+        2.04
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "INT-26-V",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "排球车、壁架、叠垫及网杆收纳"
+      ],
+      "doors_uv_m": [
+        [
+          21.12,
+          -1.02,
+          1.38
+        ]
+      ]
+    },
+    {
+      "id": "L1-E-LOCK",
+      "level": "L1",
+      "name": "东更衣间",
+      "use": "changing",
+      "uv_box_m": [
+        21.12,
+        29.84,
+        2.04,
+        8.43
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "更衣柜、洗手盆、长椅、隔帘和入口挡屏"
+      ],
+      "doors_uv_m": [
+        [
+          21.12,
+          4.77,
+          1.24
+        ]
+      ]
+    },
+    {
+      "id": "L1-E-WC",
+      "level": "L1",
+      "name": "东卫生间",
+      "use": "restroom",
+      "uv_box_m": [
+        21.12,
+        29.84,
+        8.43,
+        15.04
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "隔间含侧向净空、洁具、低位抓杆、盥洗台"
+      ],
+      "doors_uv_m": [
+        [
+          21.12,
+          11.32,
+          1.32
+        ]
+      ]
+    },
+    {
+      "id": "L1-W-FOY",
+      "level": "L1",
+      "name": "西门厅",
+      "use": "lobby",
+      "uv_box_m": [
+        -29.8,
+        -18.19,
+        -15.11,
+        -9.64
+      ],
+      "use_state": "photo_estimated",
+      "location_state": "inferred",
+      "source_ids": [
+        "FAC-HIST",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "候场凳、鞋架、馆务告示、球包暂存格"
+      ],
+      "doors_uv_m": [
+        [
+          -22.03,
+          -15.45,
+          2.56
+        ]
+      ]
+    },
+    {
+      "id": "L1-W-LINK",
+      "level": "L1",
+      "name": "西翼走廊",
+      "use": "circulation",
+      "uv_box_m": [
+        -21.16,
+        -18.19,
+        -9.64,
+        15.04
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "门牌、消防器箱及扶手"
+      ]
+    },
+    {
+      "id": "L1-W-STAIR",
+      "level": "L1",
+      "name": "西内梯",
+      "use": "circulation",
+      "uv_box_m": [
+        -29.8,
+        -21.16,
+        -9.64,
+        -4.32
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "CAD-24",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "折返楼梯、平台、扶手"
+      ],
+      "doors_uv_m": [
+        [
+          -21.16,
+          -6.76,
+          1.3
+        ]
+      ]
+    },
+    {
+      "id": "L1-W-KIT",
+      "level": "L1",
+      "name": "西训练器材间",
+      "use": "storage",
+      "uv_box_m": [
+        -29.8,
+        -21.16,
+        -4.32,
+        3.04
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "INT-25-W",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "软垫小车、折叠椅车、分格墙架"
+      ],
+      "doors_uv_m": [
+        [
+          -21.16,
+          -0.46,
+          1.38
+        ]
+      ]
+    },
+    {
+      "id": "L1-W-AID",
+      "level": "L1",
+      "name": "准备及急救间",
+      "use": "service",
+      "uv_box_m": [
+        -29.8,
+        -21.16,
+        3.04,
+        8.42
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "诊查床、柜、凳、洗手池与开放通道"
+      ],
+      "doors_uv_m": [
+        [
+          -21.16,
+          5.83,
+          1.19
+        ]
+      ]
+    },
+    {
+      "id": "L1-W-WC",
+      "level": "L1",
+      "name": "西卫生间",
+      "use": "restroom",
+      "uv_box_m": [
+        -29.8,
+        -21.16,
+        8.42,
+        15.04
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "洁具、分隔、盥洗台和小置物架"
+      ],
+      "doors_uv_m": [
+        [
+          -21.16,
+          11.81,
+          1.28
+        ]
+      ]
+    },
+    {
+      "id": "L1-B-PASS",
+      "level": "L1",
+      "name": "北连廊与副楼通道",
+      "use": "circulation",
+      "uv_box_m": [
+        -2.86,
+        2.65,
+        15.44,
+        23.14
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "CAD-24",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "清楚的后勤人行口、门斗、轮式器材停靠标线"
+      ],
+      "doors_uv_m": [
+        [
+          0,
+          23.56,
+          1.74
+        ]
+      ]
+    },
+    {
+      "id": "L1-B-WORK",
+      "level": "L1",
+      "name": "副楼器材整理间",
+      "use": "service",
+      "uv_box_m": [
+        -8.92,
+        -2.86,
+        17.13,
+        23.14
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "CAD-24",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "靠墙工具板、修整台、器材架"
+      ],
+      "doors_uv_m": [
+        [
+          -2.86,
+          20.03,
+          1.24
+        ]
+      ]
+    },
+    {
+      "id": "L1-B-MEP",
+      "level": "L1",
+      "name": "副楼设备间",
+      "use": "equipment",
+      "uv_box_m": [
+        2.65,
+        8.44,
+        17.13,
+        23.14
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "REPAIR-24",
+        "CAD-24",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "通风机、低柜、成组管道与基础"
+      ],
+      "doors_uv_m": [
+        [
+          2.65,
+          20.48,
+          1.2
+        ]
+      ]
+    },
+    {
+      "id": "L2-E-STAIR",
+      "level": "L2",
+      "name": "东梯间和前室",
+      "use": "circulation",
+      "uv_box_m": [
+        18.19,
+        29.84,
+        -9.43,
+        -4.22
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "楼梯上平台、双向栏杆、门边窗"
+      ],
+      "doors_uv_m": [
+        [
+          30.15,
+          -6.84,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "L2-E-PP",
+      "level": "L2",
+      "name": "乒乓球室",
+      "use": "table_tennis",
+      "uv_box_m": [
+        18.19,
+        29.84,
+        -4.22,
+        15.04
+      ],
+      "use_state": "documented",
+      "location_state": "inferred",
+      "source_ids": [
+        "INT-26-PP",
+        "INT-16-PP"
+      ],
+      "fixture_plan": [
+        "六张同列训练桌、墙边备用折叠桌和挡板",
+        "长窗低边、对墙高窗、垂帘、柱间长凳、立式空调与计分板"
+      ],
+      "doors_uv_m": [
+        [
+          22.06,
+          -4.22,
+          1.63
+        ]
+      ]
+    },
+    {
+      "id": "L2-E-STORE",
+      "level": "L2",
+      "name": "乒乓器具与指导室",
+      "use": "training_support",
+      "uv_box_m": [
+        18.19,
+        29.84,
+        -15.11,
+        -9.43
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "INT-26-PP",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "球筐、备用挡板、指导桌椅和置物架"
+      ],
+      "doors_uv_m": [
+        [
+          22.17,
+          -9.43,
+          1.28
+        ]
+      ]
+    },
+    {
+      "id": "L2-W-STAIR",
+      "level": "L2",
+      "name": "西梯间和前室",
+      "use": "circulation",
+      "uv_box_m": [
+        -29.8,
+        -18.19,
+        -9.64,
+        -4.32
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "楼梯上平台、双向栏杆、门边窗"
+      ],
+      "doors_uv_m": [
+        [
+          -30.15,
+          -6.86,
+          1.7
+        ]
+      ]
+    },
+    {
+      "id": "L2-W-FLEX",
+      "level": "L2",
+      "name": "击剑与综合训练室",
+      "use": "training",
+      "uv_box_m": [
+        -29.8,
+        -18.19,
+        -4.32,
+        15.04
+      ],
+      "use_state": "documented",
+      "location_state": "inferred",
+      "source_ids": [
+        "USE-SPORT",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "一条14米训练剑道、练习靶、佩剑架、护具柜、墙镜和可收训练凳"
+      ],
+      "doors_uv_m": [
+        [
+          -22.42,
+          -4.32,
+          1.63
+        ]
+      ]
+    },
+    {
+      "id": "L2-W-WARM",
+      "level": "L2",
+      "name": "热身和教具间",
+      "use": "training_support",
+      "uv_box_m": [
+        -29.8,
+        -18.19,
+        -15.11,
+        -9.64
+      ],
+      "use_state": "inferred",
+      "location_state": "inferred",
+      "source_ids": [
+        "USE-SPORT",
+        "NEW-PLAN"
+      ],
+      "fixture_plan": [
+        "压腿杆、软垫架、带靠背椅和储物台"
+      ],
+      "doors_uv_m": [
+        [
+          -22.53,
+          -9.64,
+          1.28
+        ]
+      ]
+    }
+  ],
+  "volume_roofs": {
+    "principal": {
+      "id": "A-ROOF",
+      "uv_box_m": [
+        -18.87,
+        18.87,
+        -15.7,
+        15.7
+      ],
+      "eaves_z_m": 28.46,
+      "ridge_z_m": 29.53,
+      "ridge_v_m": 0.1,
+      "fascia_bottom_z_m": 26.73,
+      "clear_truss_bottom_z_m": 25.93,
+      "state": "photo_estimated",
+      "source_ids": [
+        "ORTHO-G",
+        "AIR-21",
+        "FAC-S24",
+        "INT-26-V"
+      ]
+    },
+    "west": {
+      "id": "A2-W-ROOF",
+      "uv_box_m": [
+        -30.3,
+        -18.19,
+        -15.57,
+        15.58
+      ],
+      "deck_z_m": 25.56,
+      "parapet_z_m": 25.94,
+      "state": "photo_estimated",
+      "source_ids": [
+        "CAD-24",
+        "ORTHO-G",
+        "FAC-HIST"
+      ]
+    },
+    "east": {
+      "id": "A2-E-ROOF",
+      "uv_box_m": [
+        18.19,
+        30.3,
+        -15.57,
+        15.58
+      ],
+      "deck_z_m": 25.49,
+      "parapet_z_m": 25.88,
+      "state": "photo_estimated",
+      "source_ids": [
+        "CAD-24",
+        "ORTHO-G",
+        "FAC-HIST"
+      ]
+    },
+    "north": {
+      "id": "B-ROOF",
+      "polygon_uv_m": [
+        [
+          -13.3,
+          15.42
+        ],
+        [
+          12.89,
+          15.42
+        ],
+        [
+          12.89,
+          17.15
+        ],
+        [
+          8.77,
+          17.15
+        ],
+        [
+          8.77,
+          23.56
+        ],
+        [
+          -9.25,
+          23.56
+        ],
+        [
+          -9.25,
+          17.15
+        ],
+        [
+          -13.3,
+          17.15
+        ]
+      ],
+      "deck_z_m": 20.23,
+      "parapet_z_m": 20.6,
+      "state": "inferred",
+      "source_ids": [
+        "CAD-24",
+        "REPAIR-24"
+      ]
+    }
+  },
+  "facades": {
+    "south": {
+      "axis": "u",
+      "main_waterline_m": 16.5,
+      "piers_m": [
+        -12.18,
+        -6.09,
+        0.0,
+        6.09,
+        12.18
+      ],
+      "main_window_spans_m": [
+        [
+          -17.83,
+          -12.61
+        ],
+        [
+          -11.74,
+          -6.52
+        ],
+        [
+          -5.65,
+          -0.44
+        ],
+        [
+          0.44,
+          5.65
+        ],
+        [
+          6.52,
+          11.74
+        ],
+        [
+          12.61,
+          17.83
+        ]
+      ],
+      "main_window_z_m": [
+        24.03,
+        24.96
+      ],
+      "main_window_panes": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "plaques_uvz": [
+        [
+          0,
+          -15.64,
+          22.14
+        ]
+      ],
+      "canopy_spans_m": [
+        [
+          -24.63,
+          -19.46
+        ],
+        [
+          19.54,
+          24.52
+        ]
+      ],
+      "canopy_z_m": [
+        19.22,
+        19.86
+      ],
+      "mid_wing_windows_m": [
+        [
+          -29.72,
+          -25.0
+        ],
+        [
+          -24.58,
+          -18.92
+        ],
+        [
+          18.9,
+          23.8
+        ],
+        [
+          24.14,
+          29.7
+        ]
+      ],
+      "wing_headers_z_m": [
+        18.79,
+        22.87,
+        24.88
+      ],
+      "state": "photo_estimated",
+      "source_ids": [
+        "FAC-S24",
+        "FAC-PORT24",
+        "FAC-HIST"
+      ],
+      "details": "主馆砖立肋上斜收靠檐帽，开实横洞与横竖框，深竖缝金属檐帽与下檐排水口分件。双石门罩有方柱、梁、退缩玻璃门及短阶。"
+    },
+    "east": {
+      "axis": "v",
+      "breaks_m": [
+        -15.45,
+        -10.02,
+        -4.1,
+        0.68,
+        6.95,
+        11.2,
+        15.45
+      ],
+      "main_L2_spans": [
+        [
+          -14.67,
+          -10.16
+        ],
+        [
+          -4.0,
+          0.54
+        ],
+        [
+          0.88,
+          6.68
+        ],
+        [
+          7.24,
+          10.94
+        ],
+        [
+          11.48,
+          14.93
+        ]
+      ],
+      "doors_L2_m": [
+        -6.86
+      ],
+      "wing_headers_z_m": [
+        18.68,
+        22.84,
+        24.67
+      ],
+      "state": "inferred",
+      "source_ids": [
+        "CAD-24",
+        "ORTHO-G",
+        "AIR-21",
+        "FAC-HIST",
+        "NEW-PLAN"
+      ],
+      "details": "东户外球场侧窄路、独立外梯和两处屋顶较亮小区。按南东返角裁切砖墙、石勒脚、二层窗带，外梯平台处改实门。"
+    },
+    "north": {
+      "axis": "u",
+      "structure_bounds_m": [
+        -30.15,
+        -18.19,
+        -13.3,
+        -9.25,
+        8.77,
+        12.89,
+        18.19,
+        30.15
+      ],
+      "high_windows_m": [
+        [
+          -17.68,
+          -12.69
+        ],
+        [
+          -11.7,
+          -6.61
+        ],
+        [
+          -5.52,
+          -0.46
+        ],
+        [
+          0.46,
+          5.49
+        ],
+        [
+          6.64,
+          11.6
+        ],
+        [
+          12.66,
+          17.65
+        ]
+      ],
+      "high_window_z_m": [
+        24.15,
+        24.97
+      ],
+      "wing_headers_z_m": [
+        18.62,
+        22.72,
+        24.79
+      ],
+      "state": "inferred",
+      "source_ids": [
+        "CAD-24",
+        "AIR-21",
+        "INT-26-V",
+        "NEW-PLAN"
+      ],
+      "details": "北中B转角、两处短肩与同源矮屋顶单独建；岭南路侧接地同时表示高差及门。主厅高窗为屋架、通风与照片槽窗联合推定。"
+    },
+    "west": {
+      "axis": "v",
+      "breaks_m": [
+        -15.45,
+        -10.22,
+        -4.17,
+        2.48,
+        8.72,
+        12.64,
+        15.45
+      ],
+      "main_L2_spans": [
+        [
+          -14.61,
+          -10.31
+        ],
+        [
+          -4.04,
+          2.31
+        ],
+        [
+          2.62,
+          8.53
+        ],
+        [
+          9.08,
+          12.48
+        ],
+        [
+          12.86,
+          14.83
+        ]
+      ],
+      "doors_L2_m": [
+        -6.79
+      ],
+      "wing_headers_z_m": [
+        18.71,
+        22.81,
+        24.54
+      ],
+      "state": "inferred",
+      "source_ids": [
+        "CAD-24",
+        "ORTHO-G",
+        "AIR-24",
+        "FAC-HIST",
+        "NEW-PLAN"
+      ],
+      "details": "西折梯与建筑外门由施工图方向约束；在高侧留独立墙脚、勒脚、墙带、外梯侧墙和靠307的挡土交接。西立面近地细部暂用照片可见同馆返转做法。"
+    }
+  },
+  "stairs": [
+    {
+      "id": "L1-ENTRY-E",
+      "from_level": "SITE",
+      "to_level": "L1",
+      "label": "东门罩正面主入馆",
+      "uv_box_m": [
+        19.62,
+        24.41,
+        -19.02,
+        -15.44
+      ],
+      "nearby_door_y": -15.45,
+      "rise_m": 0.7,
+      "treads": 4,
+      "source_ids": [
+        "FAC-PORT24",
+        "FAC-HIST"
+      ]
+    },
+    {
+      "id": "L1-ENTRY-W",
+      "from_level": "SITE",
+      "to_level": "L1",
+      "label": "西门罩短阶",
+      "uv_box_m": [
+        -24.51,
+        -19.53,
+        -18.76,
+        -15.44
+      ],
+      "rise_m": 0.59,
+      "treads": 4,
+      "source_ids": [
+        "FAC-HIST",
+        "CAD-24"
+      ]
+    },
+    {
+      "id": "L2-STAIR-E",
+      "from_level": "L1",
+      "to_level": "L2",
+      "label": "东翼室内折梯",
+      "uv_box_m": [
+        23.53,
+        29.55,
+        -9.22,
+        -4.44
+      ],
+      "rise_m": 3.6,
+      "treads": 22,
+      "source_ids": [
+        "NEW-PLAN"
+      ]
+    },
+    {
+      "id": "L2-STAIR-W",
+      "from_level": "L1",
+      "to_level": "L2",
+      "label": "西翼室内折梯",
+      "uv_box_m": [
+        -29.51,
+        -23.08,
+        -9.45,
+        -4.54
+      ],
+      "rise_m": 3.6,
+      "treads": 22,
+      "source_ids": [
+        "NEW-PLAN"
+      ]
+    },
+    {
+      "id": "L2-EXT-E",
+      "from_level": "SITE",
+      "to_level": "L2",
+      "label": "东侧折返外梯",
+      "uv_box_m": [
+        30.15,
+        37.95,
+        -9.64,
+        -4.1
+      ],
+      "rise_m": 4.23,
+      "treads": 24,
+      "source_ids": [
+        "CAD-24",
+        "ORTHO-G"
+      ]
+    },
+    {
+      "id": "L2-EXT-W",
+      "from_level": "SITE",
+      "to_level": "L2",
+      "label": "西侧折返外梯",
+      "uv_box_m": [
+        -38.08,
+        -30.15,
+        -9.38,
+        -4.16
+      ],
+      "rise_m": 4.05,
+      "treads": 24,
+      "source_ids": [
+        "CAD-24",
+        "ORTHO-G"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "STREET-TO-A",
+      "name": "康乐路经圆草坪东环到东门厅和主场",
+      "end_level": "L1",
+      "uv": [
+        [
+          7.0,
+          -45.8
+        ],
+        [
+          8.7,
+          -35.5
+        ],
+        [
+          9.2,
+          -26.0
+        ],
+        [
+          22.0,
+          -22.0
+        ],
+        [
+          22.0,
+          -19.1
+        ],
+        [
+          22.0,
+          -15.45
+        ],
+        [
+          22.0,
+          -11.65
+        ],
+        [
+          17.0,
+          -11.65
+        ],
+        [
+          15.3,
+          -8.1
+        ]
+      ],
+      "rise": "东门短台阶+东邻同平台缓坡"
+    },
+    {
+      "id": "STREET-TO-E2",
+      "name": "东门厅经东内梯到二层乒乓室",
+      "end_level": "L2",
+      "uv": [
+        [
+          22,
+          -15.0
+        ],
+        [
+          19.7,
+          -11.6
+        ],
+        [
+          19.7,
+          -6.7
+        ],
+        [
+          23.8,
+          -6.7
+        ],
+        [
+          26.2,
+          -6.65
+        ],
+        [
+          24.0,
+          -4.2
+        ],
+        [
+          22.06,
+          -3.0
+        ],
+        [
+          22.14,
+          3.7
+        ]
+      ],
+      "rise": "室内双跑，图线用楼梯中心表示"
+    },
+    {
+      "id": "STREET-TO-W2",
+      "name": "西门厅经西内梯到二层训练室",
+      "end_level": "L2",
+      "uv": [
+        [
+          -22.0,
+          -20.0
+        ],
+        [
+          -22.0,
+          -15.0
+        ],
+        [
+          -19.4,
+          -11.5
+        ],
+        [
+          -19.5,
+          -6.75
+        ],
+        [
+          -23.0,
+          -6.75
+        ],
+        [
+          -26.9,
+          -6.8
+        ],
+        [
+          -23.9,
+          -4.38
+        ],
+        [
+          -22.42,
+          -3.0
+        ],
+        [
+          -22.2,
+          3.8
+        ]
+      ],
+      "rise": "西内梯和外梯两处分立"
+    },
+    {
+      "id": "STREET-N-B",
+      "name": "北侧步道经副翼连廊到主厅",
+      "end_level": "L1",
+      "uv": [
+        [
+          10.0,
+          36.5
+        ],
+        [
+          12.6,
+          29.1
+        ],
+        [
+          6.8,
+          25.5
+        ],
+        [
+          0.0,
+          24.3
+        ],
+        [
+          0.0,
+          22.9
+        ],
+        [
+          0.0,
+          15.04
+        ]
+      ],
+      "rise": "北工作入口，外墙挡土沟避让"
+    }
+  ],
+  "hall_program": {
+    "primary_use": "排球教学训练、竞赛和馆内武术活动",
+    "clear_bounds_uv_m": [
+      -17.93,
+      17.93,
+      -15.11,
+      15.11
+    ],
+    "volleyball_rects_uv_m": [
+      [
+        -13.26,
+        -4.26,
+        -9.0,
+        9.0
+      ],
+      [
+        4.26,
+        13.26,
+        -9.0,
+        9.0
+      ]
+    ],
+    "divider_at_u_m": 0.0,
+    "divider_gap_m_each_end": 2.5,
+    "divider_cloth_approx_height_m": 7.3,
+    "divider_net_approx_height_m": 2.0,
+    "viewing_fitout": "地坪同高边带的活动椅、长凳和通道，拟表达无连续固定看台的训练布局。活动席数属模型制式，实际容量留空。",
+    "fixed_bowl_seats_documented": null,
+    "proposed_fixed_bowl_mesh_count": 0,
+    "current_verified_capacity": null,
+    "night_photo_table_centres_uv_m": [
+      [
+        24.85,
+        -2.15
+      ],
+      [
+        24.85,
+        0.6
+      ],
+      [
+        24.85,
+        3.35
+      ],
+      [
+        24.85,
+        6.1
+      ],
+      [
+        24.85,
+        8.85
+      ],
+      [
+        24.85,
+        11.6
+      ]
+    ],
+    "table_count_state": "photo_estimated model study count"
+  },
+  "site": {
+    "points": [
+      {
+        "name": "NW墙脚",
+        "uv_m": [
+          -30.35,
+          14.95
+        ],
+        "xy_m": [
+          292.3386,
+          -52.5996
+        ],
+        "frozen_z_m": 18.8268,
+        "candidate_display_z_m": 16.22,
+        "state": "inferred"
+      },
+      {
+        "name": "NE墙脚",
+        "uv_m": [
+          30.36,
+          14.95
+        ],
+        "xy_m": [
+          353.0348,
+          -51.307
+        ],
+        "frozen_z_m": 15.733,
+        "candidate_display_z_m": 16.03,
+        "state": "inferred"
+      },
+      {
+        "name": "SW墙脚",
+        "uv_m": [
+          -30.37,
+          -15.21
+        ],
+        "xy_m": [
+          292.9607,
+          -82.7532
+        ],
+        "frozen_z_m": 17.9526,
+        "candidate_display_z_m": 16.1,
+        "state": "inferred"
+      },
+      {
+        "name": "SE墙脚",
+        "uv_m": [
+          30.37,
+          -15.21
+        ],
+        "xy_m": [
+          353.687,
+          -81.4599
+        ],
+        "frozen_z_m": 15.4404,
+        "candidate_display_z_m": 15.95,
+        "state": "inferred"
+      },
+      {
+        "name": "南双门东入口足点",
+        "uv_m": [
+          22.0,
+          -19.14
+        ],
+        "xy_m": [
+          345.4025,
+          -85.5673
+        ],
+        "frozen_z_m": 15.4451,
+        "candidate_display_z_m": 15.9,
+        "state": "inferred"
+      },
+      {
+        "name": "南双门西入口足点",
+        "uv_m": [
+          -22.03,
+          -18.9
+        ],
+        "xy_m": [
+          301.3774,
+          -86.2648
+        ],
+        "frozen_z_m": 16.5565,
+        "candidate_display_z_m": 16.01,
+        "state": "inferred"
+      },
+      {
+        "name": "北副翼出口",
+        "uv_m": [
+          0.0,
+          23.82
+        ],
+        "xy_m": [
+          322.4928,
+          -43.0854
+        ],
+        "frozen_z_m": 17.6416,
+        "candidate_display_z_m": 16.36,
+        "state": "inferred"
+      },
+      {
+        "name": "东西外梯东足",
+        "uv_m": [
+          36.2,
+          -7.03
+        ],
+        "xy_m": [
+          359.3415,
+          -73.1577
+        ],
+        "frozen_z_m": 15.4539,
+        "candidate_display_z_m": 15.97,
+        "state": "inferred"
+      },
+      {
+        "name": "东西外梯西足",
+        "uv_m": [
+          -36.1,
+          -7.18
+        ],
+        "xy_m": [
+          287.0611,
+          -74.847
+        ],
+        "frozen_z_m": 18.9991,
+        "candidate_display_z_m": 16.15,
+        "state": "inferred"
+      },
+      {
+        "name": "南圆草坪",
+        "uv_m": [
+          0.0,
+          -35.2
+        ],
+        "xy_m": [
+          323.7495,
+          -102.092
+        ],
+        "frozen_z_m": 15.4561,
+        "candidate_display_z_m": 15.48,
+        "state": "inferred"
+      },
+      {
+        "name": "北路保留缘",
+        "uv_m": [
+          10.0,
+          37.05
+        ],
+        "xy_m": [
+          332.2089,
+          -29.6455
+        ],
+        "frozen_z_m": 17.8491,
+        "candidate_display_z_m": null,
+        "state": "documented"
+      },
+      {
+        "name": "东网球场西围线",
+        "uv_m": [
+          40.0,
+          -13.0
+        ],
+        "xy_m": [
+          363.2677,
+          -79.0454
+        ],
+        "frozen_z_m": 15.4355,
+        "candidate_display_z_m": null,
+        "state": "documented"
+      },
+      {
+        "name": "西307南侧步道",
+        "uv_m": [
+          -34.0,
+          29.5
+        ],
+        "xy_m": [
+          288.3796,
+          -38.1306
+        ],
+        "frozen_z_m": 19.6459,
+        "candidate_display_z_m": null,
+        "state": "documented"
+      },
+      {
+        "name": "南康乐路朝馆支路切片缘",
+        "uv_m": [
+          6.3,
+          -46.5
+        ],
+        "xy_m": [
+          330.2886,
+          -113.2553
+        ],
+        "frozen_z_m": 15.4232,
+        "candidate_display_z_m": null,
+        "state": "documented"
+      }
+    ],
+    "circle_uv_m": [
+      -0.62,
+      -33.11
+    ],
+    "circle_diameter_m": 12.907,
+    "design_brief": "南铺装与圆绿地和低门槛连通。北接后勤通道，西保留侧路及与307之间的高差边界，东缓接球场围栏前人行带。另置连续过渡补片。西墙接地附近冻结值高于施工图相对趋势，设计通过切坪与局部挡土渐接；东南由少量填补接展示地表。",
+    "cad_spot_samples_unconverted_m": [
+      17.55,
+      18.27,
+      18.31,
+      18.33,
+      18.35,
+      18.46,
+      18.56,
+      18.68,
+      19.06,
+      19.66,
+      20.15,
+      20.3
+    ]
+  },
+  "special_objects": [
+    {
+      "item": "南院东侧群像和底座",
+      "status": "context_evidence_pending",
+      "sources": [
+        "FAC-HIST",
+        "CAD-24"
+      ],
+      "decision": "旧照可定位近正面，未得同物多面和现状坐标，建筑预审只在场地图标其历史位置范围。"
+    }
+  ],
+  "verification_pending": [
+    "北翼檐口和近地细部",
+    "两翼实际房号、乒乓室东西实落位",
+    "施工图真实高程基准",
+    "2026排球木地板工程验收及基层详图",
+    "报纸二维码录像可读时码"
+  ]
+}

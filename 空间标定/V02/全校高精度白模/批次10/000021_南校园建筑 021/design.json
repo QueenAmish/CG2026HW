@@ -1,0 +1,35 @@
+{
+  "display_name": "园东区 132 栋学生宿舍",
+  "tag": "D132",
+  "floor_to_floor_m": [3.38,3.2,3.2,3.2,3.2,3.2],
+  "bays": [0.0,0.098,0.195,0.301,0.416,0.527,0.648,0.774,0.899,1.0],
+  "room_overrides": {
+    "1":{"2":"reception","8":"storage"},
+    "2":{"0":"laundry"},"3":{"0":"laundry"},"4":{"0":"laundry"},"5":{"8":"laundry"},"6":{"8":"laundry"}
+  },
+  "entry_side": "south",
+  "entry_fraction": 0.248,
+  "entry_road": "way/301016429",
+  "entry_half_width_m": 1.29,
+  "road_shoulder_m": 2.14,
+  "protected_road_widths_m": {"way/301016423":1.8,"way/301016429":3.5,"way/301016542":5.0,"way/301016548":3.5},
+  "pad_clearance_m": 0.32,
+  "low_toe_fill_m": 0.45,
+  "furniture_variant": "132-dorm-variant",
+  "roof_circles": [[0.433,0.624,0.69],[0.535,0.619,0.74]],
+  "roof_service_positions": [[0.315,0.32,1.28,1.06]],
+  "north_windows": "punch",
+  "south_reveal": "band-line",
+  "elevator_attachment": {
+    "width_m": 3.62,
+    "gallery_depth_m": 2.84,
+    "shaft_depth_m": 2.86,
+    "east_clear_offset_m": 13.62,
+    "documented_completed_addition_floor_count": 6,
+    "documented_addition_gfa_m2": 92.94,
+    "documented_primary_floor_count": 6,
+    "staging_cabin_floor": "L1",
+    "horizontal_registration_state": "documented dimensions, edge anchored display position",
+    "relative_elevation_state": "inferred"
+  }
+}

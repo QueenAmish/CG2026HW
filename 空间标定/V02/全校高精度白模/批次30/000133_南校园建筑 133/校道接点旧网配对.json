@@ -1,0 +1,66 @@
+{
+  "source": "R18.7/工作/沿街/保存版扫描面。沿路实体仅针对给定点记录首击。",
+  "road_polygon_source": "M3-全校园环境集成\\全校园空间要素.json",
+  "seams": [
+    {
+      "entrance": "post_to_Songyuan",
+      "road": "松园路",
+      "edge_v01": [
+        488.37852249714444,
+        208.96713952136363,
+        12.577672515339339
+      ],
+      "existing_ground_hit": 12.57922609443941,
+      "hit_component": "CAMPUS/PAVE/way/301016548/松园路/008",
+      "ray_xy": [
+        488.36361055894844,
+        208.96551653053208
+      ],
+      "road_polygon_edge_difference_m": 2.2107747435126826e-05,
+      "grade_pair_difference_m": 0.001553579100070479,
+      "support_offset_into_existing_road_m": 0.015
+    },
+    {
+      "entrance": "dorm_to_Songyuan",
+      "road": "松园路",
+      "edge_v01": [
+        524.4625787027971,
+        163.25233044326188,
+        14.327386098386935
+      ],
+      "existing_ground_hit": 14.33053742288566,
+      "hit_component": "CAMPUS/PAVE/way/301016548/松园路/009",
+      "ray_xy": [
+        524.4642016936286,
+        163.2374185050659
+      ],
+      "road_polygon_edge_difference_m": 2.254384590983761e-05,
+      "grade_pair_difference_m": 0.0031513244987255717,
+      "support_offset_into_existing_road_m": 0.015
+    },
+    {
+      "entrance": "shop_to_Yuandong",
+      "road": "园东路",
+      "edge_v01": [
+        570.0870395498661,
+        179.17303629170587,
+        14.574855227620043
+      ],
+      "existing_ground_hit": 14.579669704691957,
+      "hit_component": "R18/NETWORK/KERB/176",
+      "ray_xy": [
+        570.101951488062,
+        179.1746592825374
+      ],
+      "road_polygon_edge_difference_m": 2.914183730587992e-06,
+      "grade_pair_difference_m": 0.0048144770719140695,
+      "support_offset_into_existing_road_m": 0.015
+    }
+  ],
+  "pad_overlap_m2": {
+    "shop": 0.0,
+    "dorm": 0.0002008601546535784,
+    "post_approach": 5.365110963480679e-06
+  },
+  "passed": true
+}

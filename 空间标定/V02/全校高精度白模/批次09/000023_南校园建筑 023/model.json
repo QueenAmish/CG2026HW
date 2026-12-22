@@ -1,0 +1,7325 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000023",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000023",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000023-R001",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "display_name": "园东区 121 栋学生宿舍",
+  "scene": "SYSU South Residence",
+  "collection": "Campus_Model",
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 13.762,
+      "state": "inferred"
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 16.822,
+      "state": "inferred"
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 19.662,
+      "state": "inferred"
+    },
+    {
+      "id": "L4",
+      "floor_z_m": 22.502,
+      "state": "inferred"
+    },
+    {
+      "id": "L5",
+      "floor_z_m": 25.342,
+      "state": "inferred"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L1-public-toilet",
+      "level": "L1",
+      "name": "公共卫生间",
+      "use": "public_toilet",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-public-toilet-privacy_partitions",
+        "L1-public-toilet-cubicle_doors",
+        "L1-public-toilet-wash_basin_bank",
+        "L1-public-toilet-toilet_bank"
+      ]
+    },
+    {
+      "id": "L1-stair-1",
+      "level": "L1",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L1-public-wash-and-shower",
+      "level": "L1",
+      "name": "共用盥洗淋浴",
+      "use": "public_shower",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-public-wash-and-shower-privacy_partitions",
+        "L1-public-wash-and-shower-cubicle_doors",
+        "L1-public-wash-and-shower-wash_basin_bank",
+        "L1-public-wash-and-shower-shower_bank"
+      ]
+    },
+    {
+      "id": "L1-stair-2",
+      "level": "L1",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L1-electrical-01",
+      "level": "L1",
+      "name": "电房",
+      "use": "electrical",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-electrical-01-closed-equipment-cabinets",
+        "L1-electrical-01-maintenance-bench"
+      ],
+      "local_bounds_m": [
+        0.0,
+        0.233,
+        4.725374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-dormitory-02",
+      "level": "L1",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-dormitory-02-bed-1",
+        "L1-dormitory-02-desk-1",
+        "L1-dormitory-02-wardrobe-1",
+        "L1-dormitory-02-chair-1",
+        "L1-dormitory-02-bed-2",
+        "L1-dormitory-02-desk-2",
+        "L1-dormitory-02-wardrobe-2",
+        "L1-dormitory-02-chair-2",
+        "L1-dormitory-02-bed-3",
+        "L1-dormitory-02-desk-3",
+        "L1-dormitory-02-wardrobe-3",
+        "L1-dormitory-02-chair-3",
+        "L1-dormitory-02-bed-4",
+        "L1-dormitory-02-desk-4",
+        "L1-dormitory-02-wardrobe-4",
+        "L1-dormitory-02-chair-4",
+        "L1-dormitory-02-bed-5",
+        "L1-dormitory-02-desk-5",
+        "L1-dormitory-02-wardrobe-5",
+        "L1-dormitory-02-chair-5",
+        "L1-dormitory-02-bed-6",
+        "L1-dormitory-02-desk-6",
+        "L1-dormitory-02-wardrobe-6",
+        "L1-dormitory-02-chair-6",
+        "L1-dormitory-02-ceiling_fan_and_lights",
+        "L1-dormitory-02-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        4.725374748100461,
+        0.233,
+        9.450749496200922,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-dormitory-03",
+      "level": "L1",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-dormitory-03-bed-1",
+        "L1-dormitory-03-desk-1",
+        "L1-dormitory-03-wardrobe-1",
+        "L1-dormitory-03-chair-1",
+        "L1-dormitory-03-bed-2",
+        "L1-dormitory-03-desk-2",
+        "L1-dormitory-03-wardrobe-2",
+        "L1-dormitory-03-chair-2",
+        "L1-dormitory-03-bed-3",
+        "L1-dormitory-03-desk-3",
+        "L1-dormitory-03-wardrobe-3",
+        "L1-dormitory-03-chair-3",
+        "L1-dormitory-03-bed-4",
+        "L1-dormitory-03-desk-4",
+        "L1-dormitory-03-wardrobe-4",
+        "L1-dormitory-03-chair-4",
+        "L1-dormitory-03-bed-5",
+        "L1-dormitory-03-desk-5",
+        "L1-dormitory-03-wardrobe-5",
+        "L1-dormitory-03-chair-5",
+        "L1-dormitory-03-bed-6",
+        "L1-dormitory-03-desk-6",
+        "L1-dormitory-03-wardrobe-6",
+        "L1-dormitory-03-chair-6",
+        "L1-dormitory-03-ceiling_fan_and_lights",
+        "L1-dormitory-03-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        9.450749496200922,
+        0.233,
+        14.223377991782387,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-dormitory-04",
+      "level": "L1",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-dormitory-04-bed-1",
+        "L1-dormitory-04-desk-1",
+        "L1-dormitory-04-wardrobe-1",
+        "L1-dormitory-04-chair-1",
+        "L1-dormitory-04-bed-2",
+        "L1-dormitory-04-desk-2",
+        "L1-dormitory-04-wardrobe-2",
+        "L1-dormitory-04-chair-2",
+        "L1-dormitory-04-bed-3",
+        "L1-dormitory-04-desk-3",
+        "L1-dormitory-04-wardrobe-3",
+        "L1-dormitory-04-chair-3",
+        "L1-dormitory-04-bed-4",
+        "L1-dormitory-04-desk-4",
+        "L1-dormitory-04-wardrobe-4",
+        "L1-dormitory-04-chair-4",
+        "L1-dormitory-04-bed-5",
+        "L1-dormitory-04-desk-5",
+        "L1-dormitory-04-wardrobe-5",
+        "L1-dormitory-04-chair-5",
+        "L1-dormitory-04-bed-6",
+        "L1-dormitory-04-desk-6",
+        "L1-dormitory-04-wardrobe-6",
+        "L1-dormitory-04-chair-6",
+        "L1-dormitory-04-ceiling_fan_and_lights",
+        "L1-dormitory-04-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        14.223377991782387,
+        0.233,
+        18.996006487363854,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-dormitory-05",
+      "level": "L1",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-dormitory-05-bed-1",
+        "L1-dormitory-05-desk-1",
+        "L1-dormitory-05-wardrobe-1",
+        "L1-dormitory-05-chair-1",
+        "L1-dormitory-05-bed-2",
+        "L1-dormitory-05-desk-2",
+        "L1-dormitory-05-wardrobe-2",
+        "L1-dormitory-05-chair-2",
+        "L1-dormitory-05-bed-3",
+        "L1-dormitory-05-desk-3",
+        "L1-dormitory-05-wardrobe-3",
+        "L1-dormitory-05-chair-3",
+        "L1-dormitory-05-bed-4",
+        "L1-dormitory-05-desk-4",
+        "L1-dormitory-05-wardrobe-4",
+        "L1-dormitory-05-chair-4",
+        "L1-dormitory-05-bed-5",
+        "L1-dormitory-05-desk-5",
+        "L1-dormitory-05-wardrobe-5",
+        "L1-dormitory-05-chair-5",
+        "L1-dormitory-05-bed-6",
+        "L1-dormitory-05-desk-6",
+        "L1-dormitory-05-wardrobe-6",
+        "L1-dormitory-05-chair-6",
+        "L1-dormitory-05-ceiling_fan_and_lights",
+        "L1-dormitory-05-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        18.996006487363854,
+        0.233,
+        23.5796199930213,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-dormitory-06",
+      "level": "L1",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-dormitory-06-bed-1",
+        "L1-dormitory-06-desk-1",
+        "L1-dormitory-06-wardrobe-1",
+        "L1-dormitory-06-chair-1",
+        "L1-dormitory-06-bed-2",
+        "L1-dormitory-06-desk-2",
+        "L1-dormitory-06-wardrobe-2",
+        "L1-dormitory-06-chair-2",
+        "L1-dormitory-06-bed-3",
+        "L1-dormitory-06-desk-3",
+        "L1-dormitory-06-wardrobe-3",
+        "L1-dormitory-06-chair-3",
+        "L1-dormitory-06-bed-4",
+        "L1-dormitory-06-desk-4",
+        "L1-dormitory-06-wardrobe-4",
+        "L1-dormitory-06-chair-4",
+        "L1-dormitory-06-bed-5",
+        "L1-dormitory-06-desk-5",
+        "L1-dormitory-06-wardrobe-5",
+        "L1-dormitory-06-chair-5",
+        "L1-dormitory-06-bed-6",
+        "L1-dormitory-06-desk-6",
+        "L1-dormitory-06-wardrobe-6",
+        "L1-dormitory-06-chair-6",
+        "L1-dormitory-06-ceiling_fan_and_lights",
+        "L1-dormitory-06-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        23.5796199930213,
+        0.233,
+        28.446755983564774,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-dormitory-07",
+      "level": "L1",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-dormitory-07-bed-1",
+        "L1-dormitory-07-desk-1",
+        "L1-dormitory-07-wardrobe-1",
+        "L1-dormitory-07-chair-1",
+        "L1-dormitory-07-bed-2",
+        "L1-dormitory-07-desk-2",
+        "L1-dormitory-07-wardrobe-2",
+        "L1-dormitory-07-chair-2",
+        "L1-dormitory-07-bed-3",
+        "L1-dormitory-07-desk-3",
+        "L1-dormitory-07-wardrobe-3",
+        "L1-dormitory-07-chair-3",
+        "L1-dormitory-07-bed-4",
+        "L1-dormitory-07-desk-4",
+        "L1-dormitory-07-wardrobe-4",
+        "L1-dormitory-07-chair-4",
+        "L1-dormitory-07-bed-5",
+        "L1-dormitory-07-desk-5",
+        "L1-dormitory-07-wardrobe-5",
+        "L1-dormitory-07-chair-5",
+        "L1-dormitory-07-bed-6",
+        "L1-dormitory-07-desk-6",
+        "L1-dormitory-07-wardrobe-6",
+        "L1-dormitory-07-chair-6",
+        "L1-dormitory-07-ceiling_fan_and_lights",
+        "L1-dormitory-07-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        28.446755983564774,
+        0.233,
+        33.172130731665234,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-dormitory-08",
+      "level": "L1",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-dormitory-08-bed-1",
+        "L1-dormitory-08-desk-1",
+        "L1-dormitory-08-wardrobe-1",
+        "L1-dormitory-08-chair-1",
+        "L1-dormitory-08-bed-2",
+        "L1-dormitory-08-desk-2",
+        "L1-dormitory-08-wardrobe-2",
+        "L1-dormitory-08-chair-2",
+        "L1-dormitory-08-bed-3",
+        "L1-dormitory-08-desk-3",
+        "L1-dormitory-08-wardrobe-3",
+        "L1-dormitory-08-chair-3",
+        "L1-dormitory-08-bed-4",
+        "L1-dormitory-08-desk-4",
+        "L1-dormitory-08-wardrobe-4",
+        "L1-dormitory-08-chair-4",
+        "L1-dormitory-08-bed-5",
+        "L1-dormitory-08-desk-5",
+        "L1-dormitory-08-wardrobe-5",
+        "L1-dormitory-08-chair-5",
+        "L1-dormitory-08-bed-6",
+        "L1-dormitory-08-desk-6",
+        "L1-dormitory-08-wardrobe-6",
+        "L1-dormitory-08-chair-6",
+        "L1-dormitory-08-ceiling_fan_and_lights",
+        "L1-dormitory-08-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        33.172130731665234,
+        0.233,
+        37.75574423732269,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-dormitory-09",
+      "level": "L1",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-dormitory-09-bed-1",
+        "L1-dormitory-09-desk-1",
+        "L1-dormitory-09-wardrobe-1",
+        "L1-dormitory-09-chair-1",
+        "L1-dormitory-09-bed-2",
+        "L1-dormitory-09-desk-2",
+        "L1-dormitory-09-wardrobe-2",
+        "L1-dormitory-09-chair-2",
+        "L1-dormitory-09-bed-3",
+        "L1-dormitory-09-desk-3",
+        "L1-dormitory-09-wardrobe-3",
+        "L1-dormitory-09-chair-3",
+        "L1-dormitory-09-bed-4",
+        "L1-dormitory-09-desk-4",
+        "L1-dormitory-09-wardrobe-4",
+        "L1-dormitory-09-chair-4",
+        "L1-dormitory-09-bed-5",
+        "L1-dormitory-09-desk-5",
+        "L1-dormitory-09-wardrobe-5",
+        "L1-dormitory-09-chair-5",
+        "L1-dormitory-09-bed-6",
+        "L1-dormitory-09-desk-6",
+        "L1-dormitory-09-wardrobe-6",
+        "L1-dormitory-09-chair-6",
+        "L1-dormitory-09-ceiling_fan_and_lights",
+        "L1-dormitory-09-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        37.75574423732269,
+        0.233,
+        42.52837273290415,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-dormitory-10",
+      "level": "L1",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-dormitory-10-bed-1",
+        "L1-dormitory-10-desk-1",
+        "L1-dormitory-10-wardrobe-1",
+        "L1-dormitory-10-chair-1",
+        "L1-dormitory-10-bed-2",
+        "L1-dormitory-10-desk-2",
+        "L1-dormitory-10-wardrobe-2",
+        "L1-dormitory-10-chair-2",
+        "L1-dormitory-10-bed-3",
+        "L1-dormitory-10-desk-3",
+        "L1-dormitory-10-wardrobe-3",
+        "L1-dormitory-10-chair-3",
+        "L1-dormitory-10-bed-4",
+        "L1-dormitory-10-desk-4",
+        "L1-dormitory-10-wardrobe-4",
+        "L1-dormitory-10-chair-4",
+        "L1-dormitory-10-bed-5",
+        "L1-dormitory-10-desk-5",
+        "L1-dormitory-10-wardrobe-5",
+        "L1-dormitory-10-chair-5",
+        "L1-dormitory-10-bed-6",
+        "L1-dormitory-10-desk-6",
+        "L1-dormitory-10-wardrobe-6",
+        "L1-dormitory-10-chair-6",
+        "L1-dormitory-10-ceiling_fan_and_lights",
+        "L1-dormitory-10-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        42.52837273290415,
+        0.233,
+        47.25374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L1-corridor",
+      "level": "L1",
+      "name": "贯通院侧走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-public-toilet",
+      "level": "L2",
+      "name": "公共卫生间",
+      "use": "public_toilet",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-public-toilet-privacy_partitions",
+        "L2-public-toilet-cubicle_doors",
+        "L2-public-toilet-wash_basin_bank",
+        "L2-public-toilet-toilet_bank"
+      ]
+    },
+    {
+      "id": "L2-stair-1",
+      "level": "L2",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-public-wash-and-shower",
+      "level": "L2",
+      "name": "共用盥洗淋浴",
+      "use": "public_shower",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-public-wash-and-shower-privacy_partitions",
+        "L2-public-wash-and-shower-cubicle_doors",
+        "L2-public-wash-and-shower-wash_basin_bank",
+        "L2-public-wash-and-shower-shower_bank"
+      ]
+    },
+    {
+      "id": "L2-stair-2",
+      "level": "L2",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-dormitory-01",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-01-bed-1",
+        "L2-dormitory-01-desk-1",
+        "L2-dormitory-01-wardrobe-1",
+        "L2-dormitory-01-chair-1",
+        "L2-dormitory-01-bed-2",
+        "L2-dormitory-01-desk-2",
+        "L2-dormitory-01-wardrobe-2",
+        "L2-dormitory-01-chair-2",
+        "L2-dormitory-01-bed-3",
+        "L2-dormitory-01-desk-3",
+        "L2-dormitory-01-wardrobe-3",
+        "L2-dormitory-01-chair-3",
+        "L2-dormitory-01-bed-4",
+        "L2-dormitory-01-desk-4",
+        "L2-dormitory-01-wardrobe-4",
+        "L2-dormitory-01-chair-4",
+        "L2-dormitory-01-bed-5",
+        "L2-dormitory-01-desk-5",
+        "L2-dormitory-01-wardrobe-5",
+        "L2-dormitory-01-chair-5",
+        "L2-dormitory-01-bed-6",
+        "L2-dormitory-01-desk-6",
+        "L2-dormitory-01-wardrobe-6",
+        "L2-dormitory-01-chair-6",
+        "L2-dormitory-01-ceiling_fan_and_lights",
+        "L2-dormitory-01-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        0.0,
+        0.233,
+        4.725374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-dormitory-02",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-02-bed-1",
+        "L2-dormitory-02-desk-1",
+        "L2-dormitory-02-wardrobe-1",
+        "L2-dormitory-02-chair-1",
+        "L2-dormitory-02-bed-2",
+        "L2-dormitory-02-desk-2",
+        "L2-dormitory-02-wardrobe-2",
+        "L2-dormitory-02-chair-2",
+        "L2-dormitory-02-bed-3",
+        "L2-dormitory-02-desk-3",
+        "L2-dormitory-02-wardrobe-3",
+        "L2-dormitory-02-chair-3",
+        "L2-dormitory-02-bed-4",
+        "L2-dormitory-02-desk-4",
+        "L2-dormitory-02-wardrobe-4",
+        "L2-dormitory-02-chair-4",
+        "L2-dormitory-02-bed-5",
+        "L2-dormitory-02-desk-5",
+        "L2-dormitory-02-wardrobe-5",
+        "L2-dormitory-02-chair-5",
+        "L2-dormitory-02-bed-6",
+        "L2-dormitory-02-desk-6",
+        "L2-dormitory-02-wardrobe-6",
+        "L2-dormitory-02-chair-6",
+        "L2-dormitory-02-ceiling_fan_and_lights",
+        "L2-dormitory-02-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        4.725374748100461,
+        0.233,
+        9.450749496200922,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-dormitory-03",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-03-bed-1",
+        "L2-dormitory-03-desk-1",
+        "L2-dormitory-03-wardrobe-1",
+        "L2-dormitory-03-chair-1",
+        "L2-dormitory-03-bed-2",
+        "L2-dormitory-03-desk-2",
+        "L2-dormitory-03-wardrobe-2",
+        "L2-dormitory-03-chair-2",
+        "L2-dormitory-03-bed-3",
+        "L2-dormitory-03-desk-3",
+        "L2-dormitory-03-wardrobe-3",
+        "L2-dormitory-03-chair-3",
+        "L2-dormitory-03-bed-4",
+        "L2-dormitory-03-desk-4",
+        "L2-dormitory-03-wardrobe-4",
+        "L2-dormitory-03-chair-4",
+        "L2-dormitory-03-bed-5",
+        "L2-dormitory-03-desk-5",
+        "L2-dormitory-03-wardrobe-5",
+        "L2-dormitory-03-chair-5",
+        "L2-dormitory-03-bed-6",
+        "L2-dormitory-03-desk-6",
+        "L2-dormitory-03-wardrobe-6",
+        "L2-dormitory-03-chair-6",
+        "L2-dormitory-03-ceiling_fan_and_lights",
+        "L2-dormitory-03-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        9.450749496200922,
+        0.233,
+        14.223377991782387,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-dormitory-04",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-04-bed-1",
+        "L2-dormitory-04-desk-1",
+        "L2-dormitory-04-wardrobe-1",
+        "L2-dormitory-04-chair-1",
+        "L2-dormitory-04-bed-2",
+        "L2-dormitory-04-desk-2",
+        "L2-dormitory-04-wardrobe-2",
+        "L2-dormitory-04-chair-2",
+        "L2-dormitory-04-bed-3",
+        "L2-dormitory-04-desk-3",
+        "L2-dormitory-04-wardrobe-3",
+        "L2-dormitory-04-chair-3",
+        "L2-dormitory-04-bed-4",
+        "L2-dormitory-04-desk-4",
+        "L2-dormitory-04-wardrobe-4",
+        "L2-dormitory-04-chair-4",
+        "L2-dormitory-04-bed-5",
+        "L2-dormitory-04-desk-5",
+        "L2-dormitory-04-wardrobe-5",
+        "L2-dormitory-04-chair-5",
+        "L2-dormitory-04-bed-6",
+        "L2-dormitory-04-desk-6",
+        "L2-dormitory-04-wardrobe-6",
+        "L2-dormitory-04-chair-6",
+        "L2-dormitory-04-ceiling_fan_and_lights",
+        "L2-dormitory-04-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        14.223377991782387,
+        0.233,
+        18.996006487363854,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-dormitory-05",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-05-bed-1",
+        "L2-dormitory-05-desk-1",
+        "L2-dormitory-05-wardrobe-1",
+        "L2-dormitory-05-chair-1",
+        "L2-dormitory-05-bed-2",
+        "L2-dormitory-05-desk-2",
+        "L2-dormitory-05-wardrobe-2",
+        "L2-dormitory-05-chair-2",
+        "L2-dormitory-05-bed-3",
+        "L2-dormitory-05-desk-3",
+        "L2-dormitory-05-wardrobe-3",
+        "L2-dormitory-05-chair-3",
+        "L2-dormitory-05-bed-4",
+        "L2-dormitory-05-desk-4",
+        "L2-dormitory-05-wardrobe-4",
+        "L2-dormitory-05-chair-4",
+        "L2-dormitory-05-bed-5",
+        "L2-dormitory-05-desk-5",
+        "L2-dormitory-05-wardrobe-5",
+        "L2-dormitory-05-chair-5",
+        "L2-dormitory-05-bed-6",
+        "L2-dormitory-05-desk-6",
+        "L2-dormitory-05-wardrobe-6",
+        "L2-dormitory-05-chair-6",
+        "L2-dormitory-05-ceiling_fan_and_lights",
+        "L2-dormitory-05-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        18.996006487363854,
+        0.233,
+        23.5796199930213,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-dormitory-06",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-06-bed-1",
+        "L2-dormitory-06-desk-1",
+        "L2-dormitory-06-wardrobe-1",
+        "L2-dormitory-06-chair-1",
+        "L2-dormitory-06-bed-2",
+        "L2-dormitory-06-desk-2",
+        "L2-dormitory-06-wardrobe-2",
+        "L2-dormitory-06-chair-2",
+        "L2-dormitory-06-bed-3",
+        "L2-dormitory-06-desk-3",
+        "L2-dormitory-06-wardrobe-3",
+        "L2-dormitory-06-chair-3",
+        "L2-dormitory-06-bed-4",
+        "L2-dormitory-06-desk-4",
+        "L2-dormitory-06-wardrobe-4",
+        "L2-dormitory-06-chair-4",
+        "L2-dormitory-06-bed-5",
+        "L2-dormitory-06-desk-5",
+        "L2-dormitory-06-wardrobe-5",
+        "L2-dormitory-06-chair-5",
+        "L2-dormitory-06-bed-6",
+        "L2-dormitory-06-desk-6",
+        "L2-dormitory-06-wardrobe-6",
+        "L2-dormitory-06-chair-6",
+        "L2-dormitory-06-ceiling_fan_and_lights",
+        "L2-dormitory-06-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        23.5796199930213,
+        0.233,
+        28.446755983564774,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-dormitory-07",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-07-bed-1",
+        "L2-dormitory-07-desk-1",
+        "L2-dormitory-07-wardrobe-1",
+        "L2-dormitory-07-chair-1",
+        "L2-dormitory-07-bed-2",
+        "L2-dormitory-07-desk-2",
+        "L2-dormitory-07-wardrobe-2",
+        "L2-dormitory-07-chair-2",
+        "L2-dormitory-07-bed-3",
+        "L2-dormitory-07-desk-3",
+        "L2-dormitory-07-wardrobe-3",
+        "L2-dormitory-07-chair-3",
+        "L2-dormitory-07-bed-4",
+        "L2-dormitory-07-desk-4",
+        "L2-dormitory-07-wardrobe-4",
+        "L2-dormitory-07-chair-4",
+        "L2-dormitory-07-bed-5",
+        "L2-dormitory-07-desk-5",
+        "L2-dormitory-07-wardrobe-5",
+        "L2-dormitory-07-chair-5",
+        "L2-dormitory-07-bed-6",
+        "L2-dormitory-07-desk-6",
+        "L2-dormitory-07-wardrobe-6",
+        "L2-dormitory-07-chair-6",
+        "L2-dormitory-07-ceiling_fan_and_lights",
+        "L2-dormitory-07-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        28.446755983564774,
+        0.233,
+        33.172130731665234,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-dormitory-08",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-08-bed-1",
+        "L2-dormitory-08-desk-1",
+        "L2-dormitory-08-wardrobe-1",
+        "L2-dormitory-08-chair-1",
+        "L2-dormitory-08-bed-2",
+        "L2-dormitory-08-desk-2",
+        "L2-dormitory-08-wardrobe-2",
+        "L2-dormitory-08-chair-2",
+        "L2-dormitory-08-bed-3",
+        "L2-dormitory-08-desk-3",
+        "L2-dormitory-08-wardrobe-3",
+        "L2-dormitory-08-chair-3",
+        "L2-dormitory-08-bed-4",
+        "L2-dormitory-08-desk-4",
+        "L2-dormitory-08-wardrobe-4",
+        "L2-dormitory-08-chair-4",
+        "L2-dormitory-08-bed-5",
+        "L2-dormitory-08-desk-5",
+        "L2-dormitory-08-wardrobe-5",
+        "L2-dormitory-08-chair-5",
+        "L2-dormitory-08-bed-6",
+        "L2-dormitory-08-desk-6",
+        "L2-dormitory-08-wardrobe-6",
+        "L2-dormitory-08-chair-6",
+        "L2-dormitory-08-ceiling_fan_and_lights",
+        "L2-dormitory-08-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        33.172130731665234,
+        0.233,
+        37.75574423732269,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-dormitory-09",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-09-bed-1",
+        "L2-dormitory-09-desk-1",
+        "L2-dormitory-09-wardrobe-1",
+        "L2-dormitory-09-chair-1",
+        "L2-dormitory-09-bed-2",
+        "L2-dormitory-09-desk-2",
+        "L2-dormitory-09-wardrobe-2",
+        "L2-dormitory-09-chair-2",
+        "L2-dormitory-09-bed-3",
+        "L2-dormitory-09-desk-3",
+        "L2-dormitory-09-wardrobe-3",
+        "L2-dormitory-09-chair-3",
+        "L2-dormitory-09-bed-4",
+        "L2-dormitory-09-desk-4",
+        "L2-dormitory-09-wardrobe-4",
+        "L2-dormitory-09-chair-4",
+        "L2-dormitory-09-bed-5",
+        "L2-dormitory-09-desk-5",
+        "L2-dormitory-09-wardrobe-5",
+        "L2-dormitory-09-chair-5",
+        "L2-dormitory-09-bed-6",
+        "L2-dormitory-09-desk-6",
+        "L2-dormitory-09-wardrobe-6",
+        "L2-dormitory-09-chair-6",
+        "L2-dormitory-09-ceiling_fan_and_lights",
+        "L2-dormitory-09-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        37.75574423732269,
+        0.233,
+        42.52837273290415,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-dormitory-10",
+      "level": "L2",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-dormitory-10-bed-1",
+        "L2-dormitory-10-desk-1",
+        "L2-dormitory-10-wardrobe-1",
+        "L2-dormitory-10-chair-1",
+        "L2-dormitory-10-bed-2",
+        "L2-dormitory-10-desk-2",
+        "L2-dormitory-10-wardrobe-2",
+        "L2-dormitory-10-chair-2",
+        "L2-dormitory-10-bed-3",
+        "L2-dormitory-10-desk-3",
+        "L2-dormitory-10-wardrobe-3",
+        "L2-dormitory-10-chair-3",
+        "L2-dormitory-10-bed-4",
+        "L2-dormitory-10-desk-4",
+        "L2-dormitory-10-wardrobe-4",
+        "L2-dormitory-10-chair-4",
+        "L2-dormitory-10-bed-5",
+        "L2-dormitory-10-desk-5",
+        "L2-dormitory-10-wardrobe-5",
+        "L2-dormitory-10-chair-5",
+        "L2-dormitory-10-bed-6",
+        "L2-dormitory-10-desk-6",
+        "L2-dormitory-10-wardrobe-6",
+        "L2-dormitory-10-chair-6",
+        "L2-dormitory-10-ceiling_fan_and_lights",
+        "L2-dormitory-10-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        42.52837273290415,
+        0.233,
+        47.25374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L2-corridor",
+      "level": "L2",
+      "name": "贯通院侧走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L3-public-toilet",
+      "level": "L3",
+      "name": "公共卫生间",
+      "use": "public_toilet",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-public-toilet-privacy_partitions",
+        "L3-public-toilet-cubicle_doors",
+        "L3-public-toilet-wash_basin_bank",
+        "L3-public-toilet-toilet_bank"
+      ]
+    },
+    {
+      "id": "L3-stair-1",
+      "level": "L3",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L3-public-wash-and-shower",
+      "level": "L3",
+      "name": "共用盥洗淋浴",
+      "use": "public_shower",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-public-wash-and-shower-privacy_partitions",
+        "L3-public-wash-and-shower-cubicle_doors",
+        "L3-public-wash-and-shower-wash_basin_bank",
+        "L3-public-wash-and-shower-shower_bank"
+      ]
+    },
+    {
+      "id": "L3-stair-2",
+      "level": "L3",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L3-dormitory-01",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-01-bed-1",
+        "L3-dormitory-01-desk-1",
+        "L3-dormitory-01-wardrobe-1",
+        "L3-dormitory-01-chair-1",
+        "L3-dormitory-01-bed-2",
+        "L3-dormitory-01-desk-2",
+        "L3-dormitory-01-wardrobe-2",
+        "L3-dormitory-01-chair-2",
+        "L3-dormitory-01-bed-3",
+        "L3-dormitory-01-desk-3",
+        "L3-dormitory-01-wardrobe-3",
+        "L3-dormitory-01-chair-3",
+        "L3-dormitory-01-bed-4",
+        "L3-dormitory-01-desk-4",
+        "L3-dormitory-01-wardrobe-4",
+        "L3-dormitory-01-chair-4",
+        "L3-dormitory-01-bed-5",
+        "L3-dormitory-01-desk-5",
+        "L3-dormitory-01-wardrobe-5",
+        "L3-dormitory-01-chair-5",
+        "L3-dormitory-01-bed-6",
+        "L3-dormitory-01-desk-6",
+        "L3-dormitory-01-wardrobe-6",
+        "L3-dormitory-01-chair-6",
+        "L3-dormitory-01-ceiling_fan_and_lights",
+        "L3-dormitory-01-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        0.0,
+        0.233,
+        4.725374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-dormitory-02",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-02-bed-1",
+        "L3-dormitory-02-desk-1",
+        "L3-dormitory-02-wardrobe-1",
+        "L3-dormitory-02-chair-1",
+        "L3-dormitory-02-bed-2",
+        "L3-dormitory-02-desk-2",
+        "L3-dormitory-02-wardrobe-2",
+        "L3-dormitory-02-chair-2",
+        "L3-dormitory-02-bed-3",
+        "L3-dormitory-02-desk-3",
+        "L3-dormitory-02-wardrobe-3",
+        "L3-dormitory-02-chair-3",
+        "L3-dormitory-02-bed-4",
+        "L3-dormitory-02-desk-4",
+        "L3-dormitory-02-wardrobe-4",
+        "L3-dormitory-02-chair-4",
+        "L3-dormitory-02-bed-5",
+        "L3-dormitory-02-desk-5",
+        "L3-dormitory-02-wardrobe-5",
+        "L3-dormitory-02-chair-5",
+        "L3-dormitory-02-bed-6",
+        "L3-dormitory-02-desk-6",
+        "L3-dormitory-02-wardrobe-6",
+        "L3-dormitory-02-chair-6",
+        "L3-dormitory-02-ceiling_fan_and_lights",
+        "L3-dormitory-02-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        4.725374748100461,
+        0.233,
+        9.450749496200922,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-dormitory-03",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-03-bed-1",
+        "L3-dormitory-03-desk-1",
+        "L3-dormitory-03-wardrobe-1",
+        "L3-dormitory-03-chair-1",
+        "L3-dormitory-03-bed-2",
+        "L3-dormitory-03-desk-2",
+        "L3-dormitory-03-wardrobe-2",
+        "L3-dormitory-03-chair-2",
+        "L3-dormitory-03-bed-3",
+        "L3-dormitory-03-desk-3",
+        "L3-dormitory-03-wardrobe-3",
+        "L3-dormitory-03-chair-3",
+        "L3-dormitory-03-bed-4",
+        "L3-dormitory-03-desk-4",
+        "L3-dormitory-03-wardrobe-4",
+        "L3-dormitory-03-chair-4",
+        "L3-dormitory-03-bed-5",
+        "L3-dormitory-03-desk-5",
+        "L3-dormitory-03-wardrobe-5",
+        "L3-dormitory-03-chair-5",
+        "L3-dormitory-03-bed-6",
+        "L3-dormitory-03-desk-6",
+        "L3-dormitory-03-wardrobe-6",
+        "L3-dormitory-03-chair-6",
+        "L3-dormitory-03-ceiling_fan_and_lights",
+        "L3-dormitory-03-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        9.450749496200922,
+        0.233,
+        14.223377991782387,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-dormitory-04",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-04-bed-1",
+        "L3-dormitory-04-desk-1",
+        "L3-dormitory-04-wardrobe-1",
+        "L3-dormitory-04-chair-1",
+        "L3-dormitory-04-bed-2",
+        "L3-dormitory-04-desk-2",
+        "L3-dormitory-04-wardrobe-2",
+        "L3-dormitory-04-chair-2",
+        "L3-dormitory-04-bed-3",
+        "L3-dormitory-04-desk-3",
+        "L3-dormitory-04-wardrobe-3",
+        "L3-dormitory-04-chair-3",
+        "L3-dormitory-04-bed-4",
+        "L3-dormitory-04-desk-4",
+        "L3-dormitory-04-wardrobe-4",
+        "L3-dormitory-04-chair-4",
+        "L3-dormitory-04-bed-5",
+        "L3-dormitory-04-desk-5",
+        "L3-dormitory-04-wardrobe-5",
+        "L3-dormitory-04-chair-5",
+        "L3-dormitory-04-bed-6",
+        "L3-dormitory-04-desk-6",
+        "L3-dormitory-04-wardrobe-6",
+        "L3-dormitory-04-chair-6",
+        "L3-dormitory-04-ceiling_fan_and_lights",
+        "L3-dormitory-04-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        14.223377991782387,
+        0.233,
+        18.996006487363854,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-dormitory-05",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-05-bed-1",
+        "L3-dormitory-05-desk-1",
+        "L3-dormitory-05-wardrobe-1",
+        "L3-dormitory-05-chair-1",
+        "L3-dormitory-05-bed-2",
+        "L3-dormitory-05-desk-2",
+        "L3-dormitory-05-wardrobe-2",
+        "L3-dormitory-05-chair-2",
+        "L3-dormitory-05-bed-3",
+        "L3-dormitory-05-desk-3",
+        "L3-dormitory-05-wardrobe-3",
+        "L3-dormitory-05-chair-3",
+        "L3-dormitory-05-bed-4",
+        "L3-dormitory-05-desk-4",
+        "L3-dormitory-05-wardrobe-4",
+        "L3-dormitory-05-chair-4",
+        "L3-dormitory-05-bed-5",
+        "L3-dormitory-05-desk-5",
+        "L3-dormitory-05-wardrobe-5",
+        "L3-dormitory-05-chair-5",
+        "L3-dormitory-05-bed-6",
+        "L3-dormitory-05-desk-6",
+        "L3-dormitory-05-wardrobe-6",
+        "L3-dormitory-05-chair-6",
+        "L3-dormitory-05-ceiling_fan_and_lights",
+        "L3-dormitory-05-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        18.996006487363854,
+        0.233,
+        23.5796199930213,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-dormitory-06",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-06-bed-1",
+        "L3-dormitory-06-desk-1",
+        "L3-dormitory-06-wardrobe-1",
+        "L3-dormitory-06-chair-1",
+        "L3-dormitory-06-bed-2",
+        "L3-dormitory-06-desk-2",
+        "L3-dormitory-06-wardrobe-2",
+        "L3-dormitory-06-chair-2",
+        "L3-dormitory-06-bed-3",
+        "L3-dormitory-06-desk-3",
+        "L3-dormitory-06-wardrobe-3",
+        "L3-dormitory-06-chair-3",
+        "L3-dormitory-06-bed-4",
+        "L3-dormitory-06-desk-4",
+        "L3-dormitory-06-wardrobe-4",
+        "L3-dormitory-06-chair-4",
+        "L3-dormitory-06-bed-5",
+        "L3-dormitory-06-desk-5",
+        "L3-dormitory-06-wardrobe-5",
+        "L3-dormitory-06-chair-5",
+        "L3-dormitory-06-bed-6",
+        "L3-dormitory-06-desk-6",
+        "L3-dormitory-06-wardrobe-6",
+        "L3-dormitory-06-chair-6",
+        "L3-dormitory-06-ceiling_fan_and_lights",
+        "L3-dormitory-06-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        23.5796199930213,
+        0.233,
+        28.446755983564774,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-dormitory-07",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-07-bed-1",
+        "L3-dormitory-07-desk-1",
+        "L3-dormitory-07-wardrobe-1",
+        "L3-dormitory-07-chair-1",
+        "L3-dormitory-07-bed-2",
+        "L3-dormitory-07-desk-2",
+        "L3-dormitory-07-wardrobe-2",
+        "L3-dormitory-07-chair-2",
+        "L3-dormitory-07-bed-3",
+        "L3-dormitory-07-desk-3",
+        "L3-dormitory-07-wardrobe-3",
+        "L3-dormitory-07-chair-3",
+        "L3-dormitory-07-bed-4",
+        "L3-dormitory-07-desk-4",
+        "L3-dormitory-07-wardrobe-4",
+        "L3-dormitory-07-chair-4",
+        "L3-dormitory-07-bed-5",
+        "L3-dormitory-07-desk-5",
+        "L3-dormitory-07-wardrobe-5",
+        "L3-dormitory-07-chair-5",
+        "L3-dormitory-07-bed-6",
+        "L3-dormitory-07-desk-6",
+        "L3-dormitory-07-wardrobe-6",
+        "L3-dormitory-07-chair-6",
+        "L3-dormitory-07-ceiling_fan_and_lights",
+        "L3-dormitory-07-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        28.446755983564774,
+        0.233,
+        33.172130731665234,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-dormitory-08",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-08-bed-1",
+        "L3-dormitory-08-desk-1",
+        "L3-dormitory-08-wardrobe-1",
+        "L3-dormitory-08-chair-1",
+        "L3-dormitory-08-bed-2",
+        "L3-dormitory-08-desk-2",
+        "L3-dormitory-08-wardrobe-2",
+        "L3-dormitory-08-chair-2",
+        "L3-dormitory-08-bed-3",
+        "L3-dormitory-08-desk-3",
+        "L3-dormitory-08-wardrobe-3",
+        "L3-dormitory-08-chair-3",
+        "L3-dormitory-08-bed-4",
+        "L3-dormitory-08-desk-4",
+        "L3-dormitory-08-wardrobe-4",
+        "L3-dormitory-08-chair-4",
+        "L3-dormitory-08-bed-5",
+        "L3-dormitory-08-desk-5",
+        "L3-dormitory-08-wardrobe-5",
+        "L3-dormitory-08-chair-5",
+        "L3-dormitory-08-bed-6",
+        "L3-dormitory-08-desk-6",
+        "L3-dormitory-08-wardrobe-6",
+        "L3-dormitory-08-chair-6",
+        "L3-dormitory-08-ceiling_fan_and_lights",
+        "L3-dormitory-08-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        33.172130731665234,
+        0.233,
+        37.75574423732269,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-dormitory-09",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-09-bed-1",
+        "L3-dormitory-09-desk-1",
+        "L3-dormitory-09-wardrobe-1",
+        "L3-dormitory-09-chair-1",
+        "L3-dormitory-09-bed-2",
+        "L3-dormitory-09-desk-2",
+        "L3-dormitory-09-wardrobe-2",
+        "L3-dormitory-09-chair-2",
+        "L3-dormitory-09-bed-3",
+        "L3-dormitory-09-desk-3",
+        "L3-dormitory-09-wardrobe-3",
+        "L3-dormitory-09-chair-3",
+        "L3-dormitory-09-bed-4",
+        "L3-dormitory-09-desk-4",
+        "L3-dormitory-09-wardrobe-4",
+        "L3-dormitory-09-chair-4",
+        "L3-dormitory-09-bed-5",
+        "L3-dormitory-09-desk-5",
+        "L3-dormitory-09-wardrobe-5",
+        "L3-dormitory-09-chair-5",
+        "L3-dormitory-09-bed-6",
+        "L3-dormitory-09-desk-6",
+        "L3-dormitory-09-wardrobe-6",
+        "L3-dormitory-09-chair-6",
+        "L3-dormitory-09-ceiling_fan_and_lights",
+        "L3-dormitory-09-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        37.75574423732269,
+        0.233,
+        42.52837273290415,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-dormitory-10",
+      "level": "L3",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-dormitory-10-bed-1",
+        "L3-dormitory-10-desk-1",
+        "L3-dormitory-10-wardrobe-1",
+        "L3-dormitory-10-chair-1",
+        "L3-dormitory-10-bed-2",
+        "L3-dormitory-10-desk-2",
+        "L3-dormitory-10-wardrobe-2",
+        "L3-dormitory-10-chair-2",
+        "L3-dormitory-10-bed-3",
+        "L3-dormitory-10-desk-3",
+        "L3-dormitory-10-wardrobe-3",
+        "L3-dormitory-10-chair-3",
+        "L3-dormitory-10-bed-4",
+        "L3-dormitory-10-desk-4",
+        "L3-dormitory-10-wardrobe-4",
+        "L3-dormitory-10-chair-4",
+        "L3-dormitory-10-bed-5",
+        "L3-dormitory-10-desk-5",
+        "L3-dormitory-10-wardrobe-5",
+        "L3-dormitory-10-chair-5",
+        "L3-dormitory-10-bed-6",
+        "L3-dormitory-10-desk-6",
+        "L3-dormitory-10-wardrobe-6",
+        "L3-dormitory-10-chair-6",
+        "L3-dormitory-10-ceiling_fan_and_lights",
+        "L3-dormitory-10-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        42.52837273290415,
+        0.233,
+        47.25374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L3-corridor",
+      "level": "L3",
+      "name": "贯通院侧走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L4-public-toilet",
+      "level": "L4",
+      "name": "公共卫生间",
+      "use": "public_toilet",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-public-toilet-privacy_partitions",
+        "L4-public-toilet-cubicle_doors",
+        "L4-public-toilet-wash_basin_bank",
+        "L4-public-toilet-toilet_bank"
+      ]
+    },
+    {
+      "id": "L4-stair-1",
+      "level": "L4",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L4-public-wash-and-shower",
+      "level": "L4",
+      "name": "共用盥洗淋浴",
+      "use": "public_shower",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-public-wash-and-shower-privacy_partitions",
+        "L4-public-wash-and-shower-cubicle_doors",
+        "L4-public-wash-and-shower-wash_basin_bank",
+        "L4-public-wash-and-shower-shower_bank"
+      ]
+    },
+    {
+      "id": "L4-stair-2",
+      "level": "L4",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L4-dormitory-01",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-01-bed-1",
+        "L4-dormitory-01-desk-1",
+        "L4-dormitory-01-wardrobe-1",
+        "L4-dormitory-01-chair-1",
+        "L4-dormitory-01-bed-2",
+        "L4-dormitory-01-desk-2",
+        "L4-dormitory-01-wardrobe-2",
+        "L4-dormitory-01-chair-2",
+        "L4-dormitory-01-bed-3",
+        "L4-dormitory-01-desk-3",
+        "L4-dormitory-01-wardrobe-3",
+        "L4-dormitory-01-chair-3",
+        "L4-dormitory-01-bed-4",
+        "L4-dormitory-01-desk-4",
+        "L4-dormitory-01-wardrobe-4",
+        "L4-dormitory-01-chair-4",
+        "L4-dormitory-01-bed-5",
+        "L4-dormitory-01-desk-5",
+        "L4-dormitory-01-wardrobe-5",
+        "L4-dormitory-01-chair-5",
+        "L4-dormitory-01-bed-6",
+        "L4-dormitory-01-desk-6",
+        "L4-dormitory-01-wardrobe-6",
+        "L4-dormitory-01-chair-6",
+        "L4-dormitory-01-ceiling_fan_and_lights",
+        "L4-dormitory-01-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        0.0,
+        0.233,
+        4.725374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-dormitory-02",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-02-bed-1",
+        "L4-dormitory-02-desk-1",
+        "L4-dormitory-02-wardrobe-1",
+        "L4-dormitory-02-chair-1",
+        "L4-dormitory-02-bed-2",
+        "L4-dormitory-02-desk-2",
+        "L4-dormitory-02-wardrobe-2",
+        "L4-dormitory-02-chair-2",
+        "L4-dormitory-02-bed-3",
+        "L4-dormitory-02-desk-3",
+        "L4-dormitory-02-wardrobe-3",
+        "L4-dormitory-02-chair-3",
+        "L4-dormitory-02-bed-4",
+        "L4-dormitory-02-desk-4",
+        "L4-dormitory-02-wardrobe-4",
+        "L4-dormitory-02-chair-4",
+        "L4-dormitory-02-bed-5",
+        "L4-dormitory-02-desk-5",
+        "L4-dormitory-02-wardrobe-5",
+        "L4-dormitory-02-chair-5",
+        "L4-dormitory-02-bed-6",
+        "L4-dormitory-02-desk-6",
+        "L4-dormitory-02-wardrobe-6",
+        "L4-dormitory-02-chair-6",
+        "L4-dormitory-02-ceiling_fan_and_lights",
+        "L4-dormitory-02-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        4.725374748100461,
+        0.233,
+        9.450749496200922,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-dormitory-03",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-03-bed-1",
+        "L4-dormitory-03-desk-1",
+        "L4-dormitory-03-wardrobe-1",
+        "L4-dormitory-03-chair-1",
+        "L4-dormitory-03-bed-2",
+        "L4-dormitory-03-desk-2",
+        "L4-dormitory-03-wardrobe-2",
+        "L4-dormitory-03-chair-2",
+        "L4-dormitory-03-bed-3",
+        "L4-dormitory-03-desk-3",
+        "L4-dormitory-03-wardrobe-3",
+        "L4-dormitory-03-chair-3",
+        "L4-dormitory-03-bed-4",
+        "L4-dormitory-03-desk-4",
+        "L4-dormitory-03-wardrobe-4",
+        "L4-dormitory-03-chair-4",
+        "L4-dormitory-03-bed-5",
+        "L4-dormitory-03-desk-5",
+        "L4-dormitory-03-wardrobe-5",
+        "L4-dormitory-03-chair-5",
+        "L4-dormitory-03-bed-6",
+        "L4-dormitory-03-desk-6",
+        "L4-dormitory-03-wardrobe-6",
+        "L4-dormitory-03-chair-6",
+        "L4-dormitory-03-ceiling_fan_and_lights",
+        "L4-dormitory-03-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        9.450749496200922,
+        0.233,
+        14.223377991782387,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-dormitory-04",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-04-bed-1",
+        "L4-dormitory-04-desk-1",
+        "L4-dormitory-04-wardrobe-1",
+        "L4-dormitory-04-chair-1",
+        "L4-dormitory-04-bed-2",
+        "L4-dormitory-04-desk-2",
+        "L4-dormitory-04-wardrobe-2",
+        "L4-dormitory-04-chair-2",
+        "L4-dormitory-04-bed-3",
+        "L4-dormitory-04-desk-3",
+        "L4-dormitory-04-wardrobe-3",
+        "L4-dormitory-04-chair-3",
+        "L4-dormitory-04-bed-4",
+        "L4-dormitory-04-desk-4",
+        "L4-dormitory-04-wardrobe-4",
+        "L4-dormitory-04-chair-4",
+        "L4-dormitory-04-bed-5",
+        "L4-dormitory-04-desk-5",
+        "L4-dormitory-04-wardrobe-5",
+        "L4-dormitory-04-chair-5",
+        "L4-dormitory-04-bed-6",
+        "L4-dormitory-04-desk-6",
+        "L4-dormitory-04-wardrobe-6",
+        "L4-dormitory-04-chair-6",
+        "L4-dormitory-04-ceiling_fan_and_lights",
+        "L4-dormitory-04-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        14.223377991782387,
+        0.233,
+        18.996006487363854,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-dormitory-05",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-05-bed-1",
+        "L4-dormitory-05-desk-1",
+        "L4-dormitory-05-wardrobe-1",
+        "L4-dormitory-05-chair-1",
+        "L4-dormitory-05-bed-2",
+        "L4-dormitory-05-desk-2",
+        "L4-dormitory-05-wardrobe-2",
+        "L4-dormitory-05-chair-2",
+        "L4-dormitory-05-bed-3",
+        "L4-dormitory-05-desk-3",
+        "L4-dormitory-05-wardrobe-3",
+        "L4-dormitory-05-chair-3",
+        "L4-dormitory-05-bed-4",
+        "L4-dormitory-05-desk-4",
+        "L4-dormitory-05-wardrobe-4",
+        "L4-dormitory-05-chair-4",
+        "L4-dormitory-05-bed-5",
+        "L4-dormitory-05-desk-5",
+        "L4-dormitory-05-wardrobe-5",
+        "L4-dormitory-05-chair-5",
+        "L4-dormitory-05-bed-6",
+        "L4-dormitory-05-desk-6",
+        "L4-dormitory-05-wardrobe-6",
+        "L4-dormitory-05-chair-6",
+        "L4-dormitory-05-ceiling_fan_and_lights",
+        "L4-dormitory-05-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        18.996006487363854,
+        0.233,
+        23.5796199930213,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-dormitory-06",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-06-bed-1",
+        "L4-dormitory-06-desk-1",
+        "L4-dormitory-06-wardrobe-1",
+        "L4-dormitory-06-chair-1",
+        "L4-dormitory-06-bed-2",
+        "L4-dormitory-06-desk-2",
+        "L4-dormitory-06-wardrobe-2",
+        "L4-dormitory-06-chair-2",
+        "L4-dormitory-06-bed-3",
+        "L4-dormitory-06-desk-3",
+        "L4-dormitory-06-wardrobe-3",
+        "L4-dormitory-06-chair-3",
+        "L4-dormitory-06-bed-4",
+        "L4-dormitory-06-desk-4",
+        "L4-dormitory-06-wardrobe-4",
+        "L4-dormitory-06-chair-4",
+        "L4-dormitory-06-bed-5",
+        "L4-dormitory-06-desk-5",
+        "L4-dormitory-06-wardrobe-5",
+        "L4-dormitory-06-chair-5",
+        "L4-dormitory-06-bed-6",
+        "L4-dormitory-06-desk-6",
+        "L4-dormitory-06-wardrobe-6",
+        "L4-dormitory-06-chair-6",
+        "L4-dormitory-06-ceiling_fan_and_lights",
+        "L4-dormitory-06-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        23.5796199930213,
+        0.233,
+        28.446755983564774,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-dormitory-07",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-07-bed-1",
+        "L4-dormitory-07-desk-1",
+        "L4-dormitory-07-wardrobe-1",
+        "L4-dormitory-07-chair-1",
+        "L4-dormitory-07-bed-2",
+        "L4-dormitory-07-desk-2",
+        "L4-dormitory-07-wardrobe-2",
+        "L4-dormitory-07-chair-2",
+        "L4-dormitory-07-bed-3",
+        "L4-dormitory-07-desk-3",
+        "L4-dormitory-07-wardrobe-3",
+        "L4-dormitory-07-chair-3",
+        "L4-dormitory-07-bed-4",
+        "L4-dormitory-07-desk-4",
+        "L4-dormitory-07-wardrobe-4",
+        "L4-dormitory-07-chair-4",
+        "L4-dormitory-07-bed-5",
+        "L4-dormitory-07-desk-5",
+        "L4-dormitory-07-wardrobe-5",
+        "L4-dormitory-07-chair-5",
+        "L4-dormitory-07-bed-6",
+        "L4-dormitory-07-desk-6",
+        "L4-dormitory-07-wardrobe-6",
+        "L4-dormitory-07-chair-6",
+        "L4-dormitory-07-ceiling_fan_and_lights",
+        "L4-dormitory-07-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        28.446755983564774,
+        0.233,
+        33.172130731665234,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-dormitory-08",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-08-bed-1",
+        "L4-dormitory-08-desk-1",
+        "L4-dormitory-08-wardrobe-1",
+        "L4-dormitory-08-chair-1",
+        "L4-dormitory-08-bed-2",
+        "L4-dormitory-08-desk-2",
+        "L4-dormitory-08-wardrobe-2",
+        "L4-dormitory-08-chair-2",
+        "L4-dormitory-08-bed-3",
+        "L4-dormitory-08-desk-3",
+        "L4-dormitory-08-wardrobe-3",
+        "L4-dormitory-08-chair-3",
+        "L4-dormitory-08-bed-4",
+        "L4-dormitory-08-desk-4",
+        "L4-dormitory-08-wardrobe-4",
+        "L4-dormitory-08-chair-4",
+        "L4-dormitory-08-bed-5",
+        "L4-dormitory-08-desk-5",
+        "L4-dormitory-08-wardrobe-5",
+        "L4-dormitory-08-chair-5",
+        "L4-dormitory-08-bed-6",
+        "L4-dormitory-08-desk-6",
+        "L4-dormitory-08-wardrobe-6",
+        "L4-dormitory-08-chair-6",
+        "L4-dormitory-08-ceiling_fan_and_lights",
+        "L4-dormitory-08-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        33.172130731665234,
+        0.233,
+        37.75574423732269,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-dormitory-09",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-09-bed-1",
+        "L4-dormitory-09-desk-1",
+        "L4-dormitory-09-wardrobe-1",
+        "L4-dormitory-09-chair-1",
+        "L4-dormitory-09-bed-2",
+        "L4-dormitory-09-desk-2",
+        "L4-dormitory-09-wardrobe-2",
+        "L4-dormitory-09-chair-2",
+        "L4-dormitory-09-bed-3",
+        "L4-dormitory-09-desk-3",
+        "L4-dormitory-09-wardrobe-3",
+        "L4-dormitory-09-chair-3",
+        "L4-dormitory-09-bed-4",
+        "L4-dormitory-09-desk-4",
+        "L4-dormitory-09-wardrobe-4",
+        "L4-dormitory-09-chair-4",
+        "L4-dormitory-09-bed-5",
+        "L4-dormitory-09-desk-5",
+        "L4-dormitory-09-wardrobe-5",
+        "L4-dormitory-09-chair-5",
+        "L4-dormitory-09-bed-6",
+        "L4-dormitory-09-desk-6",
+        "L4-dormitory-09-wardrobe-6",
+        "L4-dormitory-09-chair-6",
+        "L4-dormitory-09-ceiling_fan_and_lights",
+        "L4-dormitory-09-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        37.75574423732269,
+        0.233,
+        42.52837273290415,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-dormitory-10",
+      "level": "L4",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-dormitory-10-bed-1",
+        "L4-dormitory-10-desk-1",
+        "L4-dormitory-10-wardrobe-1",
+        "L4-dormitory-10-chair-1",
+        "L4-dormitory-10-bed-2",
+        "L4-dormitory-10-desk-2",
+        "L4-dormitory-10-wardrobe-2",
+        "L4-dormitory-10-chair-2",
+        "L4-dormitory-10-bed-3",
+        "L4-dormitory-10-desk-3",
+        "L4-dormitory-10-wardrobe-3",
+        "L4-dormitory-10-chair-3",
+        "L4-dormitory-10-bed-4",
+        "L4-dormitory-10-desk-4",
+        "L4-dormitory-10-wardrobe-4",
+        "L4-dormitory-10-chair-4",
+        "L4-dormitory-10-bed-5",
+        "L4-dormitory-10-desk-5",
+        "L4-dormitory-10-wardrobe-5",
+        "L4-dormitory-10-chair-5",
+        "L4-dormitory-10-bed-6",
+        "L4-dormitory-10-desk-6",
+        "L4-dormitory-10-wardrobe-6",
+        "L4-dormitory-10-chair-6",
+        "L4-dormitory-10-ceiling_fan_and_lights",
+        "L4-dormitory-10-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        42.52837273290415,
+        0.233,
+        47.25374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L4-corridor",
+      "level": "L4",
+      "name": "贯通院侧走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L5-public-toilet",
+      "level": "L5",
+      "name": "公共卫生间",
+      "use": "public_toilet",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-public-toilet-privacy_partitions",
+        "L5-public-toilet-cubicle_doors",
+        "L5-public-toilet-wash_basin_bank",
+        "L5-public-toilet-toilet_bank"
+      ]
+    },
+    {
+      "id": "L5-stair-1",
+      "level": "L5",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L5-public-wash-and-shower",
+      "level": "L5",
+      "name": "共用盥洗淋浴",
+      "use": "public_shower",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-public-wash-and-shower-privacy_partitions",
+        "L5-public-wash-and-shower-cubicle_doors",
+        "L5-public-wash-and-shower-wash_basin_bank",
+        "L5-public-wash-and-shower-shower_bank"
+      ]
+    },
+    {
+      "id": "L5-stair-2",
+      "level": "L5",
+      "name": "双跑实体梯间",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L5-dormitory-01",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-01-bed-1",
+        "L5-dormitory-01-desk-1",
+        "L5-dormitory-01-wardrobe-1",
+        "L5-dormitory-01-chair-1",
+        "L5-dormitory-01-bed-2",
+        "L5-dormitory-01-desk-2",
+        "L5-dormitory-01-wardrobe-2",
+        "L5-dormitory-01-chair-2",
+        "L5-dormitory-01-bed-3",
+        "L5-dormitory-01-desk-3",
+        "L5-dormitory-01-wardrobe-3",
+        "L5-dormitory-01-chair-3",
+        "L5-dormitory-01-bed-4",
+        "L5-dormitory-01-desk-4",
+        "L5-dormitory-01-wardrobe-4",
+        "L5-dormitory-01-chair-4",
+        "L5-dormitory-01-bed-5",
+        "L5-dormitory-01-desk-5",
+        "L5-dormitory-01-wardrobe-5",
+        "L5-dormitory-01-chair-5",
+        "L5-dormitory-01-bed-6",
+        "L5-dormitory-01-desk-6",
+        "L5-dormitory-01-wardrobe-6",
+        "L5-dormitory-01-chair-6",
+        "L5-dormitory-01-ceiling_fan_and_lights",
+        "L5-dormitory-01-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        0.0,
+        0.233,
+        4.725374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-dormitory-02",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-02-bed-1",
+        "L5-dormitory-02-desk-1",
+        "L5-dormitory-02-wardrobe-1",
+        "L5-dormitory-02-chair-1",
+        "L5-dormitory-02-bed-2",
+        "L5-dormitory-02-desk-2",
+        "L5-dormitory-02-wardrobe-2",
+        "L5-dormitory-02-chair-2",
+        "L5-dormitory-02-bed-3",
+        "L5-dormitory-02-desk-3",
+        "L5-dormitory-02-wardrobe-3",
+        "L5-dormitory-02-chair-3",
+        "L5-dormitory-02-bed-4",
+        "L5-dormitory-02-desk-4",
+        "L5-dormitory-02-wardrobe-4",
+        "L5-dormitory-02-chair-4",
+        "L5-dormitory-02-bed-5",
+        "L5-dormitory-02-desk-5",
+        "L5-dormitory-02-wardrobe-5",
+        "L5-dormitory-02-chair-5",
+        "L5-dormitory-02-bed-6",
+        "L5-dormitory-02-desk-6",
+        "L5-dormitory-02-wardrobe-6",
+        "L5-dormitory-02-chair-6",
+        "L5-dormitory-02-ceiling_fan_and_lights",
+        "L5-dormitory-02-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        4.725374748100461,
+        0.233,
+        9.450749496200922,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-dormitory-03",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-03-bed-1",
+        "L5-dormitory-03-desk-1",
+        "L5-dormitory-03-wardrobe-1",
+        "L5-dormitory-03-chair-1",
+        "L5-dormitory-03-bed-2",
+        "L5-dormitory-03-desk-2",
+        "L5-dormitory-03-wardrobe-2",
+        "L5-dormitory-03-chair-2",
+        "L5-dormitory-03-bed-3",
+        "L5-dormitory-03-desk-3",
+        "L5-dormitory-03-wardrobe-3",
+        "L5-dormitory-03-chair-3",
+        "L5-dormitory-03-bed-4",
+        "L5-dormitory-03-desk-4",
+        "L5-dormitory-03-wardrobe-4",
+        "L5-dormitory-03-chair-4",
+        "L5-dormitory-03-bed-5",
+        "L5-dormitory-03-desk-5",
+        "L5-dormitory-03-wardrobe-5",
+        "L5-dormitory-03-chair-5",
+        "L5-dormitory-03-bed-6",
+        "L5-dormitory-03-desk-6",
+        "L5-dormitory-03-wardrobe-6",
+        "L5-dormitory-03-chair-6",
+        "L5-dormitory-03-ceiling_fan_and_lights",
+        "L5-dormitory-03-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        9.450749496200922,
+        0.233,
+        14.223377991782387,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-dormitory-04",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-04-bed-1",
+        "L5-dormitory-04-desk-1",
+        "L5-dormitory-04-wardrobe-1",
+        "L5-dormitory-04-chair-1",
+        "L5-dormitory-04-bed-2",
+        "L5-dormitory-04-desk-2",
+        "L5-dormitory-04-wardrobe-2",
+        "L5-dormitory-04-chair-2",
+        "L5-dormitory-04-bed-3",
+        "L5-dormitory-04-desk-3",
+        "L5-dormitory-04-wardrobe-3",
+        "L5-dormitory-04-chair-3",
+        "L5-dormitory-04-bed-4",
+        "L5-dormitory-04-desk-4",
+        "L5-dormitory-04-wardrobe-4",
+        "L5-dormitory-04-chair-4",
+        "L5-dormitory-04-bed-5",
+        "L5-dormitory-04-desk-5",
+        "L5-dormitory-04-wardrobe-5",
+        "L5-dormitory-04-chair-5",
+        "L5-dormitory-04-bed-6",
+        "L5-dormitory-04-desk-6",
+        "L5-dormitory-04-wardrobe-6",
+        "L5-dormitory-04-chair-6",
+        "L5-dormitory-04-ceiling_fan_and_lights",
+        "L5-dormitory-04-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        14.223377991782387,
+        0.233,
+        18.996006487363854,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-dormitory-05",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-05-bed-1",
+        "L5-dormitory-05-desk-1",
+        "L5-dormitory-05-wardrobe-1",
+        "L5-dormitory-05-chair-1",
+        "L5-dormitory-05-bed-2",
+        "L5-dormitory-05-desk-2",
+        "L5-dormitory-05-wardrobe-2",
+        "L5-dormitory-05-chair-2",
+        "L5-dormitory-05-bed-3",
+        "L5-dormitory-05-desk-3",
+        "L5-dormitory-05-wardrobe-3",
+        "L5-dormitory-05-chair-3",
+        "L5-dormitory-05-bed-4",
+        "L5-dormitory-05-desk-4",
+        "L5-dormitory-05-wardrobe-4",
+        "L5-dormitory-05-chair-4",
+        "L5-dormitory-05-bed-5",
+        "L5-dormitory-05-desk-5",
+        "L5-dormitory-05-wardrobe-5",
+        "L5-dormitory-05-chair-5",
+        "L5-dormitory-05-bed-6",
+        "L5-dormitory-05-desk-6",
+        "L5-dormitory-05-wardrobe-6",
+        "L5-dormitory-05-chair-6",
+        "L5-dormitory-05-ceiling_fan_and_lights",
+        "L5-dormitory-05-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        18.996006487363854,
+        0.233,
+        23.5796199930213,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-dormitory-06",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-06-bed-1",
+        "L5-dormitory-06-desk-1",
+        "L5-dormitory-06-wardrobe-1",
+        "L5-dormitory-06-chair-1",
+        "L5-dormitory-06-bed-2",
+        "L5-dormitory-06-desk-2",
+        "L5-dormitory-06-wardrobe-2",
+        "L5-dormitory-06-chair-2",
+        "L5-dormitory-06-bed-3",
+        "L5-dormitory-06-desk-3",
+        "L5-dormitory-06-wardrobe-3",
+        "L5-dormitory-06-chair-3",
+        "L5-dormitory-06-bed-4",
+        "L5-dormitory-06-desk-4",
+        "L5-dormitory-06-wardrobe-4",
+        "L5-dormitory-06-chair-4",
+        "L5-dormitory-06-bed-5",
+        "L5-dormitory-06-desk-5",
+        "L5-dormitory-06-wardrobe-5",
+        "L5-dormitory-06-chair-5",
+        "L5-dormitory-06-bed-6",
+        "L5-dormitory-06-desk-6",
+        "L5-dormitory-06-wardrobe-6",
+        "L5-dormitory-06-chair-6",
+        "L5-dormitory-06-ceiling_fan_and_lights",
+        "L5-dormitory-06-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        23.5796199930213,
+        0.233,
+        28.446755983564774,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-dormitory-07",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-07-bed-1",
+        "L5-dormitory-07-desk-1",
+        "L5-dormitory-07-wardrobe-1",
+        "L5-dormitory-07-chair-1",
+        "L5-dormitory-07-bed-2",
+        "L5-dormitory-07-desk-2",
+        "L5-dormitory-07-wardrobe-2",
+        "L5-dormitory-07-chair-2",
+        "L5-dormitory-07-bed-3",
+        "L5-dormitory-07-desk-3",
+        "L5-dormitory-07-wardrobe-3",
+        "L5-dormitory-07-chair-3",
+        "L5-dormitory-07-bed-4",
+        "L5-dormitory-07-desk-4",
+        "L5-dormitory-07-wardrobe-4",
+        "L5-dormitory-07-chair-4",
+        "L5-dormitory-07-bed-5",
+        "L5-dormitory-07-desk-5",
+        "L5-dormitory-07-wardrobe-5",
+        "L5-dormitory-07-chair-5",
+        "L5-dormitory-07-bed-6",
+        "L5-dormitory-07-desk-6",
+        "L5-dormitory-07-wardrobe-6",
+        "L5-dormitory-07-chair-6",
+        "L5-dormitory-07-ceiling_fan_and_lights",
+        "L5-dormitory-07-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        28.446755983564774,
+        0.233,
+        33.172130731665234,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-dormitory-08",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-08-bed-1",
+        "L5-dormitory-08-desk-1",
+        "L5-dormitory-08-wardrobe-1",
+        "L5-dormitory-08-chair-1",
+        "L5-dormitory-08-bed-2",
+        "L5-dormitory-08-desk-2",
+        "L5-dormitory-08-wardrobe-2",
+        "L5-dormitory-08-chair-2",
+        "L5-dormitory-08-bed-3",
+        "L5-dormitory-08-desk-3",
+        "L5-dormitory-08-wardrobe-3",
+        "L5-dormitory-08-chair-3",
+        "L5-dormitory-08-bed-4",
+        "L5-dormitory-08-desk-4",
+        "L5-dormitory-08-wardrobe-4",
+        "L5-dormitory-08-chair-4",
+        "L5-dormitory-08-bed-5",
+        "L5-dormitory-08-desk-5",
+        "L5-dormitory-08-wardrobe-5",
+        "L5-dormitory-08-chair-5",
+        "L5-dormitory-08-bed-6",
+        "L5-dormitory-08-desk-6",
+        "L5-dormitory-08-wardrobe-6",
+        "L5-dormitory-08-chair-6",
+        "L5-dormitory-08-ceiling_fan_and_lights",
+        "L5-dormitory-08-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        33.172130731665234,
+        0.233,
+        37.75574423732269,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-dormitory-09",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-09-bed-1",
+        "L5-dormitory-09-desk-1",
+        "L5-dormitory-09-wardrobe-1",
+        "L5-dormitory-09-chair-1",
+        "L5-dormitory-09-bed-2",
+        "L5-dormitory-09-desk-2",
+        "L5-dormitory-09-wardrobe-2",
+        "L5-dormitory-09-chair-2",
+        "L5-dormitory-09-bed-3",
+        "L5-dormitory-09-desk-3",
+        "L5-dormitory-09-wardrobe-3",
+        "L5-dormitory-09-chair-3",
+        "L5-dormitory-09-bed-4",
+        "L5-dormitory-09-desk-4",
+        "L5-dormitory-09-wardrobe-4",
+        "L5-dormitory-09-chair-4",
+        "L5-dormitory-09-bed-5",
+        "L5-dormitory-09-desk-5",
+        "L5-dormitory-09-wardrobe-5",
+        "L5-dormitory-09-chair-5",
+        "L5-dormitory-09-bed-6",
+        "L5-dormitory-09-desk-6",
+        "L5-dormitory-09-wardrobe-6",
+        "L5-dormitory-09-chair-6",
+        "L5-dormitory-09-ceiling_fan_and_lights",
+        "L5-dormitory-09-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        37.75574423732269,
+        0.233,
+        42.52837273290415,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-dormitory-10",
+      "level": "L5",
+      "name": "学生六人寝室",
+      "use": "dormitory",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-dormitory-10-bed-1",
+        "L5-dormitory-10-desk-1",
+        "L5-dormitory-10-wardrobe-1",
+        "L5-dormitory-10-chair-1",
+        "L5-dormitory-10-bed-2",
+        "L5-dormitory-10-desk-2",
+        "L5-dormitory-10-wardrobe-2",
+        "L5-dormitory-10-chair-2",
+        "L5-dormitory-10-bed-3",
+        "L5-dormitory-10-desk-3",
+        "L5-dormitory-10-wardrobe-3",
+        "L5-dormitory-10-chair-3",
+        "L5-dormitory-10-bed-4",
+        "L5-dormitory-10-desk-4",
+        "L5-dormitory-10-wardrobe-4",
+        "L5-dormitory-10-chair-4",
+        "L5-dormitory-10-bed-5",
+        "L5-dormitory-10-desk-5",
+        "L5-dormitory-10-wardrobe-5",
+        "L5-dormitory-10-chair-5",
+        "L5-dormitory-10-bed-6",
+        "L5-dormitory-10-desk-6",
+        "L5-dormitory-10-wardrobe-6",
+        "L5-dormitory-10-chair-6",
+        "L5-dormitory-10-ceiling_fan_and_lights",
+        "L5-dormitory-10-room_ac_unit"
+      ],
+      "beds": 6,
+      "local_bounds_m": [
+        42.52837273290415,
+        0.233,
+        47.25374748100461,
+        7.123200973717132
+      ]
+    },
+    {
+      "id": "L5-corridor",
+      "level": "L5",
+      "name": "贯通院侧走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "fixture_ids": []
+    }
+  ],
+  "paths": [
+    {
+      "id": "public-road-to-entry",
+      "level": "L1",
+      "points": [
+        [
+          676.7774737564306,
+          114.1100834684777,
+          14.037100496260866
+        ],
+        [
+          676.8504925418001,
+          113.31861318254364,
+          14.008796836093094
+        ],
+        [
+          676.9235113271699,
+          112.52714289660958,
+          13.979987902566227
+        ],
+        [
+          676.9965301125396,
+          111.73567261067551,
+          13.952108185859466
+        ],
+        [
+          677.0695488979092,
+          110.94420232474144,
+          13.92343267034648
+        ],
+        [
+          677.1425676832789,
+          110.15273203880737,
+          13.895525856183324
+        ],
+        [
+          677.2155864686486,
+          109.3612617528733,
+          13.867056563446134
+        ],
+        [
+          677.2886052540182,
+          108.56979146693925,
+          13.83905636378192
+        ],
+        [
+          677.3616240393878,
+          107.77832118100518,
+          13.80980171661736
+        ],
+        [
+          677.4346428247576,
+          106.98685089507113,
+          13.78134062980544
+        ],
+        [
+          677.5076616101272,
+          106.19538060913706,
+          13.753252453001528
+        ],
+        [
+          677.5806803954969,
+          105.403910323203,
+          13.724702401160233
+        ],
+        [
+          677.6536991808665,
+          104.61244003726893,
+          13.696901944943551
+        ],
+        [
+          677.7267179662362,
+          103.82096975133486,
+          13.668900724171532
+        ],
+        [
+          677.7997367516059,
+          103.02949946540079,
+          13.640001340638825
+        ],
+        [
+          677.8727555369754,
+          102.23802917946672,
+          13.61185526063467
+        ],
+        [
+          677.9457743223452,
+          101.44655889353267,
+          13.583306656182051
+        ],
+        [
+          678.0187931077149,
+          100.6550886075986,
+          13.554998356005434
+        ],
+        [
+          678.0918118930845,
+          99.86361832166453,
+          13.524646501505062
+        ],
+        [
+          678.1222346977904,
+          99.53385734553306,
+          13.640893944241249
+        ],
+        [
+          678.148425603518,
+          99.24996706250191,
+          13.762
+        ],
+        [
+          678.192899599402,
+          98.76790143978985,
+          13.762
+        ],
+        [
+          678.2719318061594,
+          97.91125005941511,
+          13.762
+        ],
+        [
+          678.3197187218731,
+          97.39327480616527,
+          13.762
+        ],
+        [
+          678.3757764499219,
+          96.78564998985294,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.247
+    },
+    {
+      "id": "L1-public-toilet-stall-1",
+      "level": "L1",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          13.762
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          13.762
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          13.762
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          13.762
+        ],
+        [
+          664.7931523601052,
+          98.51234863724804,
+          13.762
+        ],
+        [
+          666.4599661020802,
+          98.66240192727545,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L1-public-toilet-stall-2",
+      "level": "L1",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          13.762
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          13.762
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          13.762
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          13.762
+        ],
+        [
+          664.6832633645084,
+          99.7020831121905,
+          13.762
+        ],
+        [
+          666.3501066818715,
+          99.85198885295115,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L1-public-toilet-stall-3",
+      "level": "L1",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          13.762
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          13.762
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          13.762
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          13.762
+        ],
+        [
+          664.5733743689118,
+          100.89181758713296,
+          13.762
+        ],
+        [
+          666.2402472616626,
+          101.04157577862686,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L1-public-toilet-stall-4",
+      "level": "L1",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          13.762
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          13.762
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          13.762
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          13.762
+        ],
+        [
+          664.463485373315,
+          102.08155206207543,
+          13.762
+        ],
+        [
+          666.1303878414539,
+          102.23116270430258,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L1-to-L2-stair-1",
+      "level": "L2",
+      "points": [
+        [
+          660.4607880084284,
+          95.16889694349462,
+          13.762
+        ],
+        [
+          660.3000534105443,
+          96.90842427866286,
+          13.762
+        ],
+        [
+          660.2567515344515,
+          97.37705267677443,
+          13.932
+        ],
+        [
+          660.2219441377767,
+          97.75375077898116,
+          14.102
+        ],
+        [
+          660.1871367411019,
+          98.13044888118789,
+          14.272
+        ],
+        [
+          660.152329344427,
+          98.50714698339463,
+          14.442
+        ],
+        [
+          660.1175219477523,
+          98.88384508560137,
+          14.612
+        ],
+        [
+          660.0827145510774,
+          99.2605431878081,
+          14.782
+        ],
+        [
+          660.0479071544027,
+          99.63724129001483,
+          14.952
+        ],
+        [
+          660.0130997577279,
+          100.01393939222157,
+          15.122
+        ],
+        [
+          659.978292361053,
+          100.3906374944283,
+          15.292
+        ],
+        [
+          659.92033635591,
+          101.01785812091816,
+          15.292
+        ],
+        [
+          661.2351102237697,
+          101.13592868160536,
+          15.292
+        ],
+        [
+          661.2930539348023,
+          100.50876938945787,
+          15.462
+        ],
+        [
+          661.3278539478424,
+          100.13210812362,
+          15.632
+        ],
+        [
+          661.3626539608824,
+          99.75544685778215,
+          15.802
+        ],
+        [
+          661.3974539739223,
+          99.37878559194426,
+          15.972
+        ],
+        [
+          661.4322539869623,
+          99.00212432610641,
+          16.142
+        ],
+        [
+          661.4670540000025,
+          98.62546306026854,
+          16.311999999999998
+        ],
+        [
+          661.5018540130425,
+          98.24880179443069,
+          16.482
+        ],
+        [
+          661.5366540260825,
+          97.87214052859282,
+          16.652
+        ],
+        [
+          661.5714540391224,
+          97.49547926275497,
+          16.822
+        ],
+        [
+          661.6147467296607,
+          97.02689669064688,
+          16.822
+        ],
+        [
+          661.7754472311836,
+          95.2875394595227,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.205
+    },
+    {
+      "id": "L1-public-wash-and-shower-stall-1",
+      "level": "L1",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          13.762
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          13.762
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          13.762
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          13.762
+        ],
+        [
+          701.0670571242189,
+          101.77787172175749,
+          13.762
+        ],
+        [
+          701.8952878882732,
+          101.85243239276627,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L1-public-wash-and-shower-stall-2",
+      "level": "L1",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          13.762
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          13.762
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          13.762
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          13.762
+        ],
+        [
+          700.957811760708,
+          102.96439516722758,
+          13.762
+        ],
+        [
+          701.7860572206132,
+          103.03888252180099,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L1-public-wash-and-shower-stall-3",
+      "level": "L1",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          13.762
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          13.762
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          13.762
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          13.762
+        ],
+        [
+          700.8485663971971,
+          104.15091861269765,
+          13.762
+        ],
+        [
+          701.6768265529532,
+          104.22533265083572,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L1-public-wash-and-shower-stall-4",
+      "level": "L1",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          13.762
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          13.762
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          13.762
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          13.762
+        ],
+        [
+          700.7393210336863,
+          105.33744205816772,
+          13.762
+        ],
+        [
+          701.5675958852933,
+          105.41178277987045,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L1-to-L2-stair-2",
+      "level": "L2",
+      "points": [
+        [
+          704.0215706663425,
+          99.10007603936373,
+          13.762
+        ],
+        [
+          703.861965839698,
+          100.83396703534609,
+          13.762
+        ],
+        [
+          703.8189683238044,
+          101.30107700454279,
+          13.932
+        ],
+        [
+          703.7844055813372,
+          101.6765545462951,
+          14.102
+        ],
+        [
+          703.74984283887,
+          102.05203208804738,
+          14.272
+        ],
+        [
+          703.7152800964028,
+          102.42750962979969,
+          14.442
+        ],
+        [
+          703.6807173539356,
+          102.80298717155198,
+          14.612
+        ],
+        [
+          703.6461546114684,
+          103.17846471330428,
+          14.782
+        ],
+        [
+          703.6115918690014,
+          103.55394225505658,
+          14.952
+        ],
+        [
+          703.5770291265342,
+          103.92941979680889,
+          15.122
+        ],
+        [
+          703.5424663840669,
+          104.30489733856119,
+          15.292
+        ],
+        [
+          703.4849177400561,
+          104.93008567264388,
+          15.292
+        ],
+        [
+          704.7996916079159,
+          105.04815623333111,
+          15.292
+        ],
+        [
+          704.8572279578163,
+          104.42302923359074,
+          15.462
+        ],
+        [
+          704.8917833166488,
+          104.04758852820731,
+          15.632
+        ],
+        [
+          704.9263386754811,
+          103.67214782282389,
+          15.802
+        ],
+        [
+          704.9608940343135,
+          103.29670711744046,
+          15.972
+        ],
+        [
+          704.9954493931459,
+          102.92126641205704,
+          16.142
+        ],
+        [
+          705.0300047519783,
+          102.54582570667361,
+          16.311999999999998
+        ],
+        [
+          705.0645601108107,
+          102.17038500129019,
+          16.482
+        ],
+        [
+          705.0991154696432,
+          101.79494429590676,
+          16.652
+        ],
+        [
+          705.1336708284754,
+          101.41950359052333,
+          16.822
+        ],
+        [
+          705.1766591588146,
+          100.9524394473301,
+          16.822
+        ],
+        [
+          705.336229889098,
+          99.2187185553918,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.205
+    },
+    {
+      "id": "L1-electrical-01-maintenance-entry",
+      "level": "L1",
+      "points": [
+        [
+          661.6685687967723,
+          95.2778941262316,
+          13.762
+        ],
+        [
+          661.7386000397981,
+          94.51991132479088,
+          13.762
+        ],
+        [
+          661.7948093269637,
+          93.91153039205557,
+          13.762
+        ],
+        [
+          662.0251752579696,
+          91.41816591363218,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.17
+    },
+    {
+      "id": "L1-dormitory-02-entry-from-hall",
+      "level": "L1",
+      "points": [
+        [
+          666.3748244737159,
+          95.70261408781506,
+          13.762
+        ],
+        [
+          666.4438817619821,
+          94.95486661790488,
+          13.762
+        ],
+        [
+          666.5031789535067,
+          94.31280079040866,
+          13.762
+        ],
+        [
+          666.7346682362418,
+          91.80625108621071,
+          13.762
+        ],
+        [
+          667.0042771420999,
+          88.88694477862231,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L1-dormitory-03-entry-from-hall",
+      "level": "L1",
+      "points": [
+        [
+          671.1046114290441,
+          96.12945764920647,
+          13.762
+        ],
+        [
+          671.1736159638197,
+          95.38197336228119,
+          13.762
+        ],
+        [
+          671.2328678576802,
+          94.74013352124136,
+          13.762
+        ],
+        [
+          671.4641803036462,
+          92.23446604167073,
+          13.762
+        ],
+        [
+          671.7335832528084,
+          89.31618723571734,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L1-dormitory-04-entry-from-hall",
+      "level": "L1",
+      "points": [
+        [
+          675.857929662757,
+          96.5584248104058,
+          13.762
+        ],
+        [
+          675.9268811815866,
+          95.81120501583351,
+          13.762
+        ],
+        [
+          675.9860875524216,
+          95.16959228556078,
+          13.762
+        ],
+        [
+          676.2172222818338,
+          92.66481141979473,
+          13.762
+        ],
+        [
+          676.4864182496399,
+          89.74756522742477,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L1-dormitory-05-entry-from-hall",
+      "level": "L1",
+      "points": [
+        [
+          680.5171227829312,
+          96.97889757237344,
+          13.762
+        ],
+        [
+          680.5860223356356,
+          96.23193703268181,
+          13.762
+        ],
+        [
+          680.6451840848911,
+          95.59054691593327,
+          13.762
+        ],
+        [
+          680.876144616889,
+          93.08663510726281,
+          13.762
+        ],
+        [
+          681.1451377019797,
+          90.17040108068255,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L1-dormitory-06-entry-from-hall",
+      "level": "L1",
+      "points": [
+        [
+          685.2233784598748,
+          97.40361753395692,
+          13.762
+        ],
+        [
+          685.2922255215435,
+          96.65691886788213,
+          13.762
+        ],
+        [
+          685.3513421984965,
+          96.01575361327923,
+          13.762
+        ],
+        [
+          685.5821267735103,
+          93.51271964005885,
+          13.762
+        ],
+        [
+          685.8509149265653,
+          90.59750800316516,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L1-dormitory-07-entry-from-hall",
+      "level": "L1",
+      "points": [
+        [
+          690.0002279719724,
+          97.83470829496414,
+          13.762
+        ],
+        [
+          690.0690217552401,
+          97.08827543061042,
+          13.762
+        ],
+        [
+          690.128092683806,
+          96.44733841108537,
+          13.762
+        ],
+        [
+          690.358698662481,
+          93.94519544084682,
+          13.762
+        ],
+        [
+          690.6272788095197,
+          91.031021529485,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L1-dormitory-08-entry-from-hall",
+      "level": "L1",
+      "points": [
+        [
+          694.6358898137618,
+          98.25305745712389,
+          13.762
+        ],
+        [
+          694.7046318933595,
+          97.50688253828274,
+          13.762
+        ],
+        [
+          694.7636584257074,
+          96.86616700797114,
+          13.762
+        ],
+        [
+          694.994091086753,
+          94.36488870565093,
+          13.762
+        ],
+        [
+          695.2624693757366,
+          91.45172184813038,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L1-dormitory-09-entry-from-hall",
+      "level": "L1",
+      "points": [
+        [
+          699.2950829339359,
+          98.67353021909153,
+          13.762
+        ],
+        [
+          699.3637730474084,
+          97.92761455513104,
+          13.762
+        ],
+        [
+          699.4227549581767,
+          97.28712163834365,
+          13.762
+        ],
+        [
+          699.653013421808,
+          94.786712393119,
+          13.762
+        ],
+        [
+          699.9211888280763,
+          91.87455770138817,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L1-dormitory-10-entry-from-hall",
+      "level": "L1",
+      "points": [
+        [
+          704.0248698892641,
+          99.10037378048293,
+          13.762
+        ],
+        [
+          704.0935072492459,
+          98.35472129950735,
+          13.762
+        ],
+        [
+          704.1524438623502,
+          97.71445436917632,
+          13.762
+        ],
+        [
+          704.3825254892125,
+          95.21492734857902,
+          13.762
+        ],
+        [
+          704.6504949387848,
+          92.30380015848318,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L1-corridor-run",
+      "level": "L1",
+      "points": [
+        [
+          659.8731751740149,
+          95.11586733405784,
+          13.762
+        ],
+        [
+          664.0216966352441,
+          95.49025410702335,
+          13.762
+        ],
+        [
+          668.7279523121877,
+          95.91497406860681,
+          13.762
+        ],
+        [
+          673.4812705459007,
+          96.34394122980613,
+          13.762
+        ],
+        [
+          678.2345887796135,
+          96.77290839100544,
+          13.762
+        ],
+        [
+          682.7996567862488,
+          97.18488675374142,
+          13.762
+        ],
+        [
+          687.6471001335007,
+          97.62234831417241,
+          13.762
+        ],
+        [
+          692.3533558104441,
+          98.04706827575589,
+          13.762
+        ],
+        [
+          696.9184238170793,
+          98.45904663849187,
+          13.762
+        ],
+        [
+          701.6717420507924,
+          98.88801379969118,
+          13.762
+        ],
+        [
+          705.77046581419,
+          99.25790653795866,
+          13.762
+        ]
+      ],
+      "clearance_m": 0.247
+    },
+    {
+      "id": "L2-public-toilet-stall-1",
+      "level": "L2",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          16.822
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          16.822
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          16.822
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          16.822
+        ],
+        [
+          664.7931523601052,
+          98.51234863724804,
+          16.822
+        ],
+        [
+          666.4599661020802,
+          98.66240192727545,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L2-public-toilet-stall-2",
+      "level": "L2",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          16.822
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          16.822
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          16.822
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          16.822
+        ],
+        [
+          664.6832633645084,
+          99.7020831121905,
+          16.822
+        ],
+        [
+          666.3501066818715,
+          99.85198885295115,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L2-public-toilet-stall-3",
+      "level": "L2",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          16.822
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          16.822
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          16.822
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          16.822
+        ],
+        [
+          664.5733743689118,
+          100.89181758713296,
+          16.822
+        ],
+        [
+          666.2402472616626,
+          101.04157577862686,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L2-public-toilet-stall-4",
+      "level": "L2",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          16.822
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          16.822
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          16.822
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          16.822
+        ],
+        [
+          664.463485373315,
+          102.08155206207543,
+          16.822
+        ],
+        [
+          666.1303878414539,
+          102.23116270430258,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L2-to-L3-stair-1",
+      "level": "L3",
+      "points": [
+        [
+          660.4607880084284,
+          95.16889694349462,
+          16.822
+        ],
+        [
+          660.3000534105443,
+          96.90842427866286,
+          16.822
+        ],
+        [
+          660.2567515344515,
+          97.37705267677443,
+          16.979777777777777
+        ],
+        [
+          660.2219441377767,
+          97.75375077898116,
+          17.137555555555554
+        ],
+        [
+          660.1871367411019,
+          98.13044888118789,
+          17.295333333333332
+        ],
+        [
+          660.152329344427,
+          98.50714698339463,
+          17.45311111111111
+        ],
+        [
+          660.1175219477523,
+          98.88384508560137,
+          17.610888888888887
+        ],
+        [
+          660.0827145510774,
+          99.2605431878081,
+          17.768666666666665
+        ],
+        [
+          660.0479071544027,
+          99.63724129001483,
+          17.926444444444442
+        ],
+        [
+          660.0130997577279,
+          100.01393939222157,
+          18.08422222222222
+        ],
+        [
+          659.978292361053,
+          100.3906374944283,
+          18.241999999999997
+        ],
+        [
+          659.92033635591,
+          101.01785812091816,
+          18.241999999999997
+        ],
+        [
+          661.2351102237697,
+          101.13592868160536,
+          18.241999999999997
+        ],
+        [
+          661.2930539348023,
+          100.50876938945787,
+          18.399777777777775
+        ],
+        [
+          661.3278539478424,
+          100.13210812362,
+          18.557555555555552
+        ],
+        [
+          661.3626539608824,
+          99.75544685778215,
+          18.71533333333333
+        ],
+        [
+          661.3974539739223,
+          99.37878559194426,
+          18.873111111111108
+        ],
+        [
+          661.4322539869623,
+          99.00212432610641,
+          19.030888888888885
+        ],
+        [
+          661.4670540000025,
+          98.62546306026854,
+          19.188666666666663
+        ],
+        [
+          661.5018540130425,
+          98.24880179443069,
+          19.34644444444444
+        ],
+        [
+          661.5366540260825,
+          97.87214052859282,
+          19.504222222222218
+        ],
+        [
+          661.5714540391224,
+          97.49547926275497,
+          19.662
+        ],
+        [
+          661.6147467296607,
+          97.02689669064688,
+          19.662
+        ],
+        [
+          661.7754472311836,
+          95.2875394595227,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.205
+    },
+    {
+      "id": "L2-public-wash-and-shower-stall-1",
+      "level": "L2",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          16.822
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          16.822
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          16.822
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          16.822
+        ],
+        [
+          701.0670571242189,
+          101.77787172175749,
+          16.822
+        ],
+        [
+          701.8952878882732,
+          101.85243239276627,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L2-public-wash-and-shower-stall-2",
+      "level": "L2",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          16.822
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          16.822
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          16.822
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          16.822
+        ],
+        [
+          700.957811760708,
+          102.96439516722758,
+          16.822
+        ],
+        [
+          701.7860572206132,
+          103.03888252180099,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L2-public-wash-and-shower-stall-3",
+      "level": "L2",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          16.822
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          16.822
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          16.822
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          16.822
+        ],
+        [
+          700.8485663971971,
+          104.15091861269765,
+          16.822
+        ],
+        [
+          701.6768265529532,
+          104.22533265083572,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L2-public-wash-and-shower-stall-4",
+      "level": "L2",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          16.822
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          16.822
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          16.822
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          16.822
+        ],
+        [
+          700.7393210336863,
+          105.33744205816772,
+          16.822
+        ],
+        [
+          701.5675958852933,
+          105.41178277987045,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L2-to-L3-stair-2",
+      "level": "L3",
+      "points": [
+        [
+          704.0215706663425,
+          99.10007603936373,
+          16.822
+        ],
+        [
+          703.861965839698,
+          100.83396703534609,
+          16.822
+        ],
+        [
+          703.8189683238044,
+          101.30107700454279,
+          16.979777777777777
+        ],
+        [
+          703.7844055813372,
+          101.6765545462951,
+          17.137555555555554
+        ],
+        [
+          703.74984283887,
+          102.05203208804738,
+          17.295333333333332
+        ],
+        [
+          703.7152800964028,
+          102.42750962979969,
+          17.45311111111111
+        ],
+        [
+          703.6807173539356,
+          102.80298717155198,
+          17.610888888888887
+        ],
+        [
+          703.6461546114684,
+          103.17846471330428,
+          17.768666666666665
+        ],
+        [
+          703.6115918690014,
+          103.55394225505658,
+          17.926444444444442
+        ],
+        [
+          703.5770291265342,
+          103.92941979680889,
+          18.08422222222222
+        ],
+        [
+          703.5424663840669,
+          104.30489733856119,
+          18.241999999999997
+        ],
+        [
+          703.4849177400561,
+          104.93008567264388,
+          18.241999999999997
+        ],
+        [
+          704.7996916079159,
+          105.04815623333111,
+          18.241999999999997
+        ],
+        [
+          704.8572279578163,
+          104.42302923359074,
+          18.399777777777775
+        ],
+        [
+          704.8917833166488,
+          104.04758852820731,
+          18.557555555555552
+        ],
+        [
+          704.9263386754811,
+          103.67214782282389,
+          18.71533333333333
+        ],
+        [
+          704.9608940343135,
+          103.29670711744046,
+          18.873111111111108
+        ],
+        [
+          704.9954493931459,
+          102.92126641205704,
+          19.030888888888885
+        ],
+        [
+          705.0300047519783,
+          102.54582570667361,
+          19.188666666666663
+        ],
+        [
+          705.0645601108107,
+          102.17038500129019,
+          19.34644444444444
+        ],
+        [
+          705.0991154696432,
+          101.79494429590676,
+          19.504222222222218
+        ],
+        [
+          705.1336708284754,
+          101.41950359052333,
+          19.662
+        ],
+        [
+          705.1766591588146,
+          100.9524394473301,
+          19.662
+        ],
+        [
+          705.336229889098,
+          99.2187185553918,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.205
+    },
+    {
+      "id": "L2-dormitory-01-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          661.6685687967723,
+          95.2778941262316,
+          16.822
+        ],
+        [
+          661.7376785760741,
+          94.52988478270458,
+          16.822
+        ],
+        [
+          661.7970208399013,
+          93.88759409306272,
+          16.822
+        ],
+        [
+          662.0286860796205,
+          91.38016655341467,
+          16.822
+        ],
+        [
+          662.2984999175143,
+          88.4598378561397,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-dormitory-02-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          666.3748244737159,
+          95.70261408781506,
+          16.822
+        ],
+        [
+          666.4438817619821,
+          94.95486661790488,
+          16.822
+        ],
+        [
+          666.5031789535067,
+          94.31280079040866,
+          16.822
+        ],
+        [
+          666.7346682362418,
+          91.80625108621071,
+          16.822
+        ],
+        [
+          667.0042771420999,
+          88.88694477862231,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-dormitory-03-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          671.1046114290441,
+          96.12945764920647,
+          16.822
+        ],
+        [
+          671.1736159638197,
+          95.38197336228119,
+          16.822
+        ],
+        [
+          671.2328678576802,
+          94.74013352124136,
+          16.822
+        ],
+        [
+          671.4641803036462,
+          92.23446604167073,
+          16.822
+        ],
+        [
+          671.7335832528084,
+          89.31618723571734,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-dormitory-04-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          675.857929662757,
+          96.5584248104058,
+          16.822
+        ],
+        [
+          675.9268811815866,
+          95.81120501583351,
+          16.822
+        ],
+        [
+          675.9860875524216,
+          95.16959228556078,
+          16.822
+        ],
+        [
+          676.2172222818338,
+          92.66481141979473,
+          16.822
+        ],
+        [
+          676.4864182496399,
+          89.74756522742477,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-dormitory-05-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          680.5171227829312,
+          96.97889757237344,
+          16.822
+        ],
+        [
+          680.5860223356356,
+          96.23193703268181,
+          16.822
+        ],
+        [
+          680.6451840848911,
+          95.59054691593327,
+          16.822
+        ],
+        [
+          680.876144616889,
+          93.08663510726281,
+          16.822
+        ],
+        [
+          681.1451377019797,
+          90.17040108068255,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-dormitory-06-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          685.2233784598748,
+          97.40361753395692,
+          16.822
+        ],
+        [
+          685.2922255215435,
+          96.65691886788213,
+          16.822
+        ],
+        [
+          685.3513421984965,
+          96.01575361327923,
+          16.822
+        ],
+        [
+          685.5821267735103,
+          93.51271964005885,
+          16.822
+        ],
+        [
+          685.8509149265653,
+          90.59750800316516,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-dormitory-07-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          690.0002279719724,
+          97.83470829496414,
+          16.822
+        ],
+        [
+          690.0690217552401,
+          97.08827543061042,
+          16.822
+        ],
+        [
+          690.128092683806,
+          96.44733841108537,
+          16.822
+        ],
+        [
+          690.358698662481,
+          93.94519544084682,
+          16.822
+        ],
+        [
+          690.6272788095197,
+          91.031021529485,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-dormitory-08-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          694.6358898137618,
+          98.25305745712389,
+          16.822
+        ],
+        [
+          694.7046318933595,
+          97.50688253828274,
+          16.822
+        ],
+        [
+          694.7636584257074,
+          96.86616700797114,
+          16.822
+        ],
+        [
+          694.994091086753,
+          94.36488870565093,
+          16.822
+        ],
+        [
+          695.2624693757366,
+          91.45172184813038,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-dormitory-09-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          699.2950829339359,
+          98.67353021909153,
+          16.822
+        ],
+        [
+          699.3637730474084,
+          97.92761455513104,
+          16.822
+        ],
+        [
+          699.4227549581767,
+          97.28712163834365,
+          16.822
+        ],
+        [
+          699.653013421808,
+          94.786712393119,
+          16.822
+        ],
+        [
+          699.9211888280763,
+          91.87455770138817,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-dormitory-10-entry-from-hall",
+      "level": "L2",
+      "points": [
+        [
+          704.0248698892641,
+          99.10037378048293,
+          16.822
+        ],
+        [
+          704.0935072492459,
+          98.35472129950735,
+          16.822
+        ],
+        [
+          704.1524438623502,
+          97.71445436917632,
+          16.822
+        ],
+        [
+          704.3825254892125,
+          95.21492734857902,
+          16.822
+        ],
+        [
+          704.6504949387848,
+          92.30380015848318,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L2-corridor-run",
+      "level": "L2",
+      "points": [
+        [
+          659.8731751740149,
+          95.11586733405784,
+          16.822
+        ],
+        [
+          664.0216966352441,
+          95.49025410702335,
+          16.822
+        ],
+        [
+          668.7279523121877,
+          95.91497406860681,
+          16.822
+        ],
+        [
+          673.4812705459007,
+          96.34394122980613,
+          16.822
+        ],
+        [
+          678.2345887796135,
+          96.77290839100544,
+          16.822
+        ],
+        [
+          682.7996567862488,
+          97.18488675374142,
+          16.822
+        ],
+        [
+          687.6471001335007,
+          97.62234831417241,
+          16.822
+        ],
+        [
+          692.3533558104441,
+          98.04706827575589,
+          16.822
+        ],
+        [
+          696.9184238170793,
+          98.45904663849187,
+          16.822
+        ],
+        [
+          701.6717420507924,
+          98.88801379969118,
+          16.822
+        ],
+        [
+          705.77046581419,
+          99.25790653795866,
+          16.822
+        ]
+      ],
+      "clearance_m": 0.247
+    },
+    {
+      "id": "L3-public-toilet-stall-1",
+      "level": "L3",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          19.662
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          19.662
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          19.662
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          19.662
+        ],
+        [
+          664.7931523601052,
+          98.51234863724804,
+          19.662
+        ],
+        [
+          666.4599661020802,
+          98.66240192727545,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L3-public-toilet-stall-2",
+      "level": "L3",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          19.662
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          19.662
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          19.662
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          19.662
+        ],
+        [
+          664.6832633645084,
+          99.7020831121905,
+          19.662
+        ],
+        [
+          666.3501066818715,
+          99.85198885295115,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L3-public-toilet-stall-3",
+      "level": "L3",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          19.662
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          19.662
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          19.662
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          19.662
+        ],
+        [
+          664.5733743689118,
+          100.89181758713296,
+          19.662
+        ],
+        [
+          666.2402472616626,
+          101.04157577862686,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L3-public-toilet-stall-4",
+      "level": "L3",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          19.662
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          19.662
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          19.662
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          19.662
+        ],
+        [
+          664.463485373315,
+          102.08155206207543,
+          19.662
+        ],
+        [
+          666.1303878414539,
+          102.23116270430258,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L3-to-L4-stair-1",
+      "level": "L4",
+      "points": [
+        [
+          660.4607880084284,
+          95.16889694349462,
+          19.662
+        ],
+        [
+          660.3000534105443,
+          96.90842427866286,
+          19.662
+        ],
+        [
+          660.2567515344515,
+          97.37705267677443,
+          19.819777777777777
+        ],
+        [
+          660.2219441377767,
+          97.75375077898116,
+          19.977555555555554
+        ],
+        [
+          660.1871367411019,
+          98.13044888118789,
+          20.13533333333333
+        ],
+        [
+          660.152329344427,
+          98.50714698339463,
+          20.29311111111111
+        ],
+        [
+          660.1175219477523,
+          98.88384508560137,
+          20.450888888888887
+        ],
+        [
+          660.0827145510774,
+          99.2605431878081,
+          20.608666666666664
+        ],
+        [
+          660.0479071544027,
+          99.63724129001483,
+          20.766444444444442
+        ],
+        [
+          660.0130997577279,
+          100.01393939222157,
+          20.92422222222222
+        ],
+        [
+          659.978292361053,
+          100.3906374944283,
+          21.082
+        ],
+        [
+          659.92033635591,
+          101.01785812091816,
+          21.082
+        ],
+        [
+          661.2351102237697,
+          101.13592868160536,
+          21.082
+        ],
+        [
+          661.2930539348023,
+          100.50876938945787,
+          21.23977777777778
+        ],
+        [
+          661.3278539478424,
+          100.13210812362,
+          21.397555555555556
+        ],
+        [
+          661.3626539608824,
+          99.75544685778215,
+          21.555333333333333
+        ],
+        [
+          661.3974539739223,
+          99.37878559194426,
+          21.71311111111111
+        ],
+        [
+          661.4322539869623,
+          99.00212432610641,
+          21.87088888888889
+        ],
+        [
+          661.4670540000025,
+          98.62546306026854,
+          22.028666666666666
+        ],
+        [
+          661.5018540130425,
+          98.24880179443069,
+          22.186444444444444
+        ],
+        [
+          661.5366540260825,
+          97.87214052859282,
+          22.34422222222222
+        ],
+        [
+          661.5714540391224,
+          97.49547926275497,
+          22.502000000000002
+        ],
+        [
+          661.6147467296607,
+          97.02689669064688,
+          22.502
+        ],
+        [
+          661.7754472311836,
+          95.2875394595227,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.205
+    },
+    {
+      "id": "L3-public-wash-and-shower-stall-1",
+      "level": "L3",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          19.662
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          19.662
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          19.662
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          19.662
+        ],
+        [
+          701.0670571242189,
+          101.77787172175749,
+          19.662
+        ],
+        [
+          701.8952878882732,
+          101.85243239276627,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L3-public-wash-and-shower-stall-2",
+      "level": "L3",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          19.662
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          19.662
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          19.662
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          19.662
+        ],
+        [
+          700.957811760708,
+          102.96439516722758,
+          19.662
+        ],
+        [
+          701.7860572206132,
+          103.03888252180099,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L3-public-wash-and-shower-stall-3",
+      "level": "L3",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          19.662
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          19.662
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          19.662
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          19.662
+        ],
+        [
+          700.8485663971971,
+          104.15091861269765,
+          19.662
+        ],
+        [
+          701.6768265529532,
+          104.22533265083572,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L3-public-wash-and-shower-stall-4",
+      "level": "L3",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          19.662
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          19.662
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          19.662
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          19.662
+        ],
+        [
+          700.7393210336863,
+          105.33744205816772,
+          19.662
+        ],
+        [
+          701.5675958852933,
+          105.41178277987045,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L3-to-L4-stair-2",
+      "level": "L4",
+      "points": [
+        [
+          704.0215706663425,
+          99.10007603936373,
+          19.662
+        ],
+        [
+          703.861965839698,
+          100.83396703534609,
+          19.662
+        ],
+        [
+          703.8189683238044,
+          101.30107700454279,
+          19.819777777777777
+        ],
+        [
+          703.7844055813372,
+          101.6765545462951,
+          19.977555555555554
+        ],
+        [
+          703.74984283887,
+          102.05203208804738,
+          20.13533333333333
+        ],
+        [
+          703.7152800964028,
+          102.42750962979969,
+          20.29311111111111
+        ],
+        [
+          703.6807173539356,
+          102.80298717155198,
+          20.450888888888887
+        ],
+        [
+          703.6461546114684,
+          103.17846471330428,
+          20.608666666666664
+        ],
+        [
+          703.6115918690014,
+          103.55394225505658,
+          20.766444444444442
+        ],
+        [
+          703.5770291265342,
+          103.92941979680889,
+          20.92422222222222
+        ],
+        [
+          703.5424663840669,
+          104.30489733856119,
+          21.082
+        ],
+        [
+          703.4849177400561,
+          104.93008567264388,
+          21.082
+        ],
+        [
+          704.7996916079159,
+          105.04815623333111,
+          21.082
+        ],
+        [
+          704.8572279578163,
+          104.42302923359074,
+          21.23977777777778
+        ],
+        [
+          704.8917833166488,
+          104.04758852820731,
+          21.397555555555556
+        ],
+        [
+          704.9263386754811,
+          103.67214782282389,
+          21.555333333333333
+        ],
+        [
+          704.9608940343135,
+          103.29670711744046,
+          21.71311111111111
+        ],
+        [
+          704.9954493931459,
+          102.92126641205704,
+          21.87088888888889
+        ],
+        [
+          705.0300047519783,
+          102.54582570667361,
+          22.028666666666666
+        ],
+        [
+          705.0645601108107,
+          102.17038500129019,
+          22.186444444444444
+        ],
+        [
+          705.0991154696432,
+          101.79494429590676,
+          22.34422222222222
+        ],
+        [
+          705.1336708284754,
+          101.41950359052333,
+          22.502000000000002
+        ],
+        [
+          705.1766591588146,
+          100.9524394473301,
+          22.502
+        ],
+        [
+          705.336229889098,
+          99.2187185553918,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.205
+    },
+    {
+      "id": "L3-dormitory-01-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          661.6685687967723,
+          95.2778941262316,
+          19.662
+        ],
+        [
+          661.7376785760741,
+          94.52988478270458,
+          19.662
+        ],
+        [
+          661.7970208399013,
+          93.88759409306272,
+          19.662
+        ],
+        [
+          662.0286860796205,
+          91.38016655341467,
+          19.662
+        ],
+        [
+          662.2984999175143,
+          88.4598378561397,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-dormitory-02-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          666.3748244737159,
+          95.70261408781506,
+          19.662
+        ],
+        [
+          666.4438817619821,
+          94.95486661790488,
+          19.662
+        ],
+        [
+          666.5031789535067,
+          94.31280079040866,
+          19.662
+        ],
+        [
+          666.7346682362418,
+          91.80625108621071,
+          19.662
+        ],
+        [
+          667.0042771420999,
+          88.88694477862231,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-dormitory-03-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          671.1046114290441,
+          96.12945764920647,
+          19.662
+        ],
+        [
+          671.1736159638197,
+          95.38197336228119,
+          19.662
+        ],
+        [
+          671.2328678576802,
+          94.74013352124136,
+          19.662
+        ],
+        [
+          671.4641803036462,
+          92.23446604167073,
+          19.662
+        ],
+        [
+          671.7335832528084,
+          89.31618723571734,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-dormitory-04-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          675.857929662757,
+          96.5584248104058,
+          19.662
+        ],
+        [
+          675.9268811815866,
+          95.81120501583351,
+          19.662
+        ],
+        [
+          675.9860875524216,
+          95.16959228556078,
+          19.662
+        ],
+        [
+          676.2172222818338,
+          92.66481141979473,
+          19.662
+        ],
+        [
+          676.4864182496399,
+          89.74756522742477,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-dormitory-05-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          680.5171227829312,
+          96.97889757237344,
+          19.662
+        ],
+        [
+          680.5860223356356,
+          96.23193703268181,
+          19.662
+        ],
+        [
+          680.6451840848911,
+          95.59054691593327,
+          19.662
+        ],
+        [
+          680.876144616889,
+          93.08663510726281,
+          19.662
+        ],
+        [
+          681.1451377019797,
+          90.17040108068255,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-dormitory-06-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          685.2233784598748,
+          97.40361753395692,
+          19.662
+        ],
+        [
+          685.2922255215435,
+          96.65691886788213,
+          19.662
+        ],
+        [
+          685.3513421984965,
+          96.01575361327923,
+          19.662
+        ],
+        [
+          685.5821267735103,
+          93.51271964005885,
+          19.662
+        ],
+        [
+          685.8509149265653,
+          90.59750800316516,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-dormitory-07-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          690.0002279719724,
+          97.83470829496414,
+          19.662
+        ],
+        [
+          690.0690217552401,
+          97.08827543061042,
+          19.662
+        ],
+        [
+          690.128092683806,
+          96.44733841108537,
+          19.662
+        ],
+        [
+          690.358698662481,
+          93.94519544084682,
+          19.662
+        ],
+        [
+          690.6272788095197,
+          91.031021529485,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-dormitory-08-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          694.6358898137618,
+          98.25305745712389,
+          19.662
+        ],
+        [
+          694.7046318933595,
+          97.50688253828274,
+          19.662
+        ],
+        [
+          694.7636584257074,
+          96.86616700797114,
+          19.662
+        ],
+        [
+          694.994091086753,
+          94.36488870565093,
+          19.662
+        ],
+        [
+          695.2624693757366,
+          91.45172184813038,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-dormitory-09-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          699.2950829339359,
+          98.67353021909153,
+          19.662
+        ],
+        [
+          699.3637730474084,
+          97.92761455513104,
+          19.662
+        ],
+        [
+          699.4227549581767,
+          97.28712163834365,
+          19.662
+        ],
+        [
+          699.653013421808,
+          94.786712393119,
+          19.662
+        ],
+        [
+          699.9211888280763,
+          91.87455770138817,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-dormitory-10-entry-from-hall",
+      "level": "L3",
+      "points": [
+        [
+          704.0248698892641,
+          99.10037378048293,
+          19.662
+        ],
+        [
+          704.0935072492459,
+          98.35472129950735,
+          19.662
+        ],
+        [
+          704.1524438623502,
+          97.71445436917632,
+          19.662
+        ],
+        [
+          704.3825254892125,
+          95.21492734857902,
+          19.662
+        ],
+        [
+          704.6504949387848,
+          92.30380015848318,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L3-corridor-run",
+      "level": "L3",
+      "points": [
+        [
+          659.8731751740149,
+          95.11586733405784,
+          19.662
+        ],
+        [
+          664.0216966352441,
+          95.49025410702335,
+          19.662
+        ],
+        [
+          668.7279523121877,
+          95.91497406860681,
+          19.662
+        ],
+        [
+          673.4812705459007,
+          96.34394122980613,
+          19.662
+        ],
+        [
+          678.2345887796135,
+          96.77290839100544,
+          19.662
+        ],
+        [
+          682.7996567862488,
+          97.18488675374142,
+          19.662
+        ],
+        [
+          687.6471001335007,
+          97.62234831417241,
+          19.662
+        ],
+        [
+          692.3533558104441,
+          98.04706827575589,
+          19.662
+        ],
+        [
+          696.9184238170793,
+          98.45904663849187,
+          19.662
+        ],
+        [
+          701.6717420507924,
+          98.88801379969118,
+          19.662
+        ],
+        [
+          705.77046581419,
+          99.25790653795866,
+          19.662
+        ]
+      ],
+      "clearance_m": 0.247
+    },
+    {
+      "id": "L4-public-toilet-stall-1",
+      "level": "L4",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          22.502
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          22.502
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          22.502
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          22.502
+        ],
+        [
+          664.7931523601052,
+          98.51234863724804,
+          22.502
+        ],
+        [
+          666.4599661020802,
+          98.66240192727545,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L4-public-toilet-stall-2",
+      "level": "L4",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          22.502
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          22.502
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          22.502
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          22.502
+        ],
+        [
+          664.6832633645084,
+          99.7020831121905,
+          22.502
+        ],
+        [
+          666.3501066818715,
+          99.85198885295115,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L4-public-toilet-stall-3",
+      "level": "L4",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          22.502
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          22.502
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          22.502
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          22.502
+        ],
+        [
+          664.5733743689118,
+          100.89181758713296,
+          22.502
+        ],
+        [
+          666.2402472616626,
+          101.04157577862686,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L4-public-toilet-stall-4",
+      "level": "L4",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          22.502
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          22.502
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          22.502
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          22.502
+        ],
+        [
+          664.463485373315,
+          102.08155206207543,
+          22.502
+        ],
+        [
+          666.1303878414539,
+          102.23116270430258,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L4-to-L5-stair-1",
+      "level": "L5",
+      "points": [
+        [
+          660.4607880084284,
+          95.16889694349462,
+          22.502
+        ],
+        [
+          660.3000534105443,
+          96.90842427866286,
+          22.502
+        ],
+        [
+          660.2567515344515,
+          97.37705267677443,
+          22.659777777777776
+        ],
+        [
+          660.2219441377767,
+          97.75375077898116,
+          22.817555555555554
+        ],
+        [
+          660.1871367411019,
+          98.13044888118789,
+          22.97533333333333
+        ],
+        [
+          660.152329344427,
+          98.50714698339463,
+          23.13311111111111
+        ],
+        [
+          660.1175219477523,
+          98.88384508560137,
+          23.290888888888887
+        ],
+        [
+          660.0827145510774,
+          99.2605431878081,
+          23.448666666666664
+        ],
+        [
+          660.0479071544027,
+          99.63724129001483,
+          23.606444444444442
+        ],
+        [
+          660.0130997577279,
+          100.01393939222157,
+          23.76422222222222
+        ],
+        [
+          659.978292361053,
+          100.3906374944283,
+          23.921999999999997
+        ],
+        [
+          659.92033635591,
+          101.01785812091816,
+          23.921999999999997
+        ],
+        [
+          661.2351102237697,
+          101.13592868160536,
+          23.921999999999997
+        ],
+        [
+          661.2930539348023,
+          100.50876938945787,
+          24.079777777777775
+        ],
+        [
+          661.3278539478424,
+          100.13210812362,
+          24.237555555555552
+        ],
+        [
+          661.3626539608824,
+          99.75544685778215,
+          24.39533333333333
+        ],
+        [
+          661.3974539739223,
+          99.37878559194426,
+          24.553111111111107
+        ],
+        [
+          661.4322539869623,
+          99.00212432610641,
+          24.710888888888885
+        ],
+        [
+          661.4670540000025,
+          98.62546306026854,
+          24.868666666666662
+        ],
+        [
+          661.5018540130425,
+          98.24880179443069,
+          25.02644444444444
+        ],
+        [
+          661.5366540260825,
+          97.87214052859282,
+          25.184222222222218
+        ],
+        [
+          661.5714540391224,
+          97.49547926275497,
+          25.342
+        ],
+        [
+          661.6147467296607,
+          97.02689669064688,
+          25.342
+        ],
+        [
+          661.7754472311836,
+          95.2875394595227,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.205
+    },
+    {
+      "id": "L4-public-wash-and-shower-stall-1",
+      "level": "L4",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          22.502
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          22.502
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          22.502
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          22.502
+        ],
+        [
+          701.0670571242189,
+          101.77787172175749,
+          22.502
+        ],
+        [
+          701.8952878882732,
+          101.85243239276627,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L4-public-wash-and-shower-stall-2",
+      "level": "L4",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          22.502
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          22.502
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          22.502
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          22.502
+        ],
+        [
+          700.957811760708,
+          102.96439516722758,
+          22.502
+        ],
+        [
+          701.7860572206132,
+          103.03888252180099,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L4-public-wash-and-shower-stall-3",
+      "level": "L4",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          22.502
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          22.502
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          22.502
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          22.502
+        ],
+        [
+          700.8485663971971,
+          104.15091861269765,
+          22.502
+        ],
+        [
+          701.6768265529532,
+          104.22533265083572,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L4-public-wash-and-shower-stall-4",
+      "level": "L4",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          22.502
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          22.502
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          22.502
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          22.502
+        ],
+        [
+          700.7393210336863,
+          105.33744205816772,
+          22.502
+        ],
+        [
+          701.5675958852933,
+          105.41178277987045,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L4-to-L5-stair-2",
+      "level": "L5",
+      "points": [
+        [
+          704.0215706663425,
+          99.10007603936373,
+          22.502
+        ],
+        [
+          703.861965839698,
+          100.83396703534609,
+          22.502
+        ],
+        [
+          703.8189683238044,
+          101.30107700454279,
+          22.659777777777776
+        ],
+        [
+          703.7844055813372,
+          101.6765545462951,
+          22.817555555555554
+        ],
+        [
+          703.74984283887,
+          102.05203208804738,
+          22.97533333333333
+        ],
+        [
+          703.7152800964028,
+          102.42750962979969,
+          23.13311111111111
+        ],
+        [
+          703.6807173539356,
+          102.80298717155198,
+          23.290888888888887
+        ],
+        [
+          703.6461546114684,
+          103.17846471330428,
+          23.448666666666664
+        ],
+        [
+          703.6115918690014,
+          103.55394225505658,
+          23.606444444444442
+        ],
+        [
+          703.5770291265342,
+          103.92941979680889,
+          23.76422222222222
+        ],
+        [
+          703.5424663840669,
+          104.30489733856119,
+          23.921999999999997
+        ],
+        [
+          703.4849177400561,
+          104.93008567264388,
+          23.921999999999997
+        ],
+        [
+          704.7996916079159,
+          105.04815623333111,
+          23.921999999999997
+        ],
+        [
+          704.8572279578163,
+          104.42302923359074,
+          24.079777777777775
+        ],
+        [
+          704.8917833166488,
+          104.04758852820731,
+          24.237555555555552
+        ],
+        [
+          704.9263386754811,
+          103.67214782282389,
+          24.39533333333333
+        ],
+        [
+          704.9608940343135,
+          103.29670711744046,
+          24.553111111111107
+        ],
+        [
+          704.9954493931459,
+          102.92126641205704,
+          24.710888888888885
+        ],
+        [
+          705.0300047519783,
+          102.54582570667361,
+          24.868666666666662
+        ],
+        [
+          705.0645601108107,
+          102.17038500129019,
+          25.02644444444444
+        ],
+        [
+          705.0991154696432,
+          101.79494429590676,
+          25.184222222222218
+        ],
+        [
+          705.1336708284754,
+          101.41950359052333,
+          25.342
+        ],
+        [
+          705.1766591588146,
+          100.9524394473301,
+          25.342
+        ],
+        [
+          705.336229889098,
+          99.2187185553918,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.205
+    },
+    {
+      "id": "L4-dormitory-01-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          661.6685687967723,
+          95.2778941262316,
+          22.502
+        ],
+        [
+          661.7376785760741,
+          94.52988478270458,
+          22.502
+        ],
+        [
+          661.7970208399013,
+          93.88759409306272,
+          22.502
+        ],
+        [
+          662.0286860796205,
+          91.38016655341467,
+          22.502
+        ],
+        [
+          662.2984999175143,
+          88.4598378561397,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-dormitory-02-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          666.3748244737159,
+          95.70261408781506,
+          22.502
+        ],
+        [
+          666.4438817619821,
+          94.95486661790488,
+          22.502
+        ],
+        [
+          666.5031789535067,
+          94.31280079040866,
+          22.502
+        ],
+        [
+          666.7346682362418,
+          91.80625108621071,
+          22.502
+        ],
+        [
+          667.0042771420999,
+          88.88694477862231,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-dormitory-03-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          671.1046114290441,
+          96.12945764920647,
+          22.502
+        ],
+        [
+          671.1736159638197,
+          95.38197336228119,
+          22.502
+        ],
+        [
+          671.2328678576802,
+          94.74013352124136,
+          22.502
+        ],
+        [
+          671.4641803036462,
+          92.23446604167073,
+          22.502
+        ],
+        [
+          671.7335832528084,
+          89.31618723571734,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-dormitory-04-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          675.857929662757,
+          96.5584248104058,
+          22.502
+        ],
+        [
+          675.9268811815866,
+          95.81120501583351,
+          22.502
+        ],
+        [
+          675.9860875524216,
+          95.16959228556078,
+          22.502
+        ],
+        [
+          676.2172222818338,
+          92.66481141979473,
+          22.502
+        ],
+        [
+          676.4864182496399,
+          89.74756522742477,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-dormitory-05-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          680.5171227829312,
+          96.97889757237344,
+          22.502
+        ],
+        [
+          680.5860223356356,
+          96.23193703268181,
+          22.502
+        ],
+        [
+          680.6451840848911,
+          95.59054691593327,
+          22.502
+        ],
+        [
+          680.876144616889,
+          93.08663510726281,
+          22.502
+        ],
+        [
+          681.1451377019797,
+          90.17040108068255,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-dormitory-06-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          685.2233784598748,
+          97.40361753395692,
+          22.502
+        ],
+        [
+          685.2922255215435,
+          96.65691886788213,
+          22.502
+        ],
+        [
+          685.3513421984965,
+          96.01575361327923,
+          22.502
+        ],
+        [
+          685.5821267735103,
+          93.51271964005885,
+          22.502
+        ],
+        [
+          685.8509149265653,
+          90.59750800316516,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-dormitory-07-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          690.0002279719724,
+          97.83470829496414,
+          22.502
+        ],
+        [
+          690.0690217552401,
+          97.08827543061042,
+          22.502
+        ],
+        [
+          690.128092683806,
+          96.44733841108537,
+          22.502
+        ],
+        [
+          690.358698662481,
+          93.94519544084682,
+          22.502
+        ],
+        [
+          690.6272788095197,
+          91.031021529485,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-dormitory-08-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          694.6358898137618,
+          98.25305745712389,
+          22.502
+        ],
+        [
+          694.7046318933595,
+          97.50688253828274,
+          22.502
+        ],
+        [
+          694.7636584257074,
+          96.86616700797114,
+          22.502
+        ],
+        [
+          694.994091086753,
+          94.36488870565093,
+          22.502
+        ],
+        [
+          695.2624693757366,
+          91.45172184813038,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-dormitory-09-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          699.2950829339359,
+          98.67353021909153,
+          22.502
+        ],
+        [
+          699.3637730474084,
+          97.92761455513104,
+          22.502
+        ],
+        [
+          699.4227549581767,
+          97.28712163834365,
+          22.502
+        ],
+        [
+          699.653013421808,
+          94.786712393119,
+          22.502
+        ],
+        [
+          699.9211888280763,
+          91.87455770138817,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-dormitory-10-entry-from-hall",
+      "level": "L4",
+      "points": [
+        [
+          704.0248698892641,
+          99.10037378048293,
+          22.502
+        ],
+        [
+          704.0935072492459,
+          98.35472129950735,
+          22.502
+        ],
+        [
+          704.1524438623502,
+          97.71445436917632,
+          22.502
+        ],
+        [
+          704.3825254892125,
+          95.21492734857902,
+          22.502
+        ],
+        [
+          704.6504949387848,
+          92.30380015848318,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L4-corridor-run",
+      "level": "L4",
+      "points": [
+        [
+          659.8731751740149,
+          95.11586733405784,
+          22.502
+        ],
+        [
+          664.0216966352441,
+          95.49025410702335,
+          22.502
+        ],
+        [
+          668.7279523121877,
+          95.91497406860681,
+          22.502
+        ],
+        [
+          673.4812705459007,
+          96.34394122980613,
+          22.502
+        ],
+        [
+          678.2345887796135,
+          96.77290839100544,
+          22.502
+        ],
+        [
+          682.7996567862488,
+          97.18488675374142,
+          22.502
+        ],
+        [
+          687.6471001335007,
+          97.62234831417241,
+          22.502
+        ],
+        [
+          692.3533558104441,
+          98.04706827575589,
+          22.502
+        ],
+        [
+          696.9184238170793,
+          98.45904663849187,
+          22.502
+        ],
+        [
+          701.6717420507924,
+          98.88801379969118,
+          22.502
+        ],
+        [
+          705.77046581419,
+          99.25790653795866,
+          22.502
+        ]
+      ],
+      "clearance_m": 0.247
+    },
+    {
+      "id": "L5-public-toilet-stall-1",
+      "level": "L5",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          25.342
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          25.342
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          25.342
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          25.342
+        ],
+        [
+          664.7931523601052,
+          98.51234863724804,
+          25.342
+        ],
+        [
+          666.4599661020802,
+          98.66240192727545,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L5-public-toilet-stall-2",
+      "level": "L5",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          25.342
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          25.342
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          25.342
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          25.342
+        ],
+        [
+          664.6832633645084,
+          99.7020831121905,
+          25.342
+        ],
+        [
+          666.3501066818715,
+          99.85198885295115,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L5-public-toilet-stall-3",
+      "level": "L5",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          25.342
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          25.342
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          25.342
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          25.342
+        ],
+        [
+          664.5733743689118,
+          100.89181758713296,
+          25.342
+        ],
+        [
+          666.2402472616626,
+          101.04157577862686,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L5-public-toilet-stall-4",
+      "level": "L5",
+      "points": [
+        [
+          664.4097454464775,
+          95.52527389504867,
+          25.342
+        ],
+        [
+          664.3313635744132,
+          96.37384209360133,
+          25.342
+        ],
+        [
+          664.234744792045,
+          97.4198444911122,
+          25.342
+        ],
+        [
+          664.8821723349553,
+          97.54855665368775,
+          25.342
+        ],
+        [
+          664.463485373315,
+          102.08155206207543,
+          25.342
+        ],
+        [
+          666.1303878414539,
+          102.23116270430258,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L5-public-wash-and-shower-stall-1",
+      "level": "L5",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          25.342
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          25.342
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          25.342
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          25.342
+        ],
+        [
+          701.0670571242189,
+          101.77787172175749,
+          25.342
+        ],
+        [
+          701.8952878882732,
+          101.85243239276627,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L5-public-wash-and-shower-stall-2",
+      "level": "L5",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          25.342
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          25.342
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          25.342
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          25.342
+        ],
+        [
+          700.957811760708,
+          102.96439516722758,
+          25.342
+        ],
+        [
+          701.7860572206132,
+          103.03888252180099,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L5-public-wash-and-shower-stall-3",
+      "level": "L5",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          25.342
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          25.342
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          25.342
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          25.342
+        ],
+        [
+          700.8485663971971,
+          104.15091861269765,
+          25.342
+        ],
+        [
+          701.6768265529532,
+          104.22533265083572,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L5-public-wash-and-shower-stall-4",
+      "level": "L5",
+      "points": [
+        [
+          701.5206125192096,
+          98.87437498929624,
+          25.342
+        ],
+        [
+          701.4427003022224,
+          99.72060011588651,
+          25.342
+        ],
+        [
+          701.3466604483806,
+          100.7637142848562,
+          25.342
+        ],
+        [
+          701.1555556991618,
+          100.81668096101596,
+          25.342
+        ],
+        [
+          700.7393210336863,
+          105.33744205816772,
+          25.342
+        ],
+        [
+          701.5675958852933,
+          105.41178277987045,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.126
+    },
+    {
+      "id": "L5-dormitory-01-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          661.6685687967723,
+          95.2778941262316,
+          25.342
+        ],
+        [
+          661.7376785760741,
+          94.52988478270458,
+          25.342
+        ],
+        [
+          661.7970208399013,
+          93.88759409306272,
+          25.342
+        ],
+        [
+          662.0286860796205,
+          91.38016655341467,
+          25.342
+        ],
+        [
+          662.2984999175143,
+          88.4598378561397,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-dormitory-02-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          666.3748244737159,
+          95.70261408781506,
+          25.342
+        ],
+        [
+          666.4438817619821,
+          94.95486661790488,
+          25.342
+        ],
+        [
+          666.5031789535067,
+          94.31280079040866,
+          25.342
+        ],
+        [
+          666.7346682362418,
+          91.80625108621071,
+          25.342
+        ],
+        [
+          667.0042771420999,
+          88.88694477862231,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-dormitory-03-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          671.1046114290441,
+          96.12945764920647,
+          25.342
+        ],
+        [
+          671.1736159638197,
+          95.38197336228119,
+          25.342
+        ],
+        [
+          671.2328678576802,
+          94.74013352124136,
+          25.342
+        ],
+        [
+          671.4641803036462,
+          92.23446604167073,
+          25.342
+        ],
+        [
+          671.7335832528084,
+          89.31618723571734,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-dormitory-04-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          675.857929662757,
+          96.5584248104058,
+          25.342
+        ],
+        [
+          675.9268811815866,
+          95.81120501583351,
+          25.342
+        ],
+        [
+          675.9860875524216,
+          95.16959228556078,
+          25.342
+        ],
+        [
+          676.2172222818338,
+          92.66481141979473,
+          25.342
+        ],
+        [
+          676.4864182496399,
+          89.74756522742477,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-dormitory-05-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          680.5171227829312,
+          96.97889757237344,
+          25.342
+        ],
+        [
+          680.5860223356356,
+          96.23193703268181,
+          25.342
+        ],
+        [
+          680.6451840848911,
+          95.59054691593327,
+          25.342
+        ],
+        [
+          680.876144616889,
+          93.08663510726281,
+          25.342
+        ],
+        [
+          681.1451377019797,
+          90.17040108068255,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-dormitory-06-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          685.2233784598748,
+          97.40361753395692,
+          25.342
+        ],
+        [
+          685.2922255215435,
+          96.65691886788213,
+          25.342
+        ],
+        [
+          685.3513421984965,
+          96.01575361327923,
+          25.342
+        ],
+        [
+          685.5821267735103,
+          93.51271964005885,
+          25.342
+        ],
+        [
+          685.8509149265653,
+          90.59750800316516,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-dormitory-07-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          690.0002279719724,
+          97.83470829496414,
+          25.342
+        ],
+        [
+          690.0690217552401,
+          97.08827543061042,
+          25.342
+        ],
+        [
+          690.128092683806,
+          96.44733841108537,
+          25.342
+        ],
+        [
+          690.358698662481,
+          93.94519544084682,
+          25.342
+        ],
+        [
+          690.6272788095197,
+          91.031021529485,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-dormitory-08-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          694.6358898137618,
+          98.25305745712389,
+          25.342
+        ],
+        [
+          694.7046318933595,
+          97.50688253828274,
+          25.342
+        ],
+        [
+          694.7636584257074,
+          96.86616700797114,
+          25.342
+        ],
+        [
+          694.994091086753,
+          94.36488870565093,
+          25.342
+        ],
+        [
+          695.2624693757366,
+          91.45172184813038,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-dormitory-09-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          699.2950829339359,
+          98.67353021909153,
+          25.342
+        ],
+        [
+          699.3637730474084,
+          97.92761455513104,
+          25.342
+        ],
+        [
+          699.4227549581767,
+          97.28712163834365,
+          25.342
+        ],
+        [
+          699.653013421808,
+          94.786712393119,
+          25.342
+        ],
+        [
+          699.9211888280763,
+          91.87455770138817,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-dormitory-10-entry-from-hall",
+      "level": "L5",
+      "points": [
+        [
+          704.0248698892641,
+          99.10037378048293,
+          25.342
+        ],
+        [
+          704.0935072492459,
+          98.35472129950735,
+          25.342
+        ],
+        [
+          704.1524438623502,
+          97.71445436917632,
+          25.342
+        ],
+        [
+          704.3825254892125,
+          95.21492734857902,
+          25.342
+        ],
+        [
+          704.6504949387848,
+          92.30380015848318,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.176
+    },
+    {
+      "id": "L5-corridor-run",
+      "level": "L5",
+      "points": [
+        [
+          659.8731751740149,
+          95.11586733405784,
+          25.342
+        ],
+        [
+          664.0216966352441,
+          95.49025410702335,
+          25.342
+        ],
+        [
+          668.7279523121877,
+          95.91497406860681,
+          25.342
+        ],
+        [
+          673.4812705459007,
+          96.34394122980613,
+          25.342
+        ],
+        [
+          678.2345887796135,
+          96.77290839100544,
+          25.342
+        ],
+        [
+          682.7996567862488,
+          97.18488675374142,
+          25.342
+        ],
+        [
+          687.6471001335007,
+          97.62234831417241,
+          25.342
+        ],
+        [
+          692.3533558104441,
+          98.04706827575589,
+          25.342
+        ],
+        [
+          696.9184238170793,
+          98.45904663849187,
+          25.342
+        ],
+        [
+          701.6717420507924,
+          98.88801379969118,
+          25.342
+        ],
+        [
+          705.77046581419,
+          99.25790653795866,
+          25.342
+        ]
+      ],
+      "clearance_m": 0.247
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "西端坡脚",
+      "xyz": [
+        658.9550191203465,
+        94.83616281275512,
+        13.598227166831096
+      ]
+    },
+    {
+      "id": "东端坡脚",
+      "xyz": [
+        706.774361729868,
+        99.15236604890912,
+        12.440820156866012
+      ]
+    },
+    {
+      "id": "南侧墙脚",
+      "xyz": [
+        680.3317804190928,
+        88.442400926146,
+        13.07382922685145
+      ]
+    },
+    {
+      "id": "北侧墙脚",
+      "xyz": [
+        687.891474195011,
+        99.08968818554284,
+        13.213495876386213
+      ]
+    },
+    {
+      "id": "入楼坡脚",
+      "xyz": [
+        676.7774737564306,
+        114.1100834684777,
+        14.037100496260866
+      ]
+    },
+    {
+      "id": "bike-shelter-1-contact-1",
+      "xyz": [
+        669.6058640073622,
+        97.84349264168293,
+        13.62462043762207
+      ]
+    },
+    {
+      "id": "bike-shelter-1-contact-2",
+      "xyz": [
+        673.6296280920299,
+        98.20606136575333,
+        13.595527648925781
+      ]
+    },
+    {
+      "id": "bike-shelter-1-contact-3",
+      "xyz": [
+        669.4264136651021,
+        99.7871441197821,
+        13.755181312561035
+      ]
+    },
+    {
+      "id": "bike-shelter-1-contact-4",
+      "xyz": [
+        673.450294431698,
+        100.14913072695853,
+        13.701403617858887
+      ]
+    },
+    {
+      "id": "bike-shelter-2-contact-1",
+      "xyz": [
+        690.3610194536953,
+        99.71367440923092,
+        13.17178726196289
+      ]
+    },
+    {
+      "id": "bike-shelter-2-contact-2",
+      "xyz": [
+        694.3847835383627,
+        100.07624313330129,
+        12.980748176574707
+      ]
+    },
+    {
+      "id": "bike-shelter-2-contact-3",
+      "xyz": [
+        690.1821709736489,
+        101.65432324443954,
+        13.207513809204102
+      ]
+    },
+    {
+      "id": "bike-shelter-2-contact-4",
+      "xyz": [
+        694.2060517402447,
+        102.01630985161596,
+        13.024001121520996
+      ]
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "site-support-plinth",
+      "vertex_index": 0,
+      "expected_xyz": [
+        660.0624050964834,
+        86.98242608131841,
+        13.516000000000002
+      ]
+    },
+    {
+      "component_id": "site-support-plinth",
+      "vertex_index": 884,
+      "expected_xyz": [
+        699.054115262643,
+        105.77870093139346,
+        13.546000000000001
+      ]
+    },
+    {
+      "component_id": "site-support-plinth",
+      "vertex_index": 1759,
+      "expected_xyz": [
+        660.2430935246583,
+        87.63516168232756,
+        13.546000000000001
+      ]
+    },
+    {
+      "component_id": "L1-continuous-slab",
+      "vertex_index": 0,
+      "expected_xyz": [
+        660.0624050964834,
+        86.98242608131841,
+        13.533000000000001
+      ]
+    },
+    {
+      "component_id": "L1-continuous-slab",
+      "vertex_index": 5,
+      "expected_xyz": [
+        668.587763461876,
+        87.75702284539932,
+        13.762
+      ]
+    },
+    {
+      "component_id": "L1-continuous-slab",
+      "vertex_index": 18,
+      "expected_xyz": [
+        705.6725100617623,
+        106.97849255613983,
+        13.533000000000001
+      ]
+    }
+  ],
+  "site_surface_component_ids": [
+    "display-ground"
+  ],
+  "design_ground_outline": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          660.0624050964834,
+          86.98242608131841
+        ],
+        [
+          707.1192905937787,
+          91.25791922444478
+        ],
+        [
+          705.6725100617623,
+          106.97849255613983
+        ],
+        [
+          698.9987354998277,
+          106.38009925256475
+        ],
+        [
+          699.607912890796,
+          99.76471771968045
+        ],
+        [
+          667.7442489533481,
+          96.89170598812524
+        ],
+        [
+          667.1319196296514,
+          103.52281226361895
+        ],
+        [
+          658.6045559484046,
+          102.75821986142546
+        ],
+        [
+          660.0624050964834,
+          86.98242608131841
+        ]
+      ]
+    ]
+  },
+  "site_replacement_outline": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          669.9797094610011,
+          106.94360480571372
+        ],
+        [
+          670.5917284446035,
+          100.31404679235811
+        ],
+        [
+          676.0864950736811,
+          100.80817937178985
+        ],
+        [
+          674.8682748544878,
+          114.01060326158473
+        ],
+        [
+          678.6738069502966,
+          114.34901855124565
+        ],
+        [
+          679.8912773832595,
+          101.15033528553859
+        ],
+        [
+          696.1819822351094,
+          102.61532343746613
+        ],
+        [
+          695.5724945040466,
+          109.23225323248852
+        ],
+        [
+          708.5221051020429,
+          110.39027905393009
+        ],
+        [
+          710.544187219852,
+          88.41247219845948
+        ],
+        [
+          657.2160464554012,
+          83.55449344439283
+        ],
+        [
+          655.1764229231329,
+          105.61981302654605
+        ],
+        [
+          669.9797094610011,
+          106.94360480571372
+        ]
+      ]
+    ]
+  },
+  "entry_approach": {
+    "facing": "north",
+    "road_id": "way/301016485",
+    "outer_foot_xyz_m": [
+      676.7774737564306,
+      114.1100834684777,
+      14.037100496260866
+    ],
+    "road_center_xy_m": [
+      676.6319099287857,
+      115.68788901131826
+    ],
+    "wall_to_road_center_m": 17.92215406983831
+  },
+  "design_display_elevations_m": {
+    "first_floor": 13.762,
+    "main_roof": 28.182,
+    "highest_roof": 29.08,
+    "frozen_nominal_relative_height": 13.308,
+    "state": "inferred"
+  },
+  "dorm_capacity_basis": {
+    "beds_per_dorm_suite": 6,
+    "source_ids": [
+      "D121-FIT"
+    ],
+    "constructed_suite_count": 49,
+    "public_toilet_and_shower_rooms_per_floor": 2,
+    "privacy_layout_state": "inferred",
+    "constructed_beds": 294,
+    "bathroom_layout": "public",
+    "private_bathrooms": 0,
+    "room_count_status": "matches_renovation_count"
+  },
+  "geometry_design_variant": {
+    "display_name": "园东区 121 栋学生宿舍",
+    "tag": "D121",
+    "floor_count_state": "documented",
+    "bath_layout": "public",
+    "candidate_bike_shelters": [
+      0.265,
+      0.706
+    ],
+    "floor_to_floor_m": [
+      3.06,
+      2.84,
+      2.84,
+      2.84,
+      2.84
+    ],
+    "bays": [
+      0,
+      0.1,
+      0.2,
+      0.301,
+      0.402,
+      0.499,
+      0.602,
+      0.702,
+      0.799,
+      0.9,
+      1
+    ],
+    "room_overrides": {
+      "1": {
+        "0": "electrical"
+      }
+    },
+    "entry_side": "north",
+    "entry_fraction": 0.405,
+    "entry_road": "way/301016485",
+    "entry_half_width_m": 1.29,
+    "road_shoulder_m": 1.52,
+    "protected_road_widths_m": {
+      "way/301016423": 1.8,
+      "way/301016485": 1.8,
+      "way/301016513": 1.8
+    },
+    "pad_clearance_m": 0.255,
+    "low_toe_fill_m": 0,
+    "furniture_variant": "121-design",
+    "roof_circles": [
+      [
+        0.455,
+        0.74,
+        0.585
+      ],
+      [
+        0.529,
+        0.73,
+        0.617
+      ]
+    ],
+    "roof_service_positions": [
+      [
+        0.073,
+        0.75,
+        1.35,
+        1.3
+      ],
+      [
+        0.902,
+        0.73,
+        1.25,
+        1.33
+      ]
+    ],
+    "north_windows": "strip",
+    "south_reveal": "wide-sill"
+  },
+  "north_bike_shelter_designs": [
+    {
+      "id": "north-bicycle-stop-1",
+      "state": "inferred",
+      "location_status": "candidate_display",
+      "source_ids": [
+        "D121-RENO"
+      ],
+      "local_display_bounds_m": [
+        10.282243082466222,
+        9.833200973717132,
+        14.762243082466222,
+        12.003200973717131
+      ]
+    },
+    {
+      "id": "north-bicycle-stop-2",
+      "state": "inferred",
+      "location_status": "candidate_display",
+      "source_ids": [
+        "D121-RENO"
+      ],
+      "local_display_bounds_m": [
+        31.12114572158925,
+        9.833200973717132,
+        35.601145721589255,
+        12.003200973717131
+      ]
+    }
+  ],
+  "floor_count_evidence": {
+    "state": "documented",
+    "source_id": "D121-RENO",
+    "source_floor_count": 5,
+    "known_lower_bound": 5
+  }
+}

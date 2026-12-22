@@ -1,0 +1,777 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000138",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000138",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000138-R001",
+  "phase": "preflight_only",
+  "architectural_period": "2024–2026 documented use; satellite acquisition dates unresolved",
+  "case": "S01-eastern-vestibule-three-documented-levels",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "base_origin_xy_m": [
+    619.4762864754302,
+    -117.33436402352527
+  ],
+  "local_unit_U": [
+    0.993369638908598,
+    0.11496417048194485
+  ],
+  "local_unit_V": [
+    -0.11496417048194485,
+    0.993369638908598
+  ],
+  "local_U_ccw_from_east_deg": 6.60155846206641,
+  "frozen_ring_xy_m": [
+    [
+      668.7865502390778,
+      -111.62761263130233
+    ],
+    [
+      619.4762864754302,
+      -117.33436402352527
+    ],
+    [
+      617.0490814094665,
+      -96.62149454234168
+    ],
+    [
+      626.63499155303,
+      -95.51774350786582
+    ],
+    [
+      627.368820685544,
+      -101.76586017897353
+    ],
+    [
+      657.2823128136806,
+      -98.30341772176325
+    ],
+    [
+      656.5587174793473,
+      -92.05514004873112
+    ],
+    [
+      666.3695225536358,
+      -90.91458378825337
+    ],
+    [
+      668.7865502390778,
+      -111.62761263130233
+    ]
+  ],
+  "frozen_ring_uv_m": [
+    [
+      49.63939084933586,
+      1.1636758452627364e-16
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -0.029873961728506853,
+      20.85457729428236
+    ],
+    [
+      9.619369958290564,
+      20.8489738528754
+    ],
+    [
+      9.630023988508372,
+      14.557920393943377
+    ],
+    [
+      39.743235687265226,
+      14.558425798674737
+    ],
+    [
+      39.74276611090354,
+      20.848462671911566
+    ],
+    [
+      49.61964510932597,
+      20.853565565411657
+    ],
+    [
+      49.63939084933586,
+      1.1636758452627364e-16
+    ]
+  ],
+  "frozen_area_m2": 845.6148405773467,
+  "frozen_base_z_m": 15.524293268389135,
+  "frozen_roof_z_m": 33.64629326838914,
+  "candidate_wall_footprint_xy_m": [
+    [
+      668.7865502390778,
+      -111.62761263130233
+    ],
+    [
+      619.4762864754302,
+      -117.33436402352527
+    ],
+    [
+      617.0490814094665,
+      -96.62149454234168
+    ],
+    [
+      626.63499155303,
+      -95.51774350786582
+    ],
+    [
+      627.368820685544,
+      -101.76586017897353
+    ],
+    [
+      657.2823128136806,
+      -98.30341772176325
+    ],
+    [
+      656.5587174793473,
+      -92.05514004873112
+    ],
+    [
+      666.3695225536358,
+      -90.91458378825337
+    ],
+    [
+      668.7865502390778,
+      -111.62761263130233
+    ]
+  ],
+  "roof_plan": {
+    "west_wing": {
+      "u": [
+        0.0,
+        9.63
+      ],
+      "v": [
+        14.56,
+        20.85
+      ],
+      "deck_z": 23.39,
+      "parapet_z": 24.33,
+      "height_state": "inferred"
+    },
+    "west_south": {
+      "u": [
+        0.0,
+        9.63
+      ],
+      "v": [
+        0.0,
+        14.56
+      ],
+      "deck_z": 27.25,
+      "parapet_z": 27.87,
+      "height_state": "inferred"
+    },
+    "central_bar": {
+      "u": [
+        9.63,
+        39.74
+      ],
+      "v": [
+        0.0,
+        14.56
+      ],
+      "deck_z": 27.42,
+      "parapet_z": 28.04,
+      "height_state": "inferred"
+    },
+    "east_wing": {
+      "u": [
+        39.74,
+        49.63
+      ],
+      "v": [
+        0.0,
+        20.85
+      ],
+      "deck_z": 23.14,
+      "parapet_z": 24.07,
+      "height_state": "inferred"
+    },
+    "west_light_cover": {
+      "u": [
+        0.76,
+        8.8
+      ],
+      "v": [
+        1.2,
+        14.05
+      ],
+      "eave_z": 27.78,
+      "ridge_z": 28.32,
+      "height_state": "inferred"
+    },
+    "central_plant_group": {
+      "u": [
+        18.85,
+        24.85
+      ],
+      "v": [
+        5.1,
+        9.25
+      ],
+      "cap_z": 28.68,
+      "height_state": "inferred"
+    }
+  },
+  "window_centers": {
+    "south": {
+      "bays": [
+        2.4,
+        6.1,
+        10.05,
+        14.15,
+        18.22,
+        21.96,
+        26.55,
+        30.67,
+        34.79,
+        38.8,
+        42.78,
+        47.04
+      ],
+      "width": 2.16,
+      "state": "inferred"
+    },
+    "north_recess": {
+      "bays": [
+        11.04,
+        14.63,
+        18.74,
+        22.88,
+        27.01,
+        31.16,
+        35.3,
+        38.5
+      ],
+      "width": 1.48,
+      "state": "inferred"
+    },
+    "east_setback_wall": {
+      "bays": [
+        2.55,
+        6.12,
+        9.82,
+        13.05
+      ],
+      "width": 1.5,
+      "state": "inferred"
+    },
+    "north_wing_w": {
+      "bays": [
+        1.46,
+        4.52,
+        7.45
+      ],
+      "width": 1.12,
+      "state": "inferred"
+    },
+    "north_wing_e": {
+      "bays": [
+        41.4,
+        44.5,
+        47.84
+      ],
+      "width": 1.1,
+      "state": "inferred"
+    },
+    "west": {
+      "bays": [
+        2.64,
+        6.28,
+        10.01,
+        15.55,
+        18.52
+      ],
+      "width": 1.72,
+      "state": "inferred"
+    },
+    "east": {
+      "bays": [
+        2.95,
+        4.73,
+        6.45,
+        11.55,
+        13.33,
+        15.1
+      ],
+      "width": 1.26,
+      "state": "inferred"
+    },
+    "west_wing_return_e": {
+      "bays": [
+        17.8
+      ],
+      "width": 1.08,
+      "state": "inferred"
+    },
+    "east_wing_return_w": {
+      "bays": [
+        17.6
+      ],
+      "width": 1.06,
+      "state": "inferred"
+    }
+  },
+  "stairs": {
+    "west": {
+      "bounds_uv": [
+        0.33,
+        6.52,
+        8.51,
+        11.57
+      ],
+      "door_center_uv": [
+        5.49,
+        11.74
+      ]
+    },
+    "east": {
+      "bounds_uv": [
+        33.06,
+        39.4,
+        8.51,
+        11.57
+      ],
+      "door_center_uv": [
+        38.15,
+        11.74
+      ]
+    }
+  },
+  "interior_corridor_v": [
+    11.8,
+    14.22
+  ],
+  "L3_envelope_uv": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      39.74,
+      0.0
+    ],
+    [
+      39.74,
+      14.56
+    ],
+    [
+      0.0,
+      14.56
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "deck_height_basis": {
+    "central_above_east_specified_m": 4.28,
+    "west_north_tier_state": "photo_estimated",
+    "vertical_datum_state": "inferred",
+    "photo_fit": "private/flight-009-reprojection.json"
+  },
+  "entry": {
+    "wall_axis_uv": [
+      49.63,
+      7.8
+    ],
+    "door_clear_width_m": 2.35,
+    "threshold_z": 15.86,
+    "state": "inferred",
+    "photo_locator": "roof24-008 / 009 东端外墙疑似浅雨篷 6–10 m；轴线定为 7.80 m 候选",
+    "replaced_candidate_uv": [
+      49.63,
+      16.6
+    ],
+    "path_uv": [
+      [
+        55.34,
+        7.8
+      ],
+      [
+        54.25,
+        7.8
+      ],
+      [
+        52.9,
+        7.8
+      ],
+      [
+        51.08,
+        7.8
+      ],
+      [
+        49.63,
+        7.8
+      ],
+      [
+        47.76,
+        7.8
+      ],
+      [
+        47.76,
+        12.98
+      ],
+      [
+        38.15,
+        12.98
+      ],
+      [
+        38.15,
+        11.74
+      ]
+    ],
+    "alternative": {
+      "wall_axis_uv": [
+        28.8,
+        14.56
+      ],
+      "face": "北向凹庭东段",
+      "state": "inferred"
+    },
+    "world_xy": [
+      667.8805011247048,
+      -103.88040905901929
+    ],
+    "path_world_xy": [
+      [
+        673.5526417628729,
+        -103.22396364556738
+      ],
+      [
+        672.4698688564625,
+        -103.3492745913927
+      ],
+      [
+        671.1288198439358,
+        -103.50447622154331
+      ],
+      [
+        669.3208871011223,
+        -103.71371101182046
+      ],
+      [
+        667.8805011247048,
+        -103.88040905901929
+      ],
+      [
+        666.0228998999457,
+        -104.09539205782052
+      ],
+      [
+        665.4273854968492,
+        -98.94973732827398
+      ],
+      [
+        655.8811032669377,
+        -100.05454300660547
+      ],
+      [
+        656.0236588383352,
+        -101.28632135885213
+      ]
+    ]
+  },
+  "frozen_ground_probes": {
+    "NW": {
+      "uv": [
+        -0.8,
+        20.4
+      ],
+      "world_xy": [
+        616.3363216864717,
+        -97.16159472617542
+      ],
+      "frozen_terrain_z_m": 15.52819674775369
+    },
+    "SW": {
+      "uv": [
+        -0.8,
+        0
+      ],
+      "world_xy": [
+        618.6815907643033,
+        -117.42633535991082
+      ],
+      "frozen_terrain_z_m": 15.526208413732443
+    },
+    "SE": {
+      "uv": [
+        50.27,
+        0
+      ],
+      "world_xy": [
+        669.4129782233655,
+        -111.5551151733979
+      ],
+      "frozen_terrain_z_m": 15.524293268389137
+    },
+    "NE": {
+      "uv": [
+        50.27,
+        20.8
+      ],
+      "world_xy": [
+        667.021723477341,
+        -90.89302668409906
+      ],
+      "frozen_terrain_z_m": 15.524283127883734
+    },
+    "south_middle": {
+      "uv": [
+        24.0,
+        -1.0
+      ],
+      "world_xy": [
+        643.4321219797185,
+        -115.5685935708672
+      ],
+      "frozen_terrain_z_m": 15.521635829408815
+    },
+    "north_recess": {
+      "uv": [
+        24.0,
+        15.35
+      ],
+      "world_xy": [
+        641.5524577923387,
+        -99.32699997471161
+      ],
+      "frozen_terrain_z_m": 15.526561588655143
+    },
+    "east_threshold": {
+      "uv": [
+        49.64,
+        7.8
+      ],
+      "world_xy": [
+        667.8904348210939,
+        -103.87925941731446
+      ],
+      "frozen_terrain_z_m": 15.524293268389137
+    },
+    "east_apron": {
+      "uv": [
+        51.08,
+        7.8
+      ],
+      "world_xy": [
+        669.3208871011223,
+        -103.71371101182046
+      ],
+      "frozen_terrain_z_m": 15.46654184980403
+    },
+    "east_step_foot": {
+      "uv": [
+        52.9,
+        7.8
+      ],
+      "world_xy": [
+        671.1288198439358,
+        -103.50447622154331
+      ],
+      "frozen_terrain_z_m": 15.036747997895633
+    },
+    "east_road_approach": {
+      "uv": [
+        55.34,
+        7.8
+      ],
+      "world_xy": [
+        673.5526417628729,
+        -103.22396364556738
+      ],
+      "frozen_terrain_z_m": 14.96139395643948
+    },
+    "north_alternative": {
+      "uv": [
+        29.0,
+        18.0
+      ],
+      "world_xy": [
+        646.2146509351046,
+        -96.1197495791941
+      ],
+      "frozen_terrain_z_m": 15.585590079856381
+    }
+  },
+  "neighbors": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000073",
+      "name": "南校园建筑 073",
+      "plan_gap_m": 12.67430883167955
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000127",
+      "name": "中大培训公寓",
+      "plan_gap_m": 14.70320086035931
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000074",
+      "name": "高等继续教育学院",
+      "plan_gap_m": 25.47814179932185
+    }
+  ],
+  "levels": [
+    {
+      "name": "L1",
+      "ffl_z_m": 15.86,
+      "level_presence": "documented",
+      "vertical_geometry": "inferred",
+      "room_ids_and_lab_use": "documented",
+      "room_position_and_equipment_setout": "inferred",
+      "labs": [
+        {
+          "id": "108",
+          "label": "108 教学机房",
+          "bounds": [
+            0.33,
+            23.07,
+            0.33,
+            11.55
+          ],
+          "exam_observed_group": 95,
+          "model_seats": 96,
+          "room_doors_u": [
+            8.05,
+            20.2
+          ],
+          "front": "east"
+        },
+        {
+          "id": "101",
+          "label": "101 教学机房",
+          "bounds": [
+            23.32,
+            49.3,
+            0.33,
+            11.55
+          ],
+          "exam_observed_group": 98,
+          "model_seats": 104,
+          "room_doors_u": [
+            26.4,
+            45.2
+          ],
+          "front": "west"
+        }
+      ],
+      "service_spaces": {
+        "west": "清洁/耗材",
+        "east": "值班/准备"
+      }
+    },
+    {
+      "name": "L2",
+      "ffl_z_m": 19.54,
+      "level_presence": "documented",
+      "vertical_geometry": "inferred",
+      "room_ids_and_lab_use": "documented",
+      "room_position_and_equipment_setout": "inferred",
+      "labs": [
+        {
+          "id": "206",
+          "label": "206 程序设计实验机房",
+          "bounds": [
+            0.33,
+            23.07,
+            0.33,
+            11.55
+          ],
+          "exam_observed_group": 87,
+          "model_seats": 96,
+          "room_doors_u": [
+            8.05,
+            20.1
+          ],
+          "front": "east"
+        },
+        {
+          "id": "201",
+          "label": "201 上机教学与考试",
+          "bounds": [
+            23.32,
+            49.3,
+            0.33,
+            11.55
+          ],
+          "exam_observed_group": 91,
+          "model_seats": 96,
+          "room_doors_u": [
+            26.81,
+            44.67
+          ],
+          "front": "west"
+        }
+      ],
+      "service_spaces": {
+        "west": "卫生间",
+        "east": "实验准备/借用"
+      }
+    },
+    {
+      "name": "L3",
+      "ffl_z_m": 23.18,
+      "level_presence": "documented",
+      "vertical_geometry": "inferred",
+      "room_ids_and_lab_use": "documented",
+      "room_position_and_equipment_setout": "inferred",
+      "labs": [
+        {
+          "id": "307",
+          "label": "307 小班编程机房",
+          "bounds": [
+            0.33,
+            16.8,
+            0.33,
+            11.55
+          ],
+          "exam_observed_group": 66,
+          "model_seats": 72,
+          "room_doors_u": [
+            7.65,
+            14.55
+          ],
+          "front": "east"
+        },
+        {
+          "id": "308",
+          "label": "308 大班编程机房",
+          "bounds": [
+            17.04,
+            39.42,
+            0.33,
+            11.55
+          ],
+          "exam_observed_group": 102,
+          "model_seats": 112,
+          "room_doors_u": [
+            20.35,
+            31.95
+          ],
+          "front": "west"
+        }
+      ],
+      "service_spaces": {
+        "west": "西侧门厅",
+        "east": "东侧楼梯平台"
+      }
+    }
+  ]
+}

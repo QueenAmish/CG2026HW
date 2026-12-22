@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "model_sha256": "8d885000b54ef71209f34631331584d0005868c1506578d0d4c7211a77a7ff67",
+  "basis": "104、106 与 103 的最终保存集合由 Blender 链接后读取同世界坐标，用实际三角面投影并集检查建筑和场地。低侧面投影不足1e-9 m²不计。投影安全余量以0.0002 m网格定尺。",
+  "neighbors": {
+    "104": {
+      "sha256": "741af8177d000df8e977c72c0ec49f6d974020d5b62570904e0cecf708c73ed9",
+      "relation": {
+        "103_structure_vs_104_structure": {
+          "nearest_clearance_m": 9.13721,
+          "overlap_area_m2": 0.0
+        },
+        "103_site_vs_104_site": {
+          "nearest_clearance_m": 1.3964,
+          "overlap_area_m2": 0.0
+        },
+        "103_site_vs_104_structure": {
+          "nearest_clearance_m": 6.62274,
+          "overlap_area_m2": 0.0
+        },
+        "103_structure_vs_104_site": {
+          "nearest_clearance_m": 3.45142,
+          "overlap_area_m2": 0.0
+        }
+      }
+    },
+    "106": {
+      "sha256": "f744f9f13642d44e893f2db9ead868ce3a7c4c47299168ca8113b32e55c74683",
+      "relation": {
+        "103_structure_vs_106_structure": {
+          "nearest_clearance_m": 14.41657,
+          "overlap_area_m2": 0.0
+        },
+        "103_site_vs_106_site": {
+          "nearest_clearance_m": 0.15465,
+          "overlap_area_m2": 0.0
+        },
+        "103_site_vs_106_structure": {
+          "nearest_clearance_m": 2.53025,
+          "overlap_area_m2": 0.0
+        },
+        "103_structure_vs_106_site": {
+          "nearest_clearance_m": 11.87448,
+          "overlap_area_m2": 0.0
+        }
+      }
+    }
+  },
+  "preflight_change": "103-S01西北显示裁片与106场地重盖1.183052㎡。S02限U -2.15至-1.30且V 22.44至24.40 m局部裁掉显示带以免交叠。"
+}

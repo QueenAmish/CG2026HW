@@ -1,0 +1,139 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000275",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000275",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000275-R001",
+  "proposal_geometry_revision": "B30-275-R01",
+  "name": "园东路对街商业（工程部件 000275）",
+  "official_number": {"candidate": "园东区142栋", "state": "inferred", "status": "pending_confirmation"},
+  "scene_period": "地面外观采用 2019、2023 同址取证，2024–2025 招租仅辅助用途判断",
+  "records": [
+    {
+      "id": "LOC-MAP",
+      "state": "documented",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf#page=1",
+      "locator": "考点图 G4，351 与园东路的东北段，参考同事留存 PDF 页面与 official_site_crop.png",
+      "finding": "沿路窄带与 132、134、136 东区宿舍可区分，其向西面对 351。窄带未见可读楼号；图中校园文科楼 275 与工程编号 000275 是不同实体。",
+      "distribution": "link_only"
+    },
+    {
+      "id": "LOC-OSM",
+      "state": "documented",
+      "url": "https://www.openstreetmap.org/way/742063709",
+      "source_url": "https://api.openstreetmap.org/api/0.6/way/742063709/full.json",
+      "locator": "way 742063709 v1，2019-11-05，building=commercial；way/301016542、way/301016548、node/10169257122 用于道路和顺客隆对位",
+      "finding": "北端 y=233.67–234.53，南端 y=186.64–187.50，立面与园东路近似平行。登记无层数或门牌号。现有 bbox 返回范围内未有逐店 POI，不能用该数据推定门位。",
+      "distribution": "source_link"
+    },
+    {
+      "id": "GROUND-2019",
+      "state": "photo_estimated",
+      "url": "https://m.thepaper.cn/newsDetail_forward_5048545",
+      "image_url": "https://image.thepaper.cn/www/image/38/886/226.jpg",
+      "sha256": "5bab1496079e2e77976111979db0e2a0d054444d0bbe6f0eabafea4249dd105a",
+      "locator": "2019-11-22 羊城通服务网点报道，顺客隆入口与窗外拼图的右半",
+      "finding": "由街西侧商铺玻璃向外可见浅红棕面、浅色短竖带、浅色楼板边、上层退窗及树干；可用于日间表面外观和街道侧定位。",
+      "distribution": "link_only"
+    },
+    {
+      "id": "GROUND-2023",
+      "state": "photo_estimated",
+      "url": "https://www.bilibili.com/video/BV1eh4y1F72y/?t=458",
+      "sha256": "93ca57d4fb0cfff565148a20aff0fe602300ceb0e75cb716b1e536da6cc355d8",
+      "locator": "2023 走拍原片 07:37.46–07:42.08，参照 07:34–07:37 的园东路对街回转",
+      "finding": "从西侧回看向东，并逐渐转向东南。北段依次可见水果、亮白灯的深色门面、晨光文具、蓝色招牌卷门；之后明显内凹、带台阶和侧扶手的上楼口。上层为后退店面和通长外廊，低墙粉棕、间隔浅竖条，两段上部栏板颜色深灰与浅青，屋檐为连续浅细边。有树冠遮挡的南段约数家门面，南端视线继续沿道路。后续转到园东湖和东门。第二层可见店招不全可读。",
+      "camera_match": {
+        "state": "photo_estimated",
+        "time_seconds": 460.5,
+        "source_pixels_wh": [852, 480],
+        "pixel_orientation": "左上为原点，X 向右，Y 向下",
+        "front_reference_pixels": {
+          "文具店北侧入地线": [153, 313],
+          "蓝牌店北侧入地线": [283, 302],
+          "楼梯口北侧入地线": [378, 295],
+          "楼梯口北侧腰带": [376, 194]
+        },
+        "virtual_camera_local_xyz_m": [0.719, -11.807, 15.381],
+        "virtual_camera_aim_local_xyz_m": [18.638, -0.857, 15.422],
+        "lens_mm_at_36_mm_sensor": 25.53,
+        "roll_rad": -0.028,
+        "finding": "用可见开间分界的踏脚、腰带与出檐作屏幕约束，近似求取西侧路上机位。实际相机参数和树后南端仍待核。"
+      },
+      "distribution": "link_only"
+    },
+    {
+      "id": "AIR-ESRI",
+      "state": "photo_estimated",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227550/427146",
+      "locator": "工程缓存 ArcGIS World Imagery 19 级，427145–427147 x 227549–227550。同坐标以 351、132、134 和松园路约束，拍摄日期待证",
+      "finding": "商铺南端附近一小段浅色平顶露出，纵向多数被树冠遮挡；y≈166–187 未辨出连续南延的屋面。采用现有冻结投影的端线作为工程边界，保留南延待核。",
+      "distribution": "link_only"
+    },
+    {
+      "id": "AIR-OBLIQUE",
+      "state": "photo_estimated",
+      "url": "https://www.bilibili.com/video/BV1Y3411i7wY/?t=343",
+      "secondary_url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=154",
+      "locator": "2021 05:40–05:43、07:13–07:16；2024 02:32–02:41 片区转向",
+      "finding": "泳池和 351 可定向，商街底层和背屋面受高楼、树冠遮挡。侧背窗和具体屋面设备仍为推定。",
+      "distribution": "link_only"
+    },
+    {
+      "id": "GUIDE-2015",
+      "state": "documented",
+      "url": "https://xiaobao.sysu.edu.cn/index.aspx?conid=1435",
+      "locator": "2015-08-19 校报第77期生活篇购物",
+      "finding": "校报提及东区商业中心具体业态与顺客隆对街的打印点、广场历史取件活动。商业始建年代及商户迁移待核。对街广场的历史快递活动不等同于 351 的站内功能。"
+    },
+    {
+      "id": "GUIDE-2023",
+      "state": "documented",
+      "url": "https://bschool.sysu.edu.cn/students/students05/1410402.htm",
+      "locator": "2023 南校生活指南，五、校内生活服务",
+      "finding": "校方列举顺客隆对街面包、咖啡、理发、文具、水果及照相馆。对应照片原件加载受限，本项仅采用网页文字。"
+    },
+    {
+      "id": "GUIDE-2024",
+      "state": "documented",
+      "url": "https://sog.sysu.edu.cn/node/3623",
+      "secondary_url": "https://www.sohu.com/a/804004515_121124661",
+      "photo_url": "https://q2.itc.cn/q_70/images03/20240827/e802f5fbd4154a349ff6ab5edb2cc963.jpeg",
+      "locator": "2024 学院迎新稿生活篇；2024-08-27 校宣传部迎新稿转载中的对街店铺配图题注",
+      "finding": "确认松园路和园东路路口顺客隆、对面商街及瑞幸咖啡。对街照片原件请求 403，题注不提供精确铺位、颜色或开间。"
+    },
+    {
+      "id": "LEASE-2019",
+      "state": "documented",
+      "url": "https://zwc.sysu.edu.cn/article/187",
+      "secondary_url": "https://zwc.sysu.edu.cn/article/136",
+      "locator": "2019-06-19 招租公示第一、二项",
+      "finding": "142 栋 106–107 的品牌礼品项目 44.10 m²、108 的烘焙项目 22.05 m²。楼号与本项目坐标仍待直接对应。"
+    },
+    {
+      "id": "LEASE-2021",
+      "state": "documented",
+      "url": "https://zwc.sysu.edu.cn/article/378",
+      "locator": "2021-06-25 南校园招租结果第 4 项",
+      "finding": "142 号 206–210 办公，面积 144.01 m²，作为二层南段店务用途候选。"
+    },
+    {
+      "id": "LEASE-2024",
+      "state": "documented",
+      "url": "https://zwc.sysu.edu.cn/article/616",
+      "secondary_url": "https://zwc.sysu.edu.cn/article/739",
+      "locator": "2024-05 南校园招租第 1、3、4、5、10、11、18 项及 2025-05 南校园第 8 项",
+      "finding": "142 候选资料列 101 水果、102 眼镜、103 生活配套、104 电子维修、105 摄影、108–110 烘焙；二层理发与缝补。常见单间 22.05 m²。公布用途和平方米数不作为本部件实测轮廓或实际门牌。"
+    },
+    {
+      "id": "GRADE-R187",
+      "state": "documented",
+      "locator": "R18.7 工作/沿街/base.json.gz 与 surf61、62、64、65、91、135，R18.6 工作/routes.json.gz；site275.py 和 site_grade.json",
+      "finding": "读取施工前的公共地表和路缘实际显示网格。店面等级标高、屋面与一层不同铺位的完成面是工程方案值。"
+    },
+    {
+      "id": "DESIGN-275",
+      "state": "inferred",
+      "locator": "资料与建模依据.md、立面与通行草图、basis275.py、site_grade.json",
+      "finding": "依据地面影像排定西面和中段楼梯。南段具体顺序、东及两端窗洞、上部屋面节点、租用范围、室内陈设与材料配方保留为推定。未知牌文用业态字，位于场景中的店名为对应时期视觉候选。"
+    }
+  ]
+}

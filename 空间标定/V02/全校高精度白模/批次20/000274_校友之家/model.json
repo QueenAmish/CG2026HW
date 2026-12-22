@@ -1,0 +1,898 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000274",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000274",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000274-R001",
+  "osm_id": "way/638998132",
+  "display_revision": "SYSU-371-SITE-01",
+  "campus_building_number": 371,
+  "scene": "SYSU_371_Alumni_House",
+  "collection": "Campus_Model",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 9.58,
+      "state": "inferred",
+      "floor_count_state": "documented",
+      "source_ids": [
+        "HERITAGE-P74-MAP"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L1-RECEPTION",
+      "level": "L1",
+      "name": "接待门厅",
+      "use": "reception",
+      "state": "inferred",
+      "basis": "用途相符，具体桌位推定；门厅通西门，通展室、会客、备茶和沙龙。",
+      "polygon_uv": [
+        [
+          0.18,
+          6.1
+        ],
+        [
+          5.9,
+          6.1
+        ],
+        [
+          5.9,
+          9.47
+        ],
+        [
+          0.18,
+          9.47
+        ]
+      ],
+      "fixture_ids": [
+        "reception-main-desk",
+        "reception-sign-in",
+        "reception-west-bench",
+        "reception-directory"
+      ]
+    },
+    {
+      "id": "L1-GALLERY",
+      "level": "L1",
+      "name": "展陈室",
+      "use": "exhibition",
+      "state": "inferred",
+      "basis": "2024 校庆展确认展览用途。独立房间、架组、画幅和位置为推定。",
+      "polygon_uv": [
+        [
+          0.18,
+          0.18
+        ],
+        [
+          5.9,
+          0.18
+        ],
+        [
+          5.9,
+          5.88
+        ],
+        [
+          0.18,
+          5.88
+        ]
+      ],
+      "fixture_ids": [
+        "gallery-hanging-rail",
+        "gallery-frame-series",
+        "gallery-frame-insets",
+        "gallery-display-1-support",
+        "gallery-display-1-frame",
+        "gallery-display-1-sample",
+        "gallery-display-2-support",
+        "gallery-display-2-frame",
+        "gallery-display-2-sample",
+        "gallery-reading-lectern",
+        "gallery-reading-object"
+      ]
+    },
+    {
+      "id": "L1-HALL",
+      "level": "L1",
+      "name": "沙龙厅",
+      "use": "assembly",
+      "state": "inferred",
+      "basis": "校友会通知支持沙龙、评审和交流。席位、布置和AV为推定。",
+      "polygon_uv": [
+        [
+          6.09,
+          2.8
+        ],
+        [
+          16.3,
+          2.8
+        ],
+        [
+          16.3,
+          5.8
+        ],
+        [
+          13.42,
+          5.8
+        ],
+        [
+          13.42,
+          7.97
+        ],
+        [
+          16.3,
+          7.97
+        ],
+        [
+          16.3,
+          12.16
+        ],
+        [
+          6.09,
+          12.16
+        ]
+      ],
+      "fixture_ids": [
+        "salon-chair-01-01-frame",
+        "salon-chair-01-01-seat",
+        "salon-chair-01-02-frame",
+        "salon-chair-01-02-seat",
+        "salon-chair-01-03-frame",
+        "salon-chair-01-03-seat",
+        "salon-chair-01-04-frame",
+        "salon-chair-01-04-seat",
+        "salon-chair-01-05-frame",
+        "salon-chair-01-05-seat",
+        "salon-chair-01-06-frame",
+        "salon-chair-01-06-seat",
+        "salon-chair-02-01-frame",
+        "salon-chair-02-01-seat",
+        "salon-chair-02-02-frame",
+        "salon-chair-02-02-seat",
+        "salon-chair-02-03-frame",
+        "salon-chair-02-03-seat",
+        "salon-chair-02-04-frame",
+        "salon-chair-02-04-seat",
+        "salon-chair-02-05-frame",
+        "salon-chair-02-05-seat",
+        "salon-chair-02-06-frame",
+        "salon-chair-02-06-seat",
+        "salon-chair-03-01-frame",
+        "salon-chair-03-01-seat",
+        "salon-chair-03-02-frame",
+        "salon-chair-03-02-seat",
+        "salon-chair-03-03-frame",
+        "salon-chair-03-03-seat",
+        "salon-chair-03-04-frame",
+        "salon-chair-03-04-seat",
+        "salon-chair-03-05-frame",
+        "salon-chair-03-05-seat",
+        "salon-chair-03-06-frame",
+        "salon-chair-03-06-seat",
+        "salon-chair-04-01-frame",
+        "salon-chair-04-01-seat",
+        "salon-chair-04-02-frame",
+        "salon-chair-04-02-seat",
+        "salon-chair-04-03-frame",
+        "salon-chair-04-03-seat",
+        "salon-chair-04-04-frame",
+        "salon-chair-04-04-seat",
+        "salon-chair-04-05-frame",
+        "salon-chair-04-05-seat",
+        "salon-chair-04-06-frame",
+        "salon-chair-04-06-seat",
+        "salon-screen-stand",
+        "salon-screen-frame",
+        "salon-projector-screen",
+        "salon-lectern",
+        "salon-av-cabinet",
+        "salon-projector",
+        "salon-back-consulting-table",
+        "salon-light-8.2",
+        "salon-light-11.2",
+        "salon-light-14.25"
+      ]
+    },
+    {
+      "id": "L1-LOUNGE",
+      "level": "L1",
+      "name": "小会客室",
+      "use": "lounge",
+      "state": "inferred",
+      "basis": "此区有北和西采光窗，小会客和桌椅为推定。",
+      "polygon_uv": [
+        [
+          0.18,
+          9.69
+        ],
+        [
+          3.49,
+          9.69
+        ],
+        [
+          3.49,
+          12.15
+        ],
+        [
+          0.18,
+          12.15
+        ]
+      ],
+      "fixture_ids": [
+        "lounge-sofa-west-frame",
+        "lounge-sofa-west-cushion",
+        "lounge-sofa-north-frame",
+        "lounge-sofa-north-cushion",
+        "lounge-round-table",
+        "lounge-side-cabinet"
+      ]
+    },
+    {
+      "id": "L1-PANTRY",
+      "level": "L1",
+      "name": "备茶间",
+      "use": "pantry",
+      "state": "inferred",
+      "basis": "北侧窄窗可为服务间采光，净水、台盆、备茶柜位置为推定。",
+      "polygon_uv": [
+        [
+          3.67,
+          9.69
+        ],
+        [
+          5.9,
+          9.69
+        ],
+        [
+          5.9,
+          12.15
+        ],
+        [
+          3.67,
+          12.15
+        ]
+      ],
+      "fixture_ids": [
+        "pantry-cabinet",
+        "pantry-worktop",
+        "pantry-sink",
+        "pantry-tap",
+        "pantry-kettle",
+        "pantry-wall-cupboards"
+      ]
+    },
+    {
+      "id": "L1-WC",
+      "level": "L1",
+      "name": "卫生间",
+      "use": "restroom",
+      "state": "inferred",
+      "basis": "外墙两窗之间为无窗跨，室内功能和排风为推定。",
+      "polygon_uv": [
+        [
+          13.59,
+          6.01
+        ],
+        [
+          16.3,
+          6.01
+        ],
+        [
+          16.3,
+          7.8
+        ],
+        [
+          13.59,
+          7.8
+        ]
+      ],
+      "fixture_ids": [
+        "wc-pedestal-and-cistern",
+        "wc-bowl-and-seat",
+        "wc-washbasin-and-tap",
+        "wc-mirror",
+        "wc-exhaust-and-grille"
+      ]
+    },
+    {
+      "id": "L1-S-PORCH",
+      "level": "L1",
+      "name": "南侧有顶敞廊",
+      "use": "covered_porch",
+      "state": "inferred",
+      "basis": "图则与活动照可见实体方柱、灰瓦、栏杆，廊内布置为推定。",
+      "polygon_uv": [
+        [
+          5.95,
+          0.17
+        ],
+        [
+          16.48,
+          0.17
+        ],
+        [
+          16.48,
+          2.54
+        ],
+        [
+          5.95,
+          2.54
+        ]
+      ],
+      "fixture_ids": [
+        "porch-bench",
+        "porch-lamp-7.38",
+        "porch-lamp-13.1"
+      ]
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "l1-slab",
+      "vertex_index": 6,
+      "expected_xyz": [
+        339.1682434082031,
+        363.2255859375,
+        9.579999923706055
+      ]
+    },
+    {
+      "component_id": "south-pier-3",
+      "vertex_index": 4,
+      "expected_xyz": [
+        354.19000244140625,
+        368.8409423828125,
+        9.6899995803833
+      ]
+    },
+    {
+      "component_id": "wall-north",
+      "vertex_index": 0,
+      "expected_xyz": [
+        334.8567810058594,
+        374.78790283203125,
+        9.579999923706055
+      ]
+    },
+    {
+      "component_id": "roof-west-deck",
+      "vertex_index": 2,
+      "expected_xyz": [
+        342.4657287597656,
+        371.0401916503906,
+        15.225000381469727
+      ]
+    },
+    {
+      "component_id": "west-step-upper",
+      "vertex_index": 5,
+      "expected_xyz": [
+        333.68939208984375,
+        368.84552001953125,
+        9.369999885559082
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "west_to_hall",
+      "level": "L1",
+      "points": [
+        [
+          325.62518310546875,
+          366.9163818359375,
+          9.419775009155273
+        ],
+        [
+          328.62353515625,
+          368.034423828125,
+          9.344574928283691
+        ],
+        [
+          331.34075927734375,
+          369.04766845703125,
+          9.2764253616333
+        ],
+        [
+          332.92425537109375,
+          369.63812255859375,
+          9.239999771118164
+        ],
+        [
+          333.2053527832031,
+          369.7429504394531,
+          9.369999885559082
+        ],
+        [
+          333.5145568847656,
+          369.8582458496094,
+          9.5
+        ],
+        [
+          335.875732421875,
+          370.73870849609375,
+          9.5
+        ],
+        [
+          336.2364807128906,
+          370.87322998046875,
+          9.579999923706055
+        ],
+        [
+          336.7565002441406,
+          371.067138671875,
+          9.579999923706055
+        ],
+        [
+          339.5861511230469,
+          372.1222839355469,
+          9.579999923706055
+        ],
+        [
+          342.16522216796875,
+          373.1053466796875,
+          9.579999923706055
+        ],
+        [
+          342.9523010253906,
+          373.3988342285156,
+          9.579999923706055
+        ]
+      ],
+      "clearance_m": 0.22,
+      "label": "West campus walk, steps and porch deck to indoor salon"
+    },
+    {
+      "id": "hall_to_north",
+      "level": "L1",
+      "points": [
+        [
+          346.85455322265625,
+          377.24462890625,
+          9.579999923706055
+        ],
+        [
+          349.4499816894531,
+          378.2124328613281,
+          9.579999923706055
+        ],
+        [
+          348.8525085449219,
+          379.8146667480469,
+          9.579999923706055
+        ],
+        [
+          348.7197570800781,
+          380.17071533203125,
+          9.456000328063965
+        ],
+        [
+          348.5205993652344,
+          380.70477294921875,
+          9.34000015258789
+        ]
+      ],
+      "clearance_m": 0.178,
+      "label": "Side door and north step"
+    },
+    {
+      "id": "hall_to_porch",
+      "level": "L1",
+      "points": [
+        [
+          342.9523010253906,
+          373.3988342285156,
+          9.579999923706055
+        ],
+        [
+          344.35333251953125,
+          369.6415710449219,
+          9.579999923706055
+        ],
+        [
+          346.6020812988281,
+          370.4801025390625,
+          9.579999923706055
+        ],
+        [
+          347.11920166015625,
+          369.0933532714844,
+          9.579999923706055
+        ],
+        [
+          347.2309875488281,
+          368.7935485839844,
+          9.510000228881836
+        ],
+        [
+          347.622314453125,
+          367.7441101074219,
+          9.510000228881836
+        ],
+        [
+          348.0031433105469,
+          366.7228088378906,
+          9.510000228881836
+        ],
+        [
+          348.1463928222656,
+          366.3386535644531,
+          9.428000450134277
+        ],
+        [
+          348.36651611328125,
+          365.74835205078125,
+          9.359999656677246
+        ]
+      ],
+      "clearance_m": 0.178,
+      "label": "Inside to south porch and lawn"
+    },
+    {
+      "id": "foyer_to_gallery",
+      "level": "L1",
+      "points": [
+        [
+          339.82977294921875,
+          372.213134765625,
+          9.579999923706055
+        ],
+        [
+          340.5355529785156,
+          370.3204345703125,
+          9.579999923706055
+        ],
+        [
+          340.71722412109375,
+          369.8332214355469,
+          9.579999923706055
+        ],
+        [
+          341.0840759277344,
+          368.8493957519531,
+          9.579999923706055
+        ]
+      ],
+      "clearance_m": 0.178,
+      "label": "foyer_to_gallery"
+    },
+    {
+      "id": "foyer_to_lounge",
+      "level": "L1",
+      "points": [
+        [
+          338.6064758300781,
+          372.08782958984375,
+          9.579999923706055
+        ],
+        [
+          338.29901123046875,
+          372.912353515625,
+          9.579999923706055
+        ],
+        [
+          338.1487731933594,
+          373.3152770996094,
+          9.579999923706055
+        ],
+        [
+          338.033447265625,
+          373.6244812011719,
+          9.579999923706055
+        ]
+      ],
+      "clearance_m": 0.178,
+      "label": "foyer_to_lounge"
+    },
+    {
+      "id": "foyer_to_pantry",
+      "level": "L1",
+      "points": [
+        [
+          340.6865539550781,
+          372.86346435546875,
+          9.579999923706055
+        ],
+        [
+          340.382568359375,
+          373.67864990234375,
+          9.579999923706055
+        ],
+        [
+          340.2288513183594,
+          374.0909118652344,
+          9.579999923706055
+        ],
+        [
+          340.12054443359375,
+          374.3813781738281,
+          9.579999923706055
+        ]
+      ],
+      "clearance_m": 0.178,
+      "label": "foyer_to_pantry"
+    },
+    {
+      "id": "hall_to_wc",
+      "level": "L1",
+      "points": [
+        [
+          347.409912109375,
+          375.0397033691406,
+          9.579999923706055
+        ],
+        [
+          348.686279296875,
+          374.10687255859375,
+          9.579999923706055
+        ],
+        [
+          349.2765808105469,
+          374.32696533203125,
+          9.579999923706055
+        ],
+        [
+          349.9605712890625,
+          374.58203125,
+          9.579999923706055
+        ]
+      ],
+      "clearance_m": 0.178,
+      "label": "hall_to_wc"
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "west-wall-foot",
+      "xyz": [
+        337.8235778808594,
+        366.4595947265625,
+        9.354327201843262
+      ]
+    },
+    {
+      "id": "north-wall-foot",
+      "xyz": [
+        342.19012451171875,
+        377.703857421875,
+        9.34000015258789
+      ]
+    },
+    {
+      "id": "east-wall-foot",
+      "xyz": [
+        351.9934997558594,
+        376.4286804199219,
+        9.347212791442871
+      ]
+    },
+    {
+      "id": "south-wall-foot",
+      "xyz": [
+        342.22247314453125,
+        364.1937255859375,
+        9.359999656677246
+      ]
+    },
+    {
+      "id": "northeast-wall-return",
+      "xyz": [
+        350.34881591796875,
+        380.7248229980469,
+        9.34000015258789
+      ]
+    },
+    {
+      "id": "southeast-pier-ground",
+      "xyz": [
+        354.59503173828125,
+        369.3089294433594,
+        9.359498023986816
+      ]
+    },
+    {
+      "id": "west-approach",
+      "xyz": [
+        331.34075927734375,
+        369.04766845703125,
+        9.2764253616333
+      ]
+    },
+    {
+      "id": "west-lower-step",
+      "xyz": [
+        332.9148864746094,
+        369.6346435546875,
+        9.239999771118164
+      ]
+    },
+    {
+      "id": "west-upper-step",
+      "xyz": [
+        333.2053527832031,
+        369.7429504394531,
+        9.369999885559082
+      ]
+    },
+    {
+      "id": "west-deck",
+      "xyz": [
+        334.43280029296875,
+        370.2006530761719,
+        9.5
+      ]
+    },
+    {
+      "id": "west-door-threshold",
+      "xyz": [
+        336.2373962402344,
+        370.8735656738281,
+        9.579999923706055
+      ]
+    },
+    {
+      "id": "south-porch-step",
+      "xyz": [
+        348.14990234375,
+        366.32928466796875,
+        9.428000450134277
+      ]
+    },
+    {
+      "id": "north-secondary-step",
+      "xyz": [
+        348.7197570800781,
+        380.17071533203125,
+        9.456000328063965
+      ]
+    },
+    {
+      "id": "south-colonnade-platform-support",
+      "xyz": [
+        349.9911193847656,
+        367.688232421875,
+        9.510000228881836
+      ]
+    }
+  ],
+  "display_dimensions_and_plan": {
+    "world_origin_xy": [
+      339.16823322178413,
+      363.22559430530106
+    ],
+    "world_outer_shell_and_porch": [
+      [
+        339.16823322178413,
+        363.22559430530106
+      ],
+      [
+        354.60962153424856,
+        368.9835389892735
+      ],
+      [
+        350.2981508182158,
+        380.5458406746989
+      ],
+      [
+        334.85676250575136,
+        374.7878959907265
+      ],
+      [
+        339.16823322178413,
+        363.22559430530106
+      ]
+    ],
+    "world_enclosed_footprint": [
+      [
+        339.16823322178413,
+        363.22559430530106
+      ],
+      [
+        344.74324902634504,
+        365.3044638969052
+      ],
+      [
+        343.8278476263445,
+        367.7593448058043
+      ],
+      [
+        353.6942201342481,
+        371.4384198981726
+      ],
+      [
+        350.2981508182158,
+        380.5458406746989
+      ],
+      [
+        334.85676250575136,
+        374.7878959907265
+      ],
+      [
+        339.16823322178413,
+        363.22559430530106
+      ]
+    ],
+    "world_eave_projection": [
+      [
+        338.874439422376,
+        362.5824106585645
+      ],
+      [
+        355.25280518098515,
+        368.6897451898654
+      ],
+      [
+        350.59194461762394,
+        381.1890243214355
+      ],
+      [
+        334.21357885901483,
+        375.08168979013465
+      ],
+      [
+        338.874439422376,
+        362.5824106585645
+      ]
+    ],
+    "plan_covered_at_columns_m2": 203.3632,
+    "plan_enclosed_m2": 175.7746,
+    "plan_eave_projection_m2": 233.1832,
+    "plan_frozen_m2": 212.99863423185496,
+    "frozen_candidate_intersection_m2": 173.64519029288599,
+    "frozen_candidate_iou": 0.7154234974365798,
+    "direction_grid_deg": 20.45
+  },
+  "roof_heights": {
+    "eave": 13.13,
+    "ridge": 15.37,
+    "highest": 16.57,
+    "physical_measurement": null,
+    "roof_ridge_tile_saved_m": 15.557764053344727,
+    "tall_stack_saved_m": 16.56863021850586,
+    "short_stack_saved_m": 16.168630599975586
+  },
+  "open_door_leaf_state": "Both west entry leaves open, inner and side doors open at the saved file state.",
+  "exclusions": "The west terrace canopy pictured in the fund-881 proposal remains an unverified alternate.",
+  "terrain_display": {
+    "component_id": "site-grade",
+    "replacement_boundary_v01_xy": [
+      [
+        328.92510986328125,
+        349.48046875
+      ],
+      [
+        366.85394287109375,
+        363.623779296875
+      ],
+      [
+        356.061279296875,
+        392.5670166015625
+      ],
+      [
+        318.1324462890625,
+        378.4237060546875
+      ],
+      [
+        328.92510986328125,
+        349.48046875
+      ]
+    ],
+    "neighbor_id": "SYSU-SC-DRAFT-PART-000278",
+    "neighbor_site_component_id": "site-local-adjustment",
+    "composition_entry": "assemble_grade.py"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "previous_model_sha256": "c400fb17960a565ff5bb5de22148113296a62f65965936225ea882f0c083e9f3",
+  "current_model_sha256": "918c775710155e69b30379d26a1312e201727059af118d9f594bf24148e6a584",
+  "compared_meshes_previous": 363,
+  "compared_meshes_current": 375,
+  "exact_unchanged_meshes": 360,
+  "changed_components": [
+    "357.L1.outer.door.01.2.97",
+    "357.L1.outer.door.13.3.77",
+    "357.L3-PLANT.extract-fans-risers-and-control-cabinet"
+  ],
+  "new_components": [
+    "357.L1.outer.door.01.2.97.hardware",
+    "357.L1.outer.door.01.2.97.leaf.1",
+    "357.L1.outer.door.01.2.97.leaf.2",
+    "357.L1.outer.door.13.3.77.hardware",
+    "357.L1.outer.door.13.3.77.leaf.1",
+    "357.L1.outer.door.13.3.77.leaf.2",
+    "357.L3-PLANT.east.filter-housing-and-drain",
+    "357.L3-PLANT.east.plinth-hangers-and-anchors",
+    "357.L3-PLANT.east.transition-elbows-and-flanges",
+    "357.L3-PLANT.west.filter-housing-and-drain",
+    "357.L3-PLANT.west.plinth-hangers-and-anchors",
+    "357.L3-PLANT.west.transition-elbows-and-flanges"
+  ],
+  "removed_components": [],
+  "only_requested_mesh_differences": true,
+  "routes_levels_controls_contacts_identical": true,
+  "entrance_clearance": [
+    {
+      "component_id": "357.L1.outer.door.01.2.97",
+      "rough_opening_width_m": 3.4,
+      "rough_opening_height_m": 2.57,
+      "minimum_probed_width_m": 0.8,
+      "probe_count": 20,
+      "obstructions": []
+    },
+    {
+      "component_id": "357.L1.outer.door.13.3.77",
+      "rough_opening_width_m": 3.1189,
+      "rough_opening_height_m": 2.52,
+      "minimum_probed_width_m": 0.8,
+      "probe_count": 20,
+      "obstructions": []
+    }
+  ],
+  "mechanical_mounts": [
+    {
+      "unit": "west",
+      "foot_to_deck_m": 1e-06,
+      "hanger_to_ceiling_m": 0.005,
+      "upper_spigot_z_m": 22.688999,
+      "editable_mesh_vertices": {
+        "357.L3-PLANT.west.plinth-hangers-and-anchors": 720,
+        "357.L3-PLANT.west.filter-housing-and-drain": 516,
+        "357.L3-PLANT.west.transition-elbows-and-flanges": 2320
+      },
+      "evidence_kept_inferred_and_linked": true,
+      "passed": true
+    },
+    {
+      "unit": "east",
+      "foot_to_deck_m": 1e-06,
+      "hanger_to_ceiling_m": 0.005,
+      "upper_spigot_z_m": 22.688999,
+      "editable_mesh_vertices": {
+        "357.L3-PLANT.east.plinth-hangers-and-anchors": 720,
+        "357.L3-PLANT.east.filter-housing-and-drain": 516,
+        "357.L3-PLANT.east.transition-elbows-and-flanges": 2320
+      },
+      "evidence_kept_inferred_and_linked": true,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

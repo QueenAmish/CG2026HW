@@ -1,0 +1,456 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000082",
+  "display_revision": "B27-Bradley-1927-R2.1",
+  "state": "制作自检完成，待独立主审",
+  "time_utc": "2026-12-20T02:42:45+00:00",
+  "images_R21": 37,
+  "images_R2_before": 9,
+  "local_links": 70,
+  "runtime": {
+    "previous_R1": "2026-12-15，留存首版。未获连续计时记录。",
+    "resumed": "2026-12-20T01:22:12Z",
+    "review_and_R2_mesh_lock": "2026-12-20T01:37:28Z",
+    "R21_scope": "2026-12-20T01:55:54Z",
+    "R21_joint_review": "2026-12-20T02:01:48Z",
+    "R21_mesh_lock": "2026-12-20T02:10:53Z",
+    "current_session_wall_s": 4833.9,
+    "R21_render_s": 1821.9099999999999,
+    "note": "当前轮按 UTC 记录。首版取证和前轮计算另计，几何复核、脚本和文档与后台渲染有重叠。后续复跑本脚本的时间不代表原工时。"
+  },
+  "bytes": 46976110,
+  "index": {
+    "audit324.py": {
+      "sha256": "f9665cd2524494d91fe704f1c429d407d801cfe62ac01896b8f1d5c47d39e959",
+      "bytes": 11145
+    },
+    "build.py": {
+      "sha256": "4c3802781230abdac02e1976ba82ded9de424e64b787a894e8b3c9ab9e8616d3",
+      "bytes": 5995
+    },
+    "cad.py": {
+      "sha256": "55cd462c596e3012bcc8a2d660efe1a94e988142a5e2d45fc1323be92c8103c0",
+      "bytes": 13217
+    },
+    "camera324.py": {
+      "sha256": "bae87794d33b62d7c2117b267ee20a520e9d234b18a3dce41de5d65bcfc9903f",
+      "bytes": 2767
+    },
+    "campus_input.json": {
+      "sha256": "eb1f157ac68447252803c90d1a069c8a7b49111202165953e4555b71c9434d5c",
+      "bytes": 6021
+    },
+    "contacts_R172.json": {
+      "sha256": "d6e22a699c855d15f3285696af3c663141054cc91dcbcdce187ce446b313b6d6",
+      "bytes": 20851
+    },
+    "delta324.py": {
+      "sha256": "ff370f86e41bfd312c1c21f17433bc7f6fe1782be868bd53d35b289214609f67",
+      "bytes": 1651
+    },
+    "details324.py": {
+      "sha256": "5c401c52b5d517893eaa3e4e9fb21865c64839491d67ad5e716ff8336f629897",
+      "bytes": 3501
+    },
+    "evidence.json": {
+      "sha256": "b8249e0d347a56e1920f73a9a0d9d56dcb436e0ebff3a8c6c10357bcf86b62e5",
+      "bytes": 3915
+    },
+    "finishes.py": {
+      "sha256": "7f6c647ad93dfc5f05c19dd818aa73376e68022b50e08a9a4e8e82d34ad1c1a6",
+      "bytes": 8884
+    },
+    "fit324.py": {
+      "sha256": "c98dff3ebcc01d71801fd7e5d98923fafc0c4db68071db506de9633cc4cc123d",
+      "bytes": 2212
+    },
+    "formal324.py": {
+      "sha256": "b2676658f4966faf9af9b89a7a01eb35d7360aab4d9cbab2d3a845bd96fdfd9d",
+      "bytes": 11799
+    },
+    "ground324.py": {
+      "sha256": "5ffb7cf803d6d04231618e091852ca7fa1e6ab52d713e67221abcb89529f2153",
+      "bytes": 1927
+    },
+    "join_324.py": {
+      "sha256": "521201111c3645b56db789b7a693e82cd04d47808b3f6d9a35125a56d54de2fb",
+      "bytes": 2672
+    },
+    "joinery.py": {
+      "sha256": "14c03d790ee80b127516d07487620b83ad795e38edfde4a7636a782199050963",
+      "bytes": 8133
+    },
+    "joints324.py": {
+      "sha256": "5a4f6d6507ab0fa91d5ee9e4516221724aa4ed1566bad82f67a0e3627076e0d3",
+      "bytes": 7407
+    },
+    "junctions.py": {
+      "sha256": "e2c6201b81499b6cbd28be1bb59197ddb276b548c7d03f62d936d27c97b0c872",
+      "bytes": 2829
+    },
+    "living.py": {
+      "sha256": "341a4acb533037e37472f7d7ed1dbd1ed46ee5c4e871e56cb560e1f8acc3f9ae",
+      "bytes": 19304
+    },
+    "model.blend": {
+      "sha256": "ccfa955c59ab2ededdef6e1a5c8d7cb9008ea9e66913f65322d4e9d514ac9ecf",
+      "bytes": 4899421
+    },
+    "model.json": {
+      "sha256": "95561dfdd7478220b0814b9e95cdda00f7b618be83c401eb4d0d786cd0fb219a",
+      "bytes": 39531
+    },
+    "neighbour.py": {
+      "sha256": "7148f9aecf28e3e4977e9fc3d86185229e659e3a1891b4303681552f51864b2c",
+      "bytes": 3066
+    },
+    "overlay324.py": {
+      "sha256": "bec807fdc7e136d11f78d6b47ef80193b0119c63cd966bc466a9f2f26430e079",
+      "bytes": 5983
+    },
+    "plan324.py": {
+      "sha256": "158418dfb948cabcb66b0b5bd7ffc18177edad9e2d2e86ef4558bd13881ec7da",
+      "bytes": 8613
+    },
+    "position.py": {
+      "sha256": "0cc501a0ca92a0c41c3dcb6f77b13c401d43352ce6fb3272701e888b5a048fa7",
+      "bytes": 1734
+    },
+    "prep_324.py": {
+      "sha256": "cd56b896f55e6556602d101c9ed0870081221bd0969b6216a2e816d9c1ef7572",
+      "bytes": 4846
+    },
+    "R171.facing.json.gz": {
+      "sha256": "66f12d56b1c34b83f2877ace54e381d2b866a2b5df57faf4bc44fe06d4c7220c",
+      "bytes": 394906
+    },
+    "R171.window.json.gz": {
+      "sha256": "eb0b0e7465a0b51906417dbbb92716c4c31d747090a24c42c0f50e533be99e32",
+      "bytes": 27252
+    },
+    "R17原位测录.json": {
+      "sha256": "cc24367afffa577b54cf32b1e2fc2a8474766a212c29d8768c29c7efc5d2d6b6",
+      "bytes": 353
+    },
+    "readback.py": {
+      "sha256": "6fd5264231519980eee20b03d499d274a1045cee9fcc3cd367ec014dd2e7cba7",
+      "bytes": 3942
+    },
+    "receipt324.py": {
+      "sha256": "b8209465fdf7484fee97eb67f5c9a8a9314416589c1c13ef6f18b19ac9ecd030",
+      "bytes": 3293
+    },
+    "reprojection324.py": {
+      "sha256": "66c6680acb1500f833fda1af70814af19779713814db1bc848f670187d6324bd",
+      "bytes": 3735
+    },
+    "rods_audit324.py": {
+      "sha256": "97d3bc57fa62642b5b33f6cf811996da521d10d5ace80428ba07117045b715be",
+      "bytes": 5667
+    },
+    "roof324.py": {
+      "sha256": "b8aafbf04a0cafcb9ac04ac444aba11b2ece777e8375f483a608d53ec29812f6",
+      "bytes": 12993
+    },
+    "scene.blend": {
+      "sha256": "2784a512ff43e27a4b14b407f47de139fedd743cf3c17d6db3ce07b8db842d0f",
+      "bytes": 4945720
+    },
+    "spots324.py": {
+      "sha256": "92e54b2aeee2259bf307ab4a98abe31d1df4e48a81c0dbd060d7431935ff967a",
+      "bytes": 1172
+    },
+    "stair324.py": {
+      "sha256": "2eb8310a6f96de347882d9133288f18d644e543594e76c81c58dce09f92169e9",
+      "bytes": 1972
+    },
+    "terrain_input.json.gz": {
+      "sha256": "fe57c4dbe5e48d4873612105910c3cb3892ac887050905eda13971363e53f04b",
+      "bytes": 22855
+    },
+    "verify324.py": {
+      "sha256": "b4cfde7bd4b62e8de3480bfed460d6891f10996edcdf4a03bda5620fe5167668",
+      "bytes": 6274
+    },
+    "views.py": {
+      "sha256": "db5385576a9c631fabdd8e12266e16340581bf425a372e0ff5d1730bbb5adfd6",
+      "bytes": 3142
+    },
+    "visual/before_exterior.png": {
+      "sha256": "c4891f78844b5449a02e0db77d79981714b71a6221fb278ca91ad6c14af6f1ae",
+      "bytes": 1504821
+    },
+    "visual/before_floor_L1.png": {
+      "sha256": "07f69e09a657775c4c89320e952669d049ff7c83a6dcb6dabe50159b74b6a8f4",
+      "bytes": 1389670
+    },
+    "visual/before_interior.png": {
+      "sha256": "f50f7df4dcc9a941042071621c69965e77d91340fb70045e92d07209299d1568",
+      "bytes": 830071
+    },
+    "visual/before_joint_faucet.png": {
+      "sha256": "171e93533e0e27c4ad06fa7ec26781abc4423a438a1dee7cd25eecea49b96f89",
+      "bytes": 414147
+    },
+    "visual/before_joint_half.png": {
+      "sha256": "e315a831b0ef2fe618cbed224f6d19c4a0543beffc8db5b2764ce2c5663c36fe",
+      "bytes": 475590
+    },
+    "visual/before_joint_lamp.png": {
+      "sha256": "ba9ca38331de259f2bcb1e935c9ec97fd207323d69e7e683868cfebf50847d48",
+      "bytes": 493719
+    },
+    "visual/before_joint_turn.png": {
+      "sha256": "63495cb5fd2b149d56788b5f02f4c46d6cb68d01103716f25ce50cf6b8d6218e",
+      "bytes": 510872
+    },
+    "visual/before_joint_turn_back.png": {
+      "sha256": "cbd3855707efec4d7190f8e4e26f7abcf3b2fada2d9390f3d7f011657950909e",
+      "bytes": 454814
+    },
+    "visual/before_joint_west.png": {
+      "sha256": "c285b0bc88a18747bf0f7d1e4c147b52a917d07fd84c3a54dcb80e27df4fafcc",
+      "bytes": 445705
+    },
+    "visual/corner_NE.png": {
+      "sha256": "5802369f8dbb83f04b68d58d7ea8df1dcc1b86d78e64b64691f9581783a3b9df",
+      "bytes": 943320
+    },
+    "visual/corner_SW.png": {
+      "sha256": "be37f6e9754e6cab93b316111e1ce8ad1dd0f74c5a28f0ed3e692ab6af17805a",
+      "bytes": 948003
+    },
+    "visual/east.png": {
+      "sha256": "0761b3f7b7285fa19a3efcc161430db00ff4bb4ee9b3487fea2c7a66842ef89b",
+      "bytes": 900717
+    },
+    "visual/entry.png": {
+      "sha256": "f094b9f354017680c20caa3b182bab92a91cea5369def2725151b93f7309878e",
+      "bytes": 850535
+    },
+    "visual/entry_steps.png": {
+      "sha256": "2255e7c1a3de3bf8c88067f7fdd5b0bb1c01be76c53e5a5d0f99d0594c802c09",
+      "bytes": 793781
+    },
+    "visual/exterior.png": {
+      "sha256": "e80562ed516d6dc206331be23612e452d9059d93302ce536283a17552fa07643",
+      "bytes": 1505815
+    },
+    "visual/floor_L1.png": {
+      "sha256": "d680b1167246e6299d22738fd779d7f29d2b4d6cb1c5a18afd6345533d13bf4a",
+      "bytes": 1384770
+    },
+    "visual/floor_L2.png": {
+      "sha256": "3fa03b85f319c9a8df052a974dd3fd070d7f56de68965916c29136287cd7eade",
+      "bytes": 1066120
+    },
+    "visual/interior.png": {
+      "sha256": "d43dc87867d7e7732fc45406bd397a20eaef4494b09a5fb054d48cc1f312be4f",
+      "bytes": 828809
+    },
+    "visual/joint_faucet.png": {
+      "sha256": "33f4371abd993a571784e36f64d4483e8a9223ddfce65832ba8038595ba68441",
+      "bytes": 437231
+    },
+    "visual/joint_faucet_back.png": {
+      "sha256": "ab3a234185644364767381e1761a7e22e7e1dbd2609fbd60ab6242257bd5397e",
+      "bytes": 469788
+    },
+    "visual/joint_gallery.png": {
+      "sha256": "80c65416e8f0cf83cdeee58f47918264cf7b277ea2a64529341a5604fa49c7ba",
+      "bytes": 425171
+    },
+    "visual/joint_gallery_socket.png": {
+      "sha256": "20c9801ea2d50e574c75473186a5374cc2f37eafb062cf438e9a3dd686919231",
+      "bytes": 423449
+    },
+    "visual/joint_half.png": {
+      "sha256": "afdd600c755ed416ef52797b5d5d41ff12614bf0d7f356082250fa0cde35f6d4",
+      "bytes": 486552
+    },
+    "visual/joint_half_back.png": {
+      "sha256": "0abd286cca5738dc3901af33e98c4a4fa42af1febb85b59586fa15cf2a7278b4",
+      "bytes": 465795
+    },
+    "visual/joint_lamp.png": {
+      "sha256": "f0fe7992351b6619b6afe9e338188d8d61908562a9aea0e69f3b2e0265074317",
+      "bytes": 501071
+    },
+    "visual/joint_lamp_side.png": {
+      "sha256": "38871818ccd61b1f36f00df0b4aa042625b1055085a2da8be574ffc87569863c",
+      "bytes": 469230
+    },
+    "visual/joint_pendant.png": {
+      "sha256": "1c4ce95f62c33d6a599cd2a044eff24ae17d0907d3e391d53a0b4d6519ca14ba",
+      "bytes": 460514
+    },
+    "visual/joint_turn.png": {
+      "sha256": "8344efa890c237a2106374485e5868c26a2242baeff2a695326eef8d97359df1",
+      "bytes": 521568
+    },
+    "visual/joint_turn_back.png": {
+      "sha256": "0925be93d4e8ac17461aca54b3e77b7e046f427162ae9c5d55c62d481a3c97c3",
+      "bytes": 454799
+    },
+    "visual/joint_upper.png": {
+      "sha256": "160a83bec2d9b8c09785d88cefad135872ad6b04fca7d195b26aa9250aac8f85",
+      "bytes": 526680
+    },
+    "visual/joint_west.png": {
+      "sha256": "5d3a57365a83c3b744d85b0aa28464cea4ee944b47b13c753b58640dd0ecc7fb",
+      "bytes": 449581
+    },
+    "visual/joint_west_back.png": {
+      "sha256": "b217a56c73b79cc620757721dd876a7bdc273c7d55feb04e2a8f6f44c9c83a0e",
+      "bytes": 458451
+    },
+    "visual/kitchen.png": {
+      "sha256": "5ad327b9761bfbb82debb012fc8004144c718b31f7ee30ae05538c7971ff43f6",
+      "bytes": 667188
+    },
+    "visual/link.png": {
+      "sha256": "0602e42183b0c04eda4421dae7d6536f9649e9a2b2aafc8c080cb651df4d941a",
+      "bytes": 628822
+    },
+    "visual/match_1927.png": {
+      "sha256": "37010ebb6c251e877415d71b0bceed75e09905d9dd90ceb26d5aa9bd431c0b8e",
+      "bytes": 1773358
+    },
+    "visual/north.png": {
+      "sha256": "c5d04bc88b472a4fa349a13f6d312633ff2e6d7878efbf778fe0b1b77f799c31",
+      "bytes": 948031
+    },
+    "visual/roof.png": {
+      "sha256": "8b5b62b71de93549882d50b26a26e8dd9e2949330d4523f40dc925f98a0d205e",
+      "bytes": 1085206
+    },
+    "visual/room_upstairs.png": {
+      "sha256": "33c4e401c4dc72ef2feb7cc7eeb724b746bc0459ef1a850767a6dd062c34ec70",
+      "bytes": 680742
+    },
+    "visual/section.png": {
+      "sha256": "681746dd4326488f64625e91c20a429b3b13abbf4582fb17029b1d6ee45e64f8",
+      "bytes": 1042864
+    },
+    "visual/service_entry.png": {
+      "sha256": "e450340f771df7140b8f4f9f7639c128217f28b29426aeb3af4f3d4c8a24233a",
+      "bytes": 723379
+    },
+    "visual/south.png": {
+      "sha256": "09df7db092fd863c01ad879c54bf4dfae3fc45a4656e601d34346e88d73c2250",
+      "bytes": 960125
+    },
+    "visual/stair.png": {
+      "sha256": "d7910dd92798db1d2ba4a65c8ff16025199997c840afc3521385f66dfa5d4a1a",
+      "bytes": 661074
+    },
+    "visual/top.png": {
+      "sha256": "cbd12bbcdfa260fbf398b6b7c92ece125df13605e30c85db1ab4a06ae636a8fd",
+      "bytes": 913389
+    },
+    "visual/wall_site.png": {
+      "sha256": "16347cae7c77983db652382263f890e2a76056f671151cf120e4a34234288d08",
+      "bytes": 812889
+    },
+    "visual/wall_site_east.png": {
+      "sha256": "1918d227ff99db4d535e9fe874845579a68dd71c45ace3eb7863a9f037b25bef",
+      "bytes": 867408
+    },
+    "visual/west.png": {
+      "sha256": "7b516c8e941327df3bb2e30b4bb0fc3a3e879527dd3d7fb867dbec73f8312985",
+      "bytes": 890967
+    },
+    "walls324.py": {
+      "sha256": "cb0a412a68a068bd109dc9834ee2c67989126b4f0d4f71a4be781569baa9f32b",
+      "bytes": 10006
+    },
+    "window324.py": {
+      "sha256": "af11f30c83cd10d640c23210d380f362c136fd7f4cb542d125c28b2899dee6d5",
+      "bytes": 2047
+    },
+    "主审几何比对.json": {
+      "sha256": "a7376f9cd1c9d864e4973d30bbfcd8dd94313e047a126cfac90e23926887be20",
+      "bytes": 4722
+    },
+    "保存版构件接合.json": {
+      "sha256": "7179bc7c4fd64707580839174f9b142a7f6930faf535fdd66ef1703628557b12",
+      "bytes": 51826
+    },
+    "保存版独立自检.json": {
+      "sha256": "9dfdf5d0bbfc48ab77c681470cdd18f6b39484e94a1b466362806a4c5cd87b2c",
+      "bytes": 42608
+    },
+    "保存版视图.json": {
+      "sha256": "0a1fe41e9b17be8d186d4cdfe72dc79ef11608d4bc48816edbb4adaab711d40f",
+      "bytes": 41219
+    },
+    "保存网格室内导览.png": {
+      "sha256": "23d8e5f1e84fd0b232512a616f1aeeea55f5afcb1c5bffe2f0bc6eae9f35c866",
+      "bytes": 277200
+    },
+    "内窗台复查.json": {
+      "sha256": "07d10cab6fb3c560b2eabbda4480f062ec5e94493216a750e9a8574501495471",
+      "bytes": 19524
+    },
+    "同坐标叠图与入口剖面.png": {
+      "sha256": "f998728f60594e69b54b95c1a7d8a05b92e7c65e0a5e5b596927ad8346dfc074",
+      "bytes": 344465
+    },
+    "实楼接边.json": {
+      "sha256": "f7ad129c4eaa68d23a79245efb64d770117064673e181c113f12a166845252b6",
+      "bytes": 593
+    },
+    "建模与复核.md": {
+      "sha256": "9c6d260281f585f53761bf87934aecbdc79b571f865b696c2b702cefad4bcd61",
+      "bytes": 13847
+    },
+    "建筑台阶与檐线.geojson": {
+      "sha256": "6f3d1f557112b5df784f3e3b8e962eeee38e87edcfb67d19afa3e427914026ec",
+      "bytes": 8641
+    },
+    "建造前骨架.png": {
+      "sha256": "d83591fe02945b9c0beb74284aacf83e0b8410473ff76c45de0afeb530cd447e",
+      "bytes": 145190
+    },
+    "杆件接点索引.json": {
+      "sha256": "a273596a0c4886263448f8f514a0d1bc9e4fc58edc962ab26ecf7afc830fe0e0",
+      "bytes": 64341
+    },
+    "栏杆与细杆复核.md": {
+      "sha256": "be4142608e8371041b1c085899a86c3db56c9c48579c0222b01818ca62832b28",
+      "bytes": 4226
+    },
+    "校史复拍相机.json": {
+      "sha256": "dd2c87fea7fb1b8a3955be0a8d754db61ff1f963fda853c71fd858014659db97",
+      "bytes": 4990
+    },
+    "校史机位投影偏差.png": {
+      "sha256": "1d95a22baaea013904687fc3639bad6848b5721875e632144355120262de9cf9",
+      "bytes": 240376
+    },
+    "窗台修订前后.json": {
+      "sha256": "721ef4fa083b7ded6335b8dff328c6cc5e36500442be434d6d0c78c5d5e725ab",
+      "bytes": 42329
+    },
+    "窗台修订范围.json": {
+      "sha256": "661c097c9d6dc6fddce2a2c719be33c449d847e12916033922e19f63a0e8927a",
+      "bytes": 2903
+    },
+    "细件落座检查.json": {
+      "sha256": "1122292517f2d236b12cbf9d772d30103342e5d3b9bccb48253f27e0cf60ce72",
+      "bytes": 5248
+    },
+    "细杆接头实测.json": {
+      "sha256": "94fbb468f2b1bd9a2423ff097f51358349f2d1cb0614676b1335cdc801be8862",
+      "bytes": 161127
+    },
+    "自检记录.json": {
+      "sha256": "50b3a5504b986607a21f58ec2b0f79db8269abb88f7da53b284bad56c0e4fc88",
+      "bytes": 5915
+    },
+    "资料与建模依据.md": {
+      "sha256": "31c91d92d7caa2efdaf83d1ff3c2102ffceb58ded760550d04f19e34abc3278a",
+      "bytes": 5466
+    }
+  },
+  "scope": "仅本栋交付目录及 visual 的本地指纹，不含临时资料、旧模型或主审文件。来源、转载权及总装状态须分别确认。"
+}

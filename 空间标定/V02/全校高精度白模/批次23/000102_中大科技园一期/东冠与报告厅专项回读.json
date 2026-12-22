@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "checks": {
+    "prior_ground_and_L2_north_openings_are_byte_identical_in_geometry": true,
+    "shortwing_deck_bears_tower": true,
+    "main_roof_above_short_wing_parapet": true,
+    "east_barrel_exposed_above_main_roof": true,
+    "tilted_ring_vertical_range_above_main": true,
+    "clear_recess_behind_south_roof_band": true,
+    "ceiling_two_sides_and_rounded_end": true,
+    "open_middle_of_hall_surround": true,
+    "recovered_square_modules": true,
+    "return_screen_and_wedges_stand_on_stage": true
+  },
+  "prior_blend_sha256": "39f8c766e33b17cd846351d489ada0303f310b057799a72df5a077eb65551499",
+  "blend_sha256": "a329b419574981963f20b849a96bbfb83187b5c263c5164438c4311684c1980b",
+  "preserved_component_hash_checks": 86,
+  "changed_preserved_keys": [],
+  "east_upper": {
+    "level_15_m": 62.93,
+    "short_wing_roof_plane_m": 62.93,
+    "short_wing_parapet_top_m": 63.8,
+    "main_canopy_top_m": 70.4,
+    "main_barrel_cap_m": 72.728,
+    "vertical_panel_geometry_range_m": [
+      63.383,
+      74.91
+    ],
+    "unobstructed_barrel_above_shortwing_m": 8.928,
+    "rim_top_m": 76.99445,
+    "rim_bottom_m": 74.43137,
+    "recess_behind_long_south_band": {
+      "30.9": {
+        "recess_y_m": 5.49,
+        "roof_top_m": 70.25,
+        "parapet_top_m": 67.893
+      },
+      "37.9": {
+        "recess_y_m": 5.49,
+        "roof_top_m": 70.25,
+        "parapet_top_m": 67.893
+      },
+      "45.2": {
+        "recess_y_m": 5.49,
+        "roof_top_m": 70.25,
+        "parapet_top_m": 67.893
+      },
+      "51.3": {
+        "recess_y_m": 5.49,
+        "roof_top_m": 70.25,
+        "parapet_top_m": 67.893
+      },
+      "55.02": {
+        "recess_y_m": 5.49,
+        "roof_top_m": 70.25,
+        "parapet_top_m": 67.893
+      }
+    }
+  },
+  "report_hall": {
+    "soft_corner_ceiling_samples_m": {
+      "window_side_band": 21.887,
+      "wall_side_band": 21.887,
+      "rounded_end_band": 21.887,
+      "center_open": null
+    },
+    "square_light_module_face_count": 20,
+    "equipment_contact": {
+      "floor-return-screen-and-footing": {
+        "bounds_m": [
+          18.74,
+          19.559
+        ],
+        "stage_surface_samples_m": [
+          18.74,
+          18.74
+        ],
+        "largest_bottom_gap_m": 0.0
+      },
+      "floor-monitor-wedges": {
+        "bounds_m": [
+          18.74,
+          19.094
+        ],
+        "stage_surface_samples_m": [
+          18.74,
+          18.74
+        ],
+        "largest_bottom_gap_m": 0.0
+      }
+    }
+  }
+}

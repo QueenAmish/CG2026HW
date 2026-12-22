@@ -1,0 +1,118 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000076",
+  "accepted_fixture_groups": 598,
+  "fixture_foot_hits": 11782,
+  "max_fixture_to_slab_m": 3.814697265625e-06,
+  "saved_ground_floor_area_m2": 757.8163328170776,
+  "verified_shops": [
+    {
+      "room_id": "L1-001",
+      "use": "barber",
+      "recorded_letting_area_m2": 26,
+      "fixture_kinds": [
+        "mirror-and-styling-chairs",
+        "wash-station",
+        "equipment"
+      ],
+      "route_samples": 23
+    },
+    {
+      "room_id": "L1-002",
+      "use": "boutique_stationery",
+      "recorded_letting_area_m2": 20.52,
+      "usage_status": "proposed_letting",
+      "usage_source_id": "W533-SHOP2026",
+      "notice_issued_date": "2026-11-20",
+      "fixture_kinds": [
+        "gift-display-rack",
+        "card-and-stationery-display",
+        "boutique-checkout",
+        "equipment"
+      ],
+      "route_samples": 23
+    },
+    {
+      "room_id": "L1-003-007",
+      "use": "salon",
+      "recorded_letting_area_m2": 109.37,
+      "fixture_kinds": [
+        "waiting-seats",
+        "mirror-and-styling-chairs",
+        "wash-station",
+        "equipment"
+      ],
+      "route_samples": 23
+    },
+    {
+      "room_id": "L1-009",
+      "use": "locks",
+      "recorded_letting_area_m2": 27.74,
+      "fixture_kinds": [
+        "key-workbench",
+        "supplies",
+        "equipment"
+      ],
+      "route_samples": 23
+    },
+    {
+      "room_id": "L1-010",
+      "use": "tailor",
+      "recorded_letting_area_m2": 28.88,
+      "fixture_kinds": [
+        "sewing-table",
+        "sewing-machine",
+        "cast-arm-and-throat",
+        "casting-controls",
+        "needle-and-feed",
+        "sewing-flywheel",
+        "sewing-drive-belt",
+        "sewing-drive-motor",
+        "sewing-thread-stand",
+        "sewing-seat",
+        "cutting-table",
+        "equipment"
+      ],
+      "route_samples": 23
+    },
+    {
+      "room_id": "L1-011-012",
+      "use": "stationery",
+      "recorded_letting_area_m2": 45.26,
+      "fixture_kinds": [
+        "checkout-register",
+        "merchandise-west",
+        "merchandise-east",
+        "equipment"
+      ],
+      "route_samples": 23
+    }
+  ],
+  "levels": 9,
+  "rooms_with_each_use": {
+    "barber": 1,
+    "boutique_stationery": 1,
+    "salon": 1,
+    "entry": 1,
+    "locks": 1,
+    "tailor": 1,
+    "stationery": 1,
+    "store": 3,
+    "apartment": 90,
+    "bath": 18,
+    "circulation": 27
+  },
+  "mounted_fixture_contact_checks": [
+    {
+      "component_id": "L1-010-sewing-machine",
+      "bearing_component_id": "L1-010-sewing-table",
+      "contact_hits": 32,
+      "maximum_gap_m": 0.0
+    },
+    {
+      "component_id": "L1-010-sewing-thread-stand",
+      "bearing_component_id": "L1-010-sewing-table",
+      "contact_hits": 32,
+      "maximum_gap_m": 9.5367431640625e-07
+    }
+  ]
+}

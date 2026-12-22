@@ -1,0 +1,84 @@
+{
+  "display": "B27-MG-R3",
+  "part_id": "SYSU-SC-DRAFT-PART-000100",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000100",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000100-R001",
+  "school": 329,
+  "status": "maker_verified_review_separate",
+  "model_sha256": "b49bdaedc075b7e71164e478f805ef98ab056e96b8e8cce335861cfc9cd5820b",
+  "scene_sha256": "6e263bc42e796a55f2eff15286a5e13e381491770e6d2c8c32488b32db3e91ce",
+  "collections": [
+    "R172_Out_000100",
+    "R172_In_000100"
+  ],
+  "levels": 3,
+  "functional_rooms": 14,
+  "fixtures": 69,
+  "meshes": 214,
+  "clear_routes": 22,
+  "base_geometry_identity": true,
+  "min_throat_m": 0.8840080499649048,
+  "min_head_m": 2.1349988231658936,
+  "closed_to_open_states": 31,
+  "leaves": 17,
+  "survey_sites": 4794,
+  "foot_max_error_m": 0.01880359649658203,
+  "peak_roof_m": 28.03362274169922,
+  "images": {
+    "white": 44,
+    "comparison": 5,
+    "prepipe": 6,
+    "colour": 3
+  },
+  "input_references": {
+    "contact": "93f32adcd311aeec18b3b6eebbdb93292ba12b7e449547bdb5067c72032465c8",
+    "outline": "3c7c932f2949ec390a646a776ed94c12980e0dade2a34248f8f414fe29360dc2",
+    "cut": "81320d94a75270f0c9976b1aa6dad3fd8815fcd74691e20716887264f8e7404b",
+    "area_m2": 186.8165759999999,
+    "replaced": 2734,
+    "subdivided": 288
+  },
+  "contact_thresholds": {
+    "N": [
+      418.08728955560827,
+      262.8534101386082,
+      16.328
+    ]
+  },
+  "adjacent": {
+    "school": 325,
+    "part_id": "SYSU-SC-DRAFT-PART-000057",
+    "separation_m": 8.034292693877077,
+    "own_xy": [
+      418.57512959482347,
+      250.9092629087255
+    ],
+    "neighbour_xy": [
+      420.875,
+      243.211181640625
+    ]
+  },
+  "attendance_sec": {
+    "build": 12.794,
+    "audit": 18.426,
+    "joints": 32.197,
+    "white": 95.088,
+    "color": 549.508,
+    "retake": 10.29,
+    "before": 7.896,
+    "formal": 7.432,
+    "fine": 12.335,
+    "finecheck": 2.438,
+    "prepipe": 8.294
+  },
+  "source_record": "evidence.json",
+  "maker_verifications": [
+    "共享自检.json",
+    "正立面与屋面实测.json",
+    "保存版原位复核.json",
+    "门扇与节点实网.json",
+    "细杆实网复验.json",
+    "补地后全边与首级.json",
+    "图像与保存版.json"
+  ]
+}

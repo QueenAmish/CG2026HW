@@ -1,0 +1,198 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000273",
+  "neighbor_school_number": 257,
+  "source_map_url": "https://mkszyxy.sysu.edu.cn/docs/2026-02/20260226162824896560.pdf#page=1",
+  "source_building_list_url": "https://math.sysu.edu.cn/article/1952",
+  "source_air_url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=188",
+  "frame": "EPSG:32649 with V01 origin; apparent roof/eave candidates digitized using published imagery",
+  "resolution_note": "Source imagery may be oblique; foliage occludes portions of the northern eave and annex ends. Values constrain separation, not a cadastral wall survey.",
+  "R02_ground_annex_display_footprint_V01_xy_m": [
+    [
+      95.89892104743026,
+      -477.34818204528926
+    ],
+    [
+      94.90002153929203,
+      -458.9753161890152
+    ],
+    [
+      88.23985766639268,
+      -459.3374172607153
+    ],
+    [
+      89.23875717453092,
+      -477.7102831169894
+    ],
+    [
+      95.89892104743026,
+      -477.34818204528926
+    ]
+  ],
+  "projected_clearance_checks": [
+    {
+      "provider": "Google L19",
+      "observed_roof_polygon_pixels": [
+        [
+          302,
+          657
+        ],
+        [
+          744,
+          644
+        ],
+        [
+          743,
+          718
+        ],
+        [
+          307,
+          744
+        ]
+      ],
+      "observed_roof_polygon_V01_xy_m": [
+        [
+          85.90092898672447,
+          -488.2009059791453
+        ],
+        [
+          146.61204386793543,
+          -485.470338369254
+        ],
+        [
+          146.63350184028968,
+          -495.58381855254993
+        ],
+        [
+          86.7747614083346,
+          -500.0777454301715
+        ],
+        [
+          85.90092898672447,
+          -488.2009059791453
+        ]
+      ],
+      "closest_points_V01_xy_m": [
+        [
+          89.23875717453092,
+          -477.7102831169894
+        ],
+        [
+          89.70289675037068,
+          -488.0299071422836
+        ]
+      ],
+      "distance_from_R02_annex_wall_to_observed_257_roof_m": 10.33,
+      "distance_from_R02_annex_eave_to_observed_257_roof_m": 10.011,
+      "overlap_with_R02_annex_wall_m2": 0.0,
+      "coverage": "main 257 bar with both ends visible amid vegetation"
+    },
+    {
+      "provider": "Esri L19",
+      "observed_roof_polygon_pixels": [
+        [
+          381,
+          780
+        ],
+        [
+          736,
+          775
+        ],
+        [
+          816,
+          788
+        ],
+        [
+          809,
+          870
+        ],
+        [
+          385,
+          875
+        ]
+      ],
+      "observed_roof_polygon_V01_xy_m": [
+        [
+          86.51718955219258,
+          -483.68101297086105
+        ],
+        [
+          135.29004576685838,
+          -482.2314057662152
+        ],
+        [
+          146.31144283968024,
+          -483.8349837954156
+        ],
+        [
+          145.52556431863923,
+          -495.0545342178084
+        ],
+        [
+          87.27077538601588,
+          -496.6531233461574
+        ],
+        [
+          86.51718955219258,
+          -483.68101297086105
+        ]
+      ],
+      "closest_points_V01_xy_m": [
+        [
+          89.23875717453092,
+          -477.7102831169894
+        ],
+        [
+          89.41365814123853,
+          -483.59492529708956
+        ]
+      ],
+      "distance_from_R02_annex_wall_to_observed_257_roof_m": 5.887,
+      "distance_from_R02_annex_eave_to_observed_257_roof_m": 5.554,
+      "overlap_with_R02_annex_wall_m2": 0.0,
+      "coverage": "visible north eave and clipped south portion"
+    }
+  ],
+  "cad_2022_primary_alignment": {
+    "source": "https://zwc.sysu.edu.cn/sites/default/files/2022-05/%E5%8D%97%E6%A0%A1%E5%9B%AD%E9%80%B8%E4%BB%99%E8%B7%AF%E3%80%81%E5%B2%AD%E5%8D%97%E8%B7%AF%E8%A5%BF%E6%AE%B5%EF%BC%88%E5%90%AB%E5%8D%9A%E7%89%A9%E9%A6%86%E5%91%A8%E8%BE%B9%EF%BC%89%E9%81%93%E8%B7%AF%E7%BB%B4%E4%BF%AE%E5%B7%A5%E7%A8%8B%E2%80%94%E2%80%94%E9%80%B8%E4%BB%99%E8%B7%AF%E5%8D%97%E6%AE%B5%E7%AC%AC%E4%B8%89%E6%96%BD%E5%B7%A5%E6%AE%B5%E4%BA%A4%E9%80%9A%E5%9B%B4%E8%94%BD%E6%96%B9%E6%A1%88%E5%9B%BE.pdf",
+    "official_article": "https://zwc.sysu.edu.cn/article/485",
+    "geometry_epoch": "2022 road works CAD underlay sketch",
+    "method_limit": "Other outlines use old school numbering; road controls are approximate and building lot coordinates are not cadastral.",
+    "raw_cad_annex_gap_m": 5.887,
+    "proposed_annex_wall_gap_m": 6.124,
+    "proposed_annex_eave_gap_m": 5.812,
+    "proposed_wall_overlap_257_m2": 0.0,
+    "old_west_road_check_controls": [
+      {
+        "frozen_uv_m": [
+          -4.45,
+          44.68
+        ],
+        "photo_pixel_plan_landmark": [
+          495,
+          69
+        ],
+        "cad_uv_m": [
+          -4.098082265599737,
+          44.61965085323194
+        ],
+        "mapping_delta_m": 0.36
+      },
+      {
+        "frozen_uv_m": [
+          -4.67,
+          2.6
+        ],
+        "photo_pixel_plan_landmark": [
+          484,
+          389
+        ],
+        "cad_uv_m": [
+          -6.58504633823468,
+          2.049713773825648
+        ],
+        "mapping_delta_m": 1.99
+      }
+    ]
+  },
+  "model_sha256": "e287b6967083c4f33d852bee6ace5969250cc691991bd5c16e70ef4ab7653bf7"
+}

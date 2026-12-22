@@ -1,0 +1,6427 @@
+{
+  "design_revision": "335-Independent-20261210-R01",
+  "manifest_sha256": "9f5e7a4490bb5b9a9df3d90f481c452f7e56f89370f50e671cddb4be30bd227a",
+  "model_sha256": "11a12504fa47314c0af97d7612dd6f6f69fa0d0d12a11a6e601da06fc95a2bf0",
+  "passed": true,
+  "blender": "5.2.3 LTS",
+  "status": "reviewed",
+  "grid_step_m": 0.44,
+  "headroom_m": 1.65,
+  "side_clearance_m": 0.22,
+  "flight_step_sample_m": 0.12,
+  "maximum_sampled_rise_m": 0.24,
+  "support_tolerance_m": 0.03,
+  "missing_level_slabs": [],
+  "unconnected_levels_by_entrance": {
+    "west": [],
+    "east": []
+  },
+  "room_failure_ids": [],
+  "route_failure_ids": [],
+  "fixture_group_count": 84,
+  "fixture_failures": {},
+  "levels": {
+    "B1": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        3409
+      ]
+    },
+    "L1": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        29793
+      ]
+    },
+    "L2": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        27926
+      ]
+    },
+    "L3": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        28708
+      ]
+    },
+    "L4": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        29102
+      ]
+    },
+    "L5": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        12945,
+        3448
+      ]
+    },
+    "K2": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        1575
+      ]
+    },
+    "K4": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        1980
+      ]
+    },
+    "K6": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        1977
+      ]
+    },
+    "K8": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        1975
+      ]
+    },
+    "SG": {
+      "floor_meshes": 1,
+      "component_sizes": [
+        15
+      ]
+    }
+  },
+  "approaches": {
+    "west": {
+      "trail": "APPROACH-west",
+      "campus_start_xyz": [
+        144.44051,
+        67.46085,
+        21.11578
+      ],
+      "campus_start_uvz": [
+        -25.0,
+        18.35,
+        21.11578
+      ],
+      "start_over_approach_mesh": true,
+      "first_indoor_floor_component": [
+        "L1",
+        0
+      ]
+    },
+    "east": {
+      "trail": "APPROACH-east",
+      "campus_start_xyz": [
+        276.22869,
+        89.83463,
+        24.03491
+      ],
+      "campus_start_uvz": [
+        98.91001,
+        68.5,
+        24.03491
+      ],
+      "start_over_approach_mesh": true,
+      "first_indoor_floor_component": [
+        "L1",
+        0
+      ]
+    },
+    "ramp": {
+      "trail": "APPROACH-ramp",
+      "campus_start_xyz": [
+        275.5872,
+        86.91682,
+        24.18102
+      ],
+      "campus_start_uvz": [
+        98.90999,
+        65.5125,
+        24.18102
+      ],
+      "start_over_approach_mesh": true,
+      "first_indoor_floor_component": [
+        "L1",
+        0
+      ]
+    }
+  },
+  "rooms": {
+    "L1-WEST": {
+      "name": "西门大厅、预约书柜和自助借还",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        179.24942,
+        59.79984,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-WEST-GATES",
+          "role": "equipment",
+          "passed": true,
+          "extent_uv_m": [
+            2.845,
+            14.482,
+            8.31251,
+            22.218
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.173,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 3,
+          "nearby_aisle_samples": 3,
+          "issues": []
+        },
+        {
+          "id": "L1-WEST-RESERVATION-LOCKERS",
+          "role": "equipment",
+          "passed": true,
+          "extent_uv_m": [
+            4.875,
+            23.1465,
+            10.12001,
+            26.81
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.72,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-WEST",
+      "issues": []
+    },
+    "L1-DESK": {
+      "name": "绿庭西总服务台 4 号",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        189.67014,
+        75.64178,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-DESK-BOOK-RETURN",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            19.165,
+            29.64,
+            22.80601,
+            43.55
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.17,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-DESK",
+      "issues": []
+    },
+    "L1-EAST": {
+      "name": "东门电子阅览服务台 6 号与复印",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        247.63567,
+        96.16796,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-EAST-COPYING-AND-ACCESS",
+          "role": "equipment",
+          "passed": true,
+          "extent_uv_m": [
+            58.81899,
+            64.96,
+            75.38001,
+            74.415
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.152,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 8,
+          "room_floor_samples": 8,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-EAST",
+      "issues": []
+    },
+    "L1-LOGGIA": {
+      "name": "东门两侧廊阅览席",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        254.50853,
+        100.17567,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-LOGGIA-OUTSIDE-TABLES",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            75.97499,
+            58.34114,
+            78.24501,
+            81.62485
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 26.51729,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-LOGGIA",
+      "issues": []
+    },
+    "L1-E-READ": {
+      "name": "东大厅电子阅览及专题书架",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        228.03464,
+        99.53123,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-E-READ-PC-BENCHES",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            43.87499,
+            55.3635,
+            70.87151,
+            80.205
+          ],
+          "mesh_bottom_z_m": 25.64869,
+          "mesh_bottom_above_floor_m": -0.00131,
+          "mesh_top_z_m": 27.36,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-E-READ",
+      "issues": []
+    },
+    "L1-REFERENCE": {
+      "name": "参考工具书与新中国研究文献",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        234.57016,
+        149.33969,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 10
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-REFERENCE-LOW-STACKS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            12.8785,
+            116.68499,
+            49.23151,
+            135.955
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 26.93,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 6,
+          "room_floor_samples": 6,
+          "same_room_samples": 6,
+          "nearby_aisle_samples": 6,
+          "issues": []
+        },
+        {
+          "id": "L1-REFERENCE-TABLES",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            13.69499,
+            113.6535,
+            53.205,
+            133.5765
+          ],
+          "mesh_bottom_z_m": 25.64869,
+          "mesh_bottom_above_floor_m": -0.00131,
+          "mesh_top_z_m": 26.55765,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-REFERENCE",
+      "issues": []
+    },
+    "L1-SUBJECT": {
+      "name": "学科咨询、检索与查新",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        232.43793,
+        124.58,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-SUBJECT-ENQUIRY",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            41.30499,
+            84.71514,
+            54.60501,
+            103.28486
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 26.901,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 6,
+          "room_floor_samples": 6,
+          "same_room_samples": 6,
+          "nearby_aisle_samples": 6,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-SUBJECT",
+      "issues": []
+    },
+    "L1-ATR": {
+      "name": "临庭展廊与阅览联系廊",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        204.64789,
+        92.84702,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-ATR-DISPLAY",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            25.23499,
+            49.65999,
+            42.125,
+            50.54
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 26.801,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 6,
+          "room_floor_samples": 6,
+          "same_room_samples": 6,
+          "nearby_aisle_samples": 6,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-ATR",
+      "issues": []
+    },
+    "L1-INTERLOAN": {
+      "name": "校区互借办公室",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        173.05717,
+        50.28145,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L1-INTERLOAN-OPENING-6"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L1-INTERLOAN-FILING",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            4.93,
+            0.851,
+            8.79,
+            6.265
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 28.0,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-INTERLOAN",
+      "issues": []
+    },
+    "L1-SCH-W": {
+      "name": "学人文库西厢 · 五联书墙与沙发",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        180.91786,
+        45.87273,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-SCH-W-FIVE-ARCHES",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            9.4,
+            0.592,
+            13.241,
+            9.09
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 29.485,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        },
+        {
+          "id": "L1-SCH-W-SALON",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            10.50299,
+            0.809,
+            15.68,
+            7.571
+          ],
+          "mesh_bottom_z_m": 25.64926,
+          "mesh_bottom_above_floor_m": -0.00074,
+          "mesh_top_z_m": 26.93791,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-SCH-W",
+      "issues": []
+    },
+    "L1-SCH-E": {
+      "name": "学人文库东厢 · 双层架、旋梯及长桌",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        182.87317,
+        45.44286,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-SCH-E-LONG-READING",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            17.385,
+            0.635,
+            25.49501,
+            9.0935
+          ],
+          "mesh_bottom_z_m": 25.64869,
+          "mesh_bottom_above_floor_m": -0.00131,
+          "mesh_top_z_m": 28.113,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 8,
+          "room_floor_samples": 8,
+          "same_room_samples": 8,
+          "nearby_aisle_samples": 8,
+          "issues": []
+        },
+        {
+          "id": "L1-SCH-E-SPIRAL",
+          "role": "stair",
+          "passed": true,
+          "extent_uv_m": [
+            21.07553,
+            5.49507,
+            23.48405,
+            7.905
+          ],
+          "mesh_bottom_z_m": 25.727,
+          "mesh_bottom_above_floor_m": 0.077,
+          "mesh_top_z_m": 28.08,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 3,
+          "room_floor_samples": 3,
+          "same_room_samples": 3,
+          "nearby_aisle_samples": 3,
+          "issues": []
+        },
+        {
+          "id": "L1-SCH-E-SPIRAL-IRON",
+          "role": "railing",
+          "passed": true,
+          "extent_uv_m": [
+            21.06789,
+            5.49306,
+            23.48304,
+            7.91245
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 29.253,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 1,
+          "room_floor_samples": 1,
+          "same_room_samples": 1,
+          "nearby_aisle_samples": 1,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-SCH-E",
+      "issues": []
+    },
+    "SG-UPPER": {
+      "name": "学人文库东厢铁夹廊",
+      "level": "SG",
+      "passed": true,
+      "target_xyz": [
+        187.35753,
+        47.09039,
+        28.08
+      ],
+      "component": [
+        "SG",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 10
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "SG-UPPER-CURLED-RAILS",
+          "role": "railing",
+          "passed": true,
+          "extent_uv_m": [
+            19.1995,
+            0.634,
+            24.0505,
+            9.036
+          ],
+          "mesh_bottom_z_m": 28.08,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 29.093,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 2,
+          "issues": []
+        },
+        {
+          "id": "SG-UPPER-GALLERY",
+          "role": "floor",
+          "passed": true,
+          "extent_uv_m": [
+            19.2,
+            0.62,
+            25.54001,
+            9.04
+          ],
+          "mesh_bottom_z_m": 27.925,
+          "mesh_bottom_above_floor_m": -0.155,
+          "mesh_top_z_m": 28.08,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 3,
+          "same_room_samples": 3,
+          "nearby_aisle_samples": 2,
+          "issues": []
+        },
+        {
+          "id": "SG-UPPER-UPPER-ARCHES",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            19.589,
+            0.602,
+            25.50001,
+            9.04
+          ],
+          "mesh_bottom_z_m": 28.08,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 29.975,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 1,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-SG-UPPER",
+      "issues": []
+    },
+    "L1-ACQ": {
+      "name": "资源建设 · 采访",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        200.80255,
+        57.42651,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L1-ACQ-OPENING-8"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L1-ACQ-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            26.89999,
+            10.12314,
+            40.39501,
+            21.21
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.7,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-ACQ",
+      "issues": []
+    },
+    "L1-CATALOG": {
+      "name": "编目与交换",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        215.54253,
+        54.18589,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L1-CATALOG-OPENING-9"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L1-CATALOG-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            41.59999,
+            10.12314,
+            56.39501,
+            21.21
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.7,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-CATALOG",
+      "issues": []
+    },
+    "L1-PROCESS": {
+      "name": "书刊加工及交接",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        230.2825,
+        50.94527,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L1-PROCESS-OPENING-10"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L1-PROCESS-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            57.59999,
+            10.12314,
+            69.915,
+            21.21
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.7,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-PROCESS",
+      "issues": []
+    },
+    "L2-MEET": {
+      "name": "图书馆大会议室",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        200.05051,
+        57.59184,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-MEET-OPENING-11"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-MEET-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            27.70001,
+            9.852,
+            37.50001,
+            17.10486
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 33.17,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 6,
+          "room_floor_samples": 6,
+          "same_room_samples": 6,
+          "nearby_aisle_samples": 6,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-MEET",
+      "issues": []
+    },
+    "L2-ADMIN": {
+      "name": "图书馆办公室",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        209.07498,
+        55.6078,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 11
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-ADMIN-OPENING-12"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-ADMIN-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            39.9,
+            10.12314,
+            44.495,
+            21.21
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.28,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-ADMIN",
+      "issues": []
+    },
+    "L2-FILES": {
+      "name": "业务档案",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        214.79048,
+        54.35123,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-FILES-OPENING-13"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-FILES-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            45.7,
+            10.12314,
+            50.595,
+            21.21
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.28,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-FILES",
+      "issues": []
+    },
+    "L2-OA": {
+      "name": "管理事务室",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        220.65639,
+        53.0616,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 11
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-OA-OPENING-14"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-OA-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            51.8,
+            10.12314,
+            57.155,
+            21.21
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.28,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-OA",
+      "issues": []
+    },
+    "L2-LIAISON": {
+      "name": "馆务联络",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        227.12393,
+        51.63969,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-LIAISON-OPENING-15"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-LIAISON-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            58.36,
+            10.12314,
+            63.61501,
+            21.21
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.28,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-LIAISON",
+      "issues": []
+    },
+    "L2-STAFF": {
+      "name": "办公室",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        233.44107,
+        50.25086,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-STAFF-OPENING-16"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-STAFF-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            64.81999,
+            10.12314,
+            69.915,
+            21.21
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.28,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-STAFF",
+      "issues": []
+    },
+    "L3-REPAIR": {
+      "name": "国家级古籍修复中心 · 纸本修复",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        203.05867,
+        56.9305,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L3-REPAIR-OPENING-17"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L3-REPAIR-WORKSTATIONS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            26.79999,
+            10.7,
+            46.38001,
+            21.17
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.59,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-REPAIR",
+      "issues": []
+    },
+    "L3-WET": {
+      "name": "修复水洗工间",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        218.09946,
+        53.62375,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 11
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L3-WET-OPENING-18"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L3-WET-WORKSTATIONS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            46.9625,
+            10.4385,
+            54.515,
+            21.15
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.79,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-WET",
+      "issues": []
+    },
+    "L3-BIND": {
+      "name": "装帧与修复材料室",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        224.567,
+        52.20184,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L3-BIND-OPENING-19"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L3-BIND-WORKSTATIONS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            56.14999,
+            10.1885,
+            59.91001,
+            19.06
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.635,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 6,
+          "room_floor_samples": 6,
+          "same_room_samples": 6,
+          "nearby_aisle_samples": 6,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-BIND",
+      "issues": []
+    },
+    "L3-LAB": {
+      "name": "西文检验与数字辅助",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        231.93698,
+        50.58154,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L3-LAB-OPENING-20"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L3-LAB-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            63.28,
+            10.12314,
+            69.915,
+            21.21
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.54,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-LAB",
+      "issues": []
+    },
+    "L4-TAIWAN": {
+      "name": "台湾文献阅览室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        203.66029,
+        56.79823,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-TAIWAN-OPENING-21"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-TAIWAN-WORKSTATIONS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            27.9785,
+            11.06514,
+            45.68501,
+            19.29
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.16,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-TAIWAN",
+      "issues": []
+    },
+    "L4-HK": {
+      "name": "港澳台书刊储藏",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        222.01007,
+        52.76399,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-HK-OPENING-22"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-HK-WORKSTATIONS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            49.44349,
+            10.5585,
+            61.57651,
+            18.6615
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.754,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 6,
+          "room_floor_samples": 6,
+          "same_room_samples": 6,
+          "nearby_aisle_samples": 6,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-HK",
+      "issues": []
+    },
+    "L4-INDEX": {
+      "name": "文献检索及交接",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        233.29066,
+        50.28393,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-INDEX-OPENING-23"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-INDEX-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            62.99999,
+            10.12314,
+            69.915,
+            21.21
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.74,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-INDEX",
+      "issues": []
+    },
+    "L1-EAST-1": {
+      "name": "饮水及卫生间",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        237.02197,
+        62.23549,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L1-EAST-1-OPENING-24"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L1-EAST-1-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            66.1565,
+            35.164,
+            69.475,
+            38.635
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.567,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-EAST-1",
+      "issues": []
+    },
+    "L1-EAST-2": {
+      "name": "资源建设部",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        238.84068,
+        70.50793,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L1-EAST-2-OPENING-25"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L1-EAST-2-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            66.22999,
+            39.62314,
+            74.595,
+            52.42
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.7,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-EAST-2",
+      "issues": []
+    },
+    "L1-REAR": {
+      "name": "学科服务与查新资料室",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        245.35919,
+        113.06696,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L1-REAR-OPENING-26"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L1-REAR-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            60.88999,
+            85.27314,
+            72.77501,
+            97.63
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.7,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-REAR",
+      "issues": []
+    },
+    "L1-NORTH-WC": {
+      "name": "北翼卫生间",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        247.01244,
+        142.81995,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L1-NORTH-WC-OPENING-27"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L1-NORTH-WC-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            58.6765,
+            115.74399,
+            61.995,
+            119.21501
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.567,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-NORTH-WC",
+      "issues": []
+    },
+    "L1-NORTH-UTILITY": {
+      "name": "北侧后勤间",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        248.63274,
+        150.18994,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 10
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L1-NORTH-UTILITY-OPENING-28"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L1-NORTH-UTILITY-SUPPLY",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            59.43999,
+            120.35999,
+            62.5,
+            125.44
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.83,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 3,
+          "room_floor_samples": 3,
+          "same_room_samples": 3,
+          "nearby_aisle_samples": 3,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-NORTH-UTILITY",
+      "issues": []
+    },
+    "L2-EAST-1": {
+      "name": "卫生间",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        237.02197,
+        62.23549,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-EAST-1-OPENING-29"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-EAST-1-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            66.1565,
+            35.164,
+            69.475,
+            38.635
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.147,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-EAST-1",
+      "issues": []
+    },
+    "L2-EAST-2": {
+      "name": "信息技术部",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        238.84068,
+        70.50793,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-EAST-2-OPENING-30"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-EAST-2-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            66.22999,
+            39.62314,
+            74.595,
+            52.42
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.28,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-EAST-2",
+      "issues": []
+    },
+    "L2-REAR": {
+      "name": "数字资源组、CALIS 与学位论文提交",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        245.35919,
+        113.06696,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-REAR-OPENING-31"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-REAR-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            60.88999,
+            85.27314,
+            72.77501,
+            97.63
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.28,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-REAR",
+      "issues": []
+    },
+    "L2-NORTH-WC": {
+      "name": "北翼卫生间",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        247.01244,
+        142.81995,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-NORTH-WC-OPENING-32"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-NORTH-WC-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            58.6765,
+            115.74399,
+            61.995,
+            119.21501
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.147,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-NORTH-WC",
+      "issues": []
+    },
+    "L2-NORTH-UTILITY": {
+      "name": "北侧后勤间",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        248.63274,
+        150.18994,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 10
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L2-NORTH-UTILITY-OPENING-33"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L2-NORTH-UTILITY-SUPPLY",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            59.43999,
+            120.35999,
+            62.5,
+            125.44
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.41,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 3,
+          "room_floor_samples": 3,
+          "same_room_samples": 3,
+          "nearby_aisle_samples": 3,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-NORTH-UTILITY",
+      "issues": []
+    },
+    "L3-EAST-1": {
+      "name": "卫生间",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        237.02197,
+        62.23549,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L3-EAST-1-OPENING-34"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L3-EAST-1-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            66.1565,
+            35.164,
+            69.475,
+            38.635
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.407,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-EAST-1",
+      "issues": []
+    },
+    "L3-EAST-2": {
+      "name": "徽州文书工作室",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        238.84068,
+        70.50793,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L3-EAST-2-OPENING-35"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L3-EAST-2-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            66.22999,
+            39.62314,
+            74.595,
+            52.42
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.54,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 8,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-EAST-2",
+      "issues": []
+    },
+    "L3-REAR": {
+      "name": "特藏部数字化组",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        245.35919,
+        113.06696,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L3-REAR-OPENING-36"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L3-REAR-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            60.88999,
+            85.27314,
+            72.77501,
+            97.63
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.54,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-REAR",
+      "issues": []
+    },
+    "L3-NORTH-WC": {
+      "name": "北翼卫生间",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        247.01244,
+        142.81995,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L3-NORTH-WC-OPENING-37"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L3-NORTH-WC-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            58.6765,
+            115.74399,
+            61.995,
+            119.21501
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.407,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-NORTH-WC",
+      "issues": []
+    },
+    "L3-NORTH-UTILITY": {
+      "name": "北侧后勤间",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        248.63274,
+        150.18994,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 10
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L3-NORTH-UTILITY-OPENING-38"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L3-NORTH-UTILITY-SUPPLY",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            59.43999,
+            120.35999,
+            62.5,
+            125.44
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.67,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 3,
+          "room_floor_samples": 3,
+          "same_room_samples": 3,
+          "nearby_aisle_samples": 3,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-NORTH-UTILITY",
+      "issues": []
+    },
+    "L4-EAST-1": {
+      "name": "卫生间",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        237.02197,
+        62.23549,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-EAST-1-OPENING-39"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-EAST-1-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            66.1565,
+            35.164,
+            69.475,
+            38.635
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.607,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-EAST-1",
+      "issues": []
+    },
+    "L4-EAST-2": {
+      "name": "特藏数字化实验室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        238.84068,
+        70.50793,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-EAST-2-OPENING-40"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-EAST-2-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            66.22999,
+            39.62314,
+            74.595,
+            52.42
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.74,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-EAST-2",
+      "issues": []
+    },
+    "L4-REAR": {
+      "name": "特藏部办公室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        245.35919,
+        113.06696,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-REAR-OPENING-41"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-REAR-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            60.88999,
+            85.27314,
+            72.77501,
+            97.63
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.74,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-REAR",
+      "issues": []
+    },
+    "L4-NORTH-WC": {
+      "name": "北翼卫生间",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        247.01244,
+        142.81995,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-NORTH-WC-OPENING-42"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-NORTH-WC-FITOUT",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            58.6765,
+            115.74399,
+            61.995,
+            119.21501
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.607,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 5,
+          "room_floor_samples": 5,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-NORTH-WC",
+      "issues": []
+    },
+    "L4-NORTH-UTILITY": {
+      "name": "北侧后勤间",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        248.63274,
+        150.18994,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 10
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-NORTH-UTILITY-OPENING-43"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-NORTH-UTILITY-SUPPLY",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            59.43999,
+            120.35999,
+            62.5,
+            125.44
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.87,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 3,
+          "room_floor_samples": 3,
+          "same_room_samples": 3,
+          "nearby_aisle_samples": 3,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-NORTH-UTILITY",
+      "issues": []
+    },
+    "L2-PUBLIC": {
+      "name": "现期报纸中庭阅览",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        226.98178,
+        99.7627,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L2-PUBLIC-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            26.27849,
+            50.78499,
+            68.9555,
+            80.9715
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.2,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 8,
+          "room_floor_samples": 8,
+          "same_room_samples": 8,
+          "nearby_aisle_samples": 8,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-PUBLIC",
+      "issues": []
+    },
+    "L3-PUBLIC": {
+      "name": "流通办公室和学科服务窗口",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        226.98178,
+        99.7627,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L3-PUBLIC-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            26.27849,
+            50.78499,
+            68.9555,
+            80.9715
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.46,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 8,
+          "room_floor_samples": 8,
+          "same_room_samples": 8,
+          "nearby_aisle_samples": 8,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-PUBLIC",
+      "issues": []
+    },
+    "L4-PUBLIC": {
+      "name": "特藏咨询、影印古籍",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        226.98178,
+        99.7627,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L4-PUBLIC-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            26.27849,
+            50.78499,
+            68.9555,
+            80.9715
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.66,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 8,
+          "room_floor_samples": 8,
+          "same_room_samples": 8,
+          "nearby_aisle_samples": 8,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-PUBLIC",
+      "issues": []
+    },
+    "L1-STACK-1": {
+      "name": "最近新书",
+      "level": "L1",
+      "passed": true,
+      "target_xyz": [
+        190.91486,
+        101.38498,
+        25.65
+      ],
+      "component": [
+        "L1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L1-STACK-1-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            5.19499,
+            49.34849,
+            18.985,
+            66.77485
+          ],
+          "mesh_bottom_z_m": 25.65,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 27.38,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L1-STACK-1",
+      "issues": []
+    },
+    "K2-STACK-2": {
+      "name": "过期报纸合订本",
+      "level": "K2",
+      "passed": true,
+      "target_xyz": [
+        197.11606,
+        100.13016,
+        27.94
+      ],
+      "component": [
+        "K2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "K2-STACK-2-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            5.19499,
+            49.34849,
+            20.57151,
+            66.77485
+          ],
+          "mesh_bottom_z_m": 27.94,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 29.757,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-K2-STACK-2",
+      "issues": []
+    },
+    "L2-STACK-3": {
+      "name": "中外文现刊",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        190.91486,
+        101.38498,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L2-STACK-3-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            5.19499,
+            49.34849,
+            18.985,
+            66.77485
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.047,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-STACK-3",
+      "issues": []
+    },
+    "K4-STACK-4": {
+      "name": "自然科学",
+      "level": "K4",
+      "passed": true,
+      "target_xyz": [
+        197.11606,
+        100.13016,
+        32.36
+      ],
+      "component": [
+        "K4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "K4-STACK-4-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            5.19499,
+            49.34849,
+            20.57151,
+            66.77485
+          ],
+          "mesh_bottom_z_m": 32.36,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 34.177,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-K4-STACK-4",
+      "issues": []
+    },
+    "L3-STACK-5": {
+      "name": "中文开架",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        190.91486,
+        101.38498,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L3-STACK-5-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            5.19499,
+            49.34849,
+            20.57151,
+            66.77485
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.307,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-STACK-5",
+      "issues": []
+    },
+    "K6-STACK-6": {
+      "name": "保存本阅览、地方志与论文",
+      "level": "K6",
+      "passed": true,
+      "target_xyz": [
+        197.11606,
+        100.13016,
+        36.59
+      ],
+      "component": [
+        "K6",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "K6-STACK-6-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            5.19499,
+            49.34849,
+            18.985,
+            66.77485
+          ],
+          "mesh_bottom_z_m": 36.59,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 38.407,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-K6-STACK-6",
+      "issues": []
+    },
+    "L4-STACK-7": {
+      "name": "民国珍藏馆",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        190.91486,
+        101.38498,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L4-STACK-7-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            5.19499,
+            49.34849,
+            20.57151,
+            66.77485
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.507,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-STACK-7",
+      "issues": []
+    },
+    "K8-STACK-8": {
+      "name": "聚珍厅 · 善本候选",
+      "level": "K8",
+      "passed": true,
+      "target_xyz": [
+        197.11606,
+        100.13016,
+        40.78
+      ],
+      "component": [
+        "K8",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "K8-STACK-8-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            5.19499,
+            49.34849,
+            20.57151,
+            66.3215
+          ],
+          "mesh_bottom_z_m": 40.78,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 42.597,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-K8-STACK-8",
+      "issues": []
+    },
+    "L2-WEST": {
+      "name": "过期期刊",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        183.35844,
+        59.84253,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L2-WEST-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            3.25999,
+            1.2085,
+            22.50501,
+            46.12486
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.31,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 8,
+          "room_floor_samples": 8,
+          "same_room_samples": 8,
+          "nearby_aisle_samples": 8,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-WEST",
+      "issues": []
+    },
+    "L3-WEST": {
+      "name": "保存本",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        183.35844,
+        59.84253,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L3-WEST-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            3.25999,
+            1.2085,
+            24.575,
+            46.12486
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.57,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-WEST",
+      "issues": []
+    },
+    "L4-WEST": {
+      "name": "保存本阅览室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        183.35844,
+        59.84253,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L4-WEST-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            3.25999,
+            1.2085,
+            24.575,
+            46.12486
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 40.77,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-WEST",
+      "issues": []
+    },
+    "B1-STORE": {
+      "name": "地下密集书库及过报调取",
+      "level": "B1",
+      "passed": true,
+      "target_xyz": [
+        208.04469,
+        106.62091,
+        21.55
+      ],
+      "component": [
+        "B1",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "B1-STORE-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            26.48999,
+            57.46499,
+            56.35,
+            80.07
+          ],
+          "mesh_bottom_z_m": 21.55,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 23.92,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 8,
+          "room_floor_samples": 8,
+          "same_room_samples": 8,
+          "nearby_aisle_samples": 8,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-B1-STORE",
+      "issues": []
+    },
+    "L2-MAIN": {
+      "name": "外文、中文 A–C",
+      "level": "L2",
+      "passed": true,
+      "target_xyz": [
+        232.99785,
+        142.90521,
+        30.23
+      ],
+      "component": [
+        "L2",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L2-MAIN-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            12.06849,
+            84.36849,
+            55.14201,
+            137.15
+          ],
+          "mesh_bottom_z_m": 30.23,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 32.18,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L2-MAIN",
+      "issues": []
+    },
+    "L3-MAIN": {
+      "name": "中文人文及社科 D–K",
+      "level": "L3",
+      "passed": true,
+      "target_xyz": [
+        232.99785,
+        142.90521,
+        34.49
+      ],
+      "component": [
+        "L3",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L3-MAIN-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            12.06849,
+            84.36849,
+            55.14201,
+            137.15
+          ],
+          "mesh_bottom_z_m": 34.49,
+          "mesh_bottom_above_floor_m": 0.0,
+          "mesh_top_z_m": 36.44,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L3-MAIN",
+      "issues": []
+    },
+    "L4-SPECIAL": {
+      "name": "特藏厅 · 侨批档案展",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        232.49332,
+        137.02437,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L4-SPECIAL-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            12.64499,
+            83.95999,
+            54.613,
+            129.75486
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 41.54,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 5,
+          "nearby_aisle_samples": 5,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-SPECIAL",
+      "issues": []
+    },
+    "L4-MEM-1": {
+      "name": "校史文献室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        206.89288,
+        171.19238,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-MEM-1-OPENING-44"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-MEM-1-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            11.42849,
+            134.37513,
+            16.77151,
+            137.75
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 41.055,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-MEM-1",
+      "issues": []
+    },
+    "L4-MEM-2": {
+      "name": "商衍鎏、商承祚纪念藏室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        212.90919,
+        169.86969,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-MEM-2-OPENING-45"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-MEM-2-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            17.7285,
+            134.37514,
+            23.0715,
+            137.75
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 41.055,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-MEM-2",
+      "issues": []
+    },
+    "L4-MEM-3": {
+      "name": "陈寅恪纪念藏室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        219.07593,
+        168.51392,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-MEM-3-OPENING-46"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-MEM-3-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            24.02849,
+            134.37514,
+            29.3715,
+            137.75
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 41.055,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-MEM-3",
+      "issues": []
+    },
+    "L4-MEM-4": {
+      "name": "李新魁纪念藏室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        225.24265,
+        167.15814,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-MEM-4-OPENING-47"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-MEM-4-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            30.32849,
+            134.37514,
+            35.6715,
+            137.75
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 41.055,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-MEM-4",
+      "issues": []
+    },
+    "L4-MEM-5": {
+      "name": "戴镏龄纪念藏室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        231.40938,
+        165.80238,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-MEM-5-OPENING-48"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-MEM-5-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            36.6285,
+            134.37514,
+            41.9715,
+            137.75
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 41.055,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-MEM-5",
+      "issues": []
+    },
+    "L4-MEM-6": {
+      "name": "梁方仲纪念藏室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        237.5761,
+        164.44661,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-MEM-6-OPENING-49"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-MEM-6-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            42.9285,
+            134.37514,
+            48.2715,
+            137.75
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 41.055,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-MEM-6",
+      "issues": []
+    },
+    "L4-MEM-7": {
+      "name": "安志敏纪念藏室",
+      "level": "L4",
+      "passed": true,
+      "target_xyz": [
+        243.74283,
+        163.09085,
+        38.69
+      ],
+      "component": [
+        "L4",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L4-MEM-7-OPENING-50"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L4-MEM-7-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            49.22849,
+            134.37514,
+            54.5715,
+            137.75
+          ],
+          "mesh_bottom_z_m": 38.69,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 41.055,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 7,
+          "nearby_aisle_samples": 7,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L4-MEM-7",
+      "issues": []
+    },
+    "L5-RARE": {
+      "name": "珍藏馆 · 古籍及西文珍本",
+      "level": "L5",
+      "passed": true,
+      "target_xyz": [
+        234.65344,
+        134.65733,
+        42.87
+      ],
+      "component": [
+        "L5",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 14
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L5-RARE-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            19.82999,
+            84.062,
+            56.34001,
+            124.7115
+          ],
+          "mesh_bottom_z_m": 42.87,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 45.15,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 7,
+          "room_floor_samples": 7,
+          "same_room_samples": 6,
+          "nearby_aisle_samples": 6,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L5-RARE",
+      "issues": []
+    },
+    "L5-MEMORIAL": {
+      "name": "邹鲁纪念与珍藏厅展陈区",
+      "level": "L5",
+      "passed": true,
+      "target_xyz": [
+        224.51331,
+        112.91962,
+        42.87
+      ],
+      "component": [
+        "L5",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [],
+      "fixture_checks": [
+        {
+          "id": "L5-MEMORIAL-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            41.879,
+            77.01499,
+            54.57001,
+            81.563
+          ],
+          "mesh_bottom_z_m": 42.87,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 45.05,
+          "domain_test": "mesh_visibility_from_room_target",
+          "fixture_foot_samples": 6,
+          "room_floor_samples": 6,
+          "same_room_samples": 6,
+          "nearby_aisle_samples": 6,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L5-MEMORIAL",
+      "issues": []
+    },
+    "L5-VIP": {
+      "name": "贵宾厅",
+      "level": "L5",
+      "passed": true,
+      "target_xyz": [
+        236.80518,
+        106.43297,
+        42.87
+      ],
+      "component": [
+        "L5",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 13
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L5-VIP-OPENING-51"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L5-VIP-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            57.48999,
+            72.779,
+            60.89001,
+            80.341
+          ],
+          "mesh_bottom_z_m": 42.87,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 43.748,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 6,
+          "room_floor_samples": 6,
+          "same_room_samples": 6,
+          "nearby_aisle_samples": 6,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L5-VIP",
+      "issues": []
+    },
+    "L5-LECTURE": {
+      "name": "聚贤厅",
+      "level": "L5",
+      "passed": true,
+      "target_xyz": [
+        246.71286,
+        112.76935,
+        42.87
+      ],
+      "component": [
+        "L5",
+        0
+      ],
+      "target_probe": {
+        "floor": true,
+        "headroom": true,
+        "nearby_clear_grid_cells": 12
+      },
+      "reachable": {
+        "west": true,
+        "east": true
+      },
+      "door_ids": [
+        "L5-LECTURE-OPENING-52"
+      ],
+      "fixture_checks": [
+        {
+          "id": "L5-LECTURE-CONTENTS",
+          "role": "furniture",
+          "passed": true,
+          "extent_uv_m": [
+            57.82999,
+            85.24514,
+            73.13001,
+            97.99
+          ],
+          "mesh_bottom_z_m": 42.87,
+          "mesh_bottom_above_floor_m": -0.0,
+          "mesh_top_z_m": 46.58,
+          "domain_test": "declared_bounds_and_mesh",
+          "fixture_foot_samples": 9,
+          "room_floor_samples": 9,
+          "same_room_samples": 9,
+          "nearby_aisle_samples": 9,
+          "issues": []
+        }
+      ],
+      "declared_only_fixtures": [],
+      "saved_only_fixtures": [],
+      "route_id": "TO-L5-LECTURE",
+      "issues": []
+    }
+  },
+  "doors": {
+    "L1-INTERLOAN-OPENING-6": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        173.2075,
+        51.23542,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "SCH-PORTAL": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        182.60304,
+        49.68173,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L1-ACQ-OPENING-8": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        200.91568,
+        58.29037,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L1-CATALOG-OPENING-9": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        215.79338,
+        55.01948,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L1-PROCESS-OPENING-10": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        230.42708,
+        51.80222,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-MEET-OPENING-11": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        200.23494,
+        58.44003,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-ADMIN-OPENING-12": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        209.27895,
+        56.45168,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-FILES-OPENING-13": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        214.94366,
+        55.20628,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-OA-OPENING-14": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        220.90138,
+        53.89647,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-LIAISON-OPENING-15": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        227.30836,
+        52.48788,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-STAFF-OPENING-16": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        233.61769,
+        51.10076,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L3-REPAIR-OPENING-17": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        203.19817,
+        57.78856,
+        34.49
+      ],
+      "floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L3-WET-OPENING-18": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        218.31709,
+        54.46463,
+        34.49
+      ],
+      "floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L3-BIND-OPENING-19": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        224.7104,
+        53.05904,
+        34.49
+      ],
+      "floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L3-LAB-OPENING-20": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        232.1136,
+        51.43143,
+        34.49
+      ],
+      "floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-TAIWAN-OPENING-21": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        203.89894,
+        57.63449,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-HK-OPENING-22": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        222.2487,
+        53.60026,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-INDEX-OPENING-23": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        233.53877,
+        51.11811,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L1-EAST-1-OPENING-24": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        235.92409,
+        62.42978,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L1-EAST-2-OPENING-25": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        237.67194,
+        70.37991,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L1-REAR-OPENING-26": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        245.15497,
+        112.14735,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L1-NORTH-WC-OPENING-27": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        245.9747,
+        142.98053,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L1-NORTH-UTILITY-OPENING-28": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        247.62164,
+        150.47162,
+        25.65
+      ],
+      "floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-EAST-1-OPENING-29": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        235.92409,
+        62.42978,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-EAST-2-OPENING-30": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        237.67194,
+        70.37991,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-REAR-OPENING-31": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        245.15497,
+        112.14735,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-NORTH-WC-OPENING-32": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        245.9747,
+        142.98053,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L2-NORTH-UTILITY-OPENING-33": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        247.62164,
+        150.47162,
+        30.23
+      ],
+      "floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L3-EAST-1-OPENING-34": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        235.92409,
+        62.42978,
+        34.49
+      ],
+      "floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L3-EAST-2-OPENING-35": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        237.67194,
+        70.37991,
+        34.49
+      ],
+      "floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L3-REAR-OPENING-36": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        245.15497,
+        112.14735,
+        34.49
+      ],
+      "floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L3-NORTH-WC-OPENING-37": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        245.9747,
+        142.98053,
+        34.49
+      ],
+      "floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L3-NORTH-UTILITY-OPENING-38": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        247.62164,
+        150.47162,
+        34.49
+      ],
+      "floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-EAST-1-OPENING-39": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        235.92409,
+        62.42978,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-EAST-2-OPENING-40": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        237.67194,
+        70.37991,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-REAR-OPENING-41": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        245.15497,
+        112.14735,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-NORTH-WC-OPENING-42": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        245.9747,
+        142.98053,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-NORTH-UTILITY-OPENING-43": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        247.62164,
+        150.47162,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-MEM-1-OPENING-44": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        206.42273,
+        169.38928,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-MEM-2-OPENING-45": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        212.57581,
+        168.03653,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-MEM-3-OPENING-46": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        218.72885,
+        166.68376,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-MEM-4-OPENING-47": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        224.8819,
+        165.33099,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-MEM-5-OPENING-48": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        231.03494,
+        163.97824,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-MEM-6-OPENING-49": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        237.18799,
+        162.62549,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L4-MEM-7-OPENING-50": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        243.34106,
+        161.27272,
+        38.69
+      ],
+      "floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L5-VIP-OPENING-51": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        234.64954,
+        105.67209,
+        42.87
+      ],
+      "floor_components": [
+        [
+          "L5",
+          0
+        ],
+        [
+          "L5",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    },
+    "L5-LECTURE-OPENING-52": {
+      "passed": true,
+      "mesh_crossing_xyz": [
+        246.41501,
+        110.84645,
+        42.87
+      ],
+      "floor_components": [
+        [
+          "L5",
+          0
+        ],
+        [
+          "L5",
+          0
+        ]
+      ],
+      "clearance_center_offset_m": 0
+    }
+  },
+  "routes": {
+    "CORE-M-B1": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 152,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "B1",
+          0
+        ],
+        [
+          "L1",
+          0
+        ]
+      ]
+    },
+    "CORE-M-L1": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 152,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ]
+    },
+    "CORE-M-L2": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 152,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ]
+    },
+    "CORE-M-L3": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 152,
+      "maximum_station_error_m": 0.0,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ]
+    },
+    "CORE-M-L4": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 152,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L5",
+          0
+        ]
+      ]
+    },
+    "CORE-E-L1": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ]
+    },
+    "CORE-E-L2": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ]
+    },
+    "CORE-E-L3": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 0.0,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ]
+    },
+    "CORE-E-L4": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L5",
+          0
+        ]
+      ]
+    },
+    "CORE-S-L1": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ]
+    },
+    "CORE-S-L2": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ]
+    },
+    "CORE-S-L3": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 0.0,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ]
+    },
+    "CORE-N-L1": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ]
+    },
+    "CORE-N-L2": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ]
+    },
+    "CORE-N-L3": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 0.0,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ]
+    },
+    "CORE-N-L4": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 150,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L5",
+          0
+        ]
+      ]
+    },
+    "CORE-NW-L1": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 149,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ]
+    },
+    "CORE-NW-L2": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 149,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ]
+    },
+    "CORE-NW-L3": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 149,
+      "maximum_station_error_m": 0.0,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ]
+    },
+    "CORE-NW-L4": {
+      "passed": true,
+      "point_count": 32,
+      "foot_samples": 149,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 28,
+      "connected_floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "L5",
+          0
+        ]
+      ]
+    },
+    "WEST-STACK-L1-K2": {
+      "passed": true,
+      "point_count": 16,
+      "foot_samples": 70,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 14,
+      "connected_floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "K2",
+          0
+        ]
+      ]
+    },
+    "WEST-STACK-K2-L2": {
+      "passed": true,
+      "point_count": 16,
+      "foot_samples": 70,
+      "maximum_station_error_m": 0.0,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 14,
+      "connected_floor_components": [
+        [
+          "K2",
+          0
+        ],
+        [
+          "L2",
+          0
+        ]
+      ]
+    },
+    "WEST-STACK-L2-K4": {
+      "passed": true,
+      "point_count": 16,
+      "foot_samples": 70,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 14,
+      "connected_floor_components": [
+        [
+          "L2",
+          0
+        ],
+        [
+          "K4",
+          0
+        ]
+      ]
+    },
+    "WEST-STACK-K4-L3": {
+      "passed": true,
+      "point_count": 16,
+      "foot_samples": 70,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 14,
+      "connected_floor_components": [
+        [
+          "K4",
+          0
+        ],
+        [
+          "L3",
+          0
+        ]
+      ]
+    },
+    "WEST-STACK-L3-K6": {
+      "passed": true,
+      "point_count": 16,
+      "foot_samples": 70,
+      "maximum_station_error_m": 0.0,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 14,
+      "connected_floor_components": [
+        [
+          "L3",
+          0
+        ],
+        [
+          "K6",
+          0
+        ]
+      ]
+    },
+    "WEST-STACK-K6-L4": {
+      "passed": true,
+      "point_count": 16,
+      "foot_samples": 70,
+      "maximum_station_error_m": 0.0,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 14,
+      "connected_floor_components": [
+        [
+          "K6",
+          0
+        ],
+        [
+          "L4",
+          0
+        ]
+      ]
+    },
+    "WEST-STACK-L4-K8": {
+      "passed": true,
+      "point_count": 16,
+      "foot_samples": 70,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 14,
+      "connected_floor_components": [
+        [
+          "L4",
+          0
+        ],
+        [
+          "K8",
+          0
+        ]
+      ]
+    },
+    "WEST-STACK-K8-L5": {
+      "passed": true,
+      "point_count": 16,
+      "foot_samples": 70,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 14,
+      "connected_floor_components": [
+        [
+          "K8",
+          0
+        ],
+        [
+          "L5",
+          1
+        ]
+      ]
+    },
+    "APPROACH-west": {
+      "passed": true,
+      "point_count": 55,
+      "foot_samples": 384,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 31
+    },
+    "APPROACH-east": {
+      "passed": true,
+      "point_count": 18,
+      "foot_samples": 267,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 4
+    },
+    "APPROACH-ramp": {
+      "passed": true,
+      "point_count": 25,
+      "foot_samples": 306,
+      "maximum_station_error_m": 0.000944,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "SCHOLAR-SPIRAL": {
+      "passed": true,
+      "point_count": 18,
+      "foot_samples": 73,
+      "maximum_station_error_m": 0.0,
+      "failed_checks": 0,
+      "sample_failures": [],
+      "saved_tread_station_count": 15,
+      "connected_floor_components": [
+        [
+          "L1",
+          0
+        ],
+        [
+          "SG",
+          0
+        ]
+      ]
+    },
+    "READERS-WEST-TO-EAST": {
+      "passed": true,
+      "point_count": 76,
+      "foot_samples": 1392,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-L1": {
+      "passed": true,
+      "point_count": 55,
+      "foot_samples": 384,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-L2": {
+      "passed": true,
+      "point_count": 89,
+      "foot_samples": 1011,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-L3": {
+      "passed": true,
+      "point_count": 122,
+      "foot_samples": 1180,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-L4": {
+      "passed": true,
+      "point_count": 155,
+      "foot_samples": 1349,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-L5": {
+      "passed": true,
+      "point_count": 188,
+      "foot_samples": 1518,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-B1": {
+      "passed": true,
+      "point_count": 89,
+      "foot_samples": 1024,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-K2": {
+      "passed": true,
+      "point_count": 73,
+      "foot_samples": 814,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-K4": {
+      "passed": true,
+      "point_count": 109,
+      "foot_samples": 1280,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-K6": {
+      "passed": true,
+      "point_count": 142,
+      "foot_samples": 1449,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-K8": {
+      "passed": true,
+      "point_count": 175,
+      "foot_samples": 1618,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "WEST-LANDING-SG": {
+      "passed": true,
+      "point_count": 79,
+      "foot_samples": 617,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-WEST": {
+      "passed": true,
+      "point_count": 56,
+      "foot_samples": 393,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-DESK": {
+      "passed": true,
+      "point_count": 56,
+      "foot_samples": 541,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-EAST": {
+      "passed": true,
+      "point_count": 58,
+      "foot_samples": 1120,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-LOGGIA": {
+      "passed": true,
+      "point_count": 61,
+      "foot_samples": 1215,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-E-READ": {
+      "passed": true,
+      "point_count": 58,
+      "foot_samples": 953,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-REFERENCE": {
+      "passed": true,
+      "point_count": 61,
+      "foot_samples": 1309,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-SUBJECT": {
+      "passed": true,
+      "point_count": 58,
+      "foot_samples": 1093,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-ATR": {
+      "passed": true,
+      "point_count": 57,
+      "foot_samples": 740,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-INTERLOAN": {
+      "passed": true,
+      "point_count": 57,
+      "foot_samples": 485,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-SCH-W": {
+      "passed": true,
+      "point_count": 58,
+      "foot_samples": 506,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-SCH-E": {
+      "passed": true,
+      "point_count": 57,
+      "foot_samples": 507,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-SG-UPPER": {
+      "passed": true,
+      "point_count": 79,
+      "foot_samples": 617,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-ACQ": {
+      "passed": true,
+      "point_count": 59,
+      "foot_samples": 575,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-CATALOG": {
+      "passed": true,
+      "point_count": 59,
+      "foot_samples": 702,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-PROCESS": {
+      "passed": true,
+      "point_count": 59,
+      "foot_samples": 829,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-MEET": {
+      "passed": true,
+      "point_count": 95,
+      "foot_samples": 1496,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-ADMIN": {
+      "passed": true,
+      "point_count": 95,
+      "foot_samples": 1571,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-FILES": {
+      "passed": true,
+      "point_count": 95,
+      "foot_samples": 1620,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-OA": {
+      "passed": true,
+      "point_count": 95,
+      "foot_samples": 1670,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-LIAISON": {
+      "passed": true,
+      "point_count": 102,
+      "foot_samples": 1650,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-STAFF": {
+      "passed": true,
+      "point_count": 101,
+      "foot_samples": 1638,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-REPAIR": {
+      "passed": true,
+      "point_count": 128,
+      "foot_samples": 1689,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-WET": {
+      "passed": true,
+      "point_count": 128,
+      "foot_samples": 1817,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-BIND": {
+      "passed": true,
+      "point_count": 137,
+      "foot_samples": 1842,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-LAB": {
+      "passed": true,
+      "point_count": 133,
+      "foot_samples": 1806,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-TAIWAN": {
+      "passed": true,
+      "point_count": 161,
+      "foot_samples": 1863,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-HK": {
+      "passed": true,
+      "point_count": 161,
+      "foot_samples": 2019,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-INDEX": {
+      "passed": true,
+      "point_count": 167,
+      "foot_samples": 1976,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-EAST-1": {
+      "passed": true,
+      "point_count": 61,
+      "foot_samples": 911,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-EAST-2": {
+      "passed": true,
+      "point_count": 62,
+      "foot_samples": 980,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-REAR": {
+      "passed": true,
+      "point_count": 67,
+      "foot_samples": 1144,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-NORTH-WC": {
+      "passed": true,
+      "point_count": 61,
+      "foot_samples": 1301,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-NORTH-UTILITY": {
+      "passed": true,
+      "point_count": 61,
+      "foot_samples": 1357,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-EAST-1": {
+      "passed": true,
+      "point_count": 102,
+      "foot_samples": 1547,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-EAST-2": {
+      "passed": true,
+      "point_count": 102,
+      "foot_samples": 1477,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-REAR": {
+      "passed": true,
+      "point_count": 96,
+      "foot_samples": 1332,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-NORTH-WC": {
+      "passed": true,
+      "point_count": 96,
+      "foot_samples": 1478,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-NORTH-UTILITY": {
+      "passed": true,
+      "point_count": 97,
+      "foot_samples": 1535,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-EAST-1": {
+      "passed": true,
+      "point_count": 135,
+      "foot_samples": 1717,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-EAST-2": {
+      "passed": true,
+      "point_count": 135,
+      "foot_samples": 1647,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-REAR": {
+      "passed": true,
+      "point_count": 129,
+      "foot_samples": 1501,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-NORTH-WC": {
+      "passed": true,
+      "point_count": 129,
+      "foot_samples": 1647,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-NORTH-UTILITY": {
+      "passed": true,
+      "point_count": 130,
+      "foot_samples": 1704,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-EAST-1": {
+      "passed": true,
+      "point_count": 168,
+      "foot_samples": 1885,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-EAST-2": {
+      "passed": true,
+      "point_count": 168,
+      "foot_samples": 1815,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-REAR": {
+      "passed": true,
+      "point_count": 162,
+      "foot_samples": 1669,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-NORTH-WC": {
+      "passed": true,
+      "point_count": 163,
+      "foot_samples": 1804,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-NORTH-UTILITY": {
+      "passed": true,
+      "point_count": 163,
+      "foot_samples": 1866,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-PUBLIC": {
+      "passed": true,
+      "point_count": 92,
+      "foot_samples": 1193,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-PUBLIC": {
+      "passed": true,
+      "point_count": 125,
+      "foot_samples": 1362,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-PUBLIC": {
+      "passed": true,
+      "point_count": 158,
+      "foot_samples": 1531,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L1-STACK-1": {
+      "passed": true,
+      "point_count": 57,
+      "foot_samples": 748,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-K2-STACK-2": {
+      "passed": true,
+      "point_count": 74,
+      "foot_samples": 822,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-STACK-3": {
+      "passed": true,
+      "point_count": 93,
+      "foot_samples": 1205,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-K4-STACK-4": {
+      "passed": true,
+      "point_count": 110,
+      "foot_samples": 1288,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-STACK-5": {
+      "passed": true,
+      "point_count": 126,
+      "foot_samples": 1374,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-K6-STACK-6": {
+      "passed": true,
+      "point_count": 143,
+      "foot_samples": 1457,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-STACK-7": {
+      "passed": true,
+      "point_count": 159,
+      "foot_samples": 1543,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-K8-STACK-8": {
+      "passed": true,
+      "point_count": 176,
+      "foot_samples": 1626,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-WEST": {
+      "passed": true,
+      "point_count": 95,
+      "foot_samples": 1500,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-WEST": {
+      "passed": true,
+      "point_count": 128,
+      "foot_samples": 1669,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-WEST": {
+      "passed": true,
+      "point_count": 161,
+      "foot_samples": 1838,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-B1-STORE": {
+      "passed": true,
+      "point_count": 90,
+      "foot_samples": 1043,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L2-MAIN": {
+      "passed": true,
+      "point_count": 95,
+      "foot_samples": 1398,
+      "maximum_station_error_m": 2e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L3-MAIN": {
+      "passed": true,
+      "point_count": 128,
+      "foot_samples": 1567,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-SPECIAL": {
+      "passed": true,
+      "point_count": 166,
+      "foot_samples": 1737,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-MEM-1": {
+      "passed": true,
+      "point_count": 171,
+      "foot_samples": 2043,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-MEM-2": {
+      "passed": true,
+      "point_count": 169,
+      "foot_samples": 1997,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-MEM-3": {
+      "passed": true,
+      "point_count": 168,
+      "foot_samples": 1967,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-MEM-4": {
+      "passed": true,
+      "point_count": 168,
+      "foot_samples": 1939,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-MEM-5": {
+      "passed": true,
+      "point_count": 167,
+      "foot_samples": 1927,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-MEM-6": {
+      "passed": true,
+      "point_count": 168,
+      "foot_samples": 1934,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L4-MEM-7": {
+      "passed": true,
+      "point_count": 166,
+      "foot_samples": 1952,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L5-RARE": {
+      "passed": true,
+      "point_count": 201,
+      "foot_samples": 1920,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L5-MEMORIAL": {
+      "passed": true,
+      "point_count": 196,
+      "foot_samples": 1693,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L5-VIP": {
+      "passed": true,
+      "point_count": 195,
+      "foot_samples": 1766,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    },
+    "TO-L5-LECTURE": {
+      "passed": true,
+      "point_count": 199,
+      "foot_samples": 1882,
+      "maximum_station_error_m": 4e-06,
+      "failed_checks": 0,
+      "sample_failures": []
+    }
+  },
+  "scope_limits": [
+    "Static saved mesh, discrete grid, shoulders probed at signed offsets and three body heights.",
+    "Short lips below 0.06 m and very small holes between samples require manual inspection.",
+    "Stair and exterior station support checked within 0.03 m. The between-station tests permit real discrete risers.",
+    "Each fixture group is sampled at low mesh vertices in up to nine bins, with nearby room floor and aisle probes.",
+    "Room-scoped floor structures use their walking top. Edge rails can probe an adjacent slab within 0.18 m.",
+    "When a room has no assigned boundary, fixture-domain checks use structural visibility from its room target.",
+    "The grid does not infer permissions, wheelchair access, moving doors, or movement beneath furniture."
+  ]
+}

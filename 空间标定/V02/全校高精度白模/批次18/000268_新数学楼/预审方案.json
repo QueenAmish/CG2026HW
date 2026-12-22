@@ -1,0 +1,135 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000268",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000268",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000268-R001",
+  "campus_building_number": "266",
+  "candidate_revision": "WM-266-R0-预审",
+  "status": "proposed_pending_review",
+  "origin_v01_en_m": [734809.8384190148,2556389.1946327644],
+  "coord_system": "EPSG:32649 | EGM2008 project display",
+  "local_sketch_basis": {"origin_xy_m":[169.76,-423.79],"u":[0.96,0.28],"v":[-0.28,0.96],"note":"U/V 正交用于房间容量和落位草图；正式四向出图仍为世界 X/Y。"},
+  "map_registration": {
+    "source_id": "SYSU-OCT24-MAP",
+    "original_crop_px": [3865,4393,4994,5508],
+    "review_crop_px": [911,900],
+    "mapping_uv1_to_xy_coefficients": [[0.3096688175913512,0.006165906433414725],[0.012694400377210063,-0.30717068473984965],[-29.07574608771255,-280.63998831981075]],
+    "fit_pairs_uvxy": [[489,119,123.4,-314],[681,105,182.8,-308.8],[695,225,190,-345.4],[640,228,173.2,-348.6],[631,174,169.2,-328.3],[494,177,124.8,-332.6],[361,358,89,-388.6],[481,358,122.7,-387.3],[483,402,123.2,-400.8],[361,403,89.5,-402.2]],
+    "reference_buildings": [{"campus_number":"269","part_id":"SYSU-SC-DRAFT-PART-000071"},{"campus_number":"261","part_id":"SYSU-SC-DRAFT-PART-000111","state":"photo_estimated"}],
+    "fit_rms_m": 1.65,
+    "map_boundary_working_tolerance_m": 5,
+    "notes": "手工辨识纸面楼边与冻结基图，拟合误差仅衡量该组对图点。目标位置精度为概念级。高处屋脊投影单独以 Google、Esri 与航拍查部位，楼顶透视位移不并入地面定位。"
+  },
+  "zone_source_pixels": {
+    "north_wing": [[634,263],[685,257],[695,319],[695,327],[652,338],[640,314]],
+    "center_east": [[650,315],[689,310],[702,328],[716,363],[722,379],[731,397],[680,417],[663,379],[653,361]],
+    "southeast_wing": [[672,407],[726,384],[744,431],[690,459],[683,453],[675,435]],
+    "southwest_wing": [[611,414],[614,395],[644,391],[651,412],[676,410],[690,452],[665,460],[625,470],[611,437]],
+    "historic_blue_paving_or_canopy": [[596,292],[633,288],[640,396],[620,416],[602,410]],
+    "reference_campus_268": [[569,301],[610,301],[610,347],[569,348]],
+    "reference_campus_265": [[549,473],[592,473],[596,516],[550,516]]
+  },
+  "world_xy_m": {
+    "north_wing": [[170.593,-357.517],[186.31,-355.359],[190.194,-374.342],[190.295,-376.799],[177.119,-380.444],[173.098,-373.145]],
+    "center_east": [[176.208,-373.391],[188.221,-371.615],[192.476,-377.064],[197.255,-387.728],[199.316,-392.606],[202.332,-398.079],[186.793,-404.537],[181.046,-392.97],[177.721,-387.502]],
+    "southeast_wing": [[184.188,-401.515],[200.618,-394.117],[206.789,-408.443],[190.422,-417.377],[188.179,-415.577],[185.473,-410.097]],
+    "southwest_wing": [[165.387,-404.041],[166.075,-398.187],[175.314,-396.773],[177.749,-403.18],[185.465,-402.412],[190.334,-415.227],[182.693,-417.838],[170.434,-421.157],[165.679,-411.106]],
+    "historic_blue_paving_or_canopy": [[159.194,-366.659],[170.601,-365.202],[174.139,-398.333],[168.2,-404.6],[162.55,-402.868]],
+    "reference_campus_268": [[150.947,-369.59],[163.643,-369.337],[164.227,-383.467],[151.543,-384.027]],
+    "reference_campus_265": [[146.937,-422.547],[160.253,-422.282],[162.037,-435.465],[147.792,-435.749]]
+  },
+  "candidate_entrance": {
+    "state": "photo_estimated",
+    "side": "西侧内院，门面略朝西北",
+    "route_uv_m": [[-17,18],[-9,20],[-3,19.6],[1.5,19],[5.8,19],[8.8,15],[12,11],[23,10],[26.7,16],[26.7,33],[26.7,43]],
+    "external_grade_z_m": 15.01,
+    "lobby_z_m": 15.46,
+    "steps_count_inferred": 3,
+    "step_height_m": 0.15,
+    "ramp_run_m": 6,
+    "source_ids": ["GDMS-DIRECTIONS","MATH-ENTRY-PHOTO","MATH-CENTENARY-2024","FROZEN-268-TERRAIN"],
+    "notes": "主路线自三教东侧校路向东，靠院牌一侧过有扶手坡道，平行三阶绕过灌木进入玻璃门厅。内庭斜向北至北翼。南端消防/后勤口纳入推定侧路。",
+    "route_xy_m": [[148.4,-411.27],[155.52,-407.11],[161.392,-405.814],[165.88,-405.13],[170.008,-403.926],[174.008,-406.926],[178.2,-409.87],[189.04,-407.75],[190.912,-400.954],[186.152,-384.634],[183.352,-375.034]]
+  },
+  "stairs": [
+    {"id":"ST-A","name":"中段楼梯","rect_uv_m":[30.2,26.9,35.5,33.8],"door_side":"w","clear_width_m":1.35,"level_access":["L1","L2","L3","L4","L5","L6","L7","RF"],"state":"inferred"},
+    {"id":"ST-B","name":"南端楼梯","rect_uv_m":[17.3,6.6,22.1,13.1],"door_side":"n","clear_width_m":1.25,"level_access":["L1","L2","L3","L4","L5","L6","L7"],"state":"inferred"}
+  ],
+  "roof": {"state":"photo_estimated","source_ids":["GOOGLE-AERIAL","ESRI-IMAGERY","FLYBY-2024"],"levels_m":{"north_deck":39.7,"southeast_deck":39.4,"southwest_deck":39.6,"center_links":38.65,"arcaded_screen_max":41.8},"notes":"三段近水平独立露台。各高构件同墙体连成上抬的开孔砖围屏，内侧有低女儿墙和检修边带。中段连接顶与窄向设备线低一阶。安全设备和背向开孔数量由可见样本推定。"},
+  "eigen_sections": [{"id":"A-A","world_line_m":[[142.5,-404.2],[218,-404.2]],"label":"东西剖过西门厅、南翼和东场地"},{"id":"B-B","world_line_m":[[185,-433],[185,-346]],"label":"南北剖过南双翼、连接段与北块"}],
+  "levels": [
+    {"id":"L1","floor_z_m":15.46,"state":"inferred","title":"首层门厅、展示和设施", "rooms": [
+      {"id":"1A","name":"主门厅和姜立夫像","rect_uv_m":[2,11.8,13.8,22.8],"door_side":"s","use_state":"documented","placement_state":"inferred","source_ids":["MATH-CENTENARY-2024","SYSU-STATUE-2024","MATH-L1-LOBBY"],"fixtures":["雕像候选及实体深色基座","可编辑字块浮雕墙","门厅接待座","明设横管与灯具"]},
+      {"id":"1B","name":"学院交流区","rect_uv_m":[1.9,3.4,14.8,8.1],"door_side":"n","use_state":"documented","placement_state":"inferred","source_ids":["MATH-L1-LOBBY"],"fixtures":["可移动茶桌","编座座椅","候座","靠壁书板"]},
+      {"id":"1C","name":"值班与接待","rect_uv_m":[23.5,2.8,31,6.8],"door_side":"n","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["接待台","边柜","门旁访客座"]},
+      {"id":"1D","name":"后勤库","rect_uv_m":[31.5,3.3,37.4,7],"door_side":"n","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["落地器具架","保洁存物"]},
+      {"id":"1E","name":"运营间、卫生间","rect_uv_m":[30,17.2,35.6,23.8],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["水盆","隔断","卫生洁具与主管"]},
+      {"id":"1F","name":"数学交流廊","rect_uv_m":[19.7,30.2,24.8,43.7],"door_side":"e","use_state":"documented","placement_state":"inferred","source_ids":["MATH-L1-LOBBY"],"fixtures":["长椅","机动咖啡桌椅","黑板"]},
+      {"id":"1G","name":"多用途自习","rect_uv_m":[19.8,47.2,33,59.5],"door_side":"s","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["自习桌椅","挂板","书柜"]}
+    ]},
+    {"id":"L2","floor_z_m":19.46,"state":"inferred","title":"报告厅与学院服务", "rooms": [
+      {"id":"209","name":"209 报告厅","rect_uv_m":[19.6,42.1,33.7,60.7],"door_side":"s","use_state":"documented","placement_state":"inferred","source_ids":["VENUES-2026","MATH-209-2019","MATH-CENTENARY-2024"],"fixtures":["149 张固定椅","阶梯地面和连续走道","舞台和讲台","主、副幕与投影吊杆","壁挂发声器和侧灯槽"]},
+      {"id":"205","name":"205 数学会办公","rect_uv_m":[1.6,3,9,8],"door_side":"n","use_state":"documented","placement_state":"inferred","source_ids":["MATH-205-CONTACT"],"fixtures":["带支撑办公桌椅","卷宗柜"]},
+      {"id":"207","name":"207 教学事务","rect_uv_m":[9.4,3,15.7,8],"door_side":"n","use_state":"documented","placement_state":"inferred","source_ids":["MATH-SECOND-FLOOR"],"fixtures":["事务桌","盖章柜","文件架"]},
+      {"id":"208","name":"208 研办","rect_uv_m":[2.4,13,9.8,20.8],"door_side":"s","use_state":"documented","placement_state":"inferred","source_ids":["MATH-208-ADDRESS","MATH-SECOND-FLOOR"],"fixtures":["办理桌","候座","键鼠与档案柜"]},
+      {"id":"2A","name":"二楼候场厅","rect_uv_m":[10,12.8,17.1,17.8],"door_side":"s","use_state":"documented","placement_state":"inferred","source_ids":["MATH-SECOND-FLOOR"],"fixtures":["候场长椅","告示架"]},
+      {"id":"2B","name":"设备间","rect_uv_m":[29.8,33.7,33.9,38.8],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["投影配套机柜","储物斗架"]},
+      {"id":"2C","name":"会务等候及茶水","rect_uv_m":[28.5,8.3,38.2,16.4],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["饮水台","可移动椅","接待折叠台"]},
+      {"id":"L2-WC","name":"卫生与保洁间","rect_uv_m":[30,20.35,35.6,24.7],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["隔间门及卫生洁具","壁面洗手盆","台面、镜子和清洁柜"]}
+    ]},
+    {"id":"L3","floor_z_m":23.71,"state":"inferred","title":"院史展示、休憩与学生服务", "rooms": [
+      {"id":"3EX","name":"三楼陈列室","rect_uv_m":[2,3,15.7,8.5],"door_side":"n","use_state":"documented","placement_state":"inferred","source_ids":["MATH-ARCHIVES-2014"],"fixtures":["独立展台","竖展板","有玻璃罩和柜脚的图文陈列柜"]},
+      {"id":"305","name":"305 爱心妈妈小屋","rect_uv_m":[2.9,13.2,11.3,22.8],"door_side":"s","use_state":"documented","placement_state":"inferred","source_ids":["MATH-FLOOR-3-305"],"fixtures":["消毒柜","电冰箱","软椅","报刊架和带实体支承矮桌"]},
+      {"id":"310","name":"310 学工办公","rect_uv_m":[23,3,30.7,7.1],"door_side":"n","use_state":"documented","placement_state":"inferred","source_ids":["MATH-LEADERS-2023"],"fixtures":["办公桌椅","文件柜","学生谈话椅"]},
+      {"id":"3A","name":"开放自习","rect_uv_m":[30,13,37.5,19.4],"door_side":"s","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["长桌","座椅","书架"]},
+      {"id":"3B","name":"学生小组讨论","rect_uv_m":[19.9,27.8,25.6,36.5],"door_side":"e","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["围合讨论桌","推拉白板"]},
+      {"id":"3C","name":"院史阅读和资料","rect_uv_m":[20,43,33.1,57.5],"door_side":"s","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["阅读台","两组矮书架","档案柜"]},
+      {"id":"L3-WC","name":"卫生与保洁间","rect_uv_m":[30,20.35,35.6,24.7],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["隔间门及卫生洁具","壁面洗手盆","台面、镜子和清洁柜"]}
+    ]},
+    {"id":"L4","floor_z_m":26.86,"state":"inferred","title":"两个讲学室与候考课室", "rooms": [
+      {"id":"415","name":"415 讲学室","rect_uv_m":[1.5,3,15.9,18],"door_side":"e","use_state":"documented","placement_state":"inferred","source_ids":["VENUES-2026","MATH-415-CLASS","MATH-PHD-2025"],"fixtures":["48 套座位","黑板","投影幕","讲台","空调内机"]},
+      {"id":"416","name":"416 讲学室","rect_uv_m":[23.3,3.5,37.2,17],"door_side":"w","use_state":"documented","placement_state":"inferred","source_ids":["VENUES-2026","MATH-CENTENARY-2024"],"fixtures":["48 套座位","多媒体讲桌","板面","前后显示控件"]},
+      {"id":"406","name":"406 课室","rect_uv_m":[20,45,33.5,60.3],"door_side":"s","use_state":"documented","placement_state":"inferred","source_ids":["MATH-PHD-2025"],"fixtures":["课桌椅","白板","考务桌"]},
+      {"id":"411","name":"411 办公","rect_uv_m":[19.6,29,25.7,37.8],"door_side":"e","use_state":"documented","placement_state":"inferred","source_ids":["MATH-LEADERS-2023"],"fixtures":["前台工位","显示器","归档架"]},
+      {"id":"4A","name":"教学储物","rect_uv_m":[30.2,19.2,35.9,24.1],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["可移动教学器材车","柜架"]},
+      {"id":"L4-WC","name":"卫生与保洁间","rect_uv_m":[29.5,35.1,33.3,39.7],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["隔间门及卫生洁具","壁面洗手盆","台面、镜子和清洁柜"]}
+    ]},
+    {"id":"L5","floor_z_m":30.01,"state":"inferred","title":"五楼会议与教师工作室", "rooms": [
+      {"id":"5MEET","name":"五楼会议室","rect_uv_m":[3,12.8,13.8,23.4],"door_side":"s","use_state":"documented","placement_state":"inferred","source_ids":["MATH-L5-MEETING"],"fixtures":["会议桌","两列会议椅","显示/投影设备","茶水辅助台"]},
+      {"id":"517","name":"517 教师办公","rect_uv_m":[1.7,3,8.3,8.4],"door_side":"n","use_state":"documented","placement_state":"inferred","source_ids":["MATH-517-OFFICE"],"fixtures":["办公桌","双座","文件柜"]},
+      {"id":"5A","name":"教研办公室","rect_uv_m":[8.7,3,15.9,8.4],"door_side":"n","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["工位","陈列柜","白板"]},
+      {"id":"5B","name":"学术协作","rect_uv_m":[23,2.8,37.6,8.1],"door_side":"n","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["讨论桌","投影幕","移动板屏"]},
+      {"id":"5C","name":"资料室","rect_uv_m":[29.1,13,37.5,19.4],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["高柜","档案架"]},
+      {"id":"5D","name":"师生交流","rect_uv_m":[19.9,30.9,25.2,40.5],"door_side":"e","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["围合家具","讨论板"]},
+      {"id":"5E","name":"研究生工作区","rect_uv_m":[20.3,43.8,33,59.4],"door_side":"s","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["计算工位","柜面","终端"]},
+      {"id":"L5-WC","name":"卫生与保洁间","rect_uv_m":[30,20.35,35.6,24.7],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["隔间门及卫生洁具","壁面洗手盆","台面、镜子和清洁柜"]}
+    ]},
+    {"id":"L6","floor_z_m":33.13,"state":"inferred","title":"科研办公与数值计算", "rooms": [
+      {"id":"603","name":"603 办公","rect_uv_m":[2.3,13,10.9,22.2],"door_side":"s","use_state":"documented","placement_state":"inferred","source_ids":["MATH-LEADERS-2023"],"fixtures":["办公桌椅","书柜","学生交流座"]},
+      {"id":"617","name":"617 办公","rect_uv_m":[22.8,3.1,29.8,8.2],"door_side":"n","use_state":"documented","placement_state":"inferred","source_ids":["MATH-LEADERS-2023"],"fixtures":["办公桌椅","文件柜","打印台"]},
+      {"id":"6A","name":"学术计算室","rect_uv_m":[30.1,3.6,37.8,8.5],"door_side":"n","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["高密机位","显示器","辅助设备柜"]},
+      {"id":"6B","name":"讨论与协作","rect_uv_m":[19.9,29.4,25.9,38.9],"door_side":"e","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["工作桌","壁挂板"]},
+      {"id":"6C","name":"研究生阅览","rect_uv_m":[20.2,43.3,32.9,56],"door_side":"s","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["书架","阅览桌","资料车"]},
+      {"id":"6D","name":"办公资料共享","rect_uv_m":[2.1,3,15.8,8],"door_side":"n","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["组合写字台","文件格","储物架"]},
+      {"id":"L6-WC","name":"卫生与保洁间","rect_uv_m":[30,20.35,35.6,24.7],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["隔间门及卫生洁具","壁面洗手盆","台面、镜子和清洁柜"]}
+    ]},
+    {"id":"L7","floor_z_m":36.25,"state":"inferred","title":"学院办公和顶层学术交流", "rooms": [
+      {"id":"711","name":"711 办公","rect_uv_m":[2.9,13.5,12,22.9],"door_side":"s","use_state":"documented","placement_state":"inferred","source_ids":["MATH-LEADERS-2023"],"fixtures":["办公和会客桌","文档柜","访谈椅"]},
+      {"id":"718","name":"718 办公","rect_uv_m":[22.9,3.1,29.2,8],"door_side":"n","use_state":"documented","placement_state":"inferred","source_ids":["MATH-LEADERS-2023"],"fixtures":["办公桌椅","图书架"]},
+      {"id":"719","name":"719 办公","rect_uv_m":[29.9,3.8,37.5,8.2],"door_side":"n","use_state":"documented","placement_state":"inferred","source_ids":["MATH-LEADERS-2023"],"fixtures":["办公桌","低桌围座","壁柜"]},
+      {"id":"7A","name":"学院接访","rect_uv_m":[2.2,3.2,15.8,8.2],"door_side":"n","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["接访柜台","会谈座","告示架"]},
+      {"id":"7B","name":"学术会谈","rect_uv_m":[20.1,43.7,33.2,58.7],"door_side":"s","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["会议桌群","显示屏","文件柜"]},
+      {"id":"7C","name":"设备检修和储物","rect_uv_m":[19.8,22.8,25.7,33.9],"door_side":"e","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["楼顶检修工具架","通信机柜"]},
+      {"id":"L7-WC","name":"卫生与保洁间","rect_uv_m":[30,20.35,35.6,24.7],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":[],"fixtures":["隔间门及卫生洁具","壁面洗手盆","台面、镜子和清洁柜"]}
+    ]},
+    {"id":"RF","floor_z_m":39.5,"state":"inferred","title":"分段屋面检修层位", "rooms": [
+      {"id":"RF-CORE","name":"上人检修核心","rect_uv_m":[30.2,26.9,35.5,33.8],"door_side":"w","use_state":"inferred","placement_state":"inferred","source_ids":["FLYBY-2024","GOOGLE-AERIAL"],"fixtures":["实门/门槛","检修把手","有实体支撑的屋面设备"]}
+    ]}
+  ],
+  "elevation_sections": [
+    {"face":"east","label":"东立面，边界外航拍","parts":[{"axis":[0,19.3],"name":"南东砖肋塔","bays":8,"style":"ribs","estimate":"photo_estimated","roof":41.8},{"axis":[19.3,28.7],"name":"中部退缝核心","bays":1,"style":"slits","estimate":"photo_estimated","roof":38.65},{"axis":[28.7,53.5],"name":"北块与连接段","bays":8,"style":"ribs","estimate":"photo_estimated","roof":41.8}],"source_ids":["FLYBY-2024","SYSU-OCT24-MAP"]},
+    {"face":"west","label":"西立面，校道至内院","parts":[{"axis":[0,13.5],"name":"南翼门厅框与砖柱","bays":5,"style":"lobby","estimate":"photo_estimated","roof":41.5},{"axis":[13.5,34.5],"name":"退进内院开廊","bays":5,"style":"open","estimate":"photo_estimated","roof":38.65},{"axis":[34.5,55],"name":"北翼柱列","bays":6,"style":"ribs","estimate":"inferred","roof":41.8}],"source_ids":["MATH-ENTRY-PHOTO","MATH-L1-LOBBY","GDMS-DIRECTIONS","SYSU-OCT24-MAP"]},
+    {"face":"south","label":"南立面，南端双翼","parts":[{"axis":[0,15.8],"name":"西南塔","bays":6,"style":"ribs","estimate":"photo_estimated","roof":41.55},{"axis":[15.8,22],"name":"退进窄联络","bays":1,"style":"slits","estimate":"photo_estimated","roof":38.65},{"axis":[22,40],"name":"东南塔临侧路","bays":6,"style":"asym","estimate":"inferred","roof":41.4}],"source_ids":["FLYBY-2024","GOOGLE-AERIAL","ESRI-IMAGERY"]},
+    {"face":"north","label":"北立面，朝锡昌堂","parts":[{"axis":[0,10.2],"name":"北翼西返边","bays":3,"style":"asym","estimate":"inferred","roof":41.7},{"axis":[10.2,16],"name":"北端实墙收边","bays":1,"style":"solid","estimate":"photo_estimated","roof":41.8},{"axis":[16,25.4],"name":"后景东翼退台","bays":4,"style":"ribs","estimate":"inferred","roof":41.45}],"source_ids":["SYSU-OCT24-MAP","GOOGLE-AERIAL","FLYBY-2024","FLYBY-2021-NORTH"]}
+  ],
+  "circulation_readback": {"stage":"二维草图几何，未生成 Blender 网格","mesh_readback_required":true,"method":"在候选外边与房间或楼梯之间做 0.25 m 栅格连通，取 0.45 m 研究净距。落门点按门侧居中偏移。"}
+}

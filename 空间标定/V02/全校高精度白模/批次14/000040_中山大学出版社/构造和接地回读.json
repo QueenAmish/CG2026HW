@@ -1,0 +1,742 @@
+{
+  "passed": true,
+  "model_sha256": "1c75641e4e13b57ac8ac20e0be1ccf93e5701149b94a15f0501ecf740bb0a9cb",
+  "checks": {
+    "original_grade_wall_footing_samples": 124,
+    "original_grade_wall_footing_max_delta_m": 3.814697265625e-06,
+    "outer_site_seam_samples": 136,
+    "outer_site_seam_max_delta_m": 3.814697265625e-06,
+    "ground_range_at_343_walls_m": [
+      16.582111358642578,
+      18.207597732543945
+    ],
+    "paving_support_cross_sections": 27,
+    "paving_underside_relative_to_native_m": [
+      -0.01200103759765625,
+      -0.011997222900390625
+    ],
+    "paving_thickness_m": [
+      0.02899932861328125,
+      0.029001235961914062
+    ],
+    "through_wall_openings": 42,
+    "through_wall_cast_count": 126,
+    "roof_to_wall_head_samples": 116,
+    "eave_skin_walls_min_overlap_m": 0.002593994140625,
+    "meeting_screen_bracket_overlap_m": [
+      0.019989762833574787,
+      0.019989762833574787
+    ]
+  },
+  "display_earthwork": {
+    "external_ground_cut_and_fill_m3": 0,
+    "basement_sample_count": 144,
+    "inside_footprint_grade_to_foundation_underside_m": [
+      1.0318264770507817,
+      2.512251358032227
+    ],
+    "inside_footprint_volume_proxy_m3": 241.843,
+    "state": "inferred",
+    "basis": "midpoint samples of the frozen TIN above the modeled submerged floor underside"
+  },
+  "grade_profiles": {
+    "entry_axis": [
+      {
+        "world_xyz": [
+          214.6809539794922,
+          235.51828002929688,
+          18.46645736694336
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          214.7635040283203,
+          236.0605926513672,
+          18.410818099975586
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          214.8460693359375,
+          236.60292053222656,
+          18.355178833007812
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          214.9286346435547,
+          237.14523315429688,
+          18.299537658691406
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          215.0111846923828,
+          237.68756103515625,
+          18.243898391723633
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          215.09375,
+          238.22987365722656,
+          18.188257217407227
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          215.1763153076172,
+          238.77220153808594,
+          18.132617950439453
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          215.2588653564453,
+          239.31451416015625,
+          18.07697868347168
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          215.3414306640625,
+          239.85684204101562,
+          18.021337509155273
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          215.4239959716797,
+          240.39915466308594,
+          17.942644119262695
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          215.5065460205078,
+          240.9414825439453,
+          17.851720809936523
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          215.589111328125,
+          241.4838104248047,
+          17.761486053466797
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          215.6716766357422,
+          242.026123046875,
+          17.675758361816406
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          215.7542266845703,
+          242.56845092773438,
+          17.590030670166016
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          215.8367919921875,
+          243.1107635498047,
+          17.504304885864258
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          215.9193572998047,
+          243.65309143066406,
+          17.418577194213867
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          216.0019073486328,
+          244.19540405273438,
+          17.33285140991211
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          216.08447265625,
+          244.73773193359375,
+          17.24712371826172
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          216.1670379638672,
+          245.28004455566406,
+          17.161396026611328
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          216.2495880126953,
+          245.82237243652344,
+          17.075668334960938
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          216.3321533203125,
+          246.36468505859375,
+          16.98994255065918
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          216.4147186279297,
+          246.90701293945312,
+          16.904212951660156
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          216.4972686767578,
+          247.44932556152344,
+          16.8184871673584
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          216.579833984375,
+          247.9916534423828,
+          16.727245330810547
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          216.6623992919922,
+          248.53396606445312,
+          16.635910034179688
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          216.7449493408203,
+          249.0762939453125,
+          16.544395446777344
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          216.8275146484375,
+          249.6186065673828,
+          16.452442169189453
+        ],
+        "grade_outside_envelope": true
+      }
+    ],
+    "east_corner": [
+      {
+        "world_xyz": [
+          222.92662048339844,
+          234.26300048828125,
+          18.629493713378906
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          223.00917053222656,
+          234.80531311035156,
+          18.57335662841797
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          223.09173583984375,
+          235.34764099121094,
+          18.51721954345703
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          223.17430114746094,
+          235.88995361328125,
+          18.461082458496094
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          223.25685119628906,
+          236.43228149414062,
+          18.404943466186523
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          223.33941650390625,
+          236.97459411621094,
+          18.34880828857422
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          223.42198181152344,
+          237.5169219970703,
+          18.29267120361328
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          223.50453186035156,
+          238.05923461914062,
+          18.236534118652344
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          223.58709716796875,
+          238.6015625,
+          18.180395126342773
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          223.66966247558594,
+          239.1438751220703,
+          18.12425994873047
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          223.75221252441406,
+          239.6862030029297,
+          18.06812286376953
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          223.83477783203125,
+          240.22853088378906,
+          18.009201049804688
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          223.91734313964844,
+          240.77084350585938,
+          17.928531646728516
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          223.99989318847656,
+          241.31317138671875,
+          17.84891128540039
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          224.08245849609375,
+          241.85548400878906,
+          17.76938247680664
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          224.16502380371094,
+          242.39781188964844,
+          17.689851760864258
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          224.24757385253906,
+          242.94012451171875,
+          17.610321044921875
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          224.33013916015625,
+          243.48245239257812,
+          17.53078842163086
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          224.41270446777344,
+          244.02476501464844,
+          17.451261520385742
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          224.49525451660156,
+          244.5670928955078,
+          17.371728897094727
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          224.57781982421875,
+          245.10940551757812,
+          17.292198181152344
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          224.66038513183594,
+          245.6517333984375,
+          17.21266746520996
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          224.74293518066406,
+          246.1940460205078,
+          17.133136749267578
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          224.82550048828125,
+          246.7363739013672,
+          17.053606033325195
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          224.90806579589844,
+          247.2786865234375,
+          16.98241424560547
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          224.99061584472656,
+          247.82101440429688,
+          16.913177490234375
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          225.07318115234375,
+          248.3633270263672,
+          16.831066131591797
+        ],
+        "grade_outside_envelope": true
+      }
+    ],
+    "west_corner": [
+      {
+        "world_xyz": [
+          206.43528747558594,
+          236.7735595703125,
+          18.295269012451172
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          206.51783752441406,
+          237.3158721923828,
+          18.248153686523438
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          206.60040283203125,
+          237.8582000732422,
+          18.201034545898438
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          206.68296813964844,
+          238.4005126953125,
+          18.153921127319336
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          206.76551818847656,
+          238.94284057617188,
+          18.10680389404297
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          206.84808349609375,
+          239.4851531982422,
+          18.059688568115234
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          206.93064880371094,
+          240.02748107910156,
+          18.00283432006836
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          207.01319885253906,
+          240.56979370117188,
+          17.910064697265625
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          207.09576416015625,
+          241.11212158203125,
+          17.81729507446289
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.17832946777344,
+          241.65443420410156,
+          17.724525451660156
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.26087951660156,
+          242.19676208496094,
+          17.631755828857422
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.34344482421875,
+          242.7390899658203,
+          17.540149688720703
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.42601013183594,
+          243.28140258789062,
+          17.45013427734375
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.50856018066406,
+          243.82373046875,
+          17.36011505126953
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.59112548828125,
+          244.3660430908203,
+          17.270095825195312
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.67369079589844,
+          244.9083709716797,
+          17.180076599121094
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.75624084472656,
+          245.45068359375,
+          17.09006118774414
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.83880615234375,
+          245.99301147460938,
+          17.000041961669922
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          207.92137145996094,
+          246.5353240966797,
+          16.910022735595703
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          208.00392150878906,
+          247.07765197753906,
+          16.820003509521484
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          208.08648681640625,
+          247.61996459960938,
+          16.7299861907959
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          208.16905212402344,
+          248.16229248046875,
+          16.62449836730957
+        ],
+        "grade_outside_envelope": false
+      },
+      {
+        "world_xyz": [
+          208.25160217285156,
+          248.70460510253906,
+          16.518890380859375
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          208.33416748046875,
+          249.24693298339844,
+          16.415632247924805
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          208.41673278808594,
+          249.78924560546875,
+          16.316011428833008
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          208.49928283691406,
+          250.33157348632812,
+          16.216386795043945
+        ],
+        "grade_outside_envelope": true
+      },
+      {
+        "world_xyz": [
+          208.58184814453125,
+          250.87388610839844,
+          16.116764068603516
+        ],
+        "grade_outside_envelope": true
+      }
+    ]
+  },
+  "verified_wall_opening_component_ids": [
+    "louver-B1-N-01",
+    "louver-B1-N-02",
+    "louver-B1-N-03",
+    "louver-B1-W-01",
+    "window-L1-S-01",
+    "window-L1-S-02",
+    "window-L1-S-03",
+    "window-L1-S-05",
+    "window-L1-S-06",
+    "window-L1-S-07",
+    "window-L1-E-01",
+    "window-L1-E-02",
+    "window-L1-N-01",
+    "window-L1-N-02",
+    "window-L1-N-03",
+    "window-L1-N-04",
+    "window-L1-N-05",
+    "window-L1-N-06",
+    "window-L1-N-07",
+    "window-L1-N-08",
+    "window-L1-W-01",
+    "window-L1-W-02",
+    "window-L2-S-01",
+    "window-L2-S-02",
+    "window-L2-S-03",
+    "window-L2-S-04",
+    "window-L2-S-05",
+    "window-L2-S-06",
+    "window-L2-S-07",
+    "window-L2-E-01",
+    "window-L2-E-02",
+    "window-L2-N-01",
+    "window-L2-N-02",
+    "window-L2-N-03",
+    "window-L2-N-04",
+    "window-L2-N-05",
+    "window-L2-N-06",
+    "window-L2-N-07",
+    "window-L2-N-08",
+    "window-L2-W-01",
+    "window-L2-W-02",
+    "door-frame-L1-S-04"
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "passed": true,
+  "revision_id": "FL262-FINAL-DISPLAY-2026-04",
+  "model_sha256": "b3d26525a7f9e35ea6088d87b7785ed206bc71d65387bd8a98c272eec3c583b0",
+  "blender": "5.2.3 LTS",
+  "placement": "inferred_final_display",
+  "real_room_registration": "unverified",
+  "room": {
+    "seats": 148,
+    "banks": {
+      "centre": 78,
+      "a": 35,
+      "b": 35
+    },
+    "centre_first_row": 7,
+    "seat_feet": 296,
+    "max_seat_foot_gap_m": 1.9073486328125e-06,
+    "desk_support_and_seat_clearance": [
+      {
+        "component_id": "FL-L2-213-U-front-table-centre-a",
+        "floor_contacts": 4,
+        "max_gap_m": 1.862645149230957e-09,
+        "seat_clashes": []
+      },
+      {
+        "component_id": "FL-L2-213-U-front-table-centre-b",
+        "floor_contacts": 4,
+        "max_gap_m": 3.725290298461914e-09,
+        "seat_clashes": []
+      },
+      {
+        "component_id": "FL-L2-213-U-front-table-a",
+        "floor_contacts": 4,
+        "max_gap_m": 1.862645149230957e-09,
+        "seat_clashes": []
+      },
+      {
+        "component_id": "FL-L2-213-U-front-table-b",
+        "floor_contacts": 4,
+        "max_gap_m": 1.862645149230957e-09,
+        "seat_clashes": []
+      }
+    ]
+  },
+  "equipment": {
+    "terminal_editable_components": 11,
+    "terminal_wall_plate_contacts": 6,
+    "terminal_foot_shelf_contacts": 5,
+    "wall_anchor_embedment_room_y_m": {
+      "left": 0.026004791259765625,
+      "right": 0.0260009765625
+    },
+    "terminal_max_support_error_m": 3.9227306842803955e-05,
+    "screen_bar_clearance_m": 0.01399993896484375,
+    "lectern_contacts": 4,
+    "lectern_max_support_error_m": 0.0
+  },
+  "openings": {
+    "saved_glazed_windows_by_side": {
+      "north": 6,
+      "south": 4
+    },
+    "saved_clear_aperture_samples": 40,
+    "saved_opaque_sill_samples": 40,
+    "doors": [
+      {
+        "id": "A",
+        "clear_width_at_open_leaves_m": 1.4959999999999998,
+        "threshold_z_m": 21.780001,
+        "support_samples": [
+          {
+            "support": "FL-L2-213-U-terrace",
+            "xyz_m": [
+              41.858887,
+              -332.746796,
+              21.780001
+            ]
+          },
+          {
+            "support": "FL-L2-SLAB",
+            "xyz_m": [
+              41.216827,
+              -332.617828,
+              21.780001
+            ]
+          },
+          {
+            "support": "FL-L2-SLAB",
+            "xyz_m": [
+              40.574768,
+              -332.488861,
+              21.780001
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-terrace",
+            "xyz_m": [
+              41.901848,
+              -332.532898,
+              21.780001
+            ]
+          },
+          {
+            "support": "FL-L2-SLAB",
+            "xyz_m": [
+              41.259789,
+              -332.403931,
+              21.780001
+            ]
+          },
+          {
+            "support": "FL-L2-SLAB",
+            "xyz_m": [
+              40.617729,
+              -332.274994,
+              21.780001
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-terrace",
+            "xyz_m": [
+              41.944809,
+              -332.319,
+              21.780001
+            ]
+          },
+          {
+            "support": "FL-L2-SLAB",
+            "xyz_m": [
+              41.30275,
+              -332.190033,
+              21.780001
+            ]
+          },
+          {
+            "support": "FL-L2-SLAB",
+            "xyz_m": [
+              40.66069,
+              -332.061096,
+              21.780001
+            ]
+          }
+        ]
+      },
+      {
+        "id": "F",
+        "clear_width_at_open_leaves_m": 0.8622777777777777,
+        "threshold_z_m": 21.060001,
+        "support_samples": [
+          {
+            "support": "FL-L2-213-U-stage-deck",
+            "xyz_m": [
+              56.411968,
+              -326.334473,
+              21.060001
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-threshold-F-local",
+            "xyz_m": [
+              57.280106,
+              -326.50885,
+              21.059999
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-threshold-F-local",
+            "xyz_m": [
+              58.148243,
+              -326.683228,
+              21.059999
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-stage-deck",
+            "xyz_m": [
+              56.454929,
+              -326.120575,
+              21.060001
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-threshold-F-local",
+            "xyz_m": [
+              57.323067,
+              -326.294952,
+              21.059999
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-threshold-F-local",
+            "xyz_m": [
+              58.191204,
+              -326.46933,
+              21.059999
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-stage-deck",
+            "xyz_m": [
+              56.497894,
+              -325.906677,
+              21.060001
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-threshold-F-local",
+            "xyz_m": [
+              57.366028,
+              -326.081055,
+              21.059999
+            ]
+          },
+          {
+            "support": "FL-L2-213-U-threshold-F-local",
+            "xyz_m": [
+              58.234165,
+              -326.255432,
+              21.059999
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "structure": {
+    "l2_avoidance_cut_samples": [
+      {
+        "local_xy_m": [
+          25.130000000000003,
+          65.575
+        ],
+        "shared_slab_obstruction": false
+      },
+      {
+        "local_xy_m": [
+          33.85,
+          70.14611111111111
+        ],
+        "shared_slab_obstruction": false
+      },
+      {
+        "local_xy_m": [
+          37.83,
+          60.504999999999995
+        ],
+        "shared_slab_obstruction": false
+      }
+    ],
+    "F_treads_z_m": [
+      21.204,
+      21.348,
+      21.492001,
+      21.636,
+      21.78
+    ],
+    "east_steps_z_m": [
+      [
+        18.004168,
+        18.168333,
+        18.3325,
+        18.496666,
+        18.660833,
+        18.825001,
+        18.989166,
+        19.153334,
+        19.317499,
+        19.481667,
+        19.645834
+      ],
+      [
+        19.974167,
+        20.138334,
+        20.3025,
+        20.466667,
+        20.630833,
+        20.795,
+        20.959167,
+        21.123333,
+        21.2875,
+        21.451666,
+        21.615833
+      ]
+    ],
+    "completed_ceiling_z_m": [
+      24.690000534057617,
+      24.690000534057617,
+      24.690000534057617
+    ],
+    "terrace_soffit_z_m": [
+      20.55000114440918,
+      20.55000114440918,
+      20.55000114440918
+    ],
+    "min_clearance_under_terrace_above_L1_m": 2.71000114440918,
+    "ceiling_clearance_below_L3_m": 0.3599994659423835
+  },
+  "original_r03_retained_meshes": {
+    "verified": 498,
+    "changed": 0
+  }
+}

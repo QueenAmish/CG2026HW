@@ -1,0 +1,227 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000072",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000072",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000072-R001",
+  "model_revision": "YZY-357-R02",
+  "object": "中山大学广州校区南校园357栋园中园（春晖园东厅）",
+  "alias": [
+    "园中园",
+    "春晖园食堂东厅",
+    "学生饭堂"
+  ],
+  "epoch": "2025 年暑修后供餐阶段。2024校图与2025围蔽图交叉定位，外墙可见旧影用于几何约束。",
+  "facts": [
+    {
+      "field": "identity",
+      "state": "documented",
+      "value": "357 有独立楼号与体量，归春晖园食堂运营的独立东厅。",
+      "source_ids": [
+        "YZY357-MAP24",
+        "YZY357-SITE25",
+        "YZY357-NAME15",
+        "YZY357-USE25"
+      ]
+    },
+    {
+      "field": "stack",
+      "state": "documented",
+      "value": "公共经营两层，测绘围蔽图显示北西局部三层和小矩形开口。",
+      "source_ids": [
+        "YZY357-SITE25",
+        "YZY357-USE25"
+      ]
+    },
+    {
+      "field": "public_door",
+      "state": "inferred",
+      "value": "以面向球场道路的北西雨篷下为主候选，南院与东装卸支路分别落地。",
+      "source_ids": [
+        "YZY357-SITE25",
+        "YZY357-AIR21",
+        "YZY357-NBR"
+      ]
+    },
+    {
+      "field": "exact_interiors",
+      "state": "inferred",
+      "value": "据档口经营和洗消功能布局，三层作为设备与员工空间，不登记为营业层。",
+      "source_ids": [
+        "YZY357-USE25",
+        "YZY357-STALL25",
+        "YZY357-MEP25",
+        "YZY357-WASH25"
+      ]
+    },
+    {
+      "field": "north_and_south_door_details",
+      "state": "inferred",
+      "value": "在 R01 保存门洞的位置及开口尺度内制作厚框、固定边窗、上亮、内开的玻璃门扇、护脚板、拉手、铰链和闭门器。五金样式与开启角属于白模推定。",
+      "source_ids": [
+        "YZY357-SITE25",
+        "YZY357-AIR21",
+        "YZY357-INF"
+      ]
+    },
+    {
+      "field": "L3_exhaust_assembly",
+      "state": "inferred",
+      "value": "依据春晖园抽排鲜风采购记录配置两台独立排风箱、实体进气百叶、集水盘和存水弯、方转圆变径、带螺栓法兰、偏移弯管、减振支脚与楼板吊架。室内机型、风管走向和节点尺寸属于白模推定。",
+      "source_ids": [
+        "YZY357-MEP25",
+        "YZY357-INF"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "YZY357-FROZEN",
+      "title": "冻结部件与地形",
+      "state": "documented",
+      "date": "",
+      "url": null,
+      "locator": "V01、B1.1 与校园体量裁切。输入保留学生饭堂、way/301319434 和 R001。冻结脚印 930.157 m²，显示屋顶 Z30.489 m 为参考值。"
+    },
+    {
+      "id": "YZY357-MAP24",
+      "title": "中山大学广州校区南校园平面图",
+      "state": "documented",
+      "date": "2024-10",
+      "url": "https://www.sysu.edu.cn/images/map-south-2024-10.jpg",
+      "locator": "原图 7600×6288，取图范围 x5332–6489、y1242–2399。北为上，357 紫色公共配套位于球场正南、353 东北、359 东、356 西，屋面留芯空和南低跨。编号及相互位置据图，比例以围蔽附件配准为主。"
+    },
+    {
+      "id": "YZY357-SITE25",
+      "title": "总务部 2025 春晖园维修围蔽布置图",
+      "state": "documented",
+      "date": "2025-05-23",
+      "url": "https://zwc.sysu.edu.cn/article/740",
+      "locator": "A1、1:300 附件第1页，PDF x650–1215/y720–1300。357 外缘、砼3/砼2与标空的矩形读图；北西外伸线、北东三级线和南端台基位置可用于量读。图上临时出入口只用于确定施工期东侧通达。",
+      "attachment_url": "https://zwc.sysu.edu.cn/sites/default/files/2025-05/2025%E5%B9%B4%E5%8D%97%E6%A0%A1%E5%9B%AD353%E6%A0%8B%E6%98%A5%E6%99%96%E5%9B%AD%E9%A3%9F%E5%A0%82%E7%BB%B4%E4%BF%AE%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E5%9B%B4%E8%94%BD%E5%B9%B3%E9%9D%A2%E5%B8%83%E7%BD%AE%E5%9B%BE_1.pdf",
+      "sha256": "5c021329cedcfbcc0787500c6afe2587b4b4c3641090dbfe985ef45d92f8c285"
+    },
+    {
+      "id": "YZY357-REG25",
+      "title": "工程图定位重读",
+      "state": "photo_estimated",
+      "date": "2025-05-23",
+      "url": "https://zwc.sysu.edu.cn/article/740",
+      "locator": "沿用 353 开工记录中基于 356 南翼四角的相似配准；独立读 357 实线、虚线、铺地和空；复核坐标线与已验收网格。四拟合点 0.071–0.112 m，五留出点 0.617–1.233 m。标高原图广州城建高程，仅相对使用。"
+    },
+    {
+      "id": "YZY357-NAME15",
+      "title": "南校区停水通知",
+      "state": "documented",
+      "date": "2015-12",
+      "url": "https://sese.sysu.edu.cn/article/2719",
+      "locator": "正文停水影响名单分别列 353 春晖园、357 园中园、359。"
+    },
+    {
+      "id": "YZY357-USE25",
+      "title": "春晖园维修后供餐调整",
+      "state": "documented",
+      "date": "2025-09-17",
+      "url": "https://zwc.sysu.edu.cn/article/791",
+      "locator": "校方区分主厅和东厅，东厅 L1/L2 分期恢复；西北风味调到东厅二楼。"
+    },
+    {
+      "id": "YZY357-STALL25",
+      "title": "餐饮运营方风味档遴选结果",
+      "state": "documented",
+      "date": "2025-07-25",
+      "url": "https://cyjt.sysu.edu.cn/node/1054",
+      "locator": "同一表中区分主厅与东厅，东厅一层 1 号春晖大饼、3 号广式煲仔饭、4 号校园客家菜，二层 1 号西北风味餐。位置仅细到楼层和档号。"
+    },
+    {
+      "id": "YZY357-STALL24",
+      "title": "风味窗口 2024 遴选结果",
+      "state": "documented",
+      "date": "2024-09-13",
+      "url": "https://cyjt.sysu.edu.cn/article/1036",
+      "locator": "2024 年东厅 1 楼 5 号档曾为水煮牛肉/酸菜鱼。用作规模参考，2025 后 5 档用途与承办方不确定。"
+    },
+    {
+      "id": "YZY357-WASH25",
+      "title": "春晖园食堂保洁及餐具洗消遴选",
+      "state": "documented",
+      "date": "2025-07-31",
+      "url": "https://cyjt.sysu.edu.cn/article/1057",
+      "locator": "校餐饮区要求保洁及餐具洗消。用类型支撑多槽水池、洗碗设备、保洁柜和回收小车，工程落位和件数推定。"
+    },
+    {
+      "id": "YZY357-AIR21",
+      "title": "同栋北西近航拍",
+      "state": "photo_estimated",
+      "date": "2021",
+      "url": "https://www.bilibili.com/video/BV1Y3411i7wY/?t=110",
+      "locator": "01:49–01:51，尤其 01:50 原图 852×480，在 x537–680/y286–469 可辨本栋。靠球场一侧外伸的雨篷、北端三层高屋面及其凹角、屋面风设备、面向松涛园的浅横带与方窗洞有尺度依据。树冠遮北东最下部，353遮南侧。"
+    },
+    {
+      "id": "YZY357-AIR24",
+      "title": "百年中大：南校园 2024 同区域航拍",
+      "state": "photo_estimated",
+      "date": "2024-10-23",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=140",
+      "locator": "02:16–02:26 展开北部球场和东侧宿舍，357 在球场南侧，在 359 阶檐后只露局部。用于确认附近地物次序和现状延续，不据远景估计窗数。"
+    },
+    {
+      "id": "YZY357-AIR23",
+      "title": "2023 校园斜航拍",
+      "state": "photo_estimated",
+      "date": "2023",
+      "url": "https://www.bilibili.com/video/BV1Mj411q77W/?t=133",
+      "locator": "02:10–02:13 球场、359 弧形楼、353 高层、356 指状群同时出现。357 低屋面部分被该三角体与屋檐遮蔽，可用于同一地点复核。"
+    },
+    {
+      "id": "YZY357-SAT",
+      "title": "Esri World Imagery 私有对照",
+      "state": "photo_estimated",
+      "date": null,
+      "url": "https://server.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer",
+      "locator": "取证拼盒 619×455，约 x290–434/y30–147 为 357。屋面段、暗开口和四边位置可辨。成像时间与真正墙脚仍待核。"
+    },
+    {
+      "id": "YZY357-HIST17",
+      "title": "学生口述与 2017 东厅二楼改造报道",
+      "state": "documented",
+      "date": "2017-04/09",
+      "url": "https://www.sohu.com/a/169181222_670213",
+      "locator": "同篇明确东厅二楼以四人桌及六至八人桌分组。文章图片明确标注东厅二楼但来源 CDN 未提供可复核像素，证据仅使用正文，装修时期在 2025 前。2017-04 的学生探访另描述主厅和东厅相距数十米。"
+    },
+    {
+      "id": "YZY357-GC25",
+      "title": "2025 年编号 010 食堂维修招采",
+      "state": "documented",
+      "date": "2025-04",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/gzgg/202504/t20250425_24504587.htm",
+      "locator": "维修招标更正公告以 353 为项目总名。5 月施工公告列华辉装修建筑工程有限公司并明列室内装修及安装；二者不能据以恢复 357 室内隔墙。",
+      "related_url": "https://mt.sohu.com/20170406/n486859321.shtml"
+    },
+    {
+      "id": "YZY357-MEP25",
+      "title": "厨房设备与抽排鲜风系统采购",
+      "state": "documented",
+      "date": "2025",
+      "url": "https://bidding.sysu.edu.cn/node/18192",
+      "locator": "校方对春晖园项目另采购抽排鲜风系统；厨具采购项目号 067。用于几何类别及屋顶排风工艺推定。",
+      "related_url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202505/t20250523_24653616.htm"
+    },
+    {
+      "id": "YZY357-NBR",
+      "title": "353 与 359 保存网格控制",
+      "state": "measured",
+      "date": "2026-12",
+      "url": null,
+      "locator": "接点 XY498.4698、292.1389，保存版场地显示 Z10.962425；采用共享工程接口。在两实体交界保留构造间距，不改相邻保存版。",
+      "repository_reference": "空间标定/V02/全校高精度白模/批次19/000290_春晖园/353与359保存网格及357接点.json"
+    },
+    {
+      "id": "YZY357-INF",
+      "title": "各向细节及室内接地推定",
+      "state": "inferred",
+      "date": null,
+      "url": null,
+      "locator": "各层标高从屋面层数、相邻 353 已验收楼层和冻结显示地形协调。东/南未有明确的全立面照片，开间与节点按 2021同栋可见窗带及本栋服务用途处理。楼梯、房门、备餐、储藏、餐位和三层后勤为可验证设计。"
+    }
+  ],
+  "private_evidence": "校图原件、工程图、视频帧和地图图层分开存放。交付件只含链接、定位、数据和自绘图。"
+}

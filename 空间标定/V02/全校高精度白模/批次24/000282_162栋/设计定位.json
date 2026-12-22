@@ -1,0 +1,256 @@
+{
+  "design_revision": "162-WM-R001",
+  "coordinate_frame": "EPSG:32649 / V01 / EGM2008",
+  "origin_xy_m": [
+    647.55,
+    374.95
+  ],
+  "u_azimuth_ccw_from_world_east_deg": 5.35,
+  "body_uv_m": [
+    -55.3,
+    -12.15,
+    55.3,
+    12.15
+  ],
+  "l1_front_canopy_uv_m": [
+    -10.6,
+    11.9,
+    10.6,
+    15.5
+  ],
+  "l1_south_arcade_limit_v_m": -8.55,
+  "l1_arcade_columns_u_m": [
+    -54,
+    -50,
+    -46,
+    -42,
+    -38,
+    -34,
+    -30,
+    -26,
+    -22,
+    -18,
+    -14,
+    -10,
+    -6,
+    -2.8,
+    2.8,
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46,
+    50,
+    54
+  ],
+  "core_u_m": [
+    -6.7,
+    6.7
+  ],
+  "corridor_limits_v_m": [
+    -0.72,
+    1.93
+  ],
+  "north_facade": {
+    "center_recess_v_m": 10.75,
+    "west_bays": 12,
+    "east_bays": 12,
+    "west_bay_groups": [
+      [
+        -55.3,
+        -43.15,
+        3
+      ],
+      [
+        -39.1,
+        -6.7,
+        8
+      ]
+    ],
+    "east_bay_groups": [
+      [
+        6.7,
+        31.1,
+        6
+      ],
+      [
+        37.5,
+        55.3,
+        4
+      ]
+    ],
+    "service_bays_u_m": [
+      [
+        -43.15,
+        -39.1
+      ],
+      [
+        31.1,
+        37.5
+      ]
+    ],
+    "central_screen_u_m": [
+      -4.57,
+      4.57
+    ],
+    "central_screen_fins": 11,
+    "source": "D162-AERIAL-2024"
+  },
+  "south_facade": {
+    "blank_core_v_m": -11.7,
+    "west_bays": 12,
+    "east_bays": 12,
+    "west_bay_groups": [
+      [
+        -55.3,
+        -43.38,
+        3
+      ],
+      [
+        -40.05,
+        -6.7,
+        8
+      ]
+    ],
+    "east_bay_groups": [
+      [
+        6.7,
+        31.85,
+        6
+      ],
+      [
+        35.65,
+        55.3,
+        5
+      ]
+    ],
+    "service_bays_u_m": [
+      [
+        -43.38,
+        -40.05
+      ],
+      [
+        31.85,
+        35.65
+      ]
+    ],
+    "source": "D162-ESRI"
+  },
+  "roofs": {
+    "wing_planes_u_m": [
+      [
+        -55.3,
+        -6.7
+      ],
+      [
+        6.7,
+        55.3
+      ]
+    ],
+    "center_head_uv_m": [
+      -6.55,
+      -7.8,
+      6.55,
+      10.65
+    ],
+    "west_head_uv_m": [
+      -45,
+      3.15,
+      -38.7,
+      10
+    ],
+    "east_head_uv_m": [
+      29.8,
+      3.15,
+      36.1,
+      10
+    ],
+    "south_arrays_u_m": [
+      [
+        -37,
+        -10.7
+      ],
+      [
+        9.7,
+        28.4
+      ]
+    ],
+    "north_solar_u_m": [
+      [
+        -37.2,
+        -10.2
+      ],
+      [
+        8.9,
+        28.2
+      ]
+    ]
+  },
+  "levels_z_m": {
+    "B1": 4.42,
+    "L1": 10.82,
+    "L2": 15.45,
+    "L3": 18.66,
+    "L4": 21.87,
+    "L5": 25.08,
+    "L6": 28.29,
+    "L7": 31.5,
+    "L8": 34.71,
+    "L9": 37.92,
+    "L10": 41.13,
+    "L11": 44.34,
+    "L12": 47.55,
+    "L13": 50.76
+  },
+  "roof_z_m": 53.97,
+  "parapet_z_m": 55.04,
+  "central_head_top_z_m": 57.35,
+  "stair_zones_uv_m": {
+    "WEST": [
+      -42.91,
+      3.6,
+      -39.25,
+      10.15
+    ],
+    "CENTRAL": [
+      6.8,
+      -5.45,
+      13.1,
+      -1.8
+    ],
+    "EAST": [
+      31.2,
+      3.35,
+      37.4,
+      7.56
+    ]
+  },
+  "b1_envelope_uv_m": [
+    -54.2,
+    -51.5,
+    54.8,
+    18.3
+  ],
+  "b1_top_z_m": 7.49,
+  "north_ramp_u_m": [
+    -50.6,
+    49.9
+  ],
+  "site": {
+    "west_finished_m": 10.6,
+    "main_entry_landing_m": 10.62,
+    "east_plinth_contact_m": 8.5,
+    "surface_edit_v_extent_m": [
+      -14.4,
+      23
+    ]
+  },
+  "location_state": "photo_estimated",
+  "z_state": "inferred"
+}

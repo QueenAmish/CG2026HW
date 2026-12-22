@@ -1,0 +1,129 @@
+{
+  "sha256": "4587ffd43c7ac2ca6c61144f1f60d055994b3f93393db8bb1fb18b6a5c5f7d74",
+  "building": "537 十友堂",
+  "aspect": "2:1",
+  "sensor_width_mm": 36,
+  "axis": "EPSG:32649 V01 East North Up, m",
+  "interpolation": "t=3u²−2u³, eye and target linearly interpolated by t. Camera aims -Z, Y up.",
+  "scope": "两组 R172 本楼实网。整图草坡、树冠、路灯和人群由总装在同坐标再验。",
+  "shots": [
+    {
+      "id": "537_north",
+      "seconds": 9,
+      "source_ids": [
+        "NORTH",
+        "HIST",
+        "CAD"
+      ],
+      "purpose": "从北侧草坪方向看三老虎窗、门匾与两侧拱窗。前景叠化旧照时自行确认许可。",
+      "start_eye": [
+        -65.91128081058565,
+        110.46612529111533,
+        20.811
+      ],
+      "end_eye": [
+        -63.47666905605674,
+        94.8859253371767,
+        21.136
+      ],
+      "start_target": [
+        -68.73415117617323,
+        59.92590464558306,
+        24.351
+      ],
+      "end_target": [
+        -68.08748713577071,
+        65.53552224563838,
+        24.666
+      ],
+      "lens_mm": 30,
+      "samples": 121,
+      "near_rays": 1089,
+      "near_hits": 0,
+      "min_camera_clearance_m": 23.27837562561035,
+      "first_hit_classes": [
+        "body.north.core.L2",
+        "bond.north.core.L2",
+        "tablet.537"
+      ],
+      "path_length_m": 15.772621532262786,
+      "passed": true
+    },
+    {
+      "id": "537_corridor",
+      "seconds": 8,
+      "source_ids": [
+        "DETAIL"
+      ],
+      "purpose": "沿东西长廊向东，经过梯口与木门牌，转入现代课堂。",
+      "start_eye": [
+        -86.78520186279837,
+        63.69748960536981,
+        20.288
+      ],
+      "end_eye": [
+        -77.15142427803022,
+        61.72233152379289,
+        20.251
+      ],
+      "start_target": [
+        -54.651888195609395,
+        57.05377070959724,
+        20.194
+      ],
+      "end_target": [
+        -50.91898955571792,
+        56.3011541111247,
+        20.15
+      ],
+      "lens_mm": 35,
+      "samples": 121,
+      "near_rays": 1089,
+      "near_hits": 0,
+      "min_camera_clearance_m": 1.059561848640442,
+      "first_hit_classes": [],
+      "path_length_m": 9.834240641757754,
+      "passed": true
+    },
+    {
+      "id": "537_lecture",
+      "seconds": 7,
+      "source_ids": [
+        "ROOM300",
+        "COUNCIL"
+      ],
+      "purpose": "穿中道看讲台与幕布。报告厅布置为用途推定，不宣称历史原貌。",
+      "start_eye": [
+        -61.425640687682346,
+        53.84648366660663,
+        27.431
+      ],
+      "end_eye": [
+        -65.70067210015817,
+        54.662061021824954,
+        27.344
+      ],
+      "start_target": [
+        -78.83952796455834,
+        57.26907609169267,
+        27.221
+      ],
+      "end_target": [
+        -78.82920043061485,
+        57.33125600840736,
+        27.187
+      ],
+      "lens_mm": 29,
+      "samples": 121,
+      "near_rays": 1089,
+      "near_hits": 0,
+      "min_camera_clearance_m": 0.6154996752738953,
+      "first_hit_classes": [
+        "L3.300.projection"
+      ],
+      "path_length_m": 4.353002297265644,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

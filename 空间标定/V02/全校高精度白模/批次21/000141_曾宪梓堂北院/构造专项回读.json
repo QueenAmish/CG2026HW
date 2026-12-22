@@ -1,0 +1,217 @@
+{
+  "passed": true,
+  "part_id": "SYSU-SC-DRAFT-PART-000141",
+  "model_sha256": "953fed7f8e0f5108a976a5a7039f1463e4d0e1c42fe091b80883d8f1b695fda1",
+  "historical_candidate": {
+    "separate_default_hidden": true,
+    "outside_campus_model": true,
+    "pedestal_state": "photo_estimated",
+    "pedestal_source_id": "427-FRONT2019"
+  },
+  "direct_opening_and_jamb_rays": [
+    {
+      "name": "南西第二层窗洞",
+      "component_id": "427.L2.S-west",
+      "mesh_aperture_clear": true,
+      "adjacent_wall_hit": true,
+      "wall_depth_m": 0.32003
+    },
+    {
+      "name": "南东第三层窗洞",
+      "component_id": "427.L3.S-east",
+      "mesh_aperture_clear": true,
+      "adjacent_wall_hit": true,
+      "wall_depth_m": 0.32003
+    },
+    {
+      "name": "北中段第四层窗洞",
+      "component_id": "427.L4.N",
+      "mesh_aperture_clear": true,
+      "adjacent_wall_hit": true,
+      "wall_depth_m": 0.32004
+    },
+    {
+      "name": "东山墙第四层窄窗",
+      "component_id": "427.L4.E",
+      "mesh_aperture_clear": true,
+      "adjacent_wall_hit": true,
+      "wall_depth_m": 0.31999
+    },
+    {
+      "name": "西端第四层窄窗",
+      "component_id": "427.L4.W",
+      "mesh_aperture_clear": true,
+      "adjacent_wall_hit": true,
+      "wall_depth_m": 0.31999
+    },
+    {
+      "name": "南入口西门实洞",
+      "component_id": "427.L1.S-west",
+      "mesh_aperture_clear": true,
+      "adjacent_wall_hit": true,
+      "wall_depth_m": 0.32003
+    },
+    {
+      "name": "南入口东门实洞",
+      "component_id": "427.L1.S-east",
+      "mesh_aperture_clear": true,
+      "adjacent_wall_hit": true,
+      "wall_depth_m": 0.32002
+    }
+  ],
+  "two_candidate_collections": {
+    "427 西端附体候选": 212,
+    "427 东端附体候选": 212
+  },
+  "independent_terrain_hits": [
+    {
+      "sample": "STREET-JOIN",
+      "xyz": [
+        -215.70593,
+        -463.48688,
+        12.62314
+      ],
+      "support_z_m": 12.62314,
+      "error_m": 3e-07
+    },
+    {
+      "sample": "COURT-MID",
+      "xyz": [
+        -214.46101,
+        -458.33514,
+        13.04
+      ],
+      "support_z_m": 13.04,
+      "error_m": 0.0
+    },
+    {
+      "sample": "STAIR-FOOT",
+      "xyz": [
+        -213.42751,
+        -454.05826,
+        13.25
+      ],
+      "support_z_m": 13.25,
+      "error_m": 0.0
+    },
+    {
+      "sample": "APPROACH-E",
+      "xyz": [
+        -204.9223,
+        -456.11353,
+        13.25
+      ],
+      "support_z_m": 13.25,
+      "error_m": 0.0
+    },
+    {
+      "sample": "APPROACH-W",
+      "xyz": [
+        -221.44669,
+        -452.12042,
+        13.25
+      ],
+      "support_z_m": 13.25,
+      "error_m": 0.0
+    },
+    {
+      "sample": "PLINTH-SW",
+      "xyz": [
+        -232.90146,
+        -441.41019,
+        13.42999
+      ],
+      "support_z_m": 13.42999,
+      "error_m": 2e-07
+    },
+    {
+      "sample": "PLINTH-SE",
+      "xyz": [
+        -184.49474,
+        -453.10764,
+        13.314
+      ],
+      "support_z_m": 13.314,
+      "error_m": 1e-07
+    },
+    {
+      "sample": "PLINTH-W",
+      "xyz": [
+        -233.10144,
+        -436.95868,
+        13.53099
+      ],
+      "support_z_m": 13.53099,
+      "error_m": 4e-07
+    },
+    {
+      "sample": "PLINTH-E",
+      "xyz": [
+        -182.47853,
+        -447.95712,
+        13.84428
+      ],
+      "support_z_m": 13.84428,
+      "error_m": 2e-07
+    },
+    {
+      "sample": "PLINTH-N",
+      "xyz": [
+        -197.96281,
+        -432.20947,
+        14.73043
+      ],
+      "support_z_m": 14.73043,
+      "error_m": 4e-07
+    },
+    {
+      "sample": "APPENDAGE-W",
+      "xyz": [
+        -228.09668,
+        -417.69531,
+        14.23279
+      ],
+      "support_z_m": 14.23279,
+      "error_m": 0.0
+    },
+    {
+      "sample": "APPENDAGE-E",
+      "xyz": [
+        -175.51753,
+        -432.56143,
+        15.38736
+      ],
+      "support_z_m": 15.38736,
+      "error_m": 4e-07
+    }
+  ],
+  "local_upper_post_clearance_m": 0.24,
+  "other_saved_construction_checks": {
+    "stairs_between_installed_levels": 5,
+    "site_both_footprint_returns": 12,
+    "observed_L5_corridor_components": [
+      "427.L5.corridor-display-wood-frame",
+      "427.L5.corridor-exit-panel",
+      "427.L5.corridor-trunk-0",
+      "427.L5.corridor-trunk-1"
+    ],
+    "L5_504_fixture_ids": [
+      "427.L5-504.rear-bench",
+      "427.L5-504.side-bench",
+      "427.L5-504.stool-1",
+      "427.L5-504.stool-2",
+      "427.L5-504.glass-door-cabinet",
+      "427.L5-504.glass-door-cabinet.case-0",
+      "427.L5-504.glass-door-cabinet.case-1",
+      "427.L5-504.glass-door-cabinet.case-2",
+      "427.L5-504.work-island",
+      "427.L5-504.workroom-sink",
+      "427.L5-504.workroom-sink.tap",
+      "427.L5-504.workroom-sink.spout",
+      "427.L5-504.three-upper-cabinet-doors",
+      "427.L5-504.second-island",
+      "427.L5-504.island-chair",
+      "427.L5-504.benchtop-housing"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "model_sha256": "8d885000b54ef71209f34631331584d0005868c1506578d0d4c7211a77a7ff67",
+  "scope": "按最终保存后场地上表面与冻结显示三角面的垂向差作中点积分，结果包含铺装和台阶的几何体积解释。",
+  "datum": "EGM2008 项目显示",
+  "source": "terrain_input.json.gz / Campus_Model site mesh",
+  "profiles": "boards/03_入口与接地.png",
+  "patches": [
+    {
+      "location": "公寓门前缓坡",
+      "sampling_max_grid_step_m": 0.18,
+      "sample_count": 702,
+      "plan_area_m2": 21.452,
+      "display_cut_m3": 0.001,
+      "display_fill_m3": 3.549,
+      "display_difference_m_range": [
+        -0.0028,
+        0.3463
+      ]
+    },
+    {
+      "location": "西翼办公入口",
+      "sampling_max_grid_step_m": 0.18,
+      "sample_count": 703,
+      "plan_area_m2": 21.615,
+      "display_cut_m3": 0.0,
+      "display_fill_m3": 2.843,
+      "display_difference_m_range": [
+        -0.0,
+        0.3429
+      ]
+    },
+    {
+      "location": "东翼餐饮踏步与铺装",
+      "sampling_max_grid_step_m": 0.18,
+      "sample_count": 930,
+      "plan_area_m2": 28.61,
+      "display_cut_m3": 0.003,
+      "display_fill_m3": 3.055,
+      "display_difference_m_range": [
+        -0.009,
+        0.3456
+      ]
+    },
+    {
+      "location": "南后厨台阶",
+      "sampling_max_grid_step_m": 0.18,
+      "sample_count": 48,
+      "plan_area_m2": 1.271,
+      "display_cut_m3": 0.0,
+      "display_fill_m3": 0.328,
+      "display_difference_m_range": [
+        0.1719,
+        0.3429
+      ]
+    },
+    {
+      "location": "南辅梯出口台阶",
+      "sampling_max_grid_step_m": 0.18,
+      "sample_count": 48,
+      "plan_area_m2": 1.271,
+      "display_cut_m3": 0.0,
+      "display_fill_m3": 0.328,
+      "display_difference_m_range": [
+        0.1719,
+        0.3429
+      ]
+    }
+  ]
+}

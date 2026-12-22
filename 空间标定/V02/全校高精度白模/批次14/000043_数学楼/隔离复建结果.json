@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "part_id": "SYSU-SC-DRAFT-PART-000043",
+  "source_model_sha256": "f69a840ba860810674d6c6859603b7ceb7f1f524dfb60678a1eee613fafb633f",
+  "rebuild_model_sha256": "6c0c70d8fa56e56f19ee9227359ea72c91ac5dec33c673cf635b4681260ace77",
+  "compared_input_files": [
+    "campus_input.json",
+    "terrain_input.json.gz",
+    "build.py",
+    "building_data.py",
+    "site_grade.py",
+    "model_geom.py",
+    "envelope.py",
+    "interior.py",
+    "fixtures.py",
+    "check_336.py"
+  ],
+  "output_byte_matches": {
+    "model.json": true,
+    "site_display.json.gz": true
+  },
+  "preserved_saved_mesh_check_values": true,
+  "blender_version": "5.2.3 LTS"
+}

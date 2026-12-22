@@ -1,0 +1,153 @@
+{
+  "state": "preflight_read_only",
+  "subject": "103-S01 proposed wall outline",
+  "method": "Blender reopened saved neighbor Campus_Model in world coordinates. For each mesh, Shapely tested the convex XY hull against proposed 103 wall outline. A positive minimum excludes overlap conservatively. Site layer will be rechecked from final candidate support meshes.",
+  "neighbors": {
+    "104": {
+      "saved_sha256": "741af8177d000df8e977c72c0ec49f6d974020d5b62570904e0cecf708c73ed9",
+      "saved_mesh_objects": 2394,
+      "groups": {
+        "building": {
+          "objects": 191,
+          "nearest": [
+            {
+              "distance_m": 9.5619,
+              "component_id": "E-N-END-BASIS",
+              "role": "foundation",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 9.5894,
+              "component_id": "N-WING-BASIS",
+              "role": "foundation",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 9.6157,
+              "component_id": "E-N-END-L1-MASONRY",
+              "role": "wall",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 9.6157,
+              "component_id": "E-N-END-L2-MASONRY",
+              "role": "wall",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 9.6157,
+              "component_id": "E-N-END-L3-MASONRY",
+              "role": "wall",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 9.6157,
+              "component_id": "E-N-END-L4-MASONRY",
+              "role": "wall",
+              "overlap_area_m2": 0.0
+            }
+          ]
+        },
+        "site": {
+          "objects": 1,
+          "nearest": [
+            {
+              "distance_m": 3.5462,
+              "component_id": "SITE-V01-ADJUSTED-TERRAIN",
+              "role": "site",
+              "overlap_area_m2": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "106": {
+      "saved_sha256": "f744f9f13642d44e893f2db9ead868ce3a7c4c47299168ca8113b32e55c74683",
+      "saved_mesh_objects": 2390,
+      "groups": {
+        "building": {
+          "objects": 99,
+          "nearest": [
+            {
+              "distance_m": 14.5331,
+              "component_id": "RF.east",
+              "role": "roof_slab",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 14.7042,
+              "component_id": "EX.LOW.E.body",
+              "role": "wall",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 14.7042,
+              "component_id": "EX.LOW.S.body",
+              "role": "wall",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 14.732,
+              "component_id": "RF.east.edge.plinth",
+              "role": "parapet",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 15.3143,
+              "component_id": "EX.LOW.S.window-23.glazing",
+              "role": "window",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 17.0436,
+              "component_id": "EX.LOW.E.window-01.glazing",
+              "role": "window",
+              "overlap_area_m2": 0.0
+            }
+          ]
+        },
+        "site": {
+          "objects": 10,
+          "nearest": [
+            {
+              "distance_m": 11.9799,
+              "component_id": "SITE.TIN.patch",
+              "role": "site",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 20.6172,
+              "component_id": "SITE.entry.south.rail",
+              "role": "guardrail",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 20.6419,
+              "component_id": "SITE.entry.step-01",
+              "role": "site",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 20.652,
+              "component_id": "SITE.entry.step-02",
+              "role": "site",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 20.6667,
+              "component_id": "SITE.entry.step-03",
+              "role": "site",
+              "overlap_area_m2": 0.0
+            },
+            {
+              "distance_m": 20.6857,
+              "component_id": "SITE.entry.step-04",
+              "role": "site",
+              "overlap_area_m2": 0.0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

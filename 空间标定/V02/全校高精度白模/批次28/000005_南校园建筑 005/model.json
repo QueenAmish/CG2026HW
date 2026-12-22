@@ -1,0 +1,9018 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000005",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000005",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000005-R001",
+  "display_revision": "B28-StraightHall-Physics-02",
+  "scene": "536_Straight_Hall",
+  "collection": "Campus_Model",
+  "name": "536 史达理堂 / 陆达理堂",
+  "building_number": 536,
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "origin": [
+    4.984486753906822,
+    47.73472266050521,
+    0.0
+  ],
+  "angle_ccw": -11.427820923788616,
+  "levels": [
+    {
+      "id": "B1",
+      "floor_z_m": 15.465,
+      "state": "inferred"
+    },
+    {
+      "id": "L1",
+      "floor_z_m": 18.935,
+      "state": "inferred"
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 23.035,
+      "state": "inferred"
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 27.135,
+      "state": "inferred"
+    },
+    {
+      "id": "ATT",
+      "floor_z_m": 31.235,
+      "state": "inferred"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "B1-01",
+      "name": "测量器材库",
+      "level": "B1",
+      "use": "store",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -25.945,
+        -17.71,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-01.shelf.0",
+        "B1-01.shelf.1",
+        "B1-01.shelf.2",
+        "B1-01.counter",
+        "B1-01.filing"
+      ]
+    },
+    {
+      "id": "B1-02",
+      "name": "仪器维护",
+      "level": "B1",
+      "use": "workshop",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -17.71,
+        -9.1,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-02.bench.0",
+        "B1-02.instruments.0",
+        "B1-02.seat.0.-1",
+        "B1-02.seat.0.1",
+        "B1-02.bench.1",
+        "B1-02.instruments.1",
+        "B1-02.seat.1.-1",
+        "B1-02.seat.1.1",
+        "B1-02.drawers"
+      ]
+    },
+    {
+      "id": "B1-03",
+      "name": "小型设备间",
+      "level": "B1",
+      "use": "equipment",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -9.1,
+        -3.48,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-03.rack.0",
+        "B1-03.rack.1",
+        "B1-03.rack.2"
+      ]
+    },
+    {
+      "id": "B1-04",
+      "name": "电工准备",
+      "level": "B1",
+      "use": "bench",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        3.48,
+        9.094,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-04.bench.0",
+        "B1-04.instruments.0",
+        "B1-04.seat.0.-1",
+        "B1-04.seat.0.1",
+        "B1-04.drawers"
+      ]
+    },
+    {
+      "id": "B1-05",
+      "name": "教具保管",
+      "level": "B1",
+      "use": "store",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        9.094,
+        17.707,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-05.shelf.0",
+        "B1-05.shelf.1",
+        "B1-05.shelf.2",
+        "B1-05.counter",
+        "B1-05.filing"
+      ]
+    },
+    {
+      "id": "B1-06",
+      "name": "仪器准备间",
+      "level": "B1",
+      "use": "workshop",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        17.707,
+        25.945,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-06.bench.0",
+        "B1-06.instruments.0",
+        "B1-06.seat.0.-1",
+        "B1-06.seat.0.1",
+        "B1-06.bench.1",
+        "B1-06.instruments.1",
+        "B1-06.seat.1.-1",
+        "B1-06.seat.1.1",
+        "B1-06.drawers"
+      ]
+    },
+    {
+      "id": "B1-07",
+      "name": "洁具间",
+      "level": "B1",
+      "use": "wash",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -25.945,
+        -14.82,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-07.basins",
+        "B1-07.cubicles"
+      ]
+    },
+    {
+      "id": "B1-08",
+      "name": "计量仪器",
+      "level": "B1",
+      "use": "store",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -14.82,
+        -6.186,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-08.shelf.0",
+        "B1-08.shelf.1",
+        "B1-08.shelf.2",
+        "B1-08.counter",
+        "B1-08.filing"
+      ]
+    },
+    {
+      "id": "B1-09",
+      "name": "光电仪器准备",
+      "level": "B1",
+      "use": "optics",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -6.186,
+        6.195,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-09.bench.0",
+        "B1-09.instruments.0",
+        "B1-09.seat.0.-1",
+        "B1-09.seat.0.1",
+        "B1-09.bench.1",
+        "B1-09.instruments.1",
+        "B1-09.seat.1.-1",
+        "B1-09.seat.1.1",
+        "B1-09.bench.2",
+        "B1-09.instruments.2",
+        "B1-09.seat.2.-1",
+        "B1-09.seat.2.1",
+        "B1-09.drawers"
+      ]
+    },
+    {
+      "id": "B1-10",
+      "name": "力学器材库",
+      "level": "B1",
+      "use": "store",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        6.195,
+        17.711,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-10.shelf.0",
+        "B1-10.shelf.1",
+        "B1-10.shelf.2",
+        "B1-10.shelf.3",
+        "B1-10.shelf.4",
+        "B1-10.counter",
+        "B1-10.filing"
+      ]
+    },
+    {
+      "id": "B1-11",
+      "name": "配套设备间",
+      "level": "B1",
+      "use": "equipment",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        17.711,
+        25.945,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "B1-11.rack.0",
+        "B1-11.rack.1",
+        "B1-11.rack.2"
+      ]
+    },
+    {
+      "id": "L1-101",
+      "name": "盥洗",
+      "level": "L1",
+      "use": "wash",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -25.945,
+        -17.71,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-101.basins",
+        "L1-101.cubicles"
+      ]
+    },
+    {
+      "id": "L1-102",
+      "name": "教案与资料",
+      "level": "L1",
+      "use": "archive",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -17.71,
+        -11.96,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-102.shelf.0",
+        "L1-102.shelf.1",
+        "L1-102.counter",
+        "L1-102.filing"
+      ]
+    },
+    {
+      "id": "L1-103",
+      "name": "教学管理",
+      "level": "L1",
+      "use": "office",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -11.96,
+        -3.48,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-103.teacher",
+        "L1-103.teacher.seat",
+        "L1-103.consult",
+        "L1-103.computer",
+        "L1-103.case"
+      ]
+    },
+    {
+      "id": "L1-104",
+      "name": "前厅值班",
+      "level": "L1",
+      "use": "office",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        3.48,
+        9.09,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-104.teacher",
+        "L1-104.teacher.seat",
+        "L1-104.consult",
+        "L1-104.computer",
+        "L1-104.case"
+      ]
+    },
+    {
+      "id": "L1-105",
+      "name": "大学物理示范",
+      "level": "L1",
+      "use": "bench",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        9.09,
+        17.71,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-105.bench.0",
+        "L1-105.instruments.0",
+        "L1-105.seat.0.-1",
+        "L1-105.seat.0.1",
+        "L1-105.bench.1",
+        "L1-105.instruments.1",
+        "L1-105.seat.1.-1",
+        "L1-105.seat.1.1",
+        "L1-105.drawers"
+      ]
+    },
+    {
+      "id": "L1-106",
+      "name": "电学仪器",
+      "level": "L1",
+      "use": "electronics",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        17.71,
+        25.945,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-106.bench.0",
+        "L1-106.instruments.0",
+        "L1-106.seat.0.-1",
+        "L1-106.seat.0.1",
+        "L1-106.bench.1",
+        "L1-106.instruments.1",
+        "L1-106.seat.1.-1",
+        "L1-106.seat.1.1",
+        "L1-106.drawers"
+      ]
+    },
+    {
+      "id": "L1-107",
+      "name": "机械振动",
+      "level": "L1",
+      "use": "pendulum",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -25.945,
+        -14.827,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-107.bench.0",
+        "L1-107.instruments.0",
+        "L1-107.seat.0.-1",
+        "L1-107.seat.0.1",
+        "L1-107.bench.1",
+        "L1-107.instruments.1",
+        "L1-107.seat.1.-1",
+        "L1-107.seat.1.1",
+        "L1-107.bench.2",
+        "L1-107.instruments.2",
+        "L1-107.seat.2.-1",
+        "L1-107.seat.2.1",
+        "L1-107.drawers"
+      ]
+    },
+    {
+      "id": "L1-108",
+      "name": "经典力学",
+      "level": "L1",
+      "use": "bench",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -14.827,
+        -3.476,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-108.bench.0",
+        "L1-108.instruments.0",
+        "L1-108.seat.0.-1",
+        "L1-108.seat.0.1",
+        "L1-108.bench.1",
+        "L1-108.instruments.1",
+        "L1-108.seat.1.-1",
+        "L1-108.seat.1.1",
+        "L1-108.bench.2",
+        "L1-108.instruments.2",
+        "L1-108.seat.2.-1",
+        "L1-108.seat.2.1",
+        "L1-108.drawers"
+      ]
+    },
+    {
+      "id": "L1-109",
+      "name": "光与测量教室",
+      "level": "L1",
+      "use": "heritage",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        3.476,
+        17.71,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-109.lightbench",
+        "L1-109.window.optics",
+        "L1-109.double_slit.rail",
+        "L1-109.double_slit.illuminator",
+        "L1-109.double_slit.collector",
+        "L1-109.double_slit.mask",
+        "L1-109.double_slit.screen",
+        "L1-109.double_slit.fringes",
+        "L1-109.balance.table",
+        "L1-109.pendulum.set",
+        "L1-109.window.stool.0",
+        "L1-109.window.stool.1",
+        "L1-109.window.stool.2",
+        "L1-109.screen",
+        "L1-109.originals",
+        "L1-109.teacher",
+        "L1-109.teacher.seat",
+        "L1-109.consult",
+        "L1-109.computer"
+      ]
+    },
+    {
+      "id": "L1-110",
+      "name": "备课与教具",
+      "level": "L1",
+      "use": "workshop",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        17.71,
+        25.945,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L1-110.bench.0",
+        "L1-110.instruments.0",
+        "L1-110.seat.0.-1",
+        "L1-110.seat.0.1",
+        "L1-110.bench.1",
+        "L1-110.instruments.1",
+        "L1-110.seat.1.-1",
+        "L1-110.seat.1.1",
+        "L1-110.drawers"
+      ]
+    },
+    {
+      "id": "L2-201",
+      "name": "盥洗",
+      "level": "L2",
+      "use": "wash",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -25.945,
+        -17.71,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-201.basins",
+        "L2-201.cubicles"
+      ]
+    },
+    {
+      "id": "L2-202",
+      "name": "实验教师室",
+      "level": "L2",
+      "use": "office",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -17.71,
+        -9.1,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-202.teacher",
+        "L2-202.teacher.seat",
+        "L2-202.consult",
+        "L2-202.computer",
+        "L2-202.case"
+      ]
+    },
+    {
+      "id": "L2-203",
+      "name": "光学备品",
+      "level": "L2",
+      "use": "store",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -9.1,
+        -3.59,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-203.shelf.0",
+        "L2-203.shelf.1",
+        "L2-203.counter",
+        "L2-203.filing"
+      ]
+    },
+    {
+      "id": "L2-204",
+      "name": "教学研讨",
+      "level": "L2",
+      "use": "seminar",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -3.59,
+        3.59,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-204.forum",
+        "L2-204.sit.-1.0",
+        "L2-204.sit.-1.1",
+        "L2-204.sit.-1.2",
+        "L2-204.sit.-1.3",
+        "L2-204.sit.1.0",
+        "L2-204.sit.1.1",
+        "L2-204.sit.1.2",
+        "L2-204.sit.1.3",
+        "L2-204.screen"
+      ]
+    },
+    {
+      "id": "L2-205",
+      "name": "光电检测",
+      "level": "L2",
+      "use": "electronics",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        3.59,
+        11.95,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-205.bench.0",
+        "L2-205.instruments.0",
+        "L2-205.seat.0.-1",
+        "L2-205.seat.0.1",
+        "L2-205.bench.1",
+        "L2-205.instruments.1",
+        "L2-205.seat.1.-1",
+        "L2-205.seat.1.1",
+        "L2-205.drawers"
+      ]
+    },
+    {
+      "id": "L2-206",
+      "name": "光学实验",
+      "level": "L2",
+      "use": "optics",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        11.95,
+        20.58,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-206.bench.0",
+        "L2-206.instruments.0",
+        "L2-206.seat.0.-1",
+        "L2-206.seat.0.1",
+        "L2-206.bench.1",
+        "L2-206.instruments.1",
+        "L2-206.seat.1.-1",
+        "L2-206.seat.1.1",
+        "L2-206.drawers"
+      ]
+    },
+    {
+      "id": "L2-207",
+      "name": "仪器准备",
+      "level": "L2",
+      "use": "workshop",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        20.58,
+        25.945,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-207.bench.0",
+        "L2-207.instruments.0",
+        "L2-207.seat.0.-1",
+        "L2-207.seat.0.1",
+        "L2-207.drawers"
+      ]
+    },
+    {
+      "id": "L2-208",
+      "name": "208 会议室",
+      "level": "L2",
+      "use": "meeting",
+      "state": "documented",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN",
+        "L208"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -25.945,
+        -11.952,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-208.screen",
+        "L2-208.walnut.table",
+        "L2-208.exchange.-1.0",
+        "L2-208.exchange.-1.1",
+        "L2-208.exchange.-1.2",
+        "L2-208.exchange.-1.3",
+        "L2-208.exchange.-1.4",
+        "L2-208.exchange.-1.5",
+        "L2-208.exchange.-1.6",
+        "L2-208.exchange.-1.7",
+        "L2-208.exchange.1.0",
+        "L2-208.exchange.1.1",
+        "L2-208.exchange.1.2",
+        "L2-208.exchange.1.3",
+        "L2-208.exchange.1.4",
+        "L2-208.exchange.1.5",
+        "L2-208.exchange.1.6",
+        "L2-208.exchange.1.7",
+        "L2-208.discussion"
+      ]
+    },
+    {
+      "id": "L2-209",
+      "name": "透镜与成像",
+      "level": "L2",
+      "use": "optics",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -11.952,
+        -3.476,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-209.bench.0",
+        "L2-209.instruments.0",
+        "L2-209.seat.0.-1",
+        "L2-209.seat.0.1",
+        "L2-209.bench.1",
+        "L2-209.instruments.1",
+        "L2-209.seat.1.-1",
+        "L2-209.seat.1.1",
+        "L2-209.drawers"
+      ]
+    },
+    {
+      "id": "L2-210",
+      "name": "物理演示",
+      "level": "L2",
+      "use": "bench",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        3.476,
+        14.812,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-210.bench.0",
+        "L2-210.instruments.0",
+        "L2-210.seat.0.-1",
+        "L2-210.seat.0.1",
+        "L2-210.bench.1",
+        "L2-210.instruments.1",
+        "L2-210.seat.1.-1",
+        "L2-210.seat.1.1",
+        "L2-210.bench.2",
+        "L2-210.instruments.2",
+        "L2-210.seat.2.-1",
+        "L2-210.seat.2.1",
+        "L2-210.drawers"
+      ]
+    },
+    {
+      "id": "L2-211",
+      "name": "探究学习",
+      "level": "L2",
+      "use": "seminar",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        14.812,
+        25.945,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L2-211.forum",
+        "L2-211.sit.-1.0",
+        "L2-211.sit.-1.1",
+        "L2-211.sit.-1.2",
+        "L2-211.sit.-1.3",
+        "L2-211.sit.1.0",
+        "L2-211.sit.1.1",
+        "L2-211.sit.1.2",
+        "L2-211.sit.1.3",
+        "L2-211.screen"
+      ]
+    },
+    {
+      "id": "L3-301",
+      "name": "盥洗",
+      "level": "L3",
+      "use": "wash",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -25.945,
+        -17.711,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-301.basins",
+        "L3-301.cubicles"
+      ]
+    },
+    {
+      "id": "L3-302",
+      "name": "教具资料",
+      "level": "L3",
+      "use": "archive",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -17.711,
+        -11.95,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-302.shelf.0",
+        "L3-302.shelf.1",
+        "L3-302.counter",
+        "L3-302.filing"
+      ]
+    },
+    {
+      "id": "L3-303",
+      "name": "物理教研",
+      "level": "L3",
+      "use": "office",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -11.95,
+        -3.586,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-303.teacher",
+        "L3-303.teacher.seat",
+        "L3-303.consult",
+        "L3-303.computer",
+        "L3-303.case"
+      ]
+    },
+    {
+      "id": "L3-304",
+      "name": "集体备课",
+      "level": "L3",
+      "use": "seminar",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -3.586,
+        3.586,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-304.forum",
+        "L3-304.sit.-1.0",
+        "L3-304.sit.-1.1",
+        "L3-304.sit.-1.2",
+        "L3-304.sit.-1.3",
+        "L3-304.sit.1.0",
+        "L3-304.sit.1.1",
+        "L3-304.sit.1.2",
+        "L3-304.sit.1.3",
+        "L3-304.screen"
+      ]
+    },
+    {
+      "id": "L3-305",
+      "name": "实验管理",
+      "level": "L3",
+      "use": "office",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        3.586,
+        9.101,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-305.teacher",
+        "L3-305.teacher.seat",
+        "L3-305.consult",
+        "L3-305.computer",
+        "L3-305.case"
+      ]
+    },
+    {
+      "id": "L3-306",
+      "name": "波动与声学",
+      "level": "L3",
+      "use": "bench",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        9.101,
+        17.712,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-306.bench.0",
+        "L3-306.instruments.0",
+        "L3-306.seat.0.-1",
+        "L3-306.seat.0.1",
+        "L3-306.bench.1",
+        "L3-306.instruments.1",
+        "L3-306.seat.1.-1",
+        "L3-306.seat.1.1",
+        "L3-306.drawers"
+      ]
+    },
+    {
+      "id": "L3-307",
+      "name": "演示准备",
+      "level": "L3",
+      "use": "workshop",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        17.712,
+        23.307,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-307.bench.0",
+        "L3-307.instruments.0",
+        "L3-307.seat.0.-1",
+        "L3-307.seat.0.1",
+        "L3-307.drawers"
+      ]
+    },
+    {
+      "id": "L3-308",
+      "name": "器材间",
+      "level": "L3",
+      "use": "smallstore",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        23.307,
+        25.945,
+        1.521,
+        7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-308.shelf.0"
+      ]
+    },
+    {
+      "id": "L3-309",
+      "name": "教学实验",
+      "level": "L3",
+      "use": "electronics",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -25.945,
+        -14.833,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-309.bench.0",
+        "L3-309.instruments.0",
+        "L3-309.seat.0.-1",
+        "L3-309.seat.0.1",
+        "L3-309.bench.1",
+        "L3-309.instruments.1",
+        "L3-309.seat.1.-1",
+        "L3-309.seat.1.1",
+        "L3-309.bench.2",
+        "L3-309.instruments.2",
+        "L3-309.seat.2.-1",
+        "L3-309.seat.2.1",
+        "L3-309.drawers"
+      ]
+    },
+    {
+      "id": "L3-310",
+      "name": "电子测量",
+      "level": "L3",
+      "use": "bench",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN",
+        "PHYS",
+        "LAB"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -14.833,
+        -6.189,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-310.bench.0",
+        "L3-310.instruments.0",
+        "L3-310.seat.0.-1",
+        "L3-310.seat.0.1",
+        "L3-310.bench.1",
+        "L3-310.instruments.1",
+        "L3-310.seat.1.-1",
+        "L3-310.seat.1.1",
+        "L3-310.drawers"
+      ]
+    },
+    {
+      "id": "L3-311",
+      "name": "辅助器具",
+      "level": "L3",
+      "use": "smallstore",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -6.189,
+        -3.476,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-311.shelf.0"
+      ]
+    },
+    {
+      "id": "L3-312",
+      "name": "312 学术会议室",
+      "level": "L3",
+      "use": "auditorium",
+      "state": "documented",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN",
+        "L312"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        3.476,
+        17.711,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-312.screen",
+        "L3-312.lectern",
+        "L3-312.row.00.0",
+        "L3-312.row.00.1",
+        "L3-312.row.00.2",
+        "L3-312.row.00.3",
+        "L3-312.row.00.4",
+        "L3-312.row.00.5",
+        "L3-312.row.01.0",
+        "L3-312.row.01.1",
+        "L3-312.row.01.2",
+        "L3-312.row.01.3",
+        "L3-312.row.01.4",
+        "L3-312.row.01.5",
+        "L3-312.row.02.0",
+        "L3-312.row.02.1",
+        "L3-312.row.02.2",
+        "L3-312.row.02.3",
+        "L3-312.row.02.4",
+        "L3-312.row.02.5",
+        "L3-312.row.03.0",
+        "L3-312.row.03.1",
+        "L3-312.row.03.2",
+        "L3-312.row.03.3",
+        "L3-312.row.03.4",
+        "L3-312.row.03.5",
+        "L3-312.row.04.0",
+        "L3-312.row.04.1",
+        "L3-312.row.04.2",
+        "L3-312.row.04.3",
+        "L3-312.row.04.4",
+        "L3-312.row.04.5",
+        "L3-312.row.05.0",
+        "L3-312.row.05.1",
+        "L3-312.row.05.2",
+        "L3-312.row.05.3",
+        "L3-312.row.05.4",
+        "L3-312.row.05.5",
+        "L3-312.row.06.0",
+        "L3-312.row.06.1",
+        "L3-312.row.06.2",
+        "L3-312.row.06.3",
+        "L3-312.row.06.4",
+        "L3-312.row.06.5",
+        "L3-312.av.console",
+        "L3-312.av.unit"
+      ]
+    },
+    {
+      "id": "L3-313",
+      "name": "课程讨论",
+      "level": "L3",
+      "use": "office",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        17.711,
+        25.945,
+        -1.683,
+        -7.794999999999999
+      ],
+      "fixture_ids": [
+        "L3-313.teacher",
+        "L3-313.teacher.seat",
+        "L3-313.consult",
+        "L3-313.computer",
+        "L3-313.case"
+      ]
+    },
+    {
+      "id": "ATT-41",
+      "name": "西阁资料",
+      "level": "ATT",
+      "use": "attic",
+      "state": "inferred",
+      "display_floor_z_m": 31.235,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -18.192,
+        -11.954,
+        -1.683,
+        -7.13
+      ],
+      "fixture_ids": [
+        "ATT-41.specimens.0",
+        "ATT-41.specimens.1",
+        "ATT-41.flatfile",
+        "ATT-41.calipers"
+      ]
+    },
+    {
+      "id": "ATT-42",
+      "name": "西阁教具",
+      "level": "ATT",
+      "use": "attic",
+      "state": "inferred",
+      "display_floor_z_m": 31.235,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        -11.954,
+        -6.162,
+        -1.683,
+        -7.13
+      ],
+      "fixture_ids": [
+        "ATT-42.specimens.0",
+        "ATT-42.specimens.1",
+        "ATT-42.flatfile",
+        "ATT-42.calipers"
+      ]
+    },
+    {
+      "id": "ATT-43",
+      "name": "东阁仪器",
+      "level": "ATT",
+      "use": "attic",
+      "state": "inferred",
+      "display_floor_z_m": 31.235,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        6.162,
+        11.954,
+        -1.683,
+        -7.13
+      ],
+      "fixture_ids": [
+        "ATT-43.specimens.0",
+        "ATT-43.specimens.1",
+        "ATT-43.flatfile",
+        "ATT-43.calipers"
+      ]
+    },
+    {
+      "id": "ATT-44",
+      "name": "东阁陈列",
+      "level": "ATT",
+      "use": "attic",
+      "state": "inferred",
+      "display_floor_z_m": 31.235,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "layout_state": "inferred",
+      "fixture_state": "inferred",
+      "clear_bounds_local_m": [
+        11.954,
+        18.192,
+        -1.683,
+        -7.13
+      ],
+      "fixture_ids": [
+        "ATT-44.specimens.0",
+        "ATT-44.specimens.1",
+        "ATT-44.flatfile",
+        "ATT-44.calipers"
+      ]
+    },
+    {
+      "id": "B1-H",
+      "name": "半地下过厅和长廊",
+      "level": "B1",
+      "use": "circulation",
+      "state": "inferred",
+      "display_floor_z_m": 15.465,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "fixture_ids": [
+        "B1-H.lights"
+      ]
+    },
+    {
+      "id": "L1-H",
+      "name": "长廊与双分楼梯",
+      "level": "L1",
+      "use": "circulation",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "fixture_ids": [
+        "L1-H.lights"
+      ]
+    },
+    {
+      "id": "L2-H",
+      "name": "长廊与双分楼梯",
+      "level": "L2",
+      "use": "circulation",
+      "state": "inferred",
+      "display_floor_z_m": 23.035,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "fixture_ids": [
+        "L2-H.lights"
+      ]
+    },
+    {
+      "id": "L3-H",
+      "name": "长廊与双分楼梯",
+      "level": "L3",
+      "use": "circulation",
+      "state": "inferred",
+      "display_floor_z_m": 27.135,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "fixture_ids": [
+        "L3-H.lights"
+      ]
+    },
+    {
+      "id": "ATT-H",
+      "name": "长廊与双分楼梯",
+      "level": "ATT",
+      "use": "circulation",
+      "state": "inferred",
+      "display_floor_z_m": 31.235,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "fixture_ids": [
+        "ATT-H.lights"
+      ]
+    },
+    {
+      "id": "L1-UW",
+      "name": "梯下教具储物",
+      "level": "L1",
+      "use": "store",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "fixture_ids": [
+        "L1-UW.implements"
+      ]
+    },
+    {
+      "id": "L1-UE",
+      "name": "梯下教具储物",
+      "level": "L1",
+      "use": "store",
+      "state": "inferred",
+      "display_floor_z_m": 18.935,
+      "source_ids": [
+        "DESIGN"
+      ],
+      "fixture_ids": [
+        "L1-UE.implements"
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "northern.landing",
+      "level": "L1",
+      "room_id": "L1-H",
+      "clearance_m": 0.261,
+      "points": [
+        [
+          6.926919623055744,
+          57.34403245153396,
+          17.378
+        ],
+        [
+          6.864177410084696,
+          57.03364367517555,
+          17.518
+        ],
+        [
+          6.801435197113649,
+          56.72325489881713,
+          17.657999999999998
+        ],
+        [
+          6.6896219691557715,
+          56.170109426843666,
+          17.798
+        ],
+        [
+          6.578072918936719,
+          55.61827085498118,
+          17.798
+        ],
+        [
+          6.429076674239159,
+          54.88117919238688,
+          17.798
+        ],
+        [
+          4.030588245557983,
+          55.36601138756632,
+          17.798
+        ],
+        [
+          3.8867434667675185,
+          54.65440427713618,
+          17.798
+        ],
+        [
+          3.8262137423591343,
+          54.35496078920725,
+          17.96042857142857
+        ],
+        [
+          3.7638017515616182,
+          54.04620563798756,
+          18.122857142857143
+        ],
+        [
+          3.701389760764103,
+          53.73745048676788,
+          18.285285714285713
+        ],
+        [
+          3.638977769966587,
+          53.42869533554819,
+          18.447714285714284
+        ],
+        [
+          3.576565779169072,
+          53.119940184328506,
+          18.610142857142854
+        ],
+        [
+          3.5141537883715563,
+          52.81118503310882,
+          18.77257142857143
+        ],
+        [
+          3.448868864664314,
+          52.4882173431822,
+          18.935
+        ],
+        [
+          2.585998325225646,
+          48.21955485568464,
+          18.935
+        ],
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "north.lower",
+      "level": "B1",
+      "room_id": "B1-H",
+      "clearance_m": 0.256,
+      "points": [
+        [
+          6.429076674239159,
+          54.88117919238688,
+          17.798
+        ],
+        [
+          6.288996428226957,
+          54.188195408538256,
+          17.798
+        ],
+        [
+          6.228657216610995,
+          53.889694396650896,
+          17.63135714285714
+        ],
+        [
+          6.17415531695485,
+          53.62007085067737,
+          17.464714285714283
+        ],
+        [
+          6.119653417298704,
+          53.35044730470384,
+          17.298071428571426
+        ],
+        [
+          6.065151517642558,
+          53.08082375873032,
+          17.13142857142857
+        ],
+        [
+          6.010649617986413,
+          52.81120021275679,
+          16.964785714285714
+        ],
+        [
+          5.956147718330268,
+          52.54157666678326,
+          16.798142857142857
+        ],
+        [
+          5.9016458186741225,
+          52.271953120809734,
+          16.6315
+        ],
+        [
+          5.847143919017976,
+          52.0023295748362,
+          16.46485714285714
+        ],
+        [
+          5.792642019361831,
+          51.73270602886268,
+          16.298214285714284
+        ],
+        [
+          5.738140119705686,
+          51.46308248288915,
+          16.131571428571426
+        ],
+        [
+          5.683638220049541,
+          51.193458936915626,
+          15.96492857142857
+        ],
+        [
+          5.629136320393394,
+          50.923835390942095,
+          15.798285714285713
+        ],
+        [
+          5.574634420737249,
+          50.65421184496857,
+          15.631642857142857
+        ],
+        [
+          5.521229874765456,
+          50.39001696099451,
+          15.465
+        ],
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "east.door",
+      "level": "L1",
+      "room_id": "L1-H",
+      "clearance_m": 0.271,
+      "points": [
+        [
+          33.72420036950173,
+          41.92525605042917,
+          18.123
+        ],
+        [
+          33.400742592033495,
+          41.99064004078847,
+          18.2854
+        ],
+        [
+          33.077284814565246,
+          42.05602403114777,
+          18.4478
+        ],
+        [
+          32.75382703709701,
+          42.12140802150707,
+          18.6102
+        ],
+        [
+          32.43036925962876,
+          42.18679201186637,
+          18.7726
+        ],
+        [
+          31.540370284049484,
+          42.366697052006515,
+          18.935
+        ],
+        [
+          30.658212709136098,
+          42.545017025713705,
+          18.935
+        ],
+        [
+          29.9211210465418,
+          42.69401327041126,
+          18.935
+        ],
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "west.door",
+      "level": "L1",
+      "room_id": "L1-H",
+      "clearance_m": 0.271,
+      "points": [
+        [
+          -24.465853797034985,
+          53.687835916067606,
+          17.587
+        ],
+        [
+          -24.161999521231486,
+          53.626414591790684,
+          17.755499999999998
+        ],
+        [
+          -23.858145245427988,
+          53.56499326751376,
+          17.924
+        ],
+        [
+          -23.554290969624486,
+          53.50357194323684,
+          18.0925
+        ],
+        [
+          -23.250436693820983,
+          53.44215061895992,
+          18.261
+        ],
+        [
+          -22.94658241801749,
+          53.38072929468301,
+          18.429499999999997
+        ],
+        [
+          -22.642728142213986,
+          53.319307970406086,
+          18.598
+        ],
+        [
+          -22.338873866410484,
+          53.257886646129165,
+          18.7665
+        ],
+        [
+          -21.515036708949705,
+          53.09135560401706,
+          18.935
+        ],
+        [
+          -20.689239201322454,
+          52.92442829529672,
+          18.935
+        ],
+        [
+          -19.952147538728155,
+          52.775432050599164,
+          18.935
+        ],
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "southern.window.0",
+      "level": "L2",
+      "room_id": "L2-H",
+      "clearance_m": 0.245,
+      "points": [
+        [
+          4.942680626737692,
+          47.52790571794218,
+          18.935
+        ],
+        [
+          4.689069997465248,
+          46.2732816113987,
+          18.935
+        ],
+        [
+          4.6201196076318025,
+          45.93218068243219,
+          19.092692307692307
+        ],
+        [
+          4.558302016746644,
+          45.62636605646222,
+          19.250384615384615
+        ],
+        [
+          4.496484425861485,
+          45.320551430492245,
+          19.408076923076923
+        ],
+        [
+          4.434666834976327,
+          45.01473680452227,
+          19.56576923076923
+        ],
+        [
+          4.372849244091169,
+          44.70892217855229,
+          19.72346153846154
+        ],
+        [
+          4.311031653206011,
+          44.40310755258232,
+          19.881153846153847
+        ],
+        [
+          4.249214062320853,
+          44.09729292661235,
+          20.03884615384615
+        ],
+        [
+          4.187396471435695,
+          43.791478300642375,
+          20.19653846153846
+        ],
+        [
+          4.1255788805505365,
+          43.485663674672395,
+          20.354230769230767
+        ],
+        [
+          4.063761289665377,
+          43.17984904870242,
+          20.511923076923075
+        ],
+        [
+          4.001943698780219,
+          42.87403442273245,
+          20.669615384615383
+        ],
+        [
+          3.940126107895061,
+          42.56821979676248,
+          20.82730769230769
+        ],
+        [
+          3.8608727862474224,
+          42.176149763467635,
+          20.985
+        ],
+        [
+          3.687506145143212,
+          41.31849656563518,
+          20.985
+        ],
+        [
+          6.181071556898386,
+          40.814445439956195,
+          20.985
+        ],
+        [
+          6.358400864084978,
+          41.6917021394534,
+          20.985
+        ],
+        [
+          6.433691519650235,
+          42.06416867108349,
+          21.142692307692307
+        ],
+        [
+          6.4955091105353935,
+          42.369983297053466,
+          21.300384615384615
+        ],
+        [
+          6.557326701420552,
+          42.67579792302344,
+          21.458076923076923
+        ],
+        [
+          6.619144292305711,
+          42.98161254899341,
+          21.615769230769228
+        ],
+        [
+          6.680961883190869,
+          43.28742717496339,
+          21.773461538461536
+        ],
+        [
+          6.742779474076027,
+          43.59324180093336,
+          21.931153846153844
+        ],
+        [
+          6.804597064961185,
+          43.899056426903336,
+          22.088846153846152
+        ],
+        [
+          6.866414655846343,
+          44.20487105287331,
+          22.24653846153846
+        ],
+        [
+          6.928232246731501,
+          44.51068567884329,
+          22.404230769230768
+        ],
+        [
+          6.99004983761666,
+          44.81650030481326,
+          22.561923076923073
+        ],
+        [
+          7.051867428501819,
+          45.12231493078323,
+          22.71961538461538
+        ],
+        [
+          7.113685019386977,
+          45.428129556753206,
+          22.87730769230769
+        ],
+        [
+          7.1939290075552105,
+          45.82510046546423,
+          23.034999999999997
+        ],
+        [
+          7.44199190431232,
+          47.05227966967708,
+          23.034999999999997
+        ],
+        [
+          4.948426492557146,
+          47.55633079535606,
+          23.034999999999997
+        ]
+      ]
+    },
+    {
+      "id": "southern.window.1",
+      "level": "L3",
+      "room_id": "L3-H",
+      "clearance_m": 0.245,
+      "points": [
+        [
+          4.942680626737692,
+          47.52790571794218,
+          23.034999999999997
+        ],
+        [
+          4.689069997465248,
+          46.2732816113987,
+          23.034999999999997
+        ],
+        [
+          4.6201196076318025,
+          45.93218068243219,
+          23.192692307692305
+        ],
+        [
+          4.558302016746644,
+          45.62636605646222,
+          23.350384615384613
+        ],
+        [
+          4.496484425861485,
+          45.320551430492245,
+          23.50807692307692
+        ],
+        [
+          4.434666834976327,
+          45.01473680452227,
+          23.66576923076923
+        ],
+        [
+          4.372849244091169,
+          44.70892217855229,
+          23.823461538461537
+        ],
+        [
+          4.311031653206011,
+          44.40310755258232,
+          23.981153846153845
+        ],
+        [
+          4.249214062320853,
+          44.09729292661235,
+          24.13884615384615
+        ],
+        [
+          4.187396471435695,
+          43.791478300642375,
+          24.296538461538457
+        ],
+        [
+          4.1255788805505365,
+          43.485663674672395,
+          24.454230769230765
+        ],
+        [
+          4.063761289665377,
+          43.17984904870242,
+          24.611923076923073
+        ],
+        [
+          4.001943698780219,
+          42.87403442273245,
+          24.76961538461538
+        ],
+        [
+          3.940126107895061,
+          42.56821979676248,
+          24.92730769230769
+        ],
+        [
+          3.8608727862474224,
+          42.176149763467635,
+          25.084999999999997
+        ],
+        [
+          3.687506145143212,
+          41.31849656563518,
+          25.084999999999997
+        ],
+        [
+          6.181071556898386,
+          40.814445439956195,
+          25.084999999999997
+        ],
+        [
+          6.358400864084978,
+          41.6917021394534,
+          25.084999999999997
+        ],
+        [
+          6.433691519650235,
+          42.06416867108349,
+          25.242692307692305
+        ],
+        [
+          6.4955091105353935,
+          42.369983297053466,
+          25.400384615384613
+        ],
+        [
+          6.557326701420552,
+          42.67579792302344,
+          25.55807692307692
+        ],
+        [
+          6.619144292305711,
+          42.98161254899341,
+          25.71576923076923
+        ],
+        [
+          6.680961883190869,
+          43.28742717496339,
+          25.873461538461537
+        ],
+        [
+          6.742779474076027,
+          43.59324180093336,
+          26.031153846153845
+        ],
+        [
+          6.804597064961185,
+          43.899056426903336,
+          26.18884615384615
+        ],
+        [
+          6.866414655846343,
+          44.20487105287331,
+          26.346538461538458
+        ],
+        [
+          6.928232246731501,
+          44.51068567884329,
+          26.504230769230766
+        ],
+        [
+          6.99004983761666,
+          44.81650030481326,
+          26.661923076923074
+        ],
+        [
+          7.051867428501819,
+          45.12231493078323,
+          26.819615384615382
+        ],
+        [
+          7.113685019386977,
+          45.428129556753206,
+          26.97730769230769
+        ],
+        [
+          7.1939290075552105,
+          45.82510046546423,
+          27.134999999999998
+        ],
+        [
+          7.44199190431232,
+          47.05227966967708,
+          27.134999999999998
+        ],
+        [
+          4.948426492557146,
+          47.55633079535606,
+          27.134999999999998
+        ]
+      ]
+    },
+    {
+      "id": "southern.window.2",
+      "level": "ATT",
+      "room_id": "ATT-H",
+      "clearance_m": 0.245,
+      "points": [
+        [
+          4.942680626737692,
+          47.52790571794218,
+          27.134999999999998
+        ],
+        [
+          4.689069997465248,
+          46.2732816113987,
+          27.134999999999998
+        ],
+        [
+          4.6201196076318025,
+          45.93218068243219,
+          27.292692307692306
+        ],
+        [
+          4.558302016746644,
+          45.62636605646222,
+          27.450384615384614
+        ],
+        [
+          4.496484425861485,
+          45.320551430492245,
+          27.608076923076922
+        ],
+        [
+          4.434666834976327,
+          45.01473680452227,
+          27.76576923076923
+        ],
+        [
+          4.372849244091169,
+          44.70892217855229,
+          27.923461538461538
+        ],
+        [
+          4.311031653206011,
+          44.40310755258232,
+          28.081153846153846
+        ],
+        [
+          4.249214062320853,
+          44.09729292661235,
+          28.23884615384615
+        ],
+        [
+          4.187396471435695,
+          43.791478300642375,
+          28.39653846153846
+        ],
+        [
+          4.1255788805505365,
+          43.485663674672395,
+          28.554230769230767
+        ],
+        [
+          4.063761289665377,
+          43.17984904870242,
+          28.711923076923075
+        ],
+        [
+          4.001943698780219,
+          42.87403442273245,
+          28.869615384615383
+        ],
+        [
+          3.940126107895061,
+          42.56821979676248,
+          29.02730769230769
+        ],
+        [
+          3.8608727862474224,
+          42.176149763467635,
+          29.185
+        ],
+        [
+          3.687506145143212,
+          41.31849656563518,
+          29.185
+        ],
+        [
+          6.181071556898386,
+          40.814445439956195,
+          29.185
+        ],
+        [
+          6.358400864084978,
+          41.6917021394534,
+          29.185
+        ],
+        [
+          6.433691519650235,
+          42.06416867108349,
+          29.342692307692307
+        ],
+        [
+          6.4955091105353935,
+          42.369983297053466,
+          29.500384615384615
+        ],
+        [
+          6.557326701420552,
+          42.67579792302344,
+          29.658076923076923
+        ],
+        [
+          6.619144292305711,
+          42.98161254899341,
+          29.81576923076923
+        ],
+        [
+          6.680961883190869,
+          43.28742717496339,
+          29.97346153846154
+        ],
+        [
+          6.742779474076027,
+          43.59324180093336,
+          30.131153846153847
+        ],
+        [
+          6.804597064961185,
+          43.899056426903336,
+          30.28884615384615
+        ],
+        [
+          6.866414655846343,
+          44.20487105287331,
+          30.44653846153846
+        ],
+        [
+          6.928232246731501,
+          44.51068567884329,
+          30.604230769230767
+        ],
+        [
+          6.99004983761666,
+          44.81650030481326,
+          30.761923076923075
+        ],
+        [
+          7.051867428501819,
+          45.12231493078323,
+          30.919615384615383
+        ],
+        [
+          7.113685019386977,
+          45.428129556753206,
+          31.07730769230769
+        ],
+        [
+          7.1939290075552105,
+          45.82510046546423,
+          31.235
+        ],
+        [
+          7.44199190431232,
+          47.05227966967708,
+          31.235
+        ],
+        [
+          4.948426492557146,
+          47.55633079535606,
+          31.235
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-01",
+      "level": "B1",
+      "room_id": "B1-01",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          -16.167691542349722,
+          52.01043936339533,
+          15.465
+        ],
+        [
+          -15.980059303348938,
+          52.93866516722086,
+          15.465
+        ],
+        [
+          -15.761122002297334,
+          54.02175863419785,
+          15.465
+        ],
+        [
+          -15.635901754094066,
+          54.64122928680369,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-02",
+      "level": "B1",
+      "room_id": "B1-02",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          -10.737521581216209,
+          50.91278085857553,
+          15.465
+        ],
+        [
+          -10.549889342215424,
+          51.841006662401064,
+          15.465
+        ],
+        [
+          -10.33095204116382,
+          52.924100129378054,
+          15.465
+        ],
+        [
+          -10.205731792960552,
+          53.543570781983895,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-03",
+      "level": "B1",
+      "room_id": "B1-03",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          -1.4964308964568618,
+          49.04478006734068,
+          15.465
+        ],
+        [
+          -1.3087986574560768,
+          49.973005871166215,
+          15.465
+        ],
+        [
+          -1.0898613564044746,
+          51.056099338143206,
+          15.465
+        ],
+        [
+          -0.9646411082012052,
+          51.67556999074905,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-04",
+      "level": "B1",
+      "room_id": "B1-04",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          10.196077671478465,
+          46.681247882503975,
+          15.465
+        ],
+        [
+          10.383709910479249,
+          47.60947368632951,
+          15.465
+        ],
+        [
+          10.602647211530853,
+          48.6925671533065,
+          15.465
+        ],
+        [
+          10.72786745973412,
+          49.31203780591234,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-05",
+      "level": "B1",
+      "room_id": "B1-05",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          15.692899538272103,
+          45.57011631300408,
+          15.465
+        ],
+        [
+          15.880531777272887,
+          46.49834211682961,
+          15.465
+        ],
+        [
+          16.09946907832449,
+          47.5814355838066,
+          15.465
+        ],
+        [
+          16.22468932652776,
+          48.20090623641244,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-06",
+      "level": "B1",
+      "room_id": "B1-06",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          24.90850567086729,
+          43.70726698767633,
+          15.465
+        ],
+        [
+          25.096137909868073,
+          44.63549279150186,
+          15.465
+        ],
+        [
+          25.315075210919677,
+          45.71858625847885,
+          15.465
+        ],
+        [
+          25.440295459122947,
+          46.33805691108469,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-07",
+      "level": "B1",
+      "room_id": "B1-07",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          -10.808094187209278,
+          50.927046456472105,
+          15.465
+        ],
+        [
+          -11.027824021477356,
+          49.84003228916217,
+          15.465
+        ],
+        [
+          -11.24676132252896,
+          48.75693882218518,
+          15.465
+        ],
+        [
+          -11.371981570732228,
+          48.13746816957933,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-08",
+      "level": "B1",
+      "room_id": "B1-08",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          -2.7784999053309836,
+          49.303938429128465,
+          15.465
+        ],
+        [
+          -2.9982297395990622,
+          48.21692426181853,
+          15.465
+        ],
+        [
+          -3.2171670406506645,
+          47.13383079484153,
+          15.465
+        ],
+        [
+          -3.342387288853934,
+          46.51436014223569,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-09",
+      "level": "B1",
+      "room_id": "B1-09",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          0.9040178823907885,
+          48.55955160555301,
+          15.465
+        ],
+        [
+          0.6842880481227098,
+          47.47253743824307,
+          15.465
+        ],
+        [
+          0.4653507470711076,
+          46.389443971266076,
+          15.465
+        ],
+        [
+          0.3401304988678382,
+          45.769973318660234,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-10",
+      "level": "B1",
+      "room_id": "B1-10",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          13.942306839610648,
+          45.92398239416079,
+          15.465
+        ],
+        [
+          13.72257700534257,
+          44.83696822685085,
+          15.465
+        ],
+        [
+          13.503639704290967,
+          43.75387475987385,
+          15.465
+        ],
+        [
+          13.378419456087698,
+          43.13440410726801,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.B1-11",
+      "level": "B1",
+      "room_id": "B1-11",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          15.465
+        ],
+        [
+          25.907304080685886,
+          43.50536915077897,
+          15.465
+        ],
+        [
+          25.687574246417807,
+          42.41835498346903,
+          15.465
+        ],
+        [
+          25.468636945366207,
+          41.33526151649204,
+          15.465
+        ],
+        [
+          25.343416697162937,
+          40.71579086388619,
+          15.465
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-101",
+      "level": "L1",
+      "room_id": "L1-101",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          -14.044632312058173,
+          51.581282626673364,
+          18.935
+        ],
+        [
+          -13.857000073057389,
+          52.5095084304989,
+          18.935
+        ],
+        [
+          -13.638062772005785,
+          53.59260189747589,
+          18.935
+        ],
+        [
+          -13.512842523802517,
+          54.21207255008173,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-102",
+      "level": "L1",
+      "room_id": "L1-102",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          -8.885970848981334,
+          50.538507047094555,
+          18.935
+        ],
+        [
+          -8.69833860998055,
+          51.46673285092009,
+          18.935
+        ],
+        [
+          -8.479401308928946,
+          52.54982631789708,
+          18.935
+        ],
+        [
+          -8.354181060725677,
+          53.16929697050292,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-103",
+      "level": "L1",
+      "room_id": "L1-103",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          -0.15555138258851287,
+          48.77373370730576,
+          18.935
+        ],
+        [
+          0.03208085641227207,
+          49.70195951113129,
+          18.935
+        ],
+        [
+          0.25101815746387435,
+          50.78505297810828,
+          18.935
+        ],
+        [
+          0.3762384056671437,
+          51.404523630714124,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-104",
+      "level": "L1",
+      "room_id": "L1-104",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          10.092179112655334,
+          46.7022500127406,
+          18.935
+        ],
+        [
+          10.279811351656118,
+          47.63047581656613,
+          18.935
+        ],
+        [
+          10.498748652707722,
+          48.71356928354312,
+          18.935
+        ],
+        [
+          10.62396890091099,
+          49.333039936148964,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-105",
+      "level": "L1",
+      "room_id": "L1-105",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          15.665454635941465,
+          45.57566404551941,
+          18.935
+        ],
+        [
+          15.85308687494225,
+          46.503889849344944,
+          18.935
+        ],
+        [
+          16.072024175993853,
+          47.586983316321934,
+          18.935
+        ],
+        [
+          16.197244424197123,
+          48.206453968927775,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-106",
+      "level": "L1",
+      "room_id": "L1-106",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          23.895004634800127,
+          43.91213682413547,
+          18.935
+        ],
+        [
+          24.08263687380091,
+          44.84036262796101,
+          18.935
+        ],
+        [
+          24.301574174852515,
+          45.923456094938,
+          18.935
+        ],
+        [
+          24.426794423055785,
+          46.54292674754384,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-107",
+      "level": "L1",
+      "room_id": "L1-107",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          -18.48188491387251,
+          52.47823209442052,
+          18.935
+        ],
+        [
+          -18.70161474814059,
+          51.39121792711058,
+          18.935
+        ],
+        [
+          -18.92055204919219,
+          50.308124460133584,
+          18.935
+        ],
+        [
+          -19.04577229739546,
+          49.68865380752774,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-108",
+      "level": "L1",
+      "room_id": "L1-108",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          -0.3300225474047158,
+          48.80900143543896,
+          18.935
+        ],
+        [
+          -0.5497523816727945,
+          47.72198726812902,
+          18.935
+        ],
+        [
+          -0.7686896827243968,
+          46.63889380115202,
+          18.935
+        ],
+        [
+          -0.8939099309276661,
+          46.01942314854618,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-109",
+      "level": "L1",
+      "room_id": "L1-109",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          10.132366291068053,
+          46.694126547271715,
+          18.935
+        ],
+        [
+          9.912636456799975,
+          45.60711237996178,
+          18.935
+        ],
+        [
+          9.693699155748371,
+          44.524018912984786,
+          18.935
+        ],
+        [
+          9.568478907545103,
+          43.90454826037894,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-110",
+      "level": "L1",
+      "room_id": "L1-110",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          24.111623328195527,
+          43.868349363925155,
+          18.935
+        ],
+        [
+          23.891893493927448,
+          42.78133519661522,
+          18.935
+        ],
+        [
+          23.672956192875848,
+          41.69824172963823,
+          18.935
+        ],
+        [
+          23.547735944672578,
+          41.07877107703238,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-201",
+      "level": "L2",
+      "room_id": "L2-201",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          -13.80841011699803,
+          51.53353250038066,
+          23.035
+        ],
+        [
+          -13.620777877997245,
+          52.46175830420619,
+          23.035
+        ],
+        [
+          -13.401840576945641,
+          53.54485177118318,
+          23.035
+        ],
+        [
+          -13.276620328742373,
+          54.164322423789024,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-202",
+      "level": "L2",
+      "room_id": "L2-202",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          -10.721838779884417,
+          50.909610725709626,
+          23.035
+        ],
+        [
+          -10.534206540883632,
+          51.83783652953516,
+          23.035
+        ],
+        [
+          -10.315269239832029,
+          52.92092999651215,
+          23.035
+        ],
+        [
+          -10.19004899162876,
+          53.54040064911799,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-203",
+      "level": "L2",
+      "room_id": "L2-203",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          0.0061775061456081914,
+          48.741041712126105,
+          23.035
+        ],
+        [
+          0.19380974514639313,
+          49.66926751595164,
+          23.035
+        ],
+        [
+          0.4127470461979954,
+          50.75236098292863,
+          23.035
+        ],
+        [
+          0.5379672944012648,
+          51.37183163553447,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-204",
+      "level": "L2",
+      "room_id": "L2-204",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          2.787914392372488,
+          48.17873939503611,
+          23.035
+        ],
+        [
+          2.975546631373273,
+          49.106965198861644,
+          23.035
+        ],
+        [
+          3.194483932424875,
+          50.190058665838635,
+          23.035
+        ],
+        [
+          3.3197041806281447,
+          50.809529318444476,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-205",
+      "level": "L2",
+      "room_id": "L2-205",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          10.304877105717782,
+          46.65925508574676,
+          23.035
+        ],
+        [
+          10.492509344718567,
+          47.58748088957229,
+          23.035
+        ],
+        [
+          10.71144664577017,
+          48.67057435654928,
+          23.035
+        ],
+        [
+          10.836666893973439,
+          49.29004500915512,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-206",
+      "level": "L2",
+      "room_id": "L2-206",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          18.33349121251284,
+          45.03634519170723,
+          23.035
+        ],
+        [
+          18.521123451513624,
+          45.96457099553276,
+          23.035
+        ],
+        [
+          18.740060752565228,
+          47.04766446250975,
+          23.035
+        ],
+        [
+          18.865281000768498,
+          47.66713511511559,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-207",
+      "level": "L2",
+      "room_id": "L2-207",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          28.694922017412193,
+          42.941878033864256,
+          23.035
+        ],
+        [
+          28.882554256412977,
+          43.87010383768979,
+          23.035
+        ],
+        [
+          29.10149155746458,
+          44.95319730466678,
+          23.035
+        ],
+        [
+          29.22671180566785,
+          45.57266795727262,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-208",
+      "level": "L2",
+      "room_id": "L2-208",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          -8.245916519627508,
+          50.40912599950479,
+          23.035
+        ],
+        [
+          -8.465646353895586,
+          49.32211183219485,
+          23.035
+        ],
+        [
+          -8.68458365494719,
+          48.23901836521786,
+          23.035
+        ],
+        [
+          -8.809803903150458,
+          47.61954771261201,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-209",
+      "level": "L2",
+      "room_id": "L2-209",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          -0.04185107293301016,
+          48.75075024402794,
+          23.035
+        ],
+        [
+          -0.26158090720108884,
+          47.663736076718,
+          23.035
+        ],
+        [
+          -0.4805182082526911,
+          46.580642609741005,
+          23.035
+        ],
+        [
+          -0.6057384564559605,
+          45.961171957135164,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-210",
+      "level": "L2",
+      "room_id": "L2-210",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          9.95495460100214,
+          46.72998867531727,
+          23.035
+        ],
+        [
+          9.735224766734062,
+          45.642974508007335,
+          23.035
+        ],
+        [
+          9.516287465682458,
+          44.55988104103034,
+          23.035
+        ],
+        [
+          9.39106721747919,
+          43.940410388424496,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L2-211",
+      "level": "L2",
+      "room_id": "L2-211",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          23.035
+        ],
+        [
+          20.991726038251848,
+          44.49900767093624,
+          23.035
+        ],
+        [
+          20.77199620398377,
+          43.4119935036263,
+          23.035
+        ],
+        [
+          20.553058902932168,
+          42.3289000366493,
+          23.035
+        ],
+        [
+          20.427838654728898,
+          41.70942938404346,
+          23.035
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-301",
+      "level": "L3",
+      "room_id": "L3-301",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          -13.985821807063946,
+          51.56939462842622,
+          27.135
+        ],
+        [
+          -13.798189568063162,
+          52.49762043225175,
+          27.135
+        ],
+        [
+          -13.579252267011558,
+          53.58071389922874,
+          27.135
+        ],
+        [
+          -13.45403201880829,
+          54.20018455183458,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-302",
+      "level": "L3",
+      "room_id": "L3-302",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          -8.376279805698044,
+          50.43547772895263,
+          27.135
+        ],
+        [
+          -8.18864756669726,
+          51.36370353277816,
+          27.135
+        ],
+        [
+          -7.969710265645657,
+          52.44679699975515,
+          27.135
+        ],
+        [
+          -7.8444900174423875,
+          53.06626765236099,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-303",
+      "level": "L3",
+      "room_id": "L3-303",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          0.06400783605659655,
+          48.72935184718308,
+          27.135
+        ],
+        [
+          0.2516400750573815,
+          49.657577651008616,
+          27.135
+        ],
+        [
+          0.47057737610898376,
+          50.740671117985606,
+          27.135
+        ],
+        [
+          0.5957976243122531,
+          51.36014177059145,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-304",
+      "level": "L3",
+      "room_id": "L3-304",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          7.063438105452704,
+          47.31448192246861,
+          27.135
+        ],
+        [
+          7.251070344453489,
+          48.24270772629414,
+          27.135
+        ],
+        [
+          7.470007645505091,
+          49.32580119327113,
+          27.135
+        ],
+        [
+          7.59522789370836,
+          49.945271845876974,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-305",
+      "level": "L3",
+      "room_id": "L3-305",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          9.99514177941486,
+          46.72186520984839,
+          27.135
+        ],
+        [
+          10.182774018415644,
+          47.65009101367392,
+          27.135
+        ],
+        [
+          10.401711319467248,
+          48.73318448065091,
+          27.135
+        ],
+        [
+          10.526931567670516,
+          49.352655133256754,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-306",
+      "level": "L3",
+      "room_id": "L3-306",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          15.664474460858228,
+          45.57586217882353,
+          27.135
+        ],
+        [
+          15.852106699859013,
+          46.50408798264906,
+          27.135
+        ],
+        [
+          16.071044000910614,
+          47.58718144962605,
+          27.135
+        ],
+        [
+          16.196264249113884,
+          48.20665210223189,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-307",
+      "level": "L3",
+      "room_id": "L3-307",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          23.72445417031687,
+          43.946612019052196,
+          27.135
+        ],
+        [
+          23.912086409317656,
+          44.87483782287773,
+          27.135
+        ],
+        [
+          24.13102371036926,
+          45.95793128985472,
+          27.135
+        ],
+        [
+          24.25624395857253,
+          46.57740194246056,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-308",
+      "level": "L3",
+      "room_id": "L3-308",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          29.104635202205298,
+          42.85905831274247,
+          27.135
+        ],
+        [
+          29.292267441206082,
+          43.787284116568,
+          27.135
+        ],
+        [
+          29.511204742257686,
+          44.87037758354499,
+          27.135
+        ],
+        [
+          29.636424990460956,
+          45.489848236150834,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-309",
+      "level": "L3",
+      "room_id": "L3-309",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          -11.413842388649805,
+          51.049492838417706,
+          27.135
+        ],
+        [
+          -11.633572222917882,
+          49.96247867110777,
+          27.135
+        ],
+        [
+          -11.852509523969486,
+          48.87938520413077,
+          27.135
+        ],
+        [
+          -11.977729772172754,
+          48.25991455152493,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-310",
+      "level": "L3",
+      "room_id": "L3-310",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          -2.6804823970072746,
+          49.28412509871655,
+          27.135
+        ],
+        [
+          -2.9002122312753533,
+          48.19711093140661,
+          27.135
+        ],
+        [
+          -3.1191495323269556,
+          47.11401746442962,
+          27.135
+        ],
+        [
+          -3.244369780530225,
+          46.494546811823774,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-311",
+      "level": "L3",
+      "room_id": "L3-311",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          0.27572565403580906,
+          48.68655505349336,
+          27.135
+        ],
+        [
+          0.05599581976773041,
+          47.59954088618342,
+          27.135
+        ],
+        [
+          -0.16294148128387187,
+          46.51644741920643,
+          27.135
+        ],
+        [
+          -0.28816172948714125,
+          45.89697676660058,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-312",
+      "level": "L3",
+      "room_id": "L3-312",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          9.952014075752427,
+          46.73058307522963,
+          27.135
+        ],
+        [
+          9.732284241484349,
+          45.64356890791969,
+          27.135
+        ],
+        [
+          9.513346940432745,
+          44.560475440942696,
+          27.135
+        ],
+        [
+          9.388126692229477,
+          43.941004788336855,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.L3-313",
+      "level": "L3",
+      "room_id": "L3-313",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          27.135
+        ],
+        [
+          24.882040943619884,
+          43.71261658688754,
+          27.135
+        ],
+        [
+          24.662311109351805,
+          42.6256024195776,
+          27.135
+        ],
+        [
+          24.443373808300205,
+          41.54250895260061,
+          27.135
+        ],
+        [
+          24.318153560096935,
+          40.923038299994765,
+          27.135
+        ]
+      ]
+    },
+    {
+      "id": "access.ATT-41",
+      "level": "ATT",
+      "room_id": "ATT-41",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          31.235
+        ],
+        [
+          -10.997267978274039,
+          50.96528618416709,
+          31.235
+        ],
+        [
+          -11.216997812542116,
+          49.87827201685715,
+          31.235
+        ],
+        [
+          -11.43593511359372,
+          48.79517854988016,
+          31.235
+        ],
+        [
+          -11.561155361796988,
+          48.175707897274314,
+          31.235
+        ]
+      ]
+    },
+    {
+      "id": "access.ATT-42",
+      "level": "ATT",
+      "room_id": "ATT-42",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          31.235
+        ],
+        [
+          -2.7843809558304065,
+          49.305127228953175,
+          31.235
+        ],
+        [
+          -3.004110790098485,
+          48.21811306164324,
+          31.235
+        ],
+        [
+          -3.2230480911500874,
+          47.13501959466625,
+          31.235
+        ],
+        [
+          -3.348268339353357,
+          46.5155489420604,
+          31.235
+        ]
+      ]
+    },
+    {
+      "id": "access.ATT-43",
+      "level": "ATT",
+      "room_id": "ATT-43",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          31.235
+        ],
+        [
+          12.651416254987392,
+          46.18492395568563,
+          31.235
+        ],
+        [
+          12.431686420719315,
+          45.097909788375695,
+          31.235
+        ],
+        [
+          12.212749119667711,
+          44.0148163213987,
+          31.235
+        ],
+        [
+          12.087528871464443,
+          43.39534566879286,
+          31.235
+        ]
+      ]
+    },
+    {
+      "id": "access.ATT-44",
+      "level": "ATT",
+      "room_id": "ATT-44",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          31.235
+        ],
+        [
+          20.846660125932758,
+          44.52833139994586,
+          31.235
+        ],
+        [
+          20.626930291664678,
+          43.441317232635924,
+          31.235
+        ],
+        [
+          20.407992990613078,
+          42.358223765658934,
+          31.235
+        ],
+        [
+          20.282772742409808,
+          41.738753113053086,
+          31.235
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-UW",
+      "level": "L1",
+      "room_id": "L1-UW",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          2.494842042484596,
+          48.23798125296772,
+          18.935
+        ],
+        [
+          2.256091411021084,
+          47.05687027766702,
+          18.935
+        ],
+        [
+          2.0371541099694817,
+          45.973776810690026,
+          18.935
+        ],
+        [
+          1.9119338617662125,
+          45.354306158084185,
+          18.935
+        ]
+      ]
+    },
+    {
+      "id": "access.L1-UE",
+      "level": "L1",
+      "room_id": "L1-UE",
+      "clearance_m": 0.207,
+      "points": [
+        [
+          4.984486753906822,
+          47.73472266050521,
+          18.935
+        ],
+        [
+          7.474131465329048,
+          47.231464068042705,
+          18.935
+        ],
+        [
+          7.235380833865536,
+          46.050353092742,
+          18.935
+        ],
+        [
+          7.016443532813934,
+          44.96725962576501,
+          18.935
+        ],
+        [
+          6.891223284610664,
+          44.34778897315917,
+          18.935
+        ]
+      ]
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "first.north",
+      "xyz": [
+        6.926919623055744,
+        57.34403245153396,
+        17.378
+      ]
+    },
+    {
+      "id": "door.north",
+      "xyz": [
+        6.578072918936719,
+        55.61827085498118,
+        17.798
+      ]
+    },
+    {
+      "id": "first.east",
+      "xyz": [
+        33.72420036950173,
+        41.92525605042917,
+        18.123
+      ]
+    },
+    {
+      "id": "door.east",
+      "xyz": [
+        30.658212709136098,
+        42.545017025713705,
+        18.935
+      ]
+    },
+    {
+      "id": "first.west",
+      "xyz": [
+        -24.465853797034985,
+        53.687835916067606,
+        17.587
+      ]
+    },
+    {
+      "id": "door.west",
+      "xyz": [
+        -20.689239201322454,
+        52.92442829529672,
+        18.935
+      ]
+    },
+    {
+      "id": "edge.0.0.026",
+      "xyz": [
+        -21.15962385935656,
+        44.5891183356571,
+        17.3090295801095
+      ]
+    },
+    {
+      "id": "edge.0.0.289",
+      "xyz": [
+        -7.512078119432313,
+        41.83039351515111,
+        17.21551246365176
+      ]
+    },
+    {
+      "id": "edge.0.0.707",
+      "xyz": [
+        14.0598490178673,
+        37.469828476286814,
+        17.409598434476134
+      ]
+    },
+    {
+      "id": "edge.0.0.966",
+      "xyz": [
+        27.41389915048135,
+        34.77043107127558,
+        17.751911576599436
+      ]
+    },
+    {
+      "id": "edge.1.0.026",
+      "xyz": [
+        29.338034562840377,
+        34.90234568802185,
+        17.801314060429842
+      ]
+    },
+    {
+      "id": "edge.1.0.289",
+      "xyz": [
+        30.194690921377127,
+        39.140266320636066,
+        17.805856156510547
+      ]
+    },
+    {
+      "id": "edge.1.0.707",
+      "xyz": [
+        31.553525145263006,
+        45.862485255127574,
+        17.842177175449788
+      ]
+    },
+    {
+      "id": "edge.1.0.966",
+      "xyz": [
+        32.38064162936745,
+        49.954270693513706,
+        17.88036476189396
+      ]
+    },
+    {
+      "id": "edge.2.0.026",
+      "xyz": [
+        31.128597367170205,
+        50.88032698535333,
+        17.830721167785097
+      ]
+    },
+    {
+      "id": "edge.2.0.289",
+      "xyz": [
+        17.481051627245957,
+        53.63905180585932,
+        17.466269447939546
+      ]
+    },
+    {
+      "id": "edge.2.0.707",
+      "xyz": [
+        -4.090875510053658,
+        57.99961684472361,
+        17.189130020028422
+      ]
+    },
+    {
+      "id": "edge.2.0.966",
+      "xyz": [
+        -17.444925642667705,
+        60.699014249734844,
+        17.410122876997665
+      ]
+    },
+    {
+      "id": "edge.3.0.026",
+      "xyz": [
+        -19.369061055026734,
+        60.56709963298857,
+        17.445970263865657
+      ]
+    },
+    {
+      "id": "edge.3.0.289",
+      "xyz": [
+        -20.225717413563483,
+        56.32917900037436,
+        17.415019937283773
+      ]
+    },
+    {
+      "id": "edge.3.0.707",
+      "xyz": [
+        -21.584551637449362,
+        49.60696006588285,
+        17.35014451310134
+      ]
+    },
+    {
+      "id": "edge.3.0.966",
+      "xyz": [
+        -22.411668121553813,
+        45.51517462749672,
+        17.327261761480486
+      ]
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "base.walls",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -22.467819783167272,
+        44.91809954149923,
+        14.893
+      ]
+    },
+    {
+      "component_id": "base.walls",
+      "vertex_index": 6,
+      "expected_xyz": [
+        29.26765109159596,
+        34.873445323133836,
+        15.465
+      ]
+    },
+    {
+      "component_id": "base.walls",
+      "vertex_index": 31,
+      "expected_xyz": [
+        31.95957839410166,
+        50.2346188589684,
+        15.465
+      ]
+    },
+    {
+      "component_id": "steps.north",
+      "vertex_index": 0,
+      "expected_xyz": [
+        3.560835338816047,
+        56.388352918859795,
+        17.182439654755143
+      ]
+    },
+    {
+      "component_id": "steps.north",
+      "vertex_index": 2539,
+      "expected_xyz": [
+        3.8472040077028486,
+        57.80503263916515,
+        17.378
+      ]
+    },
+    {
+      "component_id": "steps.north",
+      "vertex_index": 2819,
+      "expected_xyz": [
+        3.951957360567432,
+        58.04061457008248,
+        17.3793
+      ]
+    },
+    {
+      "component_id": "steps.east",
+      "vertex_index": 0,
+      "expected_xyz": [
+        31.049860162147237,
+        43.69012019685152,
+        17.794709798632642
+      ]
+    },
+    {
+      "component_id": "steps.east",
+      "vertex_index": 1781,
+      "expected_xyz": [
+        33.80023144571053,
+        43.13415814549333,
+        18.123
+      ]
+    },
+    {
+      "component_id": "steps.east",
+      "vertex_index": 1901,
+      "expected_xyz": [
+        33.59555337791319,
+        40.78412242479402,
+        18.1243
+      ]
+    },
+    {
+      "component_id": "steps.west",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -21.06563038991642,
+        51.85479860556816,
+        17.336413190725626
+      ]
+    },
+    {
+      "component_id": "steps.west",
+      "vertex_index": 2308,
+      "expected_xyz": [
+        -24.536430359658983,
+        52.556388635453885,
+        17.587
+      ]
+    },
+    {
+      "component_id": "steps.west",
+      "vertex_index": 2423,
+      "expected_xyz": [
+        -24.7654777900214,
+        52.65982109962434,
+        17.5883
+      ]
+    },
+    {
+      "component_id": "floor.B1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        15.254
+      ]
+    },
+    {
+      "component_id": "floor.B1",
+      "vertex_index": 7,
+      "expected_xyz": [
+        -18.901706675071292,
+        60.515756009708355,
+        15.433
+      ]
+    },
+    {
+      "component_id": "floor.B1",
+      "vertex_index": 12,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        15.465
+      ]
+    },
+    {
+      "component_id": "floor.B1",
+      "vertex_index": 15,
+      "expected_xyz": [
+        -18.901706675071292,
+        60.515756009708355,
+        15.465
+      ]
+    },
+    {
+      "component_id": "floor.gate",
+      "vertex_index": 0,
+      "expected_xyz": [
+        2.8448988767739714,
+        54.71401006797212,
+        17.637999999999998
+      ]
+    },
+    {
+      "component_id": "floor.gate",
+      "vertex_index": 7,
+      "expected_xyz": [
+        3.117926569850087,
+        56.06469133267284,
+        17.766
+      ]
+    },
+    {
+      "component_id": "floor.gate",
+      "vertex_index": 12,
+      "expected_xyz": [
+        2.8448988767739714,
+        54.71401006797212,
+        17.798
+      ]
+    },
+    {
+      "component_id": "floor.gate",
+      "vertex_index": 15,
+      "expected_xyz": [
+        3.117926569850087,
+        56.06469133267284,
+        17.798
+      ]
+    },
+    {
+      "component_id": "floor.L1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        18.718
+      ]
+    },
+    {
+      "component_id": "floor.L1",
+      "vertex_index": 7,
+      "expected_xyz": [
+        -20.09149716630647,
+        54.62980463486959,
+        18.903
+      ]
+    },
+    {
+      "component_id": "floor.L1",
+      "vertex_index": 12,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        18.935
+      ]
+    },
+    {
+      "component_id": "floor.L1",
+      "vertex_index": 95,
+      "expected_xyz": [
+        4.129810201494783,
+        50.78452461977356,
+        18.935
+      ]
+    },
+    {
+      "component_id": "floor.L2",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        22.818
+      ]
+    },
+    {
+      "component_id": "floor.L2",
+      "vertex_index": 7,
+      "expected_xyz": [
+        -18.901706675071292,
+        60.515756009708355,
+        23.003
+      ]
+    },
+    {
+      "component_id": "floor.L2",
+      "vertex_index": 12,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        23.035
+      ]
+    },
+    {
+      "component_id": "floor.L2",
+      "vertex_index": 47,
+      "expected_xyz": [
+        3.1218472701830358,
+        56.06389879945636,
+        23.035
+      ]
+    },
+    {
+      "component_id": "floor.L3",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        26.918000000000003
+      ]
+    },
+    {
+      "component_id": "floor.L3",
+      "vertex_index": 7,
+      "expected_xyz": [
+        -18.901706675071292,
+        60.515756009708355,
+        27.103
+      ]
+    },
+    {
+      "component_id": "floor.L3",
+      "vertex_index": 12,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        27.135
+      ]
+    },
+    {
+      "component_id": "floor.L3",
+      "vertex_index": 47,
+      "expected_xyz": [
+        3.1218472701830358,
+        56.06389879945636,
+        27.135
+      ]
+    },
+    {
+      "component_id": "floor.ATT",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        31.018
+      ]
+    },
+    {
+      "component_id": "floor.ATT",
+      "vertex_index": 7,
+      "expected_xyz": [
+        -18.901706675071292,
+        60.515756009708355,
+        31.203
+      ]
+    },
+    {
+      "component_id": "floor.ATT",
+      "vertex_index": 12,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        31.235
+      ]
+    },
+    {
+      "component_id": "floor.ATT",
+      "vertex_index": 47,
+      "expected_xyz": [
+        3.1218472701830358,
+        56.06389879945636,
+        31.235
+      ]
+    },
+    {
+      "component_id": "skin.N",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -19.298677583782315,
+        60.59599999787659,
+        15.465
+      ]
+    },
+    {
+      "component_id": "skin.N",
+      "vertex_index": 2551,
+      "expected_xyz": [
+        -19.21843359561408,
+        60.992970906587615,
+        31.384
+      ]
+    },
+    {
+      "component_id": "threshold.N.entry.0",
+      "vertex_index": 4,
+      "expected_xyz": [
+        3.7305359968732725,
+        55.9408580175984,
+        17.798
+      ]
+    },
+    {
+      "component_id": "jamb.N.entry.0",
+      "vertex_index": 7,
+      "expected_xyz": [
+        3.813751984603293,
+        56.352531552557984,
+        20.141
+      ]
+    },
+    {
+      "component_id": "threshold.N.entry.1",
+      "vertex_index": 4,
+      "expected_xyz": [
+        5.761458769340536,
+        55.530325811463634,
+        17.798
+      ]
+    },
+    {
+      "component_id": "jamb.N.entry.1",
+      "vertex_index": 7,
+      "expected_xyz": [
+        5.844674757070558,
+        55.941999346423216,
+        20.141
+      ]
+    },
+    {
+      "component_id": "threshold.N.entry.2",
+      "vertex_index": 4,
+      "expected_xyz": [
+        7.792381541807801,
+        55.119793605328866,
+        17.798
+      ]
+    },
+    {
+      "component_id": "jamb.N.entry.2",
+      "vertex_index": 7,
+      "expected_xyz": [
+        7.875597529537822,
+        55.53146714028845,
+        20.141
+      ]
+    },
+    {
+      "component_id": "skin.S",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -22.387575794999037,
+        45.31507045021026,
+        15.465
+      ]
+    },
+    {
+      "component_id": "skin.S",
+      "vertex_index": 2947,
+      "expected_xyz": [
+        2.824618064682771,
+        39.805467762010046,
+        31.686
+      ]
+    },
+    {
+      "component_id": "skin.E",
+      "vertex_index": 0,
+      "expected_xyz": [
+        28.870680182884936,
+        34.95368931130207,
+        15.465
+      ]
+    },
+    {
+      "component_id": "skin.E",
+      "vertex_index": 391,
+      "expected_xyz": [
+        29.26765109159596,
+        34.873445323133836,
+        31.384
+      ]
+    },
+    {
+      "component_id": "threshold.E.entry",
+      "vertex_index": 4,
+      "expected_xyz": [
+        30.23264851539961,
+        41.69141283347387,
+        18.935
+      ]
+    },
+    {
+      "component_id": "jamb.E.entry",
+      "vertex_index": 7,
+      "expected_xyz": [
+        30.64432205035919,
+        41.60819684574385,
+        21.985999999999997
+      ]
+    },
+    {
+      "component_id": "skin.W",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -21.990604886288015,
+        45.23482646204202,
+        15.465
+      ]
+    },
+    {
+      "component_id": "skin.W",
+      "vertex_index": 391,
+      "expected_xyz": [
+        -22.387575794999037,
+        45.31507045021026,
+        31.384
+      ]
+    },
+    {
+      "component_id": "threshold.W.entry",
+      "vertex_index": 4,
+      "expected_xyz": [
+        -20.62863655377334,
+        51.97254998421382,
+        18.935
+      ]
+    },
+    {
+      "component_id": "jamb.W.entry",
+      "vertex_index": 7,
+      "expected_xyz": [
+        -21.04031008873292,
+        52.05576597194384,
+        21.985999999999997
+      ]
+    },
+    {
+      "component_id": "stair.central.0",
+      "vertex_index": 0,
+      "expected_xyz": [
+        3.0836618843370425,
+        46.08360612457414,
+        19.046692307692307
+      ]
+    },
+    {
+      "component_id": "stair.central.0",
+      "vertex_index": 6,
+      "expected_xyz": [
+        3.276822936375972,
+        46.36287088779215,
+        19.092692307692307
+      ]
+    },
+    {
+      "component_id": "stair.central.0",
+      "vertex_index": 923,
+      "expected_xyz": [
+        2.4078291839868027,
+        42.7402289156524,
+        20.985
+      ]
+    },
+    {
+      "component_id": "stair.return.0.-1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        0.5021287231203342,
+        43.10402384889547,
+        21.096692307692308
+      ]
+    },
+    {
+      "component_id": "stair.return.0.-1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        0.695289775159263,
+        43.38328861211349,
+        21.142692307692307
+      ]
+    },
+    {
+      "component_id": "stair.return.0.-1",
+      "vertex_index": 923,
+      "expected_xyz": [
+        1.2439398137422335,
+        46.77379936053516,
+        23.034999999999997
+      ]
+    },
+    {
+      "component_id": "stair.return.0.1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        5.507882873212187,
+        42.09215706475924,
+        21.096692307692308
+      ]
+    },
+    {
+      "component_id": "stair.return.0.1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        5.701043925251117,
+        42.37142182797726,
+        21.142692307692307
+      ]
+    },
+    {
+      "component_id": "stair.return.0.1",
+      "vertex_index": 923,
+      "expected_xyz": [
+        6.249693963834086,
+        45.76193257639893,
+        23.034999999999997
+      ]
+    },
+    {
+      "component_id": "half.0",
+      "vertex_index": 0,
+      "expected_xyz": [
+        0.032949058966312395,
+        40.78296925179003,
+        20.806
+      ]
+    },
+    {
+      "component_id": "half.0",
+      "vertex_index": 6,
+      "expected_xyz": [
+        7.316305901784629,
+        41.72660111865951,
+        20.985
+      ]
+    },
+    {
+      "component_id": "stair.central.1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        3.0836618843370425,
+        46.08360612457414,
+        23.14669230769231
+      ]
+    },
+    {
+      "component_id": "stair.central.1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        3.276822936375972,
+        46.36287088779215,
+        23.192692307692308
+      ]
+    },
+    {
+      "component_id": "stair.central.1",
+      "vertex_index": 923,
+      "expected_xyz": [
+        2.4078291839868027,
+        42.7402289156524,
+        25.085
+      ]
+    },
+    {
+      "component_id": "stair.return.1.-1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        0.5021287231203342,
+        43.10402384889547,
+        25.19669230769231
+      ]
+    },
+    {
+      "component_id": "stair.return.1.-1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        0.695289775159263,
+        43.38328861211349,
+        25.24269230769231
+      ]
+    },
+    {
+      "component_id": "stair.return.1.-1",
+      "vertex_index": 923,
+      "expected_xyz": [
+        1.2439398137422335,
+        46.77379936053516,
+        27.134999999999998
+      ]
+    },
+    {
+      "component_id": "stair.return.1.1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        5.507882873212187,
+        42.09215706475924,
+        25.19669230769231
+      ]
+    },
+    {
+      "component_id": "stair.return.1.1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        5.701043925251117,
+        42.37142182797726,
+        25.24269230769231
+      ]
+    },
+    {
+      "component_id": "stair.return.1.1",
+      "vertex_index": 923,
+      "expected_xyz": [
+        6.249693963834086,
+        45.76193257639893,
+        27.134999999999998
+      ]
+    },
+    {
+      "component_id": "half.1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        0.032949058966312395,
+        40.78296925179003,
+        24.906000000000002
+      ]
+    },
+    {
+      "component_id": "half.1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        7.316305901784629,
+        41.72660111865951,
+        25.085
+      ]
+    },
+    {
+      "component_id": "stair.central.2",
+      "vertex_index": 0,
+      "expected_xyz": [
+        3.0836618843370425,
+        46.08360612457414,
+        27.24669230769231
+      ]
+    },
+    {
+      "component_id": "stair.central.2",
+      "vertex_index": 6,
+      "expected_xyz": [
+        3.276822936375972,
+        46.36287088779215,
+        27.29269230769231
+      ]
+    },
+    {
+      "component_id": "stair.central.2",
+      "vertex_index": 923,
+      "expected_xyz": [
+        2.4078291839868027,
+        42.7402289156524,
+        29.185000000000002
+      ]
+    },
+    {
+      "component_id": "stair.return.2.-1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        0.5021287231203342,
+        43.10402384889547,
+        29.29669230769231
+      ]
+    },
+    {
+      "component_id": "stair.return.2.-1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        0.695289775159263,
+        43.38328861211349,
+        29.34269230769231
+      ]
+    },
+    {
+      "component_id": "stair.return.2.-1",
+      "vertex_index": 923,
+      "expected_xyz": [
+        1.2439398137422335,
+        46.77379936053516,
+        31.235
+      ]
+    },
+    {
+      "component_id": "stair.return.2.1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        5.507882873212187,
+        42.09215706475924,
+        29.29669230769231
+      ]
+    },
+    {
+      "component_id": "stair.return.2.1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        5.701043925251117,
+        42.37142182797726,
+        29.34269230769231
+      ]
+    },
+    {
+      "component_id": "stair.return.2.1",
+      "vertex_index": 923,
+      "expected_xyz": [
+        6.249693963834086,
+        45.76193257639893,
+        31.235
+      ]
+    },
+    {
+      "component_id": "half.2",
+      "vertex_index": 0,
+      "expected_xyz": [
+        0.032949058966312395,
+        40.78296925179003,
+        29.006000000000004
+      ]
+    },
+    {
+      "component_id": "half.2",
+      "vertex_index": 6,
+      "expected_xyz": [
+        7.316305901784629,
+        41.72660111865951,
+        29.185000000000002
+      ]
+    },
+    {
+      "component_id": "stair.basement",
+      "vertex_index": 0,
+      "expected_xyz": [
+        4.236889384621178,
+        50.78430429958904,
+        15.585642857142858
+      ]
+    },
+    {
+      "component_id": "stair.basement",
+      "vertex_index": 6,
+      "expected_xyz": [
+        4.422734745431095,
+        51.027377982810606,
+        15.631642857142857
+      ]
+    },
+    {
+      "component_id": "stair.basement",
+      "vertex_index": 999,
+      "expected_xyz": [
+        4.945414080151069,
+        54.28941039724489,
+        17.798
+      ]
+    },
+    {
+      "component_id": "stair.lobby.-1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        2.782486885976456,
+        54.40525491675243,
+        17.91442857142857
+      ]
+    },
+    {
+      "component_id": "stair.lobby.-1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        2.9762423379277423,
+        54.68746020522016,
+        17.96042857142857
+      ]
+    },
+    {
+      "component_id": "stair.lobby.-1",
+      "vertex_index": 467,
+      "expected_xyz": [
+        2.474587731375379,
+        52.88206283740199,
+        18.935
+      ]
+    },
+    {
+      "component_id": "stair.lobby.1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        7.606908645669446,
+        53.430042793878236,
+        17.91442857142857
+      ]
+    },
+    {
+      "component_id": "stair.lobby.1",
+      "vertex_index": 6,
+      "expected_xyz": [
+        7.800664097620732,
+        53.712248082345965,
+        17.96042857142857
+      ]
+    },
+    {
+      "component_id": "stair.lobby.1",
+      "vertex_index": 467,
+      "expected_xyz": [
+        7.299009491068368,
+        51.90685071452779,
+        18.935
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.south",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -4.564023061796225,
+        44.78614515611049,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.south",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -11.23313432814143,
+        46.13424415733683,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.north",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -4.291986035240704,
+        46.13192554539503,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.north",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -2.328492946489215,
+        47.46933826800916,
+        34.58764833367243
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.east",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -4.564023061796225,
+        44.78614515611049,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.east",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -2.2600194541239422,
+        41.65354170596984,
+        34.015
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.west",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -11.23313432814143,
+        46.13424415733683,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.west",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -13.694066051075072,
+        48.49051659577595,
+        34.015
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.platform",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -10.249254908124986,
+        46.97395201538515,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.W.platform",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -10.96109730158591,
+        47.480024546621365,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.lantern.W.west",
+      "vertex_index": 0,
+      "expected_xyz": [
+        2.109713035190633,
+        43.87478819653064,
+        34.93
+      ]
+    },
+    {
+      "component_id": "cover.lantern.W.west",
+      "vertex_index": 2,
+      "expected_xyz": [
+        1.7433836376523764,
+        46.39295673207294,
+        34.474
+      ]
+    },
+    {
+      "component_id": "cover.lantern.W.east",
+      "vertex_index": 0,
+      "expected_xyz": [
+        2.109713035190633,
+        43.87478819653064,
+        34.93
+      ]
+    },
+    {
+      "component_id": "cover.lantern.W.east",
+      "vertex_index": 2,
+      "expected_xyz": [
+        2.9507032566080618,
+        43.70478982159646,
+        34.474
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.south",
+      "vertex_index": 0,
+      "expected_xyz": [
+        21.61116452303231,
+        36.82820321745336,
+        34.015
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.south",
+      "vertex_index": 2,
+      "expected_xyz": [
+        12.638049649014825,
+        41.308905668820344,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.north",
+      "vertex_index": 0,
+      "expected_xyz": [
+        12.910086675570344,
+        42.65468605810488,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.north",
+      "vertex_index": 2,
+      "expected_xyz": [
+        21.542691030667037,
+        42.64399977949267,
+        34.58764833367243
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.east",
+      "vertex_index": 0,
+      "expected_xyz": [
+        19.30716091536003,
+        39.96080666759401,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.east",
+      "vertex_index": 2,
+      "expected_xyz": [
+        21.61116452303231,
+        36.82820321745336,
+        34.015
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.west",
+      "vertex_index": 0,
+      "expected_xyz": [
+        12.638049649014825,
+        41.308905668820344,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.west",
+      "vertex_index": 2,
+      "expected_xyz": [
+        10.17711792608118,
+        43.665178107259464,
+        34.015
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.platform",
+      "vertex_index": 0,
+      "expected_xyz": [
+        13.621929069031268,
+        42.148613526868665,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.attic.E.platform",
+      "vertex_index": 2,
+      "expected_xyz": [
+        12.910086675570344,
+        42.65468605810488,
+        35.367
+      ]
+    },
+    {
+      "component_id": "cover.lantern.E.west",
+      "vertex_index": 0,
+      "expected_xyz": [
+        6.134311926962152,
+        43.06125284981763,
+        34.93
+      ]
+    },
+    {
+      "component_id": "cover.lantern.E.west",
+      "vertex_index": 2,
+      "expected_xyz": [
+        5.767982529423896,
+        45.57942138535992,
+        34.474
+      ]
+    },
+    {
+      "component_id": "cover.lantern.E.east",
+      "vertex_index": 0,
+      "expected_xyz": [
+        6.134311926962152,
+        43.06125284981763,
+        34.93
+      ]
+    },
+    {
+      "component_id": "cover.lantern.E.east",
+      "vertex_index": 2,
+      "expected_xyz": [
+        6.975302148379582,
+        42.89125447488344,
+        34.474
+      ]
+    },
+    {
+      "component_id": "cover.south.gable.west",
+      "vertex_index": 0,
+      "expected_xyz": [
+        3.359793660130226,
+        39.69728697796102,
+        33.895
+      ]
+    },
+    {
+      "component_id": "cover.south.gable.west",
+      "vertex_index": 2,
+      "expected_xyz": [
+        4.346066178440262,
+        44.57642505132556,
+        33.895
+      ]
+    },
+    {
+      "component_id": "cover.south.gable.east",
+      "vertex_index": 0,
+      "expected_xyz": [
+        6.934245253318471,
+        39.83652852547833,
+        32.003
+      ]
+    },
+    {
+      "component_id": "cover.south.gable.east",
+      "vertex_index": 2,
+      "expected_xyz": [
+        3.359793660130226,
+        39.69728697796102,
+        33.895
+      ]
+    },
+    {
+      "component_id": "cover.main.south",
+      "vertex_index": 0,
+      "expected_xyz": [
+        9.298205127407902,
+        39.31715378379745,
+        31.984369224506413
+      ]
+    },
+    {
+      "component_id": "cover.main.south",
+      "vertex_index": 2,
+      "expected_xyz": [
+        6.766882249462373,
+        39.00857561284304,
+        31.616326073682067
+      ]
+    },
+    {
+      "component_id": "cover.main.north",
+      "vertex_index": 0,
+      "expected_xyz": [
+        22.73349716116417,
+        44.1469247895166,
+        35.37
+      ]
+    },
+    {
+      "component_id": "cover.main.north",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -20.452786875296937,
+        62.90137127887226,
+        30.872
+      ]
+    },
+    {
+      "component_id": "cover.main.east",
+      "vertex_index": 0,
+      "expected_xyz": [
+        34.31547607565908,
+        51.830474777913594,
+        30.871999999999996
+      ]
+    },
+    {
+      "component_id": "cover.main.east",
+      "vertex_index": 2,
+      "expected_xyz": [
+        22.73349716116417,
+        44.1469247895166,
+        35.36999999999999
+      ]
+    },
+    {
+      "component_id": "cover.main.west",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -12.764523653350526,
+        51.32252053149382,
+        35.36999999999999
+      ]
+    },
+    {
+      "component_id": "cover.main.west",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -20.452786875296937,
+        62.90137127887226,
+        30.871999999999996
+      ]
+    },
+    {
+      "component_id": "cover.lower.south",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -22.467819783167272,
+        44.91809954149923,
+        22.811
+      ]
+    },
+    {
+      "component_id": "cover.lower.south",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -0.22671529982605043,
+        39.06434584313618,
+        22.107
+      ]
+    },
+    {
+      "component_id": "cover.lower.north",
+      "vertex_index": 0,
+      "expected_xyz": [
+        33.85025409140055,
+        51.62354844956808,
+        22.107
+      ]
+    },
+    {
+      "component_id": "cover.lower.north",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -19.21843359561408,
+        60.992970906587615,
+        22.811
+      ]
+    },
+    {
+      "component_id": "cover.lower.east",
+      "vertex_index": 0,
+      "expected_xyz": [
+        33.85025409140055,
+        51.62354844956808,
+        22.107000000000003
+      ]
+    },
+    {
+      "component_id": "cover.lower.east",
+      "vertex_index": 2,
+      "expected_xyz": [
+        32.436793290980916,
+        50.551345779511195,
+        22.811
+      ]
+    },
+    {
+      "component_id": "cover.lower.west",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -22.467819783167272,
+        44.91809954149923,
+        22.811
+      ]
+    },
+    {
+      "component_id": "cover.lower.west",
+      "vertex_index": 2,
+      "expected_xyz": [
+        -19.21843359561408,
+        60.992970906587615,
+        22.811
+      ]
+    },
+    {
+      "component_id": "attic.wall.W",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -14.520275390852671,
+        44.403218844455004,
+        31.235
+      ]
+    },
+    {
+      "component_id": "attic.wall.W",
+      "vertex_index": 55,
+      "expected_xyz": [
+        -14.57297884974835,
+        44.14249227231394,
+        33.879
+      ]
+    },
+    {
+      "component_id": "vent.W.0",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -6.149160692677657,
+        45.393249505595485,
+        31.235
+      ]
+    },
+    {
+      "component_id": "vent.W.0",
+      "vertex_index": 1063,
+      "expected_xyz": [
+        -5.355021601343325,
+        45.99585062044235,
+        36.63999999999999
+      ]
+    },
+    {
+      "component_id": "vent.W.1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -10.395279153260761,
+        46.25156297903941,
+        31.235
+      ]
+    },
+    {
+      "component_id": "vent.W.1",
+      "vertex_index": 1063,
+      "expected_xyz": [
+        -9.60114006192643,
+        46.854164093886276,
+        36.63999999999999
+      ]
+    },
+    {
+      "component_id": "dormer.light.-1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        1.3156804068494299,
+        44.277088066192015,
+        33.24934846326074
+      ]
+    },
+    {
+      "component_id": "dormer.light.-1",
+      "vertex_index": 31,
+      "expected_xyz": [
+        1.2687228137732038,
+        44.044786571464826,
+        34.338
+      ]
+    },
+    {
+      "component_id": "attic.wall.E",
+      "vertex_index": 0,
+      "expected_xyz": [
+        9.350908586303582,
+        39.57788035593852,
+        31.235
+      ]
+    },
+    {
+      "component_id": "attic.wall.E",
+      "vertex_index": 55,
+      "expected_xyz": [
+        9.298205127407902,
+        39.31715378379745,
+        33.879
+      ]
+    },
+    {
+      "component_id": "vent.E.0",
+      "vertex_index": 0,
+      "expected_xyz": [
+        13.47590482389549,
+        41.42622449052293,
+        31.235
+      ]
+    },
+    {
+      "component_id": "vent.E.0",
+      "vertex_index": 1063,
+      "expected_xyz": [
+        14.270043915229824,
+        42.02882560536979,
+        36.63999999999999
+      ]
+    },
+    {
+      "component_id": "vent.E.1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        17.722023284478595,
+        40.567911017079,
+        31.235
+      ]
+    },
+    {
+      "component_id": "vent.E.1",
+      "vertex_index": 1063,
+      "expected_xyz": [
+        18.516162375812925,
+        41.17051213192586,
+        36.63999999999999
+      ]
+    },
+    {
+      "component_id": "dormer.light.1",
+      "vertex_index": 0,
+      "expected_xyz": [
+        5.340279298620948,
+        43.463552719479,
+        33.24934846326074
+      ]
+    },
+    {
+      "component_id": "dormer.light.1",
+      "vertex_index": 31,
+      "expected_xyz": [
+        5.293321705544722,
+        43.23125122475181,
+        34.338
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "key": "N.W1.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -4.79,
+      "width": 1.30702,
+      "thickness": 0.405,
+      "sill": 17.316581257058235,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W1.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -4.79,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W1.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -4.79,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W1.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -4.79,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W2.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -7.656,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.291009991930196,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W2.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -7.656,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W2.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -7.656,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W2.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -7.656,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W3.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -10.539,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.313854534111524,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W3.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -10.539,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W3.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -10.539,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W3.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -10.539,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W4.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -13.415,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.33570538744982,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W4.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -13.415,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W4.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -13.415,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W4.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -13.415,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W5.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -16.287,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.377717849726416,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W5.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -16.287,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W5.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -16.287,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W5.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -16.287,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W6.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -19.169,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.42999866382279,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W6.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -19.169,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W6.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -19.169,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W6.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -19.169,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W7.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -22.034,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.493269740293325,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W7.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -22.034,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W7.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -22.034,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W7.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -22.034,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W8.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -24.626,
+      "width": 0.655338,
+      "thickness": 0.405,
+      "sill": 17.55030285058415,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W8.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -24.626,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W8.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -24.626,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.W8.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -24.626,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E1.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 4.79,
+      "width": 1.30702,
+      "thickness": 0.405,
+      "sill": 17.4655413661575,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E1.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 4.79,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E1.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 4.79,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E1.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 4.79,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E2.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 7.656,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.528592984020747,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E2.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 7.656,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E2.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 7.656,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E2.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 7.656,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E3.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 10.539,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.5928899653287,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E3.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 10.539,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E3.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 10.539,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E3.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 10.539,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E4.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 13.415,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.656676986904937,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E4.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 13.415,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E4.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 13.415,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E4.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 13.415,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E5.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 16.287,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.71501669223046,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E5.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 16.287,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E5.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 16.287,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E5.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 16.287,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E6.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 19.169,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.778103303106665,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E6.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 19.169,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E6.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 19.169,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E6.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 19.169,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E7.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 22.034,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.87348323464953,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E7.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 22.034,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E7.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 22.034,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E7.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 22.034,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E8.B1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 24.626,
+      "width": 0.655338,
+      "thickness": 0.405,
+      "sill": 17.968156764767137,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E8.L1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 24.626,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E8.L2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 24.626,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.E8.L3",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 24.626,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.entry.upper.0",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -2.072,
+      "width": 1.572,
+      "thickness": 0.405,
+      "sill": 20.94,
+      "top": 22.312,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.centre.L2.0",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -2.072,
+      "width": 1.429,
+      "thickness": 0.405,
+      "sill": 23.745,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.centre.L3.0",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -2.072,
+      "width": 1.429,
+      "thickness": 0.405,
+      "sill": 27.845000000000002,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.entry.upper.1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 0.0,
+      "width": 1.572,
+      "thickness": 0.405,
+      "sill": 20.94,
+      "top": 22.312,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.centre.L2.1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 0.0,
+      "width": 1.429,
+      "thickness": 0.405,
+      "sill": 23.745,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.centre.L3.1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 0.0,
+      "width": 1.429,
+      "thickness": 0.405,
+      "sill": 27.845000000000002,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.entry.upper.2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 2.072,
+      "width": 1.572,
+      "thickness": 0.405,
+      "sill": 20.94,
+      "top": 22.312,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.centre.L2.2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 2.072,
+      "width": 1.429,
+      "thickness": 0.405,
+      "sill": 23.745,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.centre.L3.2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 2.072,
+      "width": 1.429,
+      "thickness": 0.405,
+      "sill": 27.845000000000002,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "N.entry.0",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": -2.072,
+      "width": 1.566,
+      "thickness": 0.405,
+      "sill": 17.798,
+      "top": 20.141,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "N.entry.1",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 0.0,
+      "width": 1.566,
+      "thickness": 0.405,
+      "sill": 17.798,
+      "top": 20.141,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "N.entry.2",
+      "wall": "skin.N",
+      "face": "N",
+      "plane": 8.2,
+      "center": 2.072,
+      "width": 1.566,
+      "thickness": 0.405,
+      "sill": 17.798,
+      "top": 20.141,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "S.W1.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -4.753,
+      "width": 1.30702,
+      "thickness": 0.405,
+      "sill": 17.338218786167197,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W1.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -4.753,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W1.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -4.753,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W1.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -4.753,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W2.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -7.623,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.340951977767894,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W2.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -7.623,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W2.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -7.623,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W2.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -7.623,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W3.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -10.505,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.339066083820367,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W3.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -10.505,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W3.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -10.505,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W3.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -10.505,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W4.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -13.389,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.351873165779775,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W4.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -13.389,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W4.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -13.389,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W4.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -13.389,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W5.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -16.28,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.368024803880243,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W5.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -16.28,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W5.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -16.28,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W5.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -16.28,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W6.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -19.15,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.384640884073445,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W6.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -19.15,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W6.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -19.15,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W6.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -19.15,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W7.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -22.031,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.408453293606794,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W7.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -22.031,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W7.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -22.031,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W7.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -22.031,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W8.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -24.625,
+      "width": 0.655338,
+      "thickness": 0.405,
+      "sill": 17.43477412397109,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W8.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -24.625,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W8.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -24.625,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.W8.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -24.625,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E1.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 4.753,
+      "width": 1.30702,
+      "thickness": 0.405,
+      "sill": 17.433547945860536,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E1.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 4.753,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E1.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 4.753,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E1.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 4.753,
+      "width": 1.43,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E2.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 7.623,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.4837555066852,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E2.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 7.623,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E2.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 7.623,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E2.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 7.623,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E3.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 10.505,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.540595336188684,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E3.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 10.505,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E3.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 10.505,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E3.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 10.505,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E4.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 13.389,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.606117822748175,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E4.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 13.389,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E4.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 13.389,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E4.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 13.389,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E5.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 16.28,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.678407306271765,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E5.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 16.28,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E5.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 16.28,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E5.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 16.28,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E6.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 19.15,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.74975054100258,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E6.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 19.15,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E6.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 19.15,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E6.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 19.15,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E7.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 22.031,
+      "width": 1.3929360000000002,
+      "thickness": 0.405,
+      "sill": 17.824768156746405,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E7.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 22.031,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E7.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 22.031,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E7.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 22.031,
+      "width": 1.524,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E8.B1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 24.625,
+      "width": 0.655338,
+      "thickness": 0.405,
+      "sill": 17.897594448462968,
+      "top": 18.57,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E8.L1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 24.625,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 19.619999999999997,
+      "top": 21.962999999999997,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E8.L2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 24.625,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 23.72,
+      "top": 26.173000000000002,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.E8.L3",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 24.625,
+      "width": 0.717,
+      "thickness": 0.405,
+      "sill": 27.82,
+      "top": 30.273000000000003,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.low.0",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -2.166,
+      "width": 1.34,
+      "thickness": 0.405,
+      "sill": 17.59,
+      "top": 18.565,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.stair.0.0",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -2.166,
+      "width": 1.381,
+      "thickness": 0.405,
+      "sill": 21.628999999999998,
+      "top": 24.108999999999998,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.stair.1.0",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": -2.166,
+      "width": 1.381,
+      "thickness": 0.405,
+      "sill": 25.729,
+      "top": 28.209,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.low.1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 0.0,
+      "width": 1.34,
+      "thickness": 0.405,
+      "sill": 17.59,
+      "top": 18.565,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.stair.0.1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 0.0,
+      "width": 1.381,
+      "thickness": 0.405,
+      "sill": 21.628999999999998,
+      "top": 24.108999999999998,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.stair.1.1",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 0.0,
+      "width": 1.381,
+      "thickness": 0.405,
+      "sill": 25.729,
+      "top": 28.209,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.low.2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 2.166,
+      "width": 1.34,
+      "thickness": 0.405,
+      "sill": 17.59,
+      "top": 18.565,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.stair.0.2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 2.166,
+      "width": 1.381,
+      "thickness": 0.405,
+      "sill": 21.628999999999998,
+      "top": 24.108999999999998,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.stair.1.2",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 2.166,
+      "width": 1.381,
+      "thickness": 0.405,
+      "sill": 25.729,
+      "top": 28.209,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "S.arch",
+      "wall": "skin.S",
+      "face": "S",
+      "plane": -8.2,
+      "center": 0.0,
+      "width": 1.092,
+      "thickness": 0.405,
+      "sill": 29.924,
+      "top": 31.14,
+      "curve": 0.546,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.0.B1",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": -5.719,
+      "width": 1.297,
+      "thickness": 0.405,
+      "sill": 17.91717007979137,
+      "top": 18.574,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.0.L1",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": -5.719,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 19.625999999999998,
+      "top": 21.955,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.0.L2",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": -5.719,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 23.726,
+      "top": 26.165,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.0.L3",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": -5.719,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 27.826,
+      "top": 30.265,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.1.B1",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": -2.917,
+      "width": 1.297,
+      "thickness": 0.405,
+      "sill": 17.920603146821612,
+      "top": 18.574,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.1.L1",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": -2.917,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 19.625999999999998,
+      "top": 21.955,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.1.L2",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": -2.917,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 23.726,
+      "top": 26.165,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.1.L3",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": -2.917,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 27.826,
+      "top": 30.265,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.2.B1",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 2.884,
+      "width": 1.297,
+      "thickness": 0.405,
+      "sill": 17.957479101578347,
+      "top": 18.574,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.2.L1",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 2.884,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 19.625999999999998,
+      "top": 21.955,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.2.L2",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 2.884,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 23.726,
+      "top": 26.165,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.2.L3",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 2.884,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 27.826,
+      "top": 30.265,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.3.B1",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 5.704,
+      "width": 1.297,
+      "thickness": 0.405,
+      "sill": 17.98889285060796,
+      "top": 18.574,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.3.L1",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 5.704,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 19.625999999999998,
+      "top": 21.955,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.3.L2",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 5.704,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 23.726,
+      "top": 26.165,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.return.3.L3",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 5.704,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 27.826,
+      "top": 30.265,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.axial.L2",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 0.0,
+      "width": 1.72,
+      "thickness": 0.405,
+      "sill": 23.64,
+      "top": 26.195,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.axial.L3",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 0.0,
+      "width": 1.72,
+      "thickness": 0.405,
+      "sill": 27.740000000000002,
+      "top": 30.295,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "E.entry",
+      "wall": "skin.E",
+      "face": "E",
+      "plane": 26.35,
+      "center": 0.0,
+      "width": 1.842,
+      "thickness": 0.405,
+      "sill": 18.935,
+      "top": 21.985999999999997,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "W.return.0.B1",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": -5.719,
+      "width": 1.297,
+      "thickness": 0.405,
+      "sill": 17.456252638519054,
+      "top": 18.574,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.0.L1",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": -5.719,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 19.625999999999998,
+      "top": 21.955,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.0.L2",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": -5.719,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 23.726,
+      "top": 26.165,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.0.L3",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": -5.719,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 27.826,
+      "top": 30.265,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.1.B1",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": -2.917,
+      "width": 1.297,
+      "thickness": 0.405,
+      "sill": 17.472193996786274,
+      "top": 18.574,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.1.L1",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": -2.917,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 19.625999999999998,
+      "top": 21.955,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.1.L2",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": -2.917,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 23.726,
+      "top": 26.165,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.1.L3",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": -2.917,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 27.826,
+      "top": 30.265,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.2.B1",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 2.884,
+      "width": 1.297,
+      "thickness": 0.405,
+      "sill": 17.531841875040396,
+      "top": 18.574,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.2.L1",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 2.884,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 19.625999999999998,
+      "top": 21.955,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.2.L2",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 2.884,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 23.726,
+      "top": 26.165,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.2.L3",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 2.884,
+      "width": 1.53,
+      "thickness": 0.405,
+      "sill": 27.826,
+      "top": 30.265,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.3.B1",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 5.704,
+      "width": 1.297,
+      "thickness": 0.405,
+      "sill": 17.547880194736358,
+      "top": 18.574,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.3.L1",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 5.704,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 19.625999999999998,
+      "top": 21.955,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.3.L2",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 5.704,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 23.726,
+      "top": 26.165,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.return.3.L3",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 5.704,
+      "width": 1.446,
+      "thickness": 0.405,
+      "sill": 27.826,
+      "top": 30.265,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.axial.L2",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 0.0,
+      "width": 1.72,
+      "thickness": 0.405,
+      "sill": 23.64,
+      "top": 26.195,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.axial.L3",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 0.0,
+      "width": 1.72,
+      "thickness": 0.405,
+      "sill": 27.740000000000002,
+      "top": 30.295,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "W.entry",
+      "wall": "skin.W",
+      "face": "W",
+      "plane": -26.35,
+      "center": 0.0,
+      "width": 1.842,
+      "thickness": 0.405,
+      "sill": 18.935,
+      "top": 21.985999999999997,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "attic.W.0",
+      "wall": "attic.wall.W",
+      "face": "S",
+      "plane": -7.396,
+      "center": -16.442999999999998,
+      "width": 1.49,
+      "thickness": 0.266,
+      "sill": 32.234,
+      "top": 33.61,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "attic.W.1",
+      "wall": "attic.wall.W",
+      "face": "S",
+      "plane": -7.396,
+      "center": -13.599,
+      "width": 1.49,
+      "thickness": 0.266,
+      "sill": 32.234,
+      "top": 33.61,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "attic.W.2",
+      "wall": "attic.wall.W",
+      "face": "S",
+      "plane": -7.396,
+      "center": -10.754999999999999,
+      "width": 1.49,
+      "thickness": 0.266,
+      "sill": 32.234,
+      "top": 33.61,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "attic.W.3",
+      "wall": "attic.wall.W",
+      "face": "S",
+      "plane": -7.396,
+      "center": -7.911,
+      "width": 1.49,
+      "thickness": 0.266,
+      "sill": 32.234,
+      "top": 33.61,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "light.-1",
+      "wall": "dormer.light.-1",
+      "face": "S",
+      "plane": -4.353,
+      "center": -2.053,
+      "width": 1.156,
+      "thickness": 0.237,
+      "sill": 33.52534846326074,
+      "top": 34.227,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "attic.E.0",
+      "wall": "attic.wall.E",
+      "face": "S",
+      "plane": -7.396,
+      "center": 7.911,
+      "width": 1.49,
+      "thickness": 0.266,
+      "sill": 32.234,
+      "top": 33.61,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "attic.E.1",
+      "wall": "attic.wall.E",
+      "face": "S",
+      "plane": -7.396,
+      "center": 10.754999999999999,
+      "width": 1.49,
+      "thickness": 0.266,
+      "sill": 32.234,
+      "top": 33.61,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "attic.E.2",
+      "wall": "attic.wall.E",
+      "face": "S",
+      "plane": -7.396,
+      "center": 13.599,
+      "width": 1.49,
+      "thickness": 0.266,
+      "sill": 32.234,
+      "top": 33.61,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "attic.E.3",
+      "wall": "attic.wall.E",
+      "face": "S",
+      "plane": -7.396,
+      "center": 16.442999999999998,
+      "width": 1.49,
+      "thickness": 0.266,
+      "sill": 32.234,
+      "top": 33.61,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "light.1",
+      "wall": "dormer.light.1",
+      "face": "S",
+      "plane": -4.353,
+      "center": 2.053,
+      "width": 1.156,
+      "thickness": 0.237,
+      "sill": 33.52534846326074,
+      "top": 34.227,
+      "curve": 0.0,
+      "kind": "window"
+    },
+    {
+      "key": "B1-01",
+      "wall": "room.B1-01",
+      "face": "N",
+      "plane": 1.521,
+      "center": -21.58,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-02",
+      "wall": "room.B1-02",
+      "face": "N",
+      "plane": 1.521,
+      "center": -16.04,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-03",
+      "wall": "room.B1-03",
+      "face": "N",
+      "plane": 1.521,
+      "center": -6.612,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-04",
+      "wall": "room.B1-04",
+      "face": "N",
+      "plane": 1.521,
+      "center": 5.317,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-05",
+      "wall": "room.B1-05",
+      "face": "N",
+      "plane": 1.521,
+      "center": 10.925,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-06",
+      "wall": "room.B1-06",
+      "face": "N",
+      "plane": 1.521,
+      "center": 20.327,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-07",
+      "wall": "room.B1-07",
+      "face": "S",
+      "plane": -1.683,
+      "center": -16.112,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-08",
+      "wall": "room.B1-08",
+      "face": "S",
+      "plane": -1.683,
+      "center": -7.92,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-09",
+      "wall": "room.B1-09",
+      "face": "S",
+      "plane": -1.683,
+      "center": -4.163,
+      "width": 1.486,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-10",
+      "wall": "room.B1-10",
+      "face": "S",
+      "plane": -1.683,
+      "center": 9.139,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "B1-11",
+      "wall": "room.B1-11",
+      "face": "S",
+      "plane": -1.683,
+      "center": 21.346,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 15.465,
+      "top": 17.972,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-101",
+      "wall": "room.L1-101",
+      "face": "N",
+      "plane": 1.521,
+      "center": -19.414,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-102",
+      "wall": "room.L1-102",
+      "face": "N",
+      "plane": 1.521,
+      "center": -14.151,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-103",
+      "wall": "room.L1-103",
+      "face": "N",
+      "plane": 1.521,
+      "center": -5.244,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-104",
+      "wall": "room.L1-104",
+      "face": "N",
+      "plane": 1.521,
+      "center": 5.211,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-105",
+      "wall": "room.L1-105",
+      "face": "N",
+      "plane": 1.521,
+      "center": 10.897,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-106",
+      "wall": "room.L1-106",
+      "face": "N",
+      "plane": 1.521,
+      "center": 19.293,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-107",
+      "wall": "room.L1-107",
+      "face": "S",
+      "plane": -1.683,
+      "center": -23.941,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-108",
+      "wall": "room.L1-108",
+      "face": "S",
+      "plane": -1.683,
+      "center": -5.422,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-109",
+      "wall": "room.L1-109",
+      "face": "S",
+      "plane": -1.683,
+      "center": 5.252,
+      "width": 1.486,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L1-110",
+      "wall": "room.L1-110",
+      "face": "S",
+      "plane": -1.683,
+      "center": 19.514,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 18.935,
+      "top": 21.613999999999997,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-201",
+      "wall": "room.L2-201",
+      "face": "N",
+      "plane": 1.521,
+      "center": -19.173,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-202",
+      "wall": "room.L2-202",
+      "face": "N",
+      "plane": 1.521,
+      "center": -16.024,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-203",
+      "wall": "room.L2-203",
+      "face": "N",
+      "plane": 1.521,
+      "center": -5.079,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-204",
+      "wall": "room.L2-204",
+      "face": "N",
+      "plane": 1.521,
+      "center": -2.241,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-205",
+      "wall": "room.L2-205",
+      "face": "N",
+      "plane": 1.521,
+      "center": 5.428,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-206",
+      "wall": "room.L2-206",
+      "face": "N",
+      "plane": 1.521,
+      "center": 13.619,
+      "width": 1.486,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-207",
+      "wall": "room.L2-207",
+      "face": "N",
+      "plane": 1.521,
+      "center": 24.19,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-208",
+      "wall": "room.L2-208",
+      "face": "S",
+      "plane": -1.683,
+      "center": -13.498,
+      "width": 1.486,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-209",
+      "wall": "room.L2-209",
+      "face": "S",
+      "plane": -1.683,
+      "center": -5.128,
+      "width": 1.486,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-210",
+      "wall": "room.L2-210",
+      "face": "S",
+      "plane": -1.683,
+      "center": 5.071,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L2-211",
+      "wall": "room.L2-211",
+      "face": "S",
+      "plane": -1.683,
+      "center": 16.331,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 23.035,
+      "top": 25.714,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-301",
+      "wall": "room.L3-301",
+      "face": "N",
+      "plane": 1.521,
+      "center": -19.354,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-302",
+      "wall": "room.L3-302",
+      "face": "N",
+      "plane": 1.521,
+      "center": -13.631,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-303",
+      "wall": "room.L3-303",
+      "face": "N",
+      "plane": 1.521,
+      "center": -5.02,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-304",
+      "wall": "room.L3-304",
+      "face": "N",
+      "plane": 1.521,
+      "center": 2.121,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-305",
+      "wall": "room.L3-305",
+      "face": "N",
+      "plane": 1.521,
+      "center": 5.112,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-306",
+      "wall": "room.L3-306",
+      "face": "N",
+      "plane": 1.521,
+      "center": 10.896,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-307",
+      "wall": "room.L3-307",
+      "face": "N",
+      "plane": 1.521,
+      "center": 19.119,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-308",
+      "wall": "room.L3-308",
+      "face": "N",
+      "plane": 1.521,
+      "center": 24.608,
+      "width": 1.089,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-309",
+      "wall": "room.L3-309",
+      "face": "S",
+      "plane": -1.683,
+      "center": -16.73,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-310",
+      "wall": "room.L3-310",
+      "face": "S",
+      "plane": -1.683,
+      "center": -7.82,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-311",
+      "wall": "room.L3-311",
+      "face": "S",
+      "plane": -1.683,
+      "center": -4.804,
+      "width": 1.089,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-312",
+      "wall": "room.L3-312",
+      "face": "S",
+      "plane": -1.683,
+      "center": 5.068,
+      "width": 1.486,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "L3-313",
+      "wall": "room.L3-313",
+      "face": "S",
+      "plane": -1.683,
+      "center": 20.3,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 27.135,
+      "top": 29.814,
+      "curve": 0.312,
+      "kind": "door"
+    },
+    {
+      "key": "ATT-41",
+      "wall": "room.ATT-41",
+      "face": "S",
+      "plane": -1.683,
+      "center": -16.305,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 31.235,
+      "top": 33.618,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "ATT-42",
+      "wall": "room.ATT-42",
+      "face": "S",
+      "plane": -1.683,
+      "center": -7.926,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 31.235,
+      "top": 33.618,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "ATT-43",
+      "wall": "room.ATT-43",
+      "face": "S",
+      "plane": -1.683,
+      "center": 7.822,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 31.235,
+      "top": 33.618,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "ATT-44",
+      "wall": "room.ATT-44",
+      "face": "S",
+      "plane": -1.683,
+      "center": 16.183,
+      "width": 1.303,
+      "thickness": 0.176,
+      "sill": 31.235,
+      "top": 33.618,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "L1-UW",
+      "wall": "room.L1-UW",
+      "face": "S",
+      "plane": -1.779,
+      "center": -2.54,
+      "width": 0.928,
+      "thickness": 0.149,
+      "sill": 18.935,
+      "top": 21.918,
+      "curve": 0.0,
+      "kind": "door"
+    },
+    {
+      "key": "L1-UE",
+      "wall": "room.L1-UE",
+      "face": "S",
+      "plane": -1.779,
+      "center": 2.54,
+      "width": 0.928,
+      "thickness": 0.149,
+      "sill": 18.935,
+      "top": 21.918,
+      "curve": 0.0,
+      "kind": "door"
+    }
+  ],
+  "original_number": 52,
+  "building_ground": "R17场地基准.json",
+  "ground_sha256": "c4b94579b9784eac37472f2b892675225e6c5847e12c434da4463656b55af8cd",
+  "placement_sha256": "5734c15cd75b85406b5414feecd45c0fed9b23f5da907142a16ab45f1068e1ae",
+  "approved_input": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -20.443589543458074,
+          62.46372353145853
+        ],
+        [
+          34.04390408715699,
+          52.37349373148754
+        ],
+        [
+          30.412595622008666,
+          33.00571234198287
+        ],
+        [
+          -24.074963150080293,
+          43.09596103709191
+        ],
+        [
+          -20.443589543458074,
+          62.46372353145853
+        ]
+      ]
+    ]
+  },
+  "display_footprint": "建筑与入口外廓.geojson",
+  "interior_grade_clip": "地下层墙芯裁地.geojson",
+  "adjacent": "西邻接边.json",
+  "assembly": {
+    "file": "scene.blend",
+    "groups": [
+      "R172_Out_000005",
+      "R172_In_000005"
+    ],
+    "transform": "identity"
+  },
+  "timeline": "物理学院教学时期。半地下、三层、阁层和三入口有资料。光学教具与分室设计为推定。"
+}

@@ -1,0 +1,167 @@
+{
+  "passed": true,
+  "append_test_in_blender": "5.2.3 LTS",
+  "part_count": 2,
+  "parts": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000063",
+      "mesh_count": 443,
+      "control_points": 13,
+      "max_error_m": 6.103515625e-05,
+      "source_blend": "000063_南校园建筑 063/model.blend"
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000029",
+      "mesh_count": 2880,
+      "control_points": 12,
+      "max_error_m": 6.103515625e-05,
+      "source_blend": "000029_南校园建筑 029/model.blend"
+    }
+  ],
+  "scope": "工程显示网格与冻结地面的衔接",
+  "site_edges": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000063",
+      "samples": 213,
+      "largest_delta_m": 6.270813056374891e-06,
+      "area_m2": 590.4145221543731
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000029",
+      "samples": 283,
+      "largest_delta_m": 8.357200483644078e-06,
+      "area_m2": 1070.831854687538
+    }
+  ],
+  "site_overlap_m2": 0.0,
+  "roads": [
+    {
+      "osm_id": "way/301016423",
+      "name": null,
+      "samples": 140,
+      "largest_delta_from_frozen_m": 1.3858231550756273e-05,
+      "largest_sample_step_m": 0.04991912841796875
+    },
+    {
+      "osm_id": "way/301016448",
+      "name": null,
+      "samples": 149,
+      "largest_delta_from_frozen_m": 1.5027420712243611e-05,
+      "largest_sample_step_m": 0.01068115234375
+    },
+    {
+      "osm_id": "way/301016513",
+      "name": null,
+      "samples": 343,
+      "largest_delta_from_frozen_m": 1.6934256780842816e-05,
+      "largest_sample_step_m": 0.0538330078125
+    },
+    {
+      "osm_id": "way/301016542",
+      "name": "园东路",
+      "samples": 115,
+      "largest_delta_from_frozen_m": 1.1237968772448426e-05,
+      "largest_sample_step_m": 0.05458831787109375
+    }
+  ],
+  "plan_comparison": [
+    {
+      "label": "118 栋",
+      "part_id": "SYSU-SC-DRAFT-PART-000063",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000063-R001",
+      "reference_area_m2": 276.21796694585913,
+      "model_design_area_m2": 276.21796694585913,
+      "symmetric_difference_m2": 0.0,
+      "approach": {
+        "facing": "north",
+        "road_id": "way/301016448",
+        "outer_foot_xyz_m": [
+          616.481311731564,
+          66.69597238183576,
+          14.312906488463067
+        ],
+        "road_center_xy_m": [
+          616.3588071738042,
+          67.70355368487778
+        ],
+        "wall_to_road_center_m": 7.352063479776549
+      },
+      "saved_outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              601.6077221885789,
+              50.23211664613336
+            ],
+            [
+              634.8743780102814,
+              54.21266876067966
+            ],
+            [
+              633.8845990123227,
+              62.3955919877626
+            ],
+            [
+              600.6077152658254,
+              58.41487913252786
+            ],
+            [
+              601.6077221885789,
+              50.23211664613336
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "119 栋",
+      "part_id": "SYSU-SC-DRAFT-PART-000029",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000029-R001",
+      "reference_area_m2": 627.2085012742881,
+      "model_design_area_m2": 627.2085012742881,
+      "symmetric_difference_m2": 0.0,
+      "approach": {
+        "facing": "west",
+        "road_id": "way/301016423",
+        "outer_foot_xyz_m": [
+          655.6022874272718,
+          65.6306973665515,
+          13.819482101739109
+        ],
+        "road_center_xy_m": [
+          654.5433998398477,
+          65.51675845089267
+        ],
+        "wall_to_road_center_m": 7.774489358736776
+      },
+      "saved_outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              662.9565871817758,
+              60.05047287745401
+            ],
+            [
+              712.1702500300016,
+              65.3459825408645
+            ],
+            [
+              710.8034129530424,
+              77.94351584231481
+            ],
+            [
+              661.5897920244606,
+              72.64800704596564
+            ],
+            [
+              662.9565871817758,
+              60.05047287745401
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

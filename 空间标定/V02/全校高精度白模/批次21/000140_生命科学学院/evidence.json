@@ -1,0 +1,527 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000140",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000140",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000140-R001",
+  "design_variant": "415-repaired-from-2023-evidence",
+  "stage": "saved_preview_for_independent_review",
+  "date": "2026-12-04",
+  "records": [
+    {
+      "id": "S415-FROZEN",
+      "title": "V01/B1.1 及冻结预览",
+      "relationship": "项目栋号、世界坐标、R001 壳与地形三角网",
+      "rights": "workstation_frozen_inputs",
+      "local_evidence": [],
+      "locators": [
+        "campus_input.json",
+        "terrain_input.json.gz"
+      ]
+    },
+    {
+      "id": "S415-MAP",
+      "title": "中山大学广州校区南校园 2024 年 10 月校园图",
+      "relationship": "415、园南路、408、425、427、逸仙路的相对位置与两端翼折线",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "campus-full.jpg",
+          "sha256": "74a1955f6a5e139010333551a0c03f1c9e14e5ff9c88380518977c6e2ebc939b",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://www.sysu.edu.cn/images/map-south-2024-10.jpg",
+      "date": "2024-10",
+      "locators": [
+        "校图南门以西与园南路以南交会区",
+        "北侧达尔文广场及南侧校道"
+      ]
+    },
+    {
+      "id": "S415-HZ",
+      "title": "海珠区 HZ_01_0068 保护图则",
+      "relationship": "415 身份年代、灰色底测墙线与比例、四向旧照、北门、瓦与构造",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "heritage-haizhu.pdf",
+          "sha256": "dcc8ea4e89de682185b2bdd206071adeb010fce393b063028dba08f1bce65723",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "HZ-70.png",
+          "sha256": "fb20f6132b06b079829d78315d5b8875eec832be0cfe87b49c6ecb2b8cd83325",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://www.haizhu.gov.cn/gzhzgh/attachment/7/7431/7431216/9000395.pdf#page=70",
+      "date": "2023-05",
+      "locators": [
+        "PDF 第70页",
+        "底测墙线近图路径序列 3878",
+        "北向、东向、西向、南向实拍",
+        "下半页细部照片 2—6",
+        "2026 仍列 HZ_01_0068 于 https://www.haizhu.gov.cn/gkmlpt/content/10/10997/post_10997313.html"
+      ]
+    },
+    {
+      "id": "S415-AIR-N",
+      "title": "南校园航拍东入段",
+      "relationship": "列出并区分 415 生物楼和新生命科学楼群，见东浅平顶、中央瓦坡、西端灰顶",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "air-east-2024-015.jpg",
+          "sha256": "2e10487101592d1f5aeaf4a96a03425ac5d7ca0e4df194f0c627f7ab1e3c6a3e",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "air-east-2024-019.jpg",
+          "sha256": "36c709e23c63d3acae7341234ac3c8b69ed9bf963711c2c160224505fd40b6cc",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=194",
+      "date": "2024",
+      "locators": [
+        "03:14–03:17",
+        "从东沿长轴望西"
+      ]
+    },
+    {
+      "id": "S415-AIR-S",
+      "title": "南校园航拍南斜段",
+      "relationship": "见西灰平端、主坡、东浅平端、南浅廊和对面 408 之间关系",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "air-west-2024-032.jpg",
+          "sha256": "61b17acd139251a0ceef1c6755983b20db8bbf4b2b378240d3f8d6db53a434d1",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "air-west-2024-034.jpg",
+          "sha256": "2dc619c0f2761eb9c1a4b5543df2fbfc40f2a452c35082b842ef550e6bd8cb70",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=62",
+      "date": "2024",
+      "locators": [
+        "01:01–01:03",
+        "从南侧斜看北侧建筑"
+      ]
+    },
+    {
+      "id": "S415-ORTHO",
+      "title": "Esri World Imagery 原瓦片",
+      "relationship": "一致屋顶分段、广场轴、台座和北面园南路，未公开采集年月",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "esri19-227559-427136.jpg",
+          "sha256": "24740df5628c3b191ff40d92442dbfe87149944c5773fb2dfbddd3f23bc50117",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "esri19-227559-427135.jpg",
+          "sha256": "3a03cfa0d8a3166964ce0f57eab0837d962a85edfbe9bd9e7a4e2841fdfd5591",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "esri19-227560-427136.jpg",
+          "sha256": "a48492261ec4564c3d5105cdba81a90946cd155806edf2846d91e4ebddb0d8cd",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "esri19-227560-427135.jpg",
+          "sha256": "584c7f98bf06ff04febf434ed069b25ee021b82e077aa4356ad00efa156130e8",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227559/427136",
+      "locators": [
+        "z19 及周边四块",
+        "415 位于北侧、西邻 427 和南邻 408 间"
+      ]
+    },
+    {
+      "id": "S415-NORTH",
+      "title": "生科院达尔文像文创与 415 修前修后",
+      "relationship": "同主门辩认，修后北窗下栏罩、浅柱、瓦棚、达尔文塑像及沥青场地",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "1201.jpg",
+          "sha256": "638fe264bfda6a1f9e0f531cd3d95733d8f4afe95dbaf992f9c62e113250ef6e",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "1202.jpg",
+          "sha256": "7e8e67c2e730ed1f698035894ac71ca7bf0416e6f326e21685a826532712ae19",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "1204.jpg",
+          "sha256": "c002616c2652702eadd029ded873196d0f517e6f31be59e1c0cbff3ecf381924",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/node/4842",
+      "date": "2024-10-12",
+      "locators": [
+        "1201 为翻新前",
+        "1202 与 1204 为修后背景，前景是微缩样品"
+      ]
+    },
+    {
+      "id": "S415-DARWIN",
+      "title": "学院发布达尔文像背后的故事",
+      "relationship": "1984 实物制作、前后轮廓、2001 广场工程和 2024 完成状态",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "darwin-plaza.png",
+          "sha256": "83cd7deec8ab834f694c8f812f96598a445bcdb01cdfdd2f07648238ef91208d",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "darwin-rear.png",
+          "sha256": "84a4c747df70cdff039095fb0720715df9fe6fa23b5d8c30cf13e6e0a870c208",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "darwin-made.png",
+          "sha256": "d6fdcbcb4dbf87a0d86abdca4074765cc152a9402d7b7486afb9f5c70ad6674a",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "darwin-historic.jpg",
+          "sha256": "832dccc21cdd71855b9bbb8c190f5516da92c78bcbc5c38d6aa0ee23ad17cc10",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/4853",
+      "date": "2024-10-14",
+      "locators": [
+        "301_4.png 为同物背视组合",
+        "302_3.png 为1984年制作照",
+        "306.png 为2024年修后广场全景"
+      ]
+    },
+    {
+      "id": "S415-REPAIR",
+      "title": "中大招（工）[2023]015 旧生物楼维护招标 PDF",
+      "relationship": "2023 屋面、基础、墙体与梁柱加固，第 86、87 PDF 页的施工图、清单为另册",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "415-2023-维修招标.pdf",
+          "sha256": "3ee4e1828a22dae1ddc1438f97341ad490903b3443efa1348b4a0df62b5c94e4",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://heec.oss-cn-beijing.aliyuncs.com/upload_files/2023/05/22/0a43496b7ad71f49731c189b04309ec5.pdf",
+      "date": "2023-05-22",
+      "locators": [
+        "PDF 第50页和第86—87页",
+        "共89页，内嵌附件数0"
+      ]
+    },
+    {
+      "id": "S415-BUILDING-USES",
+      "title": "校园网覆盖与校方维修计划",
+      "relationship": "早期415真实使用四层，同址翻新用于办公或教学功能",
+      "rights": "public_reference_only",
+      "local_evidence": [],
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "locators": [
+        "415栋生物大楼1—4楼"
+      ]
+    },
+    {
+      "id": "S415-STAIR",
+      "title": "教务部旧办公地址",
+      "relationship": "415 西梯有公开文字和多间 220—229 的历史定位",
+      "rights": "public_reference_only",
+      "local_evidence": [],
+      "url": "https://mse.sysu.edu.cn/article/869",
+      "date": "2016-10-12"
+    },
+    {
+      "id": "S415-HALL-USE",
+      "title": "设备与实验室管理处 2024 年工作会通知",
+      "relationship": "翻新后 415 一楼讲学厅与 311 公开定位",
+      "rights": "public_reference_only",
+      "local_evidence": [],
+      "url": "https://sbc.sysu.edu.cn/node/1115",
+      "date": "2024-11-15"
+    },
+    {
+      "id": "S415-HALL-VIS",
+      "title": "生命科学学院 2021 年青年学者报告会",
+      "relationship": "历史124的两组阶梯座席、前排桌、墙饰、后门、条形顶部、吊投影",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "lecture-2021-1.jpeg",
+          "sha256": "e4607987b142785fc4e64bf7cc8b5e4281060cad9739f6331c2c9ad3ca51e215",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "lecture-2021-2.jpeg",
+          "sha256": "5457795873d21de7f063cd32836cec636e0335ffefe470776d9276e8ffa39412",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/node/160",
+      "date": "2021-12-21"
+    },
+    {
+      "id": "S415-HALL-STAGE",
+      "title": "生命科学学院 2019 学术论坛",
+      "relationship": "历史124的舞台、演讲控制桌、屏幕、侧墙和前排布置",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "lecture-2019-1.png",
+          "sha256": "e710cf014ebf7bff7f6bba317d9d6adf84358ae0c6f3c0f2ff65b3c001d74849",
+          "scope": "workstation_evidence"
+        },
+        {
+          "filename": "lecture-2019-5.png",
+          "sha256": "49428a8dbc2d2051b491a6ee8bdf1d059c8c691db1bc95890f734f2fdac38862",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/1554",
+      "date": "2019-12-21"
+    },
+    {
+      "id": "S415-L2",
+      "title": "总务部现使用楼层及现场业务地址",
+      "relationship": "2025–2026 二楼总务使用；文章759确认211为业务地址",
+      "rights": "public_reference_only",
+      "local_evidence": [],
+      "url": "https://zwc.sysu.edu.cn/article/940",
+      "date": "2026-09-05",
+      "locators": [
+        "文末地址415栋2楼",
+        "https://zwc.sysu.edu.cn/article/759"
+      ]
+    },
+    {
+      "id": "S415-L3A",
+      "title": "采购中心公开地址、会议与受理室",
+      "relationship": "采购三楼东侧，306受理及314会议",
+      "rights": "public_reference_only",
+      "local_evidence": [],
+      "url": "https://bidding.sysu.edu.cn/gg/jg?page=56",
+      "locators": [
+        "https://www.ccgp.gov.cn/cggg/zygg/jzxcs/202606/t20260610_26727305.htm",
+        "https://bidding.sysu.edu.cn/sites/default/files/2025-06/中大（遴选）[2025]006号_中山大学2025-2030年采购代理机构（货物、服务）公开遴选项目公开遴选公告.pdf"
+      ]
+    },
+    {
+      "id": "S415-L3B",
+      "title": "设备与实验室管理处办公室",
+      "relationship": "413以外，明确415的313；311在2024通知中可核",
+      "rights": "public_reference_only",
+      "local_evidence": [],
+      "url": "https://sbc.sysu.edu.cn/basic/leader",
+      "locators": [
+        "同楼311由 S415-HALL-USE 补证"
+      ]
+    },
+    {
+      "id": "S415-L4",
+      "title": "博雅学院 2026 届推免复试公告（2025 秋）",
+      "relationship": "415 的 417、420、中厅茶水间和候考关系有文字",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "4F-use.html",
+          "sha256": "adb1c780bfb4b9cd2c3180e1fc8d5c7f5f68ac7854d166282e546fd69739d636",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://lac.sysu.edu.cn/zsxx/bgxz/1419847.htm",
+      "date": "2025-09-16"
+    },
+    {
+      "id": "S415-L4-PHOTO",
+      "title": "博雅学院 2025 年 417 教职工大会",
+      "relationship": "可核长桌、软椅、窗边旁听座、吊板方灯、投影与立柜空调",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "417-meeting-1.png",
+          "sha256": "77275788823b3bf573bd330035ec387706aaba1d1dcb5803350c43663bf4d30d",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "url": "https://lac.sysu.edu.cn/news/1419323.htm",
+      "date": "2025-06-19"
+    },
+    {
+      "id": "S415-2022-CONFLICT",
+      "title": "2022 年生命科学楼群批后总图既有楼背景注记",
+      "relationship": "旧生物楼处附近旧总图印6层；范围及成图时点未知，现状用同址四套证据明确的四层",
+      "url": "https://ghzyj.gz.gov.cn/attachment/7/7204/7204772/8689540.jpg",
+      "rights": "public_reference_only",
+      "local_evidence": [],
+      "locators": [
+        "地块外旧生物楼附近的既有建构筑物标注",
+        "四层实景和用层参照S415-HZ、S415-NORTH、S415-BUILDING-USES",
+        "https://lifesciences.sysu.edu.cn/zh-hans/article/2828"
+      ]
+    },
+    {
+      "id": "S415-DARWIN-FRONT",
+      "title": "学院百年活动原图中的 415 前达尔文像",
+      "relationship": "1200×649 原片真实达尔文正面、左侧衣胸与台座曲口，原图 /sites/default/files/inline-images/01_22.jpg",
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/4440",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "darwin-centenary-4440.jpg",
+          "sha256": "3f880cc8e1798a26df092533a7a5f1d21fd1419bae2cd39f5c463eb19df1b0b7",
+          "scope": "workstation_evidence"
+        }
+      ]
+    },
+    {
+      "id": "S415-DARWIN-ANGLE",
+      "title": "学校教育发展基金公开的 415 达尔文像侧斜照",
+      "relationship": "970×645 同物斜视，正脸、长须、肩部边界与两侧基座，原照 20250612160803_2480.jpg",
+      "url": "https://giving.sysu.edu.cn/project.action?id=1091",
+      "rights": "public_reference_only",
+      "local_evidence": [
+        {
+          "filename": "darwin-fund-1091-front.jpg",
+          "sha256": "a82bfa6bbbb522eb76a9939e8e6d04b1aeb44fee610f4cc6464dc94b6d57970e",
+          "scope": "workstation_evidence"
+        }
+      ]
+    },
+    {
+      "id": "S415-DARWIN-TRIPO",
+      "title": "同物正背源图生成的达尔文像三维几何",
+      "relationship": "H3.5 高精度私密任务，GLB 去贴图，中性白模多面拟合，保留原有艺术形体并校合现有弧口台座",
+      "rights": "derived_neutral_geometry_manifest",
+      "generation_task_id": "70b46d01-9f27-4a5a-81ee-7ddae42a7eea",
+      "references": [
+        "S415-DARWIN",
+        "S415-DARWIN-FRONT",
+        "S415-DARWIN-ANGLE"
+      ],
+      "local_evidence": [
+        {
+          "filename": "front.png",
+          "sha256": "87e9c500bce0378cd5b45b47a02afffd3f94ce0ee503d4dddc08e6d877218ef8",
+          "bytes": 335551,
+          "source_id": "S415-DARWIN-FRONT",
+          "source_url": "https://lifesciences.sysu.edu.cn/sites/default/files/inline-images/01_22.jpg",
+          "scope": "workstation_evidence_only"
+        },
+        {
+          "filename": "rear.png",
+          "sha256": "3735024306d84edbda94070bf2bf5317e19fa3605d3167d467baf8d62813a65a",
+          "bytes": 492374,
+          "source_id": "S415-DARWIN",
+          "source_url": "https://lifesciences.sysu.edu.cn/sites/default/files/inline-images/301_4.png",
+          "scope": "workstation_evidence_only"
+        }
+      ],
+      "notes": "Tripo达尔文像_处理与落座.json"
+    },
+    {
+      "id": "S415-DARWIN-SIGNATURE",
+      "title": "中山大学教育发展基金会公开的达尔文像正面斜照与签名原件",
+      "relationship": "用正面斜照的真实亮色连笔刻线描出 Bézier 中心线，透视归正和落位由该斜照比例确定，校庆正面大图互证",
+      "url": "https://giving.sysu.edu.cn/project.action?id=1091",
+      "source_photo_url": "https://giving.sysu.edu.cn/admin/upload/image/20250612/20250612160803_2480.jpg",
+      "date": "2025",
+      "rights": "public_reference_only",
+      "evidence_state": "photo_estimated",
+      "local_evidence": [
+        {
+          "filename": "darwin-fund-1091-front.jpg",
+          "sha256": "a82bfa6bbbb522eb76a9939e8e6d04b1aeb44fee610f4cc6464dc94b6d57970e",
+          "scope": "workstation_evidence"
+        }
+      ],
+      "source_geometry": "darwin_signature_curve.json",
+      "date_definition": "校方基金会公开年份，拍摄日期不详"
+    }
+  ],
+  "modeling_decisions": {
+    "footprint": {
+      "evidence_state": "photo_estimated",
+      "source_ids": [
+        "S415-FROZEN",
+        "S415-HZ",
+        "S415-MAP",
+        "S415-ORTHO"
+      ]
+    },
+    "roof_and_openings": {
+      "evidence_state": "photo_estimated",
+      "source_ids": [
+        "S415-HZ",
+        "S415-NORTH",
+        "S415-AIR-N",
+        "S415-AIR-S"
+      ]
+    },
+    "known_floor_uses": {
+      "evidence_state": "documented",
+      "source_ids": [
+        "S415-HALL-USE",
+        "S415-L2",
+        "S415-L3A",
+        "S415-L3B",
+        "S415-L4"
+      ]
+    },
+    "floor_coordinates_and_furniture_arrangement": {
+      "evidence_state": "inferred",
+      "source_ids": [
+        "S415-HALL-VIS",
+        "S415-HALL-STAGE",
+        "S415-L4-PHOTO"
+      ]
+    },
+    "local_grade": {
+      "evidence_state": "inferred",
+      "source_ids": [
+        "S415-FROZEN",
+        "S415-DARWIN",
+        "S415-MAP"
+      ]
+    },
+    "bust": {
+      "evidence_state": "photo_estimated",
+      "source_ids": [
+        "S415-DARWIN",
+        "S415-NORTH",
+        "S415-DARWIN-FRONT",
+        "S415-DARWIN-ANGLE",
+        "S415-DARWIN-TRIPO"
+      ],
+      "status": "tripo_fitted_ready_for_independent_review",
+      "retained_prior_mesh_key": "DARWIN.BUST.HAND_SCULPTED",
+      "component_id": "DARWIN.BUST.TRIPO",
+      "tripo_task_id": "70b46d01-9f27-4a5a-81ee-7ddae42a7eea"
+    },
+    "pedestal_facing_signature": {
+      "component_id": "DARWIN.PEDESTAL.SIGNATURE",
+      "editable_type": "Bezier curve",
+      "evidence_state": "photo_estimated",
+      "source_ids": [
+        "S415-DARWIN-ANGLE",
+        "S415-DARWIN-FRONT",
+        "S415-DARWIN-SIGNATURE"
+      ]
+    }
+  }
+}

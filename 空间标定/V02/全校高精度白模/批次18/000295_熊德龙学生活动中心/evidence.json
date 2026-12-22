@@ -1,0 +1,1081 @@
+{
+  "status": "builder_review_R02_available",
+  "part_id": "SYSU-SC-DRAFT-PART-000295",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000295",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000295-R001",
+  "school_number": {
+    "value": "301",
+    "state": "documented",
+    "source_ids": [
+      "A-01",
+      "A-02",
+      "A-03",
+      "A-04",
+      "A-08",
+      "A-10"
+    ]
+  },
+  "name": "熊德龙学生活动中心",
+  "review_date_beijing": "2026-12-04",
+  "building_reference_period": "2025–2026 现用为主；1994/2008/2015/2016/2018/2022/2024 补证",
+  "facade_readback": [
+    {
+      "direction": "east",
+      "state": "photo_estimated",
+      "source_ids": [
+        "A-03",
+        "A-04",
+        "A-08",
+        "A-09",
+        "A-11"
+      ],
+      "bays": "中央入口取4柱3间连续模数，门置中间，外侧剪影延伸至东翼两端。上层后段窗数只计照片可见的小窗4处，建筑分段采用开敞外廊、深门厅、南段沿街窄翼。",
+      "details": "白色釉砖带有红细线，字为独立立体字，红色分缝圆柱覆面，混凝土深檐下有白托收口、可见管线和嵌灯。门内矩形深色门套并有银色分格门扇。首层门两侧内凹弧墙可读到水平分缝。"
+    },
+    {
+      "direction": "north",
+      "state": "inferred",
+      "source_ids": [
+        "A-02",
+        "A-05",
+        "A-06"
+      ],
+      "bays": "道路/树带侧，按北翼长处工位与课室使用，暂选8组窄窗和1个端转折；高区退台随圆角转东。",
+      "details": "屋面北边为直带，两端圆角，沿岭南路一面无遮挡窗口资料未得；墙面线脚和窗列落位推定。"
+    },
+    {
+      "direction": "west",
+      "state": "inferred",
+      "source_ids": [
+        "A-01",
+        "A-05",
+        "A-06"
+      ],
+      "bays": "北部细长外墙开5组工作室窗并靠庭侧走廊，西南短翼改为2段通长湖侧窗和不连续矮台墙。",
+      "details": "同栋灰带北西回转、绿色短翼、湖侧弧廊踏步可分辨，墙面完整开间被树冠和投影遮挡，按室内用途与既有转角推定。"
+    },
+    {
+      "direction": "south",
+      "state": "inferred",
+      "source_ids": [
+        "A-01",
+        "A-05",
+        "A-06",
+        "A-11"
+      ],
+      "bays": "西南短翼与南伸大翼之间留退台。圆弧按10段近法向柱/玻璃分跨，上部厅体封闭；屋面西南角保留小四坡屋顶。",
+      "details": "2014航拍直接显示南弧廊层间凹入、曲折边和实体上口，下带为深色开口，卫星见同轮廓。柱栅数量、窗密度和现时层位仍推定。"
+    }
+  ],
+  "excluded_sources": [
+    {
+      "item": "2013 学校综合迎新新闻中的铜像照片",
+      "state": "documented",
+      "reason": "实图牌显示北校区校友会堂，排除在301模型之外。",
+      "file": "private/FAC-WELCOME13-09.jpg"
+    },
+    {
+      "item": "2013 化学学院消防演练背景",
+      "state": "inferred",
+      "reason": "文章对应培训的地点未能独立绑到301，背景有圆柱但门牌残缺，不能拿来决定东面或南面的墙窗。",
+      "file": "private/FAC-CE13-10.jpg"
+    },
+    {
+      "item": "搜索结果中的湖畔大楼通景",
+      "state": "documented",
+      "reason": "多个湖景照片实际对应珠海、深圳等校园或他校，未与301卫星坐标及同栋细节互证。"
+    },
+    {
+      "item": "2015校方原图未拍到的三向窗列",
+      "state": "inferred",
+      "reason": "卫星只确认建筑轮廓、退台和屋面。以校方位置、冻结尺度和各层功能推定窄翼窗，不能使用虚构照片作对照。"
+    }
+  ],
+  "feature_constraints": [
+    {
+      "id": "C-01",
+      "name": "五层",
+      "state": "documented",
+      "value": 5,
+      "source_ids": [
+        "A-01",
+        "I-11",
+        "I-12",
+        "I-13"
+      ]
+    },
+    {
+      "id": "C-02",
+      "name": "冻结面积/高度",
+      "state": "documented",
+      "value": [
+        1645.398062,
+        25.848497693537006,
+        15.108809693537001
+      ],
+      "units": [
+        "m²",
+        "m",
+        "m"
+      ],
+      "source_ids": [
+        "A-07"
+      ]
+    },
+    {
+      "id": "C-03",
+      "name": "报告厅和音乐厅订座容量",
+      "state": "documented",
+      "value": [
+        150,
+        450
+      ],
+      "units": "persons",
+      "source_ids": [
+        "I-01"
+      ]
+    },
+    {
+      "id": "C-04",
+      "name": "2016 舞台背景与条横幅",
+      "state": "documented",
+      "value": [
+        12.5,
+        13.0
+      ],
+      "units": "m",
+      "source_ids": [
+        "I-02"
+      ]
+    },
+    {
+      "id": "C-05",
+      "name": "冻结建筑至园东湖水面边界",
+      "state": "documented",
+      "value": 4.901359,
+      "units": "m",
+      "source_ids": [
+        "A-07"
+      ]
+    },
+    {
+      "id": "C-06",
+      "name": "东门方向",
+      "state": "documented",
+      "value": "east",
+      "source_ids": [
+        "A-03",
+        "A-04",
+        "A-08"
+      ]
+    },
+    {
+      "id": "C-07",
+      "name": "层标高与门、窗、楼梯实测",
+      "state": "inferred",
+      "value": null,
+      "source_ids": [
+        "A-07",
+        "A-03",
+        "A-05"
+      ]
+    },
+    {
+      "id": "C-08",
+      "name": "圆塔为真实锥形顶，厅南弧廊的历史依据",
+      "state": "photo_estimated",
+      "source_ids": [
+        "A-05",
+        "A-06",
+        "A-11"
+      ]
+    }
+  ],
+  "limits": [
+    "未有竣工总平面、各层施工图或完整南西北近景，现状屋面高差、舞台绝对朝向、各门洞坐标、楼梯类型和窗列属于照片估计或推定。",
+    "Google 和 Esri 影像均做 WGS84 到 V01 投影，存在拍摄时间未知、卫星视差、树冠遮挡，影像读数不是墙脚测量。",
+    "实景陈设已确认 101、二层音乐厅、何静波讲学厅和 411 的具体可见部分。203、313、琴房组、排练组、历史四楼机房及五楼空间的室内房号和现状家具可读不足，按用途布置。",
+    "所有标明私有的原图、下载清单和含影像底图的叠图仅供本楼工作站取证。正式交付只保留可分发草图、来源和校验信息。"
+  ],
+  "records": [
+    {
+      "id": "A-01",
+      "source_id": "A-01",
+      "title": "校报完整报道《学生活动中心》",
+      "url": "https://xiaobao.sysu.edu.cn/phone/content.aspx?id=1429",
+      "date_or_period": "2015-08-19",
+      "state": "documented",
+      "observation": "1994 落成、历史整栋 6800 m²、学五食堂隔路相对、东湖旁、全栋五层和逐层历史功能。湖侧一层外厅承办舞会。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学数字报",
+      "locator": "正文熊德龙活动中心段和随文首幅楼照",
+      "media": [
+        {
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2015-8-19/28261273711.JPG",
+          "alt": "",
+          "html_line": 685,
+          "file": "private/FAC-SYSU15-09.jpg",
+          "dimensions": [
+            600,
+            444
+          ],
+          "sha256": "324dbb30b809aaf3a65b360c9f7da620f38771710e712e7dfa2d94e7c0fab080",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "A-02",
+      "source_id": "A-02",
+      "title": "校方考点图与校区无线覆盖表",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf",
+      "date_or_period": "2025-08 / 校方无线表另查",
+      "state": "documented",
+      "observation": "北向图 G/5 可辨 301、北岭南路、东园东路、邻近东湖、109 学生宿舍食堂、106 计算中心和沿路东向楼 110。无线表复证 301 房号。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学马克思主义学院、信息化办公室",
+      "locator": "PDF 1 页 G/5，另有独立校号出处 https://inc.sysu.edu.cn/article/481"
+    },
+    {
+      "id": "A-03",
+      "source_id": "A-03",
+      "title": "校报 301 楼门照",
+      "url": "https://xiaobao.sysu.edu.cn/index.aspx?bid=92&sid=327",
+      "date_or_period": "2015-08-19",
+      "state": "photo_estimated",
+      "observation": "中央四柱三开间、瓷砖字带正上见301号、红分隔线、上下连续开放廊、深玻璃门厅、内凹曲墙、中柱基部与外坪低阶。画面上缘只露约4樘上层小窗。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学数字报",
+      "locator": "首层门在两中央柱之间，镜头从外侧道路正对门轴。建筑外缘被画幅剪裁。",
+      "media": [
+        {
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2015-8-19/28261273711.JPG",
+          "alt": "",
+          "html_line": 685,
+          "file": "private/FAC-SYSU15-09.jpg",
+          "dimensions": [
+            600,
+            444
+          ],
+          "sha256": "324dbb30b809aaf3a65b360c9f7da620f38771710e712e7dfa2d94e7c0fab080",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "A-04",
+      "source_id": "A-04",
+      "title": "2025 迎新 301 正面门楼",
+      "url": "https://xsc.sysu.edu.cn/node/498",
+      "date_or_period": "2025-08-19",
+      "state": "photo_estimated",
+      "observation": "号牌、立体笔画、圆柱饰面分格、嵌灯、门框内位置及有树的穿堂视线独立复核。活动背景板为临时。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学党委学生工作部",
+      "locator": "正文首组报到图中的301列队照，门框和内外沿居中。",
+      "media": [
+        {
+          "url": "https://xsc.sysu.edu.cn/sites/default/files/inline-images/08e3ba5605a35e4151e8f7a7246cb5d7.jpg",
+          "alt": "",
+          "html_line": 762,
+          "file": "private/INT-TIME25-03.jpg",
+          "dimensions": [
+            1200,
+            900
+          ],
+          "sha256": "bf4616b0f8003786c4092e218345782bb3c8df660fa11552cfa14e088db7f476",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "A-05",
+      "source_id": "A-05",
+      "title": "Google 北向卫星影像",
+      "url": "https://www.google.com/maps/@23.0991595,113.2979579,130m/data=!3m1!1e3",
+      "date_or_period": "2026-12-04 读取；成像时点未知",
+      "state": "photo_estimated",
+      "observation": "中庭开口、东北圆形构件、北西灰带、东窄绿盖、西南短翼、湖侧长弧端和南端四坡小顶可辨，屋面投影受视差影响。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "Google Maps 与影像供应方",
+      "locator": "私有 z20/z21 叠图含瓦片原网址、东北角识别和WGS对齐。",
+      "provider_access": "公开读取",
+      "sections": [
+        {
+          "zoom": 20,
+          "tile_origin": [
+            854291,
+            455105
+          ],
+          "tile_index": [
+            {
+              "file": "google-20-854291-455105.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=854291&y=455105&z=20",
+              "sha256": "974aab84124598eed4981a5e2bc25d68521aadbb087d2721f5b7be9bbfe15c14"
+            },
+            {
+              "file": "google-20-854291-455106.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=854291&y=455106&z=20",
+              "sha256": "2798c0ed2766515ef2e2ba428c32018e91e880a53b36849177d9729059ac3e70"
+            },
+            {
+              "file": "google-20-854291-455107.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=854291&y=455107&z=20",
+              "sha256": "c0c1900bf790c7b9ef5dd5be5cd64f1219f41404713cd8697225ecac784e5bb4"
+            },
+            {
+              "file": "google-20-854292-455105.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=854292&y=455105&z=20",
+              "sha256": "344592f58340f0ce628631bf3ced9be7b63b3bad152c45fa3a3c48f6ec09ed0b"
+            },
+            {
+              "file": "google-20-854292-455106.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=854292&y=455106&z=20",
+              "sha256": "8dce89f46267d88abac89561d565ea7390419fc3c91feb2753ce393c7ea66890"
+            },
+            {
+              "file": "google-20-854292-455107.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=854292&y=455107&z=20",
+              "sha256": "0cc8c55af4208a3120c53bb869b3bb79cce17cabe282309b3edeccbf25f9dae9"
+            },
+            {
+              "file": "google-20-854293-455105.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=854293&y=455105&z=20",
+              "sha256": "67e1f60a32418bf6563aedfac4b7e5ce23ccf360c2bede83d042ce17fafb5c50"
+            },
+            {
+              "file": "google-20-854293-455106.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=854293&y=455106&z=20",
+              "sha256": "922d210427f6b48cf9696156137b222c43f5f074f93a3f7ee3888c6118d43988"
+            },
+            {
+              "file": "google-20-854293-455107.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=854293&y=455107&z=20",
+              "sha256": "f13ed9e81a4202a6d39a2acf40fb08e58a2ca114584ef0068bb0d4d2f6e502cb"
+            }
+          ]
+        },
+        {
+          "zoom": 21,
+          "tile_origin": [
+            1708583,
+            910211
+          ],
+          "tile_index": [
+            {
+              "file": "google-21-1708583-910211.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=1708583&y=910211&z=21",
+              "sha256": "0fe54b7506ea4b49360b1c180923e5a57bc211d7b679e06bd790cbc0007baaf7"
+            },
+            {
+              "file": "google-21-1708583-910212.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=1708583&y=910212&z=21",
+              "sha256": "6d03013c3b5c2fea8ebf386ae02ba866a8774f1db2be2762f9fc1dcd1c23a2fb"
+            },
+            {
+              "file": "google-21-1708583-910213.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=1708583&y=910213&z=21",
+              "sha256": "21609c9f898316ec9ef4bb5710a5d5bd204223ef51c56fb14bb024459c004d63"
+            },
+            {
+              "file": "google-21-1708584-910211.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=1708584&y=910211&z=21",
+              "sha256": "8c3550b995b837decff608ca1c6ff304c7c5224fcaae19772736fc93da5f6c07"
+            },
+            {
+              "file": "google-21-1708584-910212.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=1708584&y=910212&z=21",
+              "sha256": "cfaf65ab6f1cfb3aaf2344ef5894aedba5d49f5233671f2b8f2c75ab8c37ac1d"
+            },
+            {
+              "file": "google-21-1708584-910213.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=1708584&y=910213&z=21",
+              "sha256": "ed981880af5fdeee3981108163a4bea60dccd7f1cc2002fd3956a80d59bc0ba3"
+            },
+            {
+              "file": "google-21-1708585-910211.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=1708585&y=910211&z=21",
+              "sha256": "1c2bc9c322a1b3ccf4cd6c00bfc051eec1a056b8617a17430fa031f75c89a9f9"
+            },
+            {
+              "file": "google-21-1708585-910212.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=1708585&y=910212&z=21",
+              "sha256": "86205e8c644a21c506281cc2b4e4e1973147f4bb9220b8480a50f2554f848b32"
+            },
+            {
+              "file": "google-21-1708585-910213.jpg",
+              "url": "https://mt1.google.com/vt/lyrs=s&x=1708585&y=910213&z=21",
+              "sha256": "f9cdc40b002879b94fa24a7ce449776a805a49c0782797d26b089f31dd6b750a"
+            }
+          ]
+        }
+      ],
+      "private_review_files": [
+        "private/google-20-overlay.jpg",
+        "private/google-21-overlay.jpg",
+        "private/google-20-raw.jpg"
+      ]
+    },
+    {
+      "id": "A-06",
+      "source_id": "A-06",
+      "title": "Esri World Imagery 北向影像",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "date_or_period": "2026-12-04 读取；成像时点未知",
+      "state": "photo_estimated",
+      "observation": "不同投影复核真实庭内植被及开口、塔座圆环、西南短翼和南侧弧形阳台线。可独立识别东湖、亲新广场、东侧楼。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "Esri World Imagery 与影像供应方",
+      "locator": "使用 z18/19。z20 区域仅有无数据瓦片，已排除。",
+      "sections": [
+        {
+          "zoom": 19,
+          "tile_origin": [
+            427145,
+            227552
+          ],
+          "tile_index": [
+            {
+              "file": "esri-19-427145-227552.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227552/427145",
+              "sha256": "c7d915275c7263eaa4d63a22a62f0530550a46ee686fd41def573e9d101fd0d8"
+            },
+            {
+              "file": "esri-19-427145-227553.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227553/427145",
+              "sha256": "27f64408922f027acc227a40f55e11a9e994a15aaea23fd3801ba765a531af25"
+            },
+            {
+              "file": "esri-19-427145-227554.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227554/427145",
+              "sha256": "18b4b68d64cff7a7eaa13acabbbb913d2f06081b8d1ae7887ea184ce85dff468"
+            },
+            {
+              "file": "esri-19-427146-227552.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227552/427146",
+              "sha256": "c3a359d46e005231ca32f2028a9d203c62abd297e631be3a85b7a05702033be3"
+            },
+            {
+              "file": "esri-19-427146-227553.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227553/427146",
+              "sha256": "d9f02553c0c7d4b1aca25163892fb209cc31d50923b689e0787714ab77fb0cf2"
+            },
+            {
+              "file": "esri-19-427146-227554.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227554/427146",
+              "sha256": "5cc68262d262e66951ab01550cb523c42ea534602ba564875d06fdc44dc4b78d"
+            },
+            {
+              "file": "esri-19-427147-227552.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227552/427147",
+              "sha256": "b66e4dff91c7d4568454b534f42bf3089b789585ddc53c07ab72300f87651dc2"
+            },
+            {
+              "file": "esri-19-427147-227553.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227553/427147",
+              "sha256": "abbbc5aeb44c42c246f3c441b820358258d061581dc158050970b3a5130b5363"
+            },
+            {
+              "file": "esri-19-427147-227554.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227554/427147",
+              "sha256": "4c131ebb7f60469e0a3cb4506fdc5bda51b8cf86fcef07c714adfb3655410a79"
+            }
+          ]
+        },
+        {
+          "zoom": 18,
+          "tile_origin": [
+            213572,
+            113775
+          ],
+          "tile_index": [
+            {
+              "file": "esri-18-213572-113775.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/113775/213572",
+              "sha256": "597f4403954e2d9d29cf98253b74ec4e42d38fe9312ffb2a2c082e7c0f2ddad8"
+            },
+            {
+              "file": "esri-18-213572-113776.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/113776/213572",
+              "sha256": "e13063d577448cf9de2d77b263e0de229b48c1cbb2ef7e79cb27f945b51c3e35"
+            },
+            {
+              "file": "esri-18-213572-113777.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/113777/213572",
+              "sha256": "e917ac58ad8956f6ac38396baed78f9e00b3b56955da8900bc0d00ea6515c35b"
+            },
+            {
+              "file": "esri-18-213573-113775.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/113775/213573",
+              "sha256": "23da2d7913ae8645a85f8d6a2a14c81a8d7a72bbf4ad1af20b2fc410b5df011f"
+            },
+            {
+              "file": "esri-18-213573-113776.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/113776/213573",
+              "sha256": "7d170fcf69dc749b651f507ab34230b9b85c34579ad6f62167ec5304355cdc29"
+            },
+            {
+              "file": "esri-18-213573-113777.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/113777/213573",
+              "sha256": "5cb8f1949f4afebdad0c6a35630ecd8b29e564223c71630c404ba383c5713bcc"
+            },
+            {
+              "file": "esri-18-213574-113775.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/113775/213574",
+              "sha256": "9a9f1893115a322225678ac0b9c87e80baa296afc962238863ef20f0ba36a2da"
+            },
+            {
+              "file": "esri-18-213574-113776.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/113776/213574",
+              "sha256": "d65cbe60bc9b2bfb11aef4ca2e8c66b69d31d69c1566a4262e700aac16c3f1b8"
+            },
+            {
+              "file": "esri-18-213574-113777.jpg",
+              "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18/113777/213574",
+              "sha256": "795770ebd3a8e5bf089251abd55c43e10798409f6e61484b8029e1f2186d7955"
+            }
+          ]
+        }
+      ],
+      "private_review_files": [
+        "private/esri-19-overlay.jpg",
+        "private/esri-18-overlay.jpg"
+      ]
+    },
+    {
+      "id": "A-07",
+      "source_id": "A-07",
+      "title": "正式分配的 V01/B1.1 冻结几何、路网、水面与地形",
+      "url": null,
+      "date_or_period": "批次18正式分配",
+      "state": "documented",
+      "observation": "296构件校园冻结几何中对齐楼栋外线、内界、邻楼、场地基底和世界米坐标。冻结高度为三层推高和平台试显。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "locator": "正式分配的 campus_input.json、terrain_input.json.gz；校内空间数据.json 水面 way/262345157",
+      "sha256": {
+        "campus_input.json": "9881f54a9fa9f7916a522ef48a54735f6f7bbbcddf80f51fb7212ee1f8c5b74a",
+        "terrain_input.json.gz": "243d5b90ee3d3476cfe798daaf2f164b57fa233832e2d591943b2168d464c1aa",
+        "校内空间数据.json": "c139e9b79a892e76b98ff579430db40c4d589ebb754d5189f21005cc3f067947"
+      }
+    },
+    {
+      "id": "A-08",
+      "source_id": "A-08",
+      "title": "2017 招生图文《南校建筑篇》",
+      "url": "https://www.sohu.com/a/168173151_674902",
+      "date_or_period": "2017-08-29",
+      "state": "documented",
+      "observation": "第十二站明确“东面正门”，楼号301，1994落成，白瓷墙嵌红字。文章为中大招生渠道转载 MuaTrip 篇。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中大招生 / MuaTrip 原地旅行",
+      "locator": "第十二站 熊德龙学生活动中心（园东湖）一节。原外观图嵌入地址未能用公开返回解析，文字方向可复核。"
+    },
+    {
+      "id": "A-09",
+      "source_id": "A-09",
+      "title": "校方地图内嵌 301 远景小图",
+      "url": "https://bus.sysu.edu.cn/mba/sites/default/files/inline-files/%E9%99%84%E4%BB%B63%EF%BC%9A%E5%A4%8D%E8%AF%95%E5%AE%89%E6%8E%92_1.pdf",
+      "date_or_period": "2025-03-18 发文，图摄期未知",
+      "state": "photo_estimated",
+      "observation": "灰阶小图作为301识别锚点，能辨长横墙带和外场植被；分辨率无从核查窗列或对图像独立定向。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学管理学院",
+      "locator": "第7页校图东北区301黑白插图，私有文件 ID-CAMPUSMAP.png 对应较大考点原图中的同一插图。"
+    },
+    {
+      "id": "A-10",
+      "source_id": "A-10",
+      "title": "OpenStreetMap 301 多多边形完整元素",
+      "url": "https://www.openstreetmap.org/api/0.6/relation/4005807/full.json",
+      "date_or_period": "2026-09 版本4",
+      "state": "documented",
+      "observation": "外圈 way/301319379 与内圈 way/301319372，addr:housenumber=301。层数标签3与校方五层冲突，标签不作为层数依据。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "OpenStreetMap contributors",
+      "locator": "OSM relation/4005807 及其 outer/inner。"
+    },
+    {
+      "id": "I-01",
+      "source_id": "I-01",
+      "title": "公共用房共享共用收费信息汇总表",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2026-01/附件1.中山大学公共用房共享共用收费信息汇总表.pdf",
+      "date_or_period": "2026-01 PDF 路径",
+      "state": "documented",
+      "observation": "301栋205音乐厅450、105报告厅150、313舞蹈室25、203画室60。205含电子横幅，105有多媒体，203有互动屏。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学总务部",
+      "locator": "PDF 第3页从场地名称“熊德龙学生活动中心（301栋）205音乐厅”起连续4条。"
+    },
+    {
+      "id": "I-02",
+      "source_id": "I-02",
+      "title": "熊德龙场地使用细则",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/1549",
+      "date_or_period": "2016-06-03",
+      "state": "documented",
+      "observation": "历史登记多功能厅550人，讲学厅150人；多功能厅舞台背景布12.5 m宽、高3.8/4.2 m，台前横幅13 m，舞厅另列。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学化学学院",
+      "locator": "正文熊德龙场地价格表，设备旧表只作时间线和尺寸锚点。"
+    },
+    {
+      "id": "I-03",
+      "source_id": "I-03",
+      "title": "家园有约第一期 / 新生音乐会",
+      "url": "https://arts.sysu.edu.cn/article/616",
+      "date_or_period": "2022-09-25",
+      "state": "photo_estimated",
+      "observation": "学校明确为 301 二楼音乐厅。实拍前弧台沿，台内声学护墙，台侧木纹分板，格栅上方电子横幅，横向灯轨、三角琴、坐凳、固定单座靠背。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学艺术学院",
+      "locator": "图片01是开场正向，03有三角钢琴，10有座椅面向舞台、台沿及灯轨。",
+      "media": [
+        {
+          "url": "https://arts.sysu.edu.cn/sites/default/files/inline-images/98a800e91d3a16978098e1603d421ab4.jpg",
+          "alt": null,
+          "html_line": 351,
+          "file": "private/INT-STAGE22-01.jpg",
+          "dimensions": [
+            1080,
+            720
+          ],
+          "sha256": "1d27349b8520146e4fa9c4d5b8094f4ffb3d0ab2a5089cc947e7face53db9b0a",
+          "reuse_status": "not_confirmed_private_only"
+        },
+        {
+          "url": "https://arts.sysu.edu.cn/sites/default/files/inline-images/be2007018c64515d4853f79b83c62d31.jpg",
+          "alt": null,
+          "html_line": 381,
+          "file": "private/INT-STAGE22-03.jpg",
+          "dimensions": [
+            1080,
+            720
+          ],
+          "sha256": "047a6f2709d81d7a7fbc92afbb5366734e9526101e2d9d0b3fd32f9a0ed787e7",
+          "reuse_status": "not_confirmed_private_only"
+        },
+        {
+          "url": "https://arts.sysu.edu.cn/sites/default/files/inline-images/36e9117328f5795d6c4bc3c495446239.jpg",
+          "alt": null,
+          "html_line": 481,
+          "file": "private/INT-STAGE22-10.jpg",
+          "dimensions": [
+            1080,
+            720
+          ],
+          "sha256": "2097a49ab1a8c13efece25375c8d44d925aedee6360175ccc757ef45a80fd2e8",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "I-04",
+      "source_id": "I-04",
+      "title": "文心清乐合唱专场",
+      "url": "https://www.sysu.edu.cn/news/info/2161/542781.htm",
+      "date_or_period": "2018-12-21 活动／2019 前后报道",
+      "state": "photo_estimated",
+      "observation": "旧展演显示舞台侧翼木板、敞开台口、合唱阶架及三角钢琴。与2022、2025共同验证台口类型，座列无全景。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学新闻网",
+      "locator": "正文演出现场图。",
+      "media": [
+        {
+          "url": "https://www.sysu.edu.cn/__local/0/84/55/F50B77084E433907AD128397833_A3885EB7_4EAA4.jpg?e=.jpg",
+          "alt": "",
+          "html_line": 761,
+          "file": "private/INT-CHOIR19-04.jpg",
+          "dimensions": [
+            1620,
+            1080
+          ],
+          "sha256": "532513b16f22eb3f245169727a9f7512e5e64e7631e8b32602df06be2acd1f08",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "I-05",
+      "source_id": "I-05",
+      "title": "2025 美育浸润研学（101 室和音乐厅）",
+      "url": "https://zdtw.sysu.edu.cn/article/6603",
+      "date_or_period": "2025-07-25~26",
+      "state": "photo_estimated",
+      "observation": "101照可见可搬座椅、白实墙和出口门牌、顶面条轨和挂扬声器、地面色带。音乐厅正向见钢琴、喇叭、平行灯轨和独立座椅，后声学墙分板有弧形。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "共青团中山大学委员会",
+      "locator": "正文第一节图01为101，第二、三节图02／03是音乐厅；尾图校门不作为场馆证据。",
+      "media": [
+        {
+          "url": "https://zdtw.sysu.edu.cn/sites/default/files/inline-images/%E5%8D%9A%E5%AF%BC1.jpg",
+          "alt": null,
+          "html_line": 285,
+          "file": "private/INT-ART25-01.jpg",
+          "dimensions": [
+            1200,
+            800
+          ],
+          "sha256": "bf310418f8b46836408de9ae5d6cb69c6cfea14e6852326bd4291742126de28b",
+          "reuse_status": "not_confirmed_private_only"
+        },
+        {
+          "url": "https://zdtw.sysu.edu.cn/sites/default/files/inline-images/%E5%8D%9A%E5%AF%BC4.jpg",
+          "alt": null,
+          "html_line": 331,
+          "file": "private/INT-ART25-02.jpg",
+          "dimensions": [
+            1200,
+            800
+          ],
+          "sha256": "4ceb0f09f61b3e721cf9c93d08d03261855c0525fcf2189d02bdcda8e27cd2d1",
+          "reuse_status": "not_confirmed_private_only"
+        },
+        {
+          "url": "https://zdtw.sysu.edu.cn/sites/default/files/inline-images/%E5%8D%9A%E5%AF%BC5.jpg",
+          "alt": null,
+          "html_line": 345,
+          "file": "private/INT-ART25-03.jpg",
+          "dimensions": [
+            832,
+            554
+          ],
+          "sha256": "b1fa455654eedc035984cad478be2bdff00c49109e8e1cad177fa07fc469e3ba",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "I-06",
+      "source_id": "I-06",
+      "title": "艺术学院专业解读白皮书",
+      "url": "https://arts.sysu.edu.cn/article/556",
+      "date_or_period": "2022-01 前后",
+      "state": "documented",
+      "observation": "艺术学院在301约2700 m²，音乐厅和报告厅各1、排练房和智慧琴房各8。学院其他园区琴房与乐器总数按其原口径使用。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学艺术学院",
+      "locator": "教学资源段，“南校园熊德龙学生活动中心约2700平方米”。"
+    },
+    {
+      "id": "I-07",
+      "source_id": "I-07",
+      "title": "何静波讲学厅党课",
+      "url": "https://xsc.sysu.edu.cn/article/368",
+      "date_or_period": "2024-06-17 活动",
+      "state": "photo_estimated",
+      "observation": "木色弧排桌椅、讲台和投影幕、两侧壁锥形音箱、高置横窗与银色网格、双木门和门上采光格。此名与105的明确房号互证仍缺。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学党委学生工作部",
+      "locator": "第一支部党课段紧接的图1。图2会议房不作该讲学厅依据。",
+      "media": [
+        {
+          "url": "https://xsc.sysu.edu.cn/sites/default/files/inline-images/%E5%9B%BE%E7%89%87%201_5.png",
+          "alt": null,
+          "html_line": 819,
+          "file": "private/INT-LECTURE24-01.png",
+          "dimensions": [
+            1080,
+            810
+          ],
+          "sha256": "5537a6d5a439ee7f036293a3568e0138edcc6d5854ebbbac9cc505bdfb6de43a",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "I-08",
+      "source_id": "I-08",
+      "title": "首层历史舞厅与一楼见面会",
+      "url": "https://zdtw.sysu.edu.cn/article/4864",
+      "date_or_period": "2012 / 2022",
+      "state": "documented",
+      "observation": "2012 校团委活动在1楼舞厅。2022艺术学院在一楼大厅，新照片发现横格背景板、可变讲台、轨道灯。两房与101是否同一命名未知。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "共青团中山大学委员会 / 艺术学院",
+      "locator": "团委正文首段。另一来源 https://arts.sysu.edu.cn/article/613 的一楼大厅文章，选用03作为该活动背景；尾张大合照场地另处。",
+      "media": [
+        {
+          "url": "https://arts.sysu.edu.cn/sites/default/files/inline-images/1588c628631cdc129f2f5f5ce6499a5a.jpg",
+          "alt": null,
+          "html_line": 385,
+          "file": "private/INT-MEET22-03.jpg",
+          "dimensions": [
+            1080,
+            726
+          ],
+          "sha256": "b168e298d7f6307589af2147c58e57da8b07d3aa4b3161290f298a69533b1bfe",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "I-09",
+      "source_id": "I-09",
+      "title": "学生活动场地审批流程",
+      "url": "https://math.sysu.edu.cn/node/529",
+      "date_or_period": "2018 前后",
+      "state": "documented",
+      "observation": "一楼舞厅、何静波讲学厅和二楼多功能厅是不同场地用语；另明确一楼值班室和308办公室。校团委单独发布过同一308用途。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学数学学院 / 共青团中山大学委员会",
+      "locator": "正文场地流程与活动审批条款；另 https://zdtw.sysu.edu.cn/article/5814 。"
+    },
+    {
+      "id": "I-10",
+      "source_id": "I-10",
+      "title": "2018 南团音乐会派票地点",
+      "url": "https://www.sohu.com/a/237316745_688419",
+      "date_or_period": "2018-06-24",
+      "state": "documented",
+      "observation": "演出前在二楼多功能厅门口现场派票，支持二楼需候场与人流走廊。未找到门扇照片或准确方位。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "原中山大学团委账号",
+      "locator": "活动说明“领票方式”及“演出地点”两段。"
+    },
+    {
+      "id": "I-11",
+      "source_id": "I-11",
+      "title": "在301栋411会议室举行主题党日",
+      "url": "https://zwc.sysu.edu.cn/article/959",
+      "date_or_period": "2026-10-29",
+      "state": "photo_estimated",
+      "observation": "正文确认411。实照长条会议桌、左右座椅、鹅颈麦克风、一壁采光窗帘、显示器、时钟与柜式空调。朝向、门位推定。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学总务部",
+      "locator": "正文首段与会议全景照片。",
+      "media": [
+        {
+          "url": "https://zwc.sysu.edu.cn/sites/default/files/inline-images/image_234.png",
+          "alt": "",
+          "html_line": 278,
+          "file": "private/INT-LECTURE26-02.png",
+          "dimensions": [
+            851,
+            433
+          ],
+          "sha256": "d180ce918ac7a9e9414265ac35285fcdf20e09ad7a78c82d39d53762af468806",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "I-12",
+      "source_id": "I-12",
+      "title": "化学学院熊德龙五楼多媒体室校园活动",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/2131",
+      "date_or_period": "2015 历史活动",
+      "state": "documented",
+      "observation": "五楼多媒体教室为真实使用层，2014 社会学及旅游学院另有反复记录。具体房号和立面块不清楚。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学化学学院 / 社会学与人类学学院",
+      "locator": "活动地点正文；另外同栋 https://ssa.sysu.edu.cn/article/1047 。"
+    },
+    {
+      "id": "I-13",
+      "source_id": "I-13",
+      "title": "中文系毕业推荐表领取流程",
+      "url": "https://chinese.sysu.edu.cn/article/162",
+      "date_or_period": "2016-10 历史",
+      "state": "documented",
+      "observation": "地点明示南校园熊德龙五楼就业办公室，独立核实第五层日常工作，当前用途沿用为推定。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学中国语言文学系",
+      "locator": "毕业生就业推荐表办理段。"
+    },
+    {
+      "id": "I-14",
+      "source_id": "I-14",
+      "title": "化学学院 2008 熊德龙晚会存档",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/855",
+      "date_or_period": "2008 活动 / 后迁档",
+      "state": "photo_estimated",
+      "observation": "台面可见旧横灯轨、木台沿、活动幕/投影、临时合唱台阶。与现状造型存在差异，作为同栋历史台口视角。",
+      "accessed_utc": "2026-12-03T17:47:49.882713+00:00",
+      "publisher": "中山大学化学学院",
+      "locator": "标题说明场地，09 展示宽台口，05 展示旧投影。楼层及厅ID在文章中未明。",
+      "media": [
+        {
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/2011060313471284285.jpg",
+          "alt": "10",
+          "html_line": 531,
+          "file": "private/FAC-ARCHIVE08-09.jpg",
+          "dimensions": [
+            900,
+            600
+          ],
+          "sha256": "2b70e8b99f93bc6cb668c00943fad230946fa79417cc3db6ecdc433449974bc9",
+          "reuse_status": "not_confirmed_private_only"
+        },
+        {
+          "url": "https://ce.sysu.edu.cn/sites/default/files/inline-images/2011060313471244373.jpg",
+          "alt": "5",
+          "html_line": 523,
+          "file": "private/FAC-ARCHIVE08-05.jpg",
+          "dimensions": [
+            900,
+            600
+          ],
+          "sha256": "70bef79c128628e745ec2e20125d0acb30992caeb74c30627cb11c1ad6225388",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "A-11",
+      "source_id": "A-11",
+      "title": "校团委 301 东南航空影像",
+      "publisher": "共青团中山大学委员会",
+      "url": "https://zdtw.sysu.edu.cn/article/115",
+      "date_or_period": "2014-11-30",
+      "state": "photo_estimated",
+      "locator": "首幅。建筑位于园东湖东岸，近画中园东路沿东侧向远处延展，左侧校园体育设施和水岸对到冻结平面。",
+      "observation": "实见南端半圆敞廊带、东立面窄长连续的外檐、南绿屋面上的独立四坡小构造、退台上窗列，以及庭东圆塔的红色圆锥盖。屋顶曾经颜色以2014为准，近卫星可辨圆形盖的投影，室内做梯为推定。",
+      "media": [
+        {
+          "url": "https://zdtw.sysu.edu.cn/sites/default/files/inline-images/11_3.jpg",
+          "alt": "1",
+          "html_line": 273,
+          "file": "private/FAC-DRONE-01.jpg",
+          "dimensions": [
+            470,
+            256
+          ],
+          "sha256": "61990240459501b3ca4e8ecd0cbc627e57226724f2450a2951e06830e1dddf90",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "I-15",
+      "source_id": "I-15",
+      "title": "2024 音乐厅观众朝台及逆看观众测绘图像",
+      "publisher": "中山大学新闻网",
+      "url": "https://www.sysu.edu.cn/news/info/2161/1134151.htm",
+      "date_or_period": "2024-04-01",
+      "state": "photo_estimated",
+      "locator": "正文3月30日熊德龙二楼音乐厅段。图04是活动展板的厅外通道参考，图05是台口，图06从台侧朝观众、柱墙及后方窗口。",
+      "observation": "厅边圆柱、分块木吸声墙和循环纵条，右侧门洞、条形连续吊顶云板、灯槽、独立布面木壳座椅和台沿微弧发光条均可辨。420余人是单场与会记录。舞台活动大屏属临设。",
+      "media": [
+        {
+          "url": "https://www.sysu.edu.cn/__local/F/41/93/B9AD1C52BB1C16588D5C03401DA_FEEBDAE6_203363.png",
+          "alt": "",
+          "html_line": 760,
+          "file": "private/FAC-EDUCLASS-04.png",
+          "dimensions": [
+            1268,
+            951
+          ],
+          "sha256": "902725d8dfbc621e0012a5cdfb5bdf830c50c43250a57681691e74655aab997e",
+          "reuse_status": "not_confirmed_private_only"
+        },
+        {
+          "url": "https://www.sysu.edu.cn/__local/7/E0/6D/EBD021D46F847AAD13FEA8E3A48_5E61A71F_2A772.jpg",
+          "alt": "",
+          "html_line": 760,
+          "file": "private/FAC-EDUCLASS-05.jpg",
+          "dimensions": [
+            2048,
+            1150
+          ],
+          "sha256": "b2968d07cdb4b1fb20aa584a1f340c233aab55da3d296ad6c8ffb1d51e713b9b",
+          "reuse_status": "not_confirmed_private_only"
+        },
+        {
+          "url": "https://www.sysu.edu.cn/__local/4/33/54/9BA3328D8B3C5953E27034D275C_93ABBE1F_2600EA.png",
+          "alt": "",
+          "html_line": 760,
+          "file": "private/FAC-EDUCLASS-06.png",
+          "dimensions": [
+            1268,
+            952
+          ],
+          "sha256": "577a91a9dcc1ad22abe0c7fcbae2dca3b869c6f42efc1baefc1e6ff0be69fb0d",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ],
+      "r02_geometry_boundary": {
+        "clouds": "2024观众侧照片可辨厚、圆角宽长云板，板之间有深色槽和灯轨。R02 各块、吊点排布和尺寸按影像推定。",
+        "event_display": "2024正台照片中央有独立的大显示画面。R02 以可撤展演设备表达，显示框、拼装模块和落脚尺寸为推定；保留2026用房表中的横幅及设施口径。",
+        "side_returns": "两边可辨木格栅、内凹深色开口及侧墙转折，R02 采用可编辑回墙和独立空腔，实际开间、朝向和深度待现场量证。"
+      }
+    },
+    {
+      "id": "I-16",
+      "source_id": "I-16",
+      "title": "一楼多功能活动现场",
+      "publisher": "中山大学地理科学与规划学院",
+      "url": "https://gp.sysu.edu.cn/node/4597",
+      "date_or_period": "2025-10-11",
+      "state": "photo_estimated",
+      "locator": "正文9月27日联合晚会在一楼，图01有背景板和台沿，图18见可搬蓝椅、灰水磨石色带位置，图21参考可搬桌。",
+      "observation": "灰色地坪色带、窗和吊顶轨灯与101研学照构造相符，可用为同栋一楼可移动陈设和小台口参考。一楼报告未提供具体房号。",
+      "media": [
+        {
+          "url": "https://gp.sysu.edu.cn/sites/default/files/inline-images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2025-10-24_165754_181.png",
+          "alt": null,
+          "html_line": 404,
+          "file": "private/INT-FOREIGN25-01.png",
+          "dimensions": [
+            830,
+            495
+          ],
+          "sha256": "824bb1404be854553c075dc126cf54a3ba12dc232d3920fd45579314d1858414",
+          "reuse_status": "not_confirmed_private_only"
+        },
+        {
+          "url": "https://gp.sysu.edu.cn/sites/default/files/inline-images/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202025-10-24%20173109.png",
+          "alt": "",
+          "html_line": 460,
+          "file": "private/INT-FOREIGN25-18.png",
+          "dimensions": [
+            954,
+            636
+          ],
+          "sha256": "751a0c171e62e0e6e289a0764f20762e9a62fde6cb59028fe2d1cf9f6dd3b0d8",
+          "reuse_status": "not_confirmed_private_only"
+        },
+        {
+          "url": "https://gp.sysu.edu.cn/sites/default/files/inline-images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_2025-10-24_170017_129.png",
+          "alt": "",
+          "html_line": 461,
+          "file": "private/INT-FOREIGN25-21.png",
+          "dimensions": [
+            830,
+            485
+          ],
+          "sha256": "c78d841bfb429e7f4e82a3193877bfd2e937c98dd3548c3c0084021d11c59dfc",
+          "reuse_status": "not_confirmed_private_only"
+        }
+      ]
+    },
+    {
+      "id": "A-12",
+      "source_id": "A-12",
+      "title": "园东湖等人工湖生态施工公告",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/node/686",
+      "date_or_period": "2024-09-02",
+      "state": "documented",
+      "locator": "正文开工范围及三个湖的名称。来源于公告正文；另有2019园东湖绿化工程公告 https://zwc.sysu.edu.cn/node/206。",
+      "observation": "2024校方拟对园东湖实施生态景观提升。2014航拍只作建筑形态，后续岸面不凭旧照反推现状标高。",
+      "media": []
+    }
+  ],
+  "model_sha256": "5a688007fd4b6c077e01ea4dca419e0b8d4e25748abbde7144654fadebc89579",
+  "local_revision": {
+    "sealed_R01": "7a0521cef1f321beb7ba22974d2ae7781058d1e27a6ea9a250ce96b4aaf6a4ef",
+    "R02_saved": "5a688007fd4b6c077e01ea4dca419e0b8d4e25748abbde7144654fadebc89579",
+    "construction_evidence_ids": [
+      "I-15",
+      "I-03",
+      "I-05",
+      "I-01"
+    ],
+    "details": {
+      "clouds": "2024观众侧照片可辨厚、圆角宽长云板，板之间有深色槽和灯轨。R02 各块、吊点排布和尺寸按影像推定。",
+      "event_display": "2024正台照片中央有独立的大显示画面。R02 以可撤展演设备表达，显示框、拼装模块和落脚尺寸为推定；保留2026用房表中的横幅及设施口径。",
+      "side_returns": "两边可辨木格栅、内凹深色开口及侧墙转折，R02 采用可编辑回墙和独立空腔，实际开间、朝向和深度待现场量证。"
+    },
+    "save_readback": "205局部修订保存网格回读.json"
+  }
+}

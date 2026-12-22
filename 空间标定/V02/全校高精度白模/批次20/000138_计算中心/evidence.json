@@ -1,0 +1,758 @@
+{
+  "status": "builder_review_ready",
+  "part_id": "SYSU-SC-DRAFT-PART-000138",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000138",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000138-R001",
+  "school_number": {
+    "value": "106",
+    "state": "documented",
+    "source_ids": [
+      "I01",
+      "I02",
+      "I03"
+    ]
+  },
+  "name": "计算中心",
+  "geometry_period": "2024可见外观，2024–2026教学使用",
+  "review_date_beijing": "2026-12-04",
+  "source_lifecycle": "Private media only; distributable notes refer to public links and source-file hashes.",
+  "records": [
+    {
+      "id": "I01",
+      "title": "校方考点图",
+      "state": "documented",
+      "date_or_period": "2025-08 上传",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf#page=1",
+      "locator": "第1页北针，右下园东路与东湖之间的106",
+      "observation": "同一折角区域可见东湖、园东路、301学生活动中心、104旧标和106计算中心。",
+      "private_media": [
+        {
+          "filename": "campus-map.pdf",
+          "sha256": "76c11ca99b450d4916d754eeef6661a9731bfea96324456f9a197203ac0f1ed9",
+          "size_bytes": 2175695,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "university-map-overview.jpg",
+          "sha256": "3385b44f57e67fe4b29930ec120d35f51e6e39081e7bc59286634fe1c2ba2926",
+          "size_bytes": 395846,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "title": "总务处园东区停电公告",
+      "state": "documented",
+      "date_or_period": "2019-01-24",
+      "url": "https://math.sysu.edu.cn/article/1952",
+      "locator": "第五项二号中心专变房",
+      "observation": "直接并列园东区106栋计算中心、104栋教学楼及东门。"
+    },
+    {
+      "id": "I03",
+      "title": "总务部校园管理和值班信息",
+      "state": "documented",
+      "date_or_period": "现行网页，取证日可见",
+      "url": "https://zwc.sysu.edu.cn/contactus",
+      "locator": "后勤保障处校园管理科",
+      "observation": "教学楼值班位置列南-106栋。"
+    },
+    {
+      "id": "G01",
+      "title": "第20批冻结输入，V01/B1.1",
+      "state": "documented",
+      "date_or_period": "2026-12-04",
+      "url": null,
+      "locator": "campus_input.json 与 terrain_input.json.gz",
+      "observation": "EPSG:32649，V01原点及地形三角面，冻结部件轮廓845.615 m²，旧屋顶33.646 m为显示先验。",
+      "frozen_files": [
+        {
+          "filename": "campus_input.json",
+          "sha256": "399c1074c6c742db925533a310a5e9fb1db5c59a7ca0ed89d3d3f852903d5871"
+        },
+        {
+          "filename": "terrain_input.json.gz",
+          "sha256": "9b100a5516f13431acb35b54e0e9c45ab17d5ca04ac29a4d390e7aa845ba3d9e"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "title": "Google 北向卫星影像",
+      "state": "photo_estimated",
+      "date_or_period": "拍摄日期待查",
+      "url": "https://mt1.google.com/vt/lyrs=s&x=427147&y=227554&z=19",
+      "locator": "XYZ 19，目标中心在427147 / 227554；目标跨邻瓦片，私有原片矩形裁片与叠图",
+      "observation": "独立按 EPSG:32649 到 WGS84 到 WebMercator 定位，两端北凸、凹庭和南直轮廓可读，中央设备群、亮西罩面和东翼矩形盖体齐备。",
+      "private_media": [
+        {
+          "filename": "google-19-427146-227553.jpg",
+          "sha256": "4245d46b423a2c31d260855b97085918c34eb65492e2c3335dba72205f1c6fe4",
+          "size_bytes": 12427,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "google-19-427146-227554.jpg",
+          "sha256": "2e7deeac02e397d689073d1e3f3378f15bfca2bef1597893154bddbc21882790",
+          "size_bytes": 13684,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "google-19-427147-227553.jpg",
+          "sha256": "dcbb421983a4a3dfcb759f7387bb98ba832b4098306248f6cb1fb490c17dd25a",
+          "size_bytes": 11769,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "google-19-427147-227554.jpg",
+          "sha256": "c3de1056e3821b38914e2de08602d50008ecf21ae60e47f1919590d51a44395b",
+          "size_bytes": 13382,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "google-19-106-raw.jpg",
+          "sha256": "f7c572db7744c6e7fe9ebc8c2f68778b1fa82834d4398da03c688f099206db8c",
+          "size_bytes": 177991,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "google-19-106-overlay.jpg",
+          "sha256": "80cb081d10721a3a2c0f9a70a7fa06ba1f98cc93e86a60634d92172aaf325f8d",
+          "size_bytes": 200289,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "title": "Esri World Imagery 北向卫星影像",
+      "state": "photo_estimated",
+      "date_or_period": "拍摄日期待查",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227554/427147",
+      "locator": "Esri 行列顺序 z/y/x，目标中心427147 / 227554，含艺术学院旧研究留下的四分块",
+      "observation": "第二份影像复核同栋屋面缘、两端退庭、亮西罩及东侧铺装。两套平面影像与冻结墙线局部相差约1–3m，影像高度位移、檐缘及树冠均可贡献偏差。",
+      "private_media": [
+        {
+          "filename": "aerial19-227554-427146.jpg",
+          "sha256": "5cc68262d262e66951ab01550cb523c42ea534602ba564875d06fdc44dc4b78d",
+          "size_bytes": 16005,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "aerial19-227554-427147.jpg",
+          "sha256": "4c131ebb7f60469e0a3cb4506fdc5bda51b8cf86fcef07c714adfb3655410a79",
+          "size_bytes": 16336,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "aerial19-227555-427146.jpg",
+          "sha256": "8ecd04f85f7d052695b21275f53fdfc745b6af8fffaf87e446e537fb15f2a663",
+          "size_bytes": 16313,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "aerial19-227555-427147.jpg",
+          "sha256": "41cacdf853e46975041e5e23eb42d8173c3467557fb86b4a9cb326354f49368d",
+          "size_bytes": 18112,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "esri-19-106-raw.jpg",
+          "sha256": "8cbd0fa8abec78d6eb72735c722b2fcbb192e5e17c08c7ab0283c5e0be6481ee",
+          "size_bytes": 165406,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "esri-19-106-overlay.jpg",
+          "sha256": "f1a6730e67387f92114d7e903e72e8f7598fd239bf9f1acb323603deb58cc9cd",
+          "size_bytes": 182707,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "title": "飞翔xmfly 南校园百年航拍，工作站原帧",
+      "state": "photo_estimated",
+      "date_or_period": "2024-10-23 上传",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=164",
+      "locator": "02:44.08–02:45.88，东北上空向西南；005/008/009/010/012 连续帧",
+      "observation": "以104（艺术学院）、园东湖、301和中段四浅色设备核对同一栋。东端低平盖护边、近一层落差、檐下两组短窗口和东面疑似浅挑盖清晰。凹庭北面中段靠东有深色窗和墙身竖向分格。",
+      "private_media": [
+        {
+          "filename": "roof24-005.jpg",
+          "sha256": "c739d1075a98dcf9620606e085b4b227415421039fcefa85c8571a8652aa7e9d",
+          "size_bytes": 628898,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "roof24-008.jpg",
+          "sha256": "e9c24ef12b76d396aea95045cb076874fc5272b22d9998125745c618c2d57151",
+          "size_bytes": 648072,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "roof24-009.jpg",
+          "sha256": "4b622d5e87be0ae303ce5c5983b26041489fe880d7ebfdff2109c70ba694c3ed",
+          "size_bytes": 593611,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "roof24-010.jpg",
+          "sha256": "a07e23bda0f9002acd777b2f2500e86ffad525d5e2bfcdc2b0e9d554b8f7f510",
+          "size_bytes": 611237,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "roof24-012.jpg",
+          "sha256": "4f542d656a0f8756953e3dcc68ee28a68733c1e60fc3ad79a03ebba044ceb8e8",
+          "size_bytes": 642366,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "106东北斜视与东翼节点.jpg",
+          "sha256": "32f6cf25f2b96f49ce76f504dd60f7e55a89326e3cd84178b950f9236bf969e4",
+          "size_bytes": 434289,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "flight-009-grid.jpg",
+          "sha256": "5ab3b9320c485086d9c1886f56e82d044aa1e20320b4dc95c74f7bd5c30875ee",
+          "size_bytes": 220794,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "flight-009-reprojection.json",
+          "sha256": "24b2d57ab6c7c5ad673dae384e2a2a5981f5b0dbb0ccc7981faa9f943634cfb9",
+          "size_bytes": 2549,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ],
+      "fit": {
+        "east_step_drop_m": 4.3,
+        "reprojection_per_axis_rms_px": 4.67
+      }
+    },
+    {
+      "id": "G05",
+      "title": "校团委2014校园航拍及校方注记",
+      "state": "documented",
+      "date_or_period": "2014-11-30",
+      "url": "https://zdtw.sysu.edu.cn/article/115",
+      "locator": "第一图，园东湖与301活动中心",
+      "observation": "只作历史园东湖与熊德龙中心锚点，106无可辨识正射或入口。",
+      "private_media": [
+        {
+          "filename": "FAC-DRONE-01.jpg",
+          "sha256": "61990240459501b3ca4e8ecd0cbc627e57226724f2450a2951e06830e1dddf90",
+          "size_bytes": 20775,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "title": "计算机学院2024年本科期末考试安排",
+      "state": "documented",
+      "date_or_period": "2024-07",
+      "url": "https://cse.sysu.edu.cn/sites/default/files/2024-07/%EF%BC%88%E5%85%AC%E5%B8%83%E5%AD%A6%E7%94%9F%EF%BC%892023%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%AE%89%E6%8E%92.pdf#page=4",
+      "locator": "PDF 第4页，2024年7月10日，DCS112",
+      "observation": "同一讲次列106的101、108、201、206、307、308六个教学机房，分组分别73、74、75、83、66、71人。"
+    },
+    {
+      "id": "F02",
+      "title": "计算机学院2026年本科课程安排",
+      "state": "documented",
+      "date_or_period": "2026-03",
+      "url": "https://cse.sysu.edu.cn/sites/default/files/2026-03/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AD%A6%E9%99%A225-2%E5%AD%A6%E6%9C%9F%E6%9C%AC%E7%A7%91%E7%94%9F%E8%AF%BE%E7%A8%8B%E5%AE%89%E6%8E%92%E8%A1%A8.pdf",
+      "locator": "PDF 第6至7页，DCS110/112",
+      "observation": "101、108、201、206、307、308均有同栋程序设计课或实验使用。可见101 98人、108 95人、201/206约87人、307 56人、308 101–102人为课表班人数。"
+    },
+    {
+      "id": "F03",
+      "title": "信息技术国家级实验教学示范中心阶段性总结",
+      "state": "documented",
+      "date_or_period": "2018–2022 阶段，2023入库",
+      "url": "https://cse.sysu.edu.cn/eclc/sites/default/files/2023-09/%EF%BC%882018-2022%EF%BC%89%E5%B9%B4-%E5%9B%BD%E5%AE%B6%E7%BA%A7%E5%AE%9E%E9%AA%8C%E6%95%99%E5%AD%A6%E7%A4%BA%E8%8C%83%E4%B8%AD%E5%BF%83%E9%98%B6%E6%AE%B5%E6%80%A7%E6%80%BB%E7%BB%93%E6%8A%A5%E5%91%8A.pdf#page=41",
+      "locator": "PDF 第41页‘计算机本科大类教学公共实验平台设备购置’",
+      "observation": "同栋101与108更换机房电脑及多媒体设备。报告其他未带楼号的图片不作为106实景。",
+      "private_media": [
+        {
+          "filename": "report-2018-2022.pdf",
+          "sha256": "477da1f9ff80e39bc6e7d2483522ea6977a7fffdbb963aa4aab9a38b34f8e920",
+          "size_bytes": 1760566,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "title": "南校园106栋电脑更新采购公告",
+      "state": "documented",
+      "date_or_period": "2024-09-13",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202409/t20240913_23155321.htm",
+      "locator": "公开采购需求表 / 中大招（货）[2024]182号",
+      "observation": "计划222台教学科研台式计算机，规格数不作为各房实际配置。亦有校招标管理中心项目公告。",
+      "private_media": [
+        {
+          "filename": "2024-bidding-node.html",
+          "sha256": "f550cedad0ea7a1ceb1fd5c535fdbd6dfcd428cb4ff678ebe8fbee2f9f563e74",
+          "size_bytes": 21856,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ],
+      "related_url": "https://bidding.sysu.edu.cn/node/16732"
+    },
+    {
+      "id": "F05",
+      "title": "计算机学院308机考通知",
+      "state": "documented",
+      "date_or_period": "2025-03",
+      "url": "https://cse.sysu.edu.cn/article/3068",
+      "locator": "南校园106栋308",
+      "observation": "三层308机试现场地点有另一条具楼号记录。",
+      "private_media": [
+        {
+          "filename": "school-2025-exam318.html",
+          "sha256": "800753b030a4a4dac96eb84251054eb547f84404fa09e39d4991ecdafe5088b8",
+          "size_bytes": 64183,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "title": "计算机学院2025学年第一学期期末考试安排",
+      "state": "documented",
+      "date_or_period": "2025-12",
+      "url": "https://cse.sysu.edu.cn/sites/default/files/2025-12/%E3%80%9025.12.31%E5%85%AC%E5%B8%83%E5%AD%A6%E7%94%9F%E3%80%91%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AD%A6%E9%99%A22025-1%E5%AD%A6%E6%9C%9F%E6%9C%AC%E7%A7%91%E8%AF%BE%E7%A8%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%AE%89%E6%8E%92%E8%A1%A8.pdf#page=2",
+      "locator": "第2页程序设计实验机试",
+      "observation": "同栋101、201再次被列为考场，考试人数非工位清点。"
+    },
+    {
+      "id": "X01",
+      "title": "示范中心2020报告的F4导视和D/E房号",
+      "state": "documented",
+      "date_or_period": "2020 年报及 2025 复试地点复证",
+      "url": "https://cse.sysu.edu.cn/eclc/sites/default/files/2023-07/sysu-report-2020.pdf#page=12",
+      "locator": "报告11–12页及东校园南实验楼 D/E 复试位置",
+      "observation": "图示D402、E402所在实验楼属广州东校园，排除出南校园106。无楼号的远程监考图也不赋予本楼。",
+      "private_media": [
+        {
+          "filename": "report-2020.pdf",
+          "sha256": "3e705c25aea9bf91eaab36fcc942b22c35f48e5c3df01de7412c1f92dcd6ed75",
+          "size_bytes": 2853420,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "report-2020-p12.png",
+          "sha256": "605623b8167adc7d751a1eb571f9a814469748e86851d42eb399f9c35ca3bf30",
+          "size_bytes": 1305497,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "X02",
+      "title": "国家超级计算广州中心校方介绍",
+      "state": "documented",
+      "date_or_period": "现行网页",
+      "url": "https://cse.sysu.edu.cn/research/team/01",
+      "locator": "东校园、42332㎡与天河二号",
+      "observation": "该楼及设备属于广州东校园，与南校园106既有教学机房分开。"
+    },
+    {
+      "id": "X03",
+      "title": "道路工程图中园东片区边界",
+      "state": "documented",
+      "date_or_period": "2019和2022",
+      "url": "https://zwc.sysu.edu.cn/article/201",
+      "locator": "2019岭南路工程图，2022围蔽图",
+      "observation": "适用于道路与园东湖方向核查。未覆盖可辨的106建筑节点，不支持入口细节。",
+      "private_media": [
+        {
+          "filename": "2019-east-road-plan.png",
+          "sha256": "ab2fe584a7ef0500b63aa87a15075ab36a987445b73a6dcf4a88f951f6f64ee1",
+          "size_bytes": 145517,
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "2022-road.pdf",
+          "sha256": "aa7314d84348d8aa08101a79120f0dc8ac93fe0d607d8dc620c1d00f52512a3b",
+          "size_bytes": 998822,
+          "reuse_status": "workstation_evidence_only"
+        }
+      ],
+      "related_url": "https://zwc.sysu.edu.cn/article/485"
+    },
+    {
+      "id": "X04",
+      "title": "全景大学导览",
+      "state": "documented",
+      "date_or_period": "公开网页，取证日未完成加载",
+      "url": "https://www.720yun.com/t/05vktqp9rdl",
+      "locator": "掌上高考展播所链中山大学全景",
+      "observation": "未采集到106的同物全景帧。"
+    },
+    {
+      "id": "L01",
+      "title": "逐层室内、门窗、墙脚及设备布置设计草图",
+      "state": "inferred",
+      "date_or_period": "2026-12-04",
+      "url": null,
+      "locator": "骨架与通行草图.json 和五张预审图",
+      "observation": "各层布局、家具席位和精确门台标高属从同栋尺度与教学用途推得的候选。"
+    }
+  ],
+  "matrix": [
+    {
+      "target": "身份/楼号",
+      "state": "documented",
+      "sources": [
+        "I01",
+        "I02",
+        "I03",
+        "G01"
+      ],
+      "confirmed": "南校园106栋计算中心",
+      "open": "实际竣工年"
+    },
+    {
+      "target": "四向定向和墙脚轮廓",
+      "state": "documented",
+      "sources": [
+        "I01",
+        "G01",
+        "G02",
+        "G03",
+        "G04"
+      ],
+      "confirmed": "南向长墙，东西北凸，北向凹庭，墙脚拟沿冻结平面",
+      "open": "墙外皮与屋檐差"
+    },
+    {
+      "target": "东立面",
+      "state": "photo_estimated",
+      "sources": [
+        "G04"
+      ],
+      "confirmed": "东低台下的实墙和近檐两组小横窗，浅挑物候选",
+      "open": "下缘门牌、洞数、各窗宽、墙收口与入口身份"
+    },
+    {
+      "target": "北立面",
+      "state": "photo_estimated",
+      "sources": [
+        "G02",
+        "G03",
+        "G04"
+      ],
+      "confirmed": "北退庭和中段靠东的两道深开口带、竖分格及少量窗下机",
+      "open": "西半及低区开间"
+    },
+    {
+      "target": "南立面",
+      "state": "inferred",
+      "sources": [
+        "G01",
+        "G02",
+        "G03",
+        "F01",
+        "F02",
+        "L01"
+      ],
+      "confirmed": "南长屋面边线；教学用途支持大窗照明",
+      "open": "地面正视、墙凸出和窗确数"
+    },
+    {
+      "target": "西立面",
+      "state": "inferred",
+      "sources": [
+        "G02",
+        "G03",
+        "G04",
+        "L01"
+      ],
+      "confirmed": "西端亮屋面和北向低台候选",
+      "open": "正射、柱网、门和西北端高度"
+    },
+    {
+      "target": "屋面",
+      "state": "photo_estimated",
+      "sources": [
+        "G02",
+        "G03",
+        "G04"
+      ],
+      "confirmed": "主体平顶、东端低台、西亮覆顶，连续护边和中段设备组",
+      "open": "绝对标高，西北顶和单个机组真尺度"
+    },
+    {
+      "target": "主入口",
+      "state": "inferred",
+      "sources": [
+        "G03",
+        "G04",
+        "G01",
+        "L01"
+      ],
+      "confirmed": "选东侧 v=7.80 m 处作为设计入口。主门用途、位置、门高和入口雨篷连接仍推定。",
+      "open": "学校正式入口和门厅，北庭为备选"
+    },
+    {
+      "target": "1层",
+      "state": "documented",
+      "sources": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "confirmed": "101、108，台式计算机与多媒体教学",
+      "open": "实际照片、坐标、配置数量"
+    },
+    {
+      "target": "2层",
+      "state": "documented",
+      "sources": [
+        "F01",
+        "F02",
+        "F06"
+      ],
+      "confirmed": "201、206，用作上机课及考试",
+      "open": "实际照片、坐标、门廊和工位"
+    },
+    {
+      "target": "3层",
+      "state": "documented",
+      "sources": [
+        "F01",
+        "F02",
+        "F05"
+      ],
+      "confirmed": "307、308，编程课与机考",
+      "open": "实际照片、绝对标高、其他房间和更高层"
+    },
+    {
+      "target": "入户台阶、墙脚和场地",
+      "state": "inferred",
+      "sources": [
+        "G01",
+        "G03",
+        "G04",
+        "L01"
+      ],
+      "confirmed": "采用冻结三角面读值确定显示接地和临路关系",
+      "open": "真实门槛和实测坡度"
+    }
+  ],
+  "display_design": {
+    "walls": "Use frozen V01 footprint. Upper tier steps in as indicated by photo and schematic; freeze remains the display comparison case.",
+    "center_v01_approx_xy": [
+      643,
+      -104
+    ],
+    "center_approx_wgs84_lonlat": [
+      113.298758,
+      23.09857
+    ],
+    "floor_presence": "Three numbered floor levels in use; total is bounded by available photographs and documented rooms.",
+    "door_and_support": {
+      "wall_axis_uv": [
+        49.63,
+        7.8
+      ],
+      "door_clear_width_m": 2.35,
+      "threshold_z": 15.86,
+      "state": "inferred",
+      "photo_locator": "roof24-008 / 009 东端外墙疑似浅雨篷 6–10 m；轴线定为 7.80 m 候选",
+      "replaced_candidate_uv": [
+        49.63,
+        16.6
+      ],
+      "path_uv": [
+        [
+          55.34,
+          7.8
+        ],
+        [
+          54.25,
+          7.8
+        ],
+        [
+          52.9,
+          7.8
+        ],
+        [
+          51.08,
+          7.8
+        ],
+        [
+          49.63,
+          7.8
+        ],
+        [
+          47.76,
+          7.8
+        ],
+        [
+          47.76,
+          12.98
+        ],
+        [
+          38.15,
+          12.98
+        ],
+        [
+          38.15,
+          11.74
+        ]
+      ],
+      "alternative": {
+        "wall_axis_uv": [
+          28.8,
+          14.56
+        ],
+        "face": "北向凹庭东段",
+        "state": "inferred"
+      },
+      "world_xy": [
+        667.8805011247048,
+        -103.88040905901929
+      ],
+      "path_world_xy": [
+        [
+          673.5526417628729,
+          -103.22396364556738
+        ],
+        [
+          672.4698688564625,
+          -103.3492745913927
+        ],
+        [
+          671.1288198439358,
+          -103.50447622154331
+        ],
+        [
+          669.3208871011223,
+          -103.71371101182046
+        ],
+        [
+          667.8805011247048,
+          -103.88040905901929
+        ],
+        [
+          666.0228998999457,
+          -104.09539205782052
+        ],
+        [
+          665.4273854968492,
+          -98.94973732827398
+        ],
+        [
+          655.8811032669377,
+          -100.05454300660547
+        ],
+        [
+          656.0236588383352,
+          -101.28632135885213
+        ]
+      ]
+    },
+    "roof_tier_baseline_z": 33.64629326838914,
+    "roof_story_drop_photo_est_m": 4.3,
+    "roof_tier_proposal": {
+      "west_wing": {
+        "u": [
+          0.0,
+          9.63
+        ],
+        "v": [
+          14.56,
+          20.85
+        ],
+        "deck_z": 23.39,
+        "parapet_z": 24.33,
+        "height_state": "inferred"
+      },
+      "west_south": {
+        "u": [
+          0.0,
+          9.63
+        ],
+        "v": [
+          0.0,
+          14.56
+        ],
+        "deck_z": 27.25,
+        "parapet_z": 27.87,
+        "height_state": "inferred"
+      },
+      "central_bar": {
+        "u": [
+          9.63,
+          39.74
+        ],
+        "v": [
+          0.0,
+          14.56
+        ],
+        "deck_z": 27.42,
+        "parapet_z": 28.04,
+        "height_state": "inferred"
+      },
+      "east_wing": {
+        "u": [
+          39.74,
+          49.63
+        ],
+        "v": [
+          0.0,
+          20.85
+        ],
+        "deck_z": 23.14,
+        "parapet_z": 24.07,
+        "height_state": "inferred"
+      },
+      "west_light_cover": {
+        "u": [
+          0.76,
+          8.8
+        ],
+        "v": [
+          1.2,
+          14.05
+        ],
+        "eave_z": 27.78,
+        "ridge_z": 28.32,
+        "height_state": "inferred"
+      },
+      "central_plant_group": {
+        "u": [
+          18.85,
+          24.85
+        ],
+        "v": [
+          5.1,
+          9.25
+        ],
+        "cap_z": 28.68,
+        "height_state": "inferred"
+      }
+    },
+    "accepted_site_or_height_survey": null
+  },
+  "excluded_sources": [
+    "X01",
+    "X02",
+    "X03",
+    "X04"
+  ],
+  "building_limits": [
+    "缺四向同时期近景。北、东覆盖局部，南和西仅屋顶边线可定向。",
+    "同栋现状入口缺门牌视证。实际入口、现状通行和场地台步留待进一步资料复核。",
+    "公开课表约束前三层用途与至少两个机房，不足以确认坐席、施工墙线和全建筑层数。",
+    "模型层标高按米制设计。冻结高度与影像估计只提供对读。"
+  ]
+}

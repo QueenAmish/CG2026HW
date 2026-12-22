@@ -1,0 +1,429 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000137",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000137",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000137-R001",
+  "scope": "现状证据约束白模，外部拟采用改造前形态，室内与楼层以同栋施工图为主，版本边界见资料说明。",
+  "research_date": "2026-12-04",
+  "rights_notes": "原始施工文件、影像、渲染裁图及底图由本地评审按原权利查看。公开包仅保留来源链接、顺序定位、证据哈希和原创建模成果。",
+  "precheck_state": "prebuild_reviewed_by_batch_lead",
+  "records": [
+    {
+      "id": "D137-V01",
+      "title": "冻结建筑、邻近道路与显示地形",
+      "publisher": "南校园空间标定工程",
+      "url": "campus_input.json",
+      "kind": "frozen_project_geometry",
+      "era": "V01/V02 工程基线",
+      "state": "inferred",
+      "observations": [
+        "OSM way/301319562，建筑中心约 113.2913043E、23.0979648N。",
+        "冻结 623.043 m²，13.308 m 为校级先验相对体量。冻结墙脚接触范围 Z 14.116–15.586 m。"
+      ],
+      "limits": [
+        "绝对基底、真实高度和现场实测地形未登记。采用 EPSG:32649 东、北坐标及既有 EGM2008 工程显示高程。"
+      ],
+      "archive": [
+        {
+          "path": "campus_input.json",
+          "bytes": 9577,
+          "sha256": "810b4016cc80712637e7b4f704a5863adc44924449a68222c21b013956816092",
+          "redistribution": "project_input"
+        },
+        {
+          "path": "terrain_input.json.gz",
+          "bytes": 14206,
+          "sha256": "4c05da6c6ba0c6a1ced39c7e622675750d851850c2f4f24f662ddd27de1fee1c",
+          "redistribution": "project_input"
+        }
+      ]
+    },
+    {
+      "id": "D137-MAP24",
+      "title": "南校园西区道路维修工程施工范围示意图",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2024-07/%E6%96%BD%E5%B7%A5%E8%8C%83%E5%9B%B4%E7%A4%BA%E6%84%8F%E5%9B%BE.pdf",
+      "kind": "official_site_context",
+      "era": "2024",
+      "state": "documented",
+      "locator": "第 1 张，西大球场东侧，488 研究生宿舍居 494 与 486 之间，西邻西大球场，东邻 487。",
+      "observations": [
+        "灰图标出 488 楼号及研究生宿舍，与冻结建筑相邻关系闭合。另有 493 在东北道路另一侧。"
+      ],
+      "archive": [
+        {
+          "path": "仓库第16批私存/road2024.pdf",
+          "bytes": 2108895,
+          "sha256": "d9ae88b6708816734ce991ade94107c692da560b41a352a80e4b38dfd805e9d5",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/sysu-road2024-488-crop.png",
+          "bytes": 216599,
+          "sha256": "8730c49279d4a9d78bc9fd609d7a2ce0fe485bc57091924f2c1a8b871789a750",
+          "redistribution": "local_review_only"
+        }
+      ]
+    },
+    {
+      "id": "D137-FENCE26",
+      "title": "施工现场围蔽示意图",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/961",
+      "attachment_url": "https://zwc.sysu.edu.cn/sites/default/files/2026-11/%E9%99%84%E4%BB%B61_%E4%B8%AD%E5%A4%A7%E5%8D%97%E6%A0%A1488%E6%A0%8B%E6%96%BD%E5%B7%A5%E5%9B%B4%E8%94%BD%E5%B9%B3%E9%9D%A2%E5%9B%BE_2.pdf",
+      "kind": "official_construction_site_drawing",
+      "era": "图签 2026.06 / 公告 2026.11.11",
+      "state": "documented",
+      "locator": "施工围蔽图第 1 张，建筑 C-2 青色外边线及楼层文字。",
+      "observations": [
+        "同栋明确标 12F 和 H=36.80 m。绘出带北向台阶状错动的两段主楼及南北两长面折点。",
+        "抽取青色线宽中心，按三处 14.5、7.8、8.3 m 约束定尺，对齐冻结长轴并最大化重叠。候选 623.21 m²、冻结 623.04 m²、IoU 0.90639。"
+      ],
+      "limits": [
+        "施工围蔽门、货场、围堰为临时阶段。北西角门扇小围合只作为踏勘标记，主入口以建筑分层图核准。"
+      ],
+      "archive": [
+        {
+          "path": "evidence_local/sysu-fence2026.pdf",
+          "bytes": 341451,
+          "sha256": "d5c378ed4e95966d7020aba263c2f6976f4d784d2b41c316538c05bee96bffde",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/sysu-fence2026-488-crop.png",
+          "bytes": 180850,
+          "sha256": "13e0f4fb3bc297a15916e24f6d3ab385e5c1866d0d60a0317c521306875ab67a",
+          "redistribution": "local_review_only"
+        }
+      ]
+    },
+    {
+      "id": "D137-CAD26",
+      "title": "南校园488栋学生宿舍改造工程图纸标段一",
+      "publisher": "广州交易集团 / 中山大学",
+      "url": "https://ywtb.gzggzy.cn/jyfw/002001/002001001/20260923/d1a7e903-60bb-4075-9057-474913d734f3.html",
+      "kind": "official_building_drawings",
+      "era": "2026 年改造前后对照",
+      "state": "documented",
+      "locator": "项目 JG2026-13849-001 → 标段一：招标图纸.zip → 复核后图纸 → 1-建筑 → CAD → 建筑图.dwg。",
+      "drawings": {
+        "summary": "JS-SM-02 设计说明，地上宿舍、12F、36.80m、6486m²、框架-剪力墙。模型空间原标注 DXF 转换柄 172、1B7、1B8、1B9、648。",
+        "pre_plans": "JS-RFP-01 首层、二层、三至十二层、屋面。",
+        "post_plans": "JS-RFP-02 首层、二层、三至十二层、屋面。",
+        "elevations": "JS-L-01 至 JS-L-04 为改造前四立面，JS-L-05 至 JS-L-08 为对应改造后。",
+        "section": "JS-L-09 1-1 剖面及梯间节点。",
+        "openings": "JS-MC-01、JS-MC-02。",
+        "room_details": "JS-FP-01 至 03、JS-FL-01 至 03，含宿舍一、洗衣、饮水、淋浴和标准段。"
+      },
+      "limits": [
+        "DWG 原件保留并用本地签名核验的 ODA 只读转换输出 DXF。自定义对象部分依赖 CAD 代理图形，屏幕裁图属于读取副本。",
+        "TCH_WALL、TCH_OPENING 等不少专有对象转换件只存 8 字节的空代理外形。首层细分、部分立面窗格、次梯准确位置和原状入口净宽属于推定或待核。"
+      ],
+      "archive": [
+        {
+          "path": "evidence_local/488-tender-drawings.zip",
+          "bytes": 32208392,
+          "sha256": "f6d3dfec539030a3faf3ded9ef3c7c42bb0cb76384a891b4d3018cc20f87bbfd",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/tender_drawings/3.招标图纸/复核后图纸/1-建筑/CAD/建筑图.dwg",
+          "bytes": 19319155,
+          "sha256": "e5a950c944cae930534d11df869da9d2c2e46a1567eaed13224b49931a3397f9",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/cad-section-stair-levels-crop.png",
+          "bytes": 242014,
+          "sha256": "28540bc0a862c94f4e13ab8601983186243c384ef9c8ed930e1ea6af46da7aab",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/cad_crops_selected/pre-level-02.png",
+          "bytes": 69062,
+          "sha256": "141125c0f062c2a521802abff9d524a829f8a5f8eede3f451ab65390d6639f8b",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/cad_crops_selected/pre-level-03-12.png",
+          "bytes": 68866,
+          "sha256": "5cf88d4775c8fb2bbc5b6c6f0e75050377f770d73987cfcf6b0510d02d5c607c",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/cad_crops_selected/pre-roof.png",
+          "bytes": 75528,
+          "sha256": "e04423246fedd50eb8fe1daef5dbb3185e5b6ce1d9a7bb6bbc6f6980af20ebce",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/cad_crops_selected/post-level-01.png",
+          "bytes": 45987,
+          "sha256": "23610bb75b8a008c6c59d57053d7102e3aa2e3335c7a8947604f065dbe909152",
+          "redistribution": "local_review_only"
+        }
+      ],
+      "observations": [
+        "剖面正常层位及梯段给出 1F±0.000，2F +3.400，9F +23.671，12F +32.400，屋面 +35.300/35.250。",
+        "原状图显示南西3、南东2、北西2、北东2组折线阳台，标准层平面可数出每组两套床桌椅，以及两部电梯井。",
+        "中西两套梯间原图对象能读出楼梯锚点。首层原图大堂文字锚在南侧候选门轴后方，可与 JS-L-01 既有台阶及改造后门厅位置交叉确定主通向。"
+      ],
+      "decoded_plan_fields": {
+        "units": "原DWG mm，定位使用一个候选登记坐标口径。",
+        "method": "从经ODA转换的 AcDbProxyEntity 161 段按位读取连续 CAD 数值与可识别原图文字；键值与相应嵌套窗洞数据不作推断。",
+        "registration": {
+          "L01_origin_cad_xy_mm": [
+            305388.802611,
+            -151148.982261
+          ],
+          "L02_sheet_delta_mm": [
+            84100,
+            0
+          ],
+          "L03_L12_sheet_delta_mm": [
+            168200,
+            0
+          ],
+          "model_frame": "预审骨架参数.json 中的 V01 轴点及两个方向单位向量。"
+        },
+        "lobby": {
+          "handle": "106471",
+          "label": "大堂",
+          "CAD_xy_mm": [
+            332543.88,
+            -149952.77
+          ],
+          "local_approx_xy_m": [
+            27.155,
+            1.196
+          ]
+        },
+        "ground_labels": [
+          {
+            "handle": "10647F",
+            "label": "值班",
+            "local_approx_xy_m": [
+              22.498,
+              1.731
+            ]
+          },
+          {
+            "handle": "106494",
+            "label": "配电",
+            "local_approx_xy_m": [
+              22.296,
+              14.189
+            ]
+          },
+          {
+            "handle": "1064A9",
+            "label": "卫生间",
+            "local_approx_xy_m": [
+              -1.188,
+              7.43
+            ]
+          },
+          {
+            "handle": "122707",
+            "label": "消防",
+            "local_approx_xy_m": [
+              1.305,
+              14.204
+            ]
+          }
+        ],
+        "stairs_existing_standard": {
+          "west": {
+            "handle": "124472",
+            "local_approx_xy_m": [
+              -1.6,
+              5.0
+            ]
+          },
+          "central": {
+            "handle": "124475",
+            "local_approx_xy_m": [
+              20.7,
+              11.6
+            ]
+          },
+          "sample_uncertainty": "字段位置对应组件插点，实际梯段起终、平台边及开口尺寸另按可读剖面和显示条件配置。"
+        }
+      }
+    },
+    {
+      "id": "D137-SPEC26",
+      "title": "中山大学学生宿舍改造项目（一期）广州校区施工招标公告",
+      "publisher": "中国政府采购网 / 中山大学",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202609/t20260922_27383062.htm",
+      "kind": "official_tender_summary",
+      "era": "2026.09.22",
+      "state": "documented",
+      "locator": "第 2.3、2.4、2.7 条，项目 JG2026-13849 標段一。",
+      "observations": [
+        "公告同栋摘要列 6486 m²、12 层、27.2 m；图纸和校方围蔽图都给出 36.80 m。",
+        "对高度采用同栋技术图及剖面值，保留摘要冲突；层位、场地世界标高另外记录。"
+      ]
+    },
+    {
+      "id": "D137-HERITAGE26",
+      "title": "南校园488栋学生宿舍改造工程设计方案批复",
+      "publisher": "广州市文物局",
+      "url": "https://wglj.gz.gov.cn/gkmlpt/content/10/10786/post_10786737.html",
+      "kind": "official_design_review",
+      "era": "2026.04",
+      "state": "documented",
+      "observations": [
+        "建筑位于康乐园早期建筑群建设控制地带，批复提到 486 栋与首层立面协调、立面和天面及飘板大样。",
+        "条文适用于拟实施方案。"
+      ]
+    },
+    {
+      "id": "D137-ROOM25",
+      "title": "2025学年中山大学学生宿舍住宿费收费标准公示表",
+      "publisher": "中山大学",
+      "url": "https://xxgk.sysu.edu.cn/sites/default/files/2025-07/2025%E5%AD%A6%E5%B9%B4%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%AD%A6%E7%94%9F%E5%AE%BF%E8%88%8D%E4%BD%8F%E5%AE%BF%E8%B4%B9%E6%94%B6%E8%B4%B9%E6%A0%87%E5%87%86%E5%85%AC%E7%A4%BA%E8%A1%A8.pdf#page=5",
+      "kind": "official_room_use",
+      "era": "2025 学年原状",
+      "state": "documented",
+      "observations": [
+        "488 采用双人宿舍，公示 12.3 m²/人，列有电梯、床、椅、书架、电脑桌、风扇、阳台、独卫、热水和冷气设备。"
+      ],
+      "limits": [
+        "公示配备项目用于室内验证，家具形状、房间精确面积与落位以本栋图为先。"
+      ],
+      "archive": [
+        {
+          "path": "evidence_local/sysu-residence2025.pdf",
+          "bytes": 231406,
+          "sha256": "dbf0bd2f08fad758f03cfe48b07649ff142b828978976866d59c6775c90215d7",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/sysu-residence2025-488-crop.png",
+          "bytes": 26649,
+          "sha256": "6875820c27aab28e446d3f21e2c68e4cc2af2ae10dd01640e138de94c897678e",
+          "redistribution": "local_review_only"
+        }
+      ]
+    },
+    {
+      "id": "D137-FURN26",
+      "title": "南校园488栋学生宿舍家具采购",
+      "publisher": "中国政府采购网 / 中山大学",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202611/t20261106_27638895.htm",
+      "kind": "official_furniture_procurement",
+      "era": "2026.11 改造采购阶段",
+      "state": "documented",
+      "observations": [
+        "公开清单采购床、组合书桌、衣柜和学生椅各 374。"
+      ],
+      "limits": [
+        "采购数量和交付时期独立于现状床位或每层的房间数。"
+      ]
+    },
+    {
+      "id": "D137-DRONE24",
+      "title": "航拍985校园之中山大学南校园全景",
+      "publisher": "飞翔xmfly / 哔哩哔哩",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/",
+      "kind": "same_building_directional_photography",
+      "era": "2024.10 发布，改造前",
+      "state": "photo_estimated",
+      "locator": "00:37–00:41 嘉庚堂／梁堂屋面方向回看，01:06 从南校中轴片区看南向，03:37–03:38 西大球场侧俯拍西端与南长面。",
+      "observations": [
+        "西端窄开口列、实墙段及屋面双列斜板；南面凸退阳台与分组竖线，东端错动和邻楼吻合。",
+        "航空透视与树冠遮挡限制首层、北面局部节奏和地坪高度的识读。"
+      ],
+      "archive": [
+        {
+          "path": "evidence_local/aerial-218-west-south-roof-crop.png",
+          "bytes": 391715,
+          "sha256": "b09c36ce893a5edafd5522be128066d28cc48a1f1d59e26f8db6cec470217801",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/aerial-066-south-facade-context-crop.png",
+          "bytes": 287127,
+          "sha256": "83064e04da470882a2b9847b84978e4de33bbfea2de2817607aae9555edc62f2",
+          "redistribution": "local_review_only"
+        },
+        {
+          "path": "evidence_local/aerial-039-east-face-context-crop.png",
+          "bytes": 690652,
+          "sha256": "e96698fb9eadbe6cadb8c383d58c16b2a0e3c31363fcb53ac90444163aeea504",
+          "redistribution": "local_review_only"
+        }
+      ]
+    },
+    {
+      "id": "D137-ESRI",
+      "title": "488 栋屋面与相邻馆堂位置",
+      "publisher": "Esri World Imagery",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "kind": "same_building_aerial_context",
+      "era": "服务当前显示，实际采集日期待核实",
+      "state": "photo_estimated",
+      "locator": "19 级瓦片 x=427135–427137，y=227554–227555，核对 494／488／487／486 相对位置。",
+      "limits": [
+        "离轴透视会偏移高屋顶，单幅航片不直接定墙脚位置或建筑绝对高度。"
+      ],
+      "archive": [
+        {
+          "path": "evidence_local/esri-roof-context.png",
+          "bytes": 645912,
+          "sha256": "9c29d548a5f8ac33df22cd8f39dde36611432f2f62ca653b080ea06a4aa16190",
+          "redistribution": "local_review_only"
+        }
+      ]
+    },
+    {
+      "id": "D137-SAT",
+      "title": "488 栋屋面与相邻馆堂位置",
+      "publisher": "Google Maps 卫星影像",
+      "url": "https://www.google.com/maps/@23.0979648,113.2913043,20z/data=!3m1!1e3",
+      "kind": "same_building_aerial_context",
+      "era": "服务当前显示，实际采集日期待核实",
+      "state": "photo_estimated",
+      "locator": "19 级瓦片 x=427135–427137，y=227554–227555，核对 494／488／487／486 相对位置。",
+      "limits": [
+        "离轴透视会偏移高屋顶，单幅航片不直接定墙脚位置或建筑绝对高度。"
+      ],
+      "archive": [
+        {
+          "path": "evidence_local/google-roof-context.png",
+          "bytes": 656503,
+          "sha256": "6a8e451e36b060d9b015f55cf26ac6a0634a9d5af8398257ec17d8bbc26bba45",
+          "redistribution": "local_review_only"
+        }
+      ]
+    }
+  ],
+  "alignment_summary": {
+    "paper_points_per_m": 6.56551282051282,
+    "paper_outline_area_m2": 623.2121838907258,
+    "frozen_area_m2": 623.04313788304,
+    "overlap_iou": 0.9063921589770196,
+    "height_difference_m": 23.491999999999997,
+    "frozen_contact_at_enclosure_m": 14.086831668193245
+  },
+  "proposed_relative_levels_m": [
+    0.0,
+    3.4,
+    6.3,
+    9.2,
+    12.1,
+    15.0,
+    17.9,
+    20.8,
+    23.671,
+    26.6,
+    29.5,
+    32.4
+  ],
+  "precheck_graphics": [
+    "预审_同坐标体量与接地.png",
+    "预审_四向立面.png",
+    "预审_分层平面与通行.png"
+  ],
+  "precheck_decision": "同栋改造前白模。按正图分组保留南北不同阳台折线、西与中梯、双电梯井和分段屋台。原图定位由CAD坐标字段与图纸、影像交叉核，缺直接尺度的落位和开口采用推定。"
+}

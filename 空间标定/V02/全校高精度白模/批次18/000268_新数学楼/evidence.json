@@ -1,0 +1,514 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000268",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000268",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000268-R001",
+  "campus_building_number": "266",
+  "name": "新数学楼",
+  "campus": "中山大学广州校区南校园东南区",
+  "osm_id": "way/301470901",
+  "date_reviewed": "2026-12-04",
+  "status": "reference_reviewed_for_WM-266-R1",
+  "view_period": "2024-11-12 门厅改造后至当前的公开教学空间参照",
+  "findings": {
+    "identity": {
+      "documented_number": "266",
+      "not_equivalent_to": [
+        "校园 268 小楼",
+        "336 旧数学楼",
+        "珠海数学学院"
+      ],
+      "confirmed_source_ids": [
+        "SYSU-OCT24-MAP",
+        "SYSU-ATLAS-2023",
+        "MATH-CAM-ADDRESS",
+        "MATH-MEETING-2024",
+        "ZWC-POWER-2024",
+        "GDMS-DIRECTIONS"
+      ]
+    },
+    "footprint": {
+      "state": "photo_estimated",
+      "sources": [
+        "SYSU-OCT24-MAP",
+        "SYSU-ATLAS-2023",
+        "GOOGLE-AERIAL",
+        "ESRI-IMAGERY",
+        "FLYBY-2024",
+        "FROZEN-268",
+        "FLYBY-2021-NORTH"
+      ],
+      "note": "R001 捕捉南侧及中段部分，候选显示展开北块、东连体和南端双量块。原件保留。"
+    },
+    "levels": {
+      "confirmed_occupied_minimum": 7,
+      "osm_value": 9,
+      "proposed_occupied": 7,
+      "roof_access_service_only": true,
+      "number_8_and_9_room_status": "unverified",
+      "source_ids": [
+        "MATH-LEADERS-2023",
+        "MATH-L5-MEETING",
+        "MATH-517-OFFICE",
+        "MATH-ARCHIVES-2014",
+        "MATH-L1-LOBBY",
+        "OSM-WAY-266",
+        "FLYBY-2024"
+      ]
+    },
+    "special_asset": {
+      "name": "姜立夫半身像",
+      "date": "2024-11-12",
+      "source_ids": [
+        "SYSU-STATUE-2024",
+        "MATH-CENTENARY-2024"
+      ],
+      "confirmed": [
+        "首层门厅",
+        "浅色半身像",
+        "深色矩形基座",
+        "背后为字块浮雕墙"
+      ],
+      "unverified": [
+        "侧背和腰以下形体",
+        "实际尺寸",
+        "改造后的雕座距墙距离"
+      ],
+      "preflight_disposition": "同物照片支持台座与字块墙。面像试件置于隐藏诊断集合并排除 Campus_Model。现有公开照片只有可见正面，低模人物需要同物侧背和独立接触验收。"
+    },
+    "evidence_limits": [
+      "南、北墙脚和北向近景受树冠、住区及飞行角度遮挡。2021 北偏东航拍可见北翼上段端墙与高砖屏，低位构造仍待近照。东面和屋面屏架可读，西院主门见同栋近照，西面上部行列未完整记录。",
+      "各层实际施工平面、楼梯和设备净尺寸无公开测绘资料，草图内的房间落位、家具尺寸、台阶和标高暂为推定。",
+      "265 和 268 小楼仅用于校图定位，现场门牌、使用功能与冻结构件对应未验证。",
+      "公开原始图、视频帧和节目视频留在工作站临时取证，用来源链接、时间和指纹复核。"
+    ]
+  },
+  "records": [
+    {
+      "id": "SYSU-OCT24-MAP",
+      "state": "documented",
+      "date": "2024-10",
+      "title": "学校主页南校园地图",
+      "url": "https://www.sysu.edu.cn/images/map-south-2024-10.jpg",
+      "private_sha256": "74a1955f6a5e139010333551a0c03f1c9e14e5ff9c88380518977c6e2ebc939b",
+      "locator": "首页中大校区 > 广州校区南校园 > 校园地图。图面 7600 × 6288，重点范围约 x 3865–4994、y 4393–5508。",
+      "supports": [
+        "东南区 266 是连续转折的红色楼体，268 是其西侧独立小块，269 在北，259 在西南。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "SYSU-ATLAS-2023",
+      "state": "documented",
+      "date": "2023-04-23",
+      "title": "校方高清平面与立体地图册",
+      "url": "https://cse.sysu.edu.cn/node/1343",
+      "private_sha256": "21f0c1811a67d12c1368894f0cda73e02be788be0c2282ecf478a20e35f9e8b5",
+      "locator": "网页底部《广州校区南校园高清地图.zip》。平面 x约 7520–8600、y 4680–5900。立体图属导览表达。",
+      "supports": [
+        "平面有 266、268、269、259，立体图示意 266 的三段主要高量块与西侧前庭。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-CAM-ADDRESS",
+      "state": "documented",
+      "date": "current page",
+      "title": "粤港澳应用数学中心地址",
+      "url": "https://cam.sysu.edu.cn/about/contactus",
+      "locator": "地址段",
+      "supports": [
+        "东南区 266 栋正式名称新数学楼。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-MEETING-2024",
+      "state": "documented",
+      "date": "2024-12-07",
+      "title": "第七届东南代数几何研讨会手册",
+      "url": "https://math.sysu.edu.cn/sites/default/files/2024-12/China%20Southeastern%20AG%20Symposium_Conference%20Handbook.pdf",
+      "private_sha256": "65f30e292dfe76eac5cdf9353000781d00d642364e7026032c2a69fea51df676",
+      "locator": "PDF 物理页 1 和 10，印刷图页 9。",
+      "supports": [
+        "首页明确 Bldg 266 Room 415。地图星标落在锡昌堂南、紫荆园东北的东边界转折楼组。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "GDMS-DIRECTIONS",
+      "state": "documented",
+      "date": "undated",
+      "title": "广州离散数学研讨会路线",
+      "url": "https://www.cantab.net/users/henry.liu/directions.htm",
+      "locator": "Directions_map.jpg 右上放大。供确认楼位与接近方向。",
+      "supports": [
+        "主办者路线箭头从西入前庭指向红色 Mathematics Building；268 印在另一独立紫色小楼上。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MKS-EXAM-2026",
+      "state": "documented",
+      "date": "2026-02 link",
+      "title": "校方考点指引旧版底图",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2026-02/20260226162824896560.pdf",
+      "private_sha256": "4262756458fefbd8b54ff9e4b8804aa027f462d541c63aef84cf69af3cca02c3",
+      "locator": "PDF 第 1 页东南角，第三教学楼、哲学楼、紫荆园之间。文件网址 2026-02，底图版本日期未标。",
+      "supports": [
+        "灰度原图 268 覆盖小块，数学楼双语字样跨在东侧大楼，文本识别误把它们相连。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "ZWC-POWER-2024",
+      "state": "documented",
+      "date": "2024-08",
+      "title": "总务部南校园停电通知",
+      "url": "https://zwc.sysu.edu.cn/node/660",
+      "locator": "分区清单第 3、4 条",
+      "supports": [
+        "266 数学楼和 269 哲学楼共列，268 与 265 另列；266 与 268 是不同楼栋。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "ZWC-POWER-2019",
+      "state": "documented",
+      "date": "2019-01-24",
+      "title": "总务处园东区停电通知",
+      "url": "https://math.sysu.edu.cn/article/1952",
+      "locator": "分项第 2、4 条",
+      "supports": [
+        "锡昌堂与数学大楼同列，268、265 列入另一组；通知没有述及 268 的使用功能。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "ZWC-RENOVATION-2024",
+      "state": "documented",
+      "date": "2024-10-15",
+      "title": "266 新数学楼门厅、庭院和室外改造施工公告",
+      "url": "https://zwc.sysu.edu.cn/article/693",
+      "locator": "标题及施工内容",
+      "supports": [
+        "公告正式称 266 新数学楼，工程覆盖庭院、水电设备和室外改造。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "SYSU-OLD-MATH-336",
+      "state": "documented",
+      "date": "2026",
+      "title": "科学研究院 336 旧数学楼记录",
+      "url": "https://research.sysu.edu.cn/article/899",
+      "locator": "与 V02 批次 14 000043 和官方导览旧楼位交叉引用。",
+      "supports": [
+        "336 为旧数学楼，在另一位置，项目对应 000043。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "OSM-WAY-266",
+      "state": "documented",
+      "date": "2022-11-07 way v4",
+      "title": "OSM 301470901 原始记录",
+      "url": "https://api.openstreetmap.org/api/0.6/way/301470901/full",
+      "private_sha256": "d7706e82384f57123509671131788edf83275c9873de6f529a9360df29476e81",
+      "locator": "way 301470901，ODbL，节点为 2014 年记录。",
+      "supports": [
+        "标签名为新数学楼，六角 L 轮廓与冻结同源，building:levels=9 来自社区记录，缺少楼号、现状分层和北段。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "FROZEN-268",
+      "state": "measured",
+      "date": "V02/R001",
+      "title": "项目冻结输入与 EPSG:32649 基准",
+      "url": "空间标定/V02/全校高精度白模/批次18/000268_新数学楼/campus_input.json",
+      "private_sha256": "48327c2cd1f6fb26920a9d2bb27adba717961ff577976a40cbf8e5dc1f421034",
+      "locator": "冻结范围 X 166.079–208.561，Y −423.787–−378.652。GBA 显示顶 Z 35.171，真实高程字段空。",
+      "supports": [
+        "GIS 图形面积 873.835 m²，世界质心 (190.068,-403.789)。放置口径和显示高度随输入。工程数值是冻结基准读数。"
+      ],
+      "distribution": "repository_reference"
+    },
+    {
+      "id": "FROZEN-268-TERRAIN",
+      "state": "measured",
+      "date": "V02/R001",
+      "title": "项目冻结地形局部",
+      "url": "空间标定/V02/全校高精度白模/批次18/000268_新数学楼/terrain_input.json.gz",
+      "private_sha256": "c990d1c14e9ccaac5b371d8944d0612efd9e37bac1718e38c522939f26a02483",
+      "locator": "查读冻结地形三角面的平面内线性插值，实景地面高度欠测。",
+      "supports": [
+        "保留 EGM2008 显示标高。西入口候选约 15.009 m，北翼三处约 15.059–15.160 m，南界约 14.82–15.05 m。"
+      ],
+      "distribution": "repository_reference"
+    },
+    {
+      "id": "GOOGLE-AERIAL",
+      "state": "photo_estimated",
+      "date": "capture date unlabelled",
+      "title": "Google 卫星屋顶和场地",
+      "url": "https://www.google.com/maps/@23.096025,113.294273,20z/data=!3m1!1e3",
+      "locator": "z20 X 854279–854282，Y 455114–455117。",
+      "supports": [
+        "向北补体量、平顶退台、三处可辨屋框、槽口小顶；楼顶有成像位移，用邻楼与校图限位。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "ESRI-IMAGERY",
+      "state": "photo_estimated",
+      "date": "capture date unlabelled",
+      "title": "Esri World Imagery 屋顶交叉比对",
+      "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "locator": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227558/427140",
+      "supports": [
+        "南侧双块、之间的低顶连接、斜向停车路和周边楼关系；样本 Z19。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "FLYBY-2024",
+      "state": "photo_estimated",
+      "date": "2024-11 submit circa campus centenary",
+      "title": "飞翔xmfly 校园全景航拍",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=185",
+      "locator": "02:58 初见。03:02 楼号位置关系。03:04 东偏南外形。03:05.0 东面略偏南；03:06.0 东面俯视。二次预览 640×360，低层常被居民楼遮挡。",
+      "supports": [
+        "02:58–03:06 从东偏南靠近，03:02 同标数学学院和锡昌堂；03:05–03:06 清楚显示东侧两组砖肋/竖窄窗、盲砖核心、三块开孔高围屏和平顶。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-ENTRY-PHOTO",
+      "state": "photo_estimated",
+      "date": "2024-10-25 publication",
+      "title": "《百年中大，百年数学》学院入口实拍",
+      "url": "https://www.sohu.com/a/820411003_121124322",
+      "locator": "1280×544 照片 https://q1.itc.cn/q_70/images03/20241025/3130e8994629465086252ea91d64cd87.jpeg",
+      "supports": [
+        "门口院牌、铺装、台阶、带两侧扶手坡道、红砖柱、明框玻璃、首层开廊及楼上开敞栏板。毕业纪念景物只用作图像辨认。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-CENTENARY-2024",
+      "state": "documented",
+      "date": "2024-11-12 event",
+      "title": "数学学院校庆和同栋内外照片",
+      "url": "https://math.sysu.edu.cn/article/3613",
+      "locator": "媒体原图揭幕.JPG、合影.jpg、会议.JPG、DSC_1165.JPG。院前照片可辨拱形窗/门和近门玻璃。",
+      "supports": [
+        "主门厅姜立夫半身像新揭幕、院前合影、209 多角，416 改造捐赠。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "SYSU-STATUE-2024",
+      "state": "photo_estimated",
+      "date": "2024-11-21",
+      "title": "姜立夫头像及门厅揭幕两图",
+      "url": "https://www.sysu.edu.cn/news/info/2161/1345481.htm",
+      "locator": "正文首图和楼前合照。同栋 2024-11-12 实拍。",
+      "supports": [
+        "白色半身像、深色磨光矩形高座、后方浮凸字块墙、左侧玻璃，外部右侧砖柱。雕像侧背未见。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-209-2019",
+      "state": "photo_estimated",
+      "date": "2019-12-29",
+      "title": "计算数学学会新数学楼 209 年会",
+      "url": "https://cse.sysu.edu.cn/gdcms/docs/20200106105209146587.pdf",
+      "locator": "PDF p.1–2 与 2024-11 照片交叉查阅；2019 陈设仅用于复核长期稳定的要素。",
+      "supports": [
+        "2019 活动照片佐证讲台、固定排座、视线坡面和布置。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "VENUES-2026",
+      "state": "documented",
+      "date": "2026-01 archive",
+      "title": "总务部公共用房共享共用收费表",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2026-01/%E9%99%84%E4%BB%B61.%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%85%AC%E5%85%B1%E7%94%A8%E6%88%BF%E5%85%B1%E4%BA%AB%E5%85%B1%E7%94%A8%E6%94%B6%E8%B4%B9%E4%BF%A1%E6%81%AF%E6%B1%87%E6%80%BB%E8%A1%A8.pdf#page=3",
+      "locator": "第 3 页数学楼两行；坐席数来源属场地登记，排数待推定。",
+      "supports": [
+        "266 的 209 报告厅 149 席，415、416 讲学室 48，资料说两类皆空调多媒体。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-ARCHIVES-2014",
+      "state": "documented",
+      "date": "2014-11",
+      "title": "数学学院校庆活动表",
+      "url": "https://math.sysu.edu.cn/article/887",
+      "locator": "楼层和历史用途可确定，展墙位置和当前陈列内容无现场图。",
+      "supports": [
+        "三楼陈列室曾办五位数学家专题展，209 报告厅、416 讲学室有历史活动。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-SECOND-FLOOR",
+      "state": "documented",
+      "date": "2015-07-06",
+      "title": "毕业典礼新数学楼动线",
+      "url": "https://math.sysu.edu.cn/article/954",
+      "locator": "同 页毕业姓名条、离校手续办理两段。",
+      "supports": [
+        "二楼大厅、207 和 208 面向活动参与者可达。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-208-ADDRESS",
+      "state": "documented",
+      "date": "2024-01",
+      "title": "数学学院研究生办公室通讯录",
+      "url": "https://iso.sysu.edu.cn/docs/2024-01/20240111172926502343.pdf#page=1",
+      "locator": "第 1 页数学学院。",
+      "supports": [
+        "新数学楼 208 研究生办公室。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-205-CONTACT",
+      "state": "documented",
+      "date": "2022-09",
+      "title": "广东省数学会联赛通知",
+      "url": "https://math.sysu.edu.cn/sites/default/files/2023-06/%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%95%B0%E5%AD%A6%E4%BC%9A%E5%85%B3%E4%BA%8E%E7%BB%84%E7%BB%87%E5%8F%82%E5%8A%A02022%E5%B9%B4%E5%85%A8%E5%9B%BD%E4%B8%AD%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E7%AB%9E%E8%B5%9B%E9%A2%84%E8%B5%9B%EF%BC%88%E5%B9%BF%E4%B8%9C%E8%B5%9B%E5%8C%BA%EF%BC%89%E7%9A%84%E9%80%9A%E7%9F%A5.pdf#page=3",
+      "locator": "第 3 页联系地址。",
+      "supports": [
+        "东南区 266 栋新数学楼 205 为广东省数学会登记联系地点。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-FLOOR-3-305",
+      "state": "documented",
+      "date": "historical bulletin",
+      "title": "校工会 305 房间改设报道",
+      "url": "https://zdgh.sysu.edu.cn/search?page=118",
+      "locator": "查询题名《数学与计算科学学院设立“爱心妈妈小屋”》；所在索引页可能随站点重排。当前是否沿用待考。",
+      "supports": [
+        "历史时期 305 由接待室改为爱心妈妈小屋，配置消毒柜、冰箱和报刊。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-LEADERS-2023",
+      "state": "documented",
+      "date": "2023-03-14",
+      "title": "数学学院办公房号和用途",
+      "url": "https://math.sysu.edu.cn/node/3139",
+      "locator": "页面表格与末尾学院地址；用于功能研究，不记录个人身份和联系方式。",
+      "supports": [
+        "公开资料列 310、411、603、617、711、718、719 为学院办公；并明确校号 266。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-PHD-2025",
+      "state": "documented",
+      "date": "2025-01",
+      "title": "数学学院博士综合考核安排",
+      "url": "https://math.sysu.edu.cn/sites/default/files/2024-12/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6%E5%AD%A6%E9%99%A22025%E5%B9%B4%E4%BB%A5%E2%80%9C%E7%94%B3%E8%AF%B7-%E8%80%83%E6%A0%B8%E2%80%9D%E5%88%B6%E6%8B%9B%E6%94%B6%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E7%BB%BC%E5%90%88%E8%80%83%E6%A0%B8%E5%AE%89%E6%8E%92_0.pdf",
+      "locator": "第 1、2 页。",
+      "supports": [
+        "东南区 266 的 415 是课室，406 是候考课室。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-415-CLASS",
+      "state": "documented",
+      "date": "2020-12-31 event",
+      "title": "415 教师试讲",
+      "url": "https://math.sysu.edu.cn/node/2631",
+      "locator": "正文一张实拍 https://math.sysu.edu.cn/sites/default/files/inline-images/1_62.jpg 。",
+      "supports": [
+        "415 试讲实拍见平地长条桌、独立靠椅、前墙黑板与居中卷幕、两个前角木门及上方出口标志、居中吊投影、两前角斜架扬声器、矩形顶灯、右侧大窗和立式空调。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-L5-MEETING",
+      "state": "photo_estimated",
+      "date": "2023-04-26 event",
+      "title": "新数学楼五楼会议室交流实拍",
+      "url": "https://math.sysu.edu.cn/article/3196",
+      "locator": "正文首段与两张原图。",
+      "supports": [
+        "五楼会议室实拍见长椭圆会议桌、成排皮面扶手椅、墙端投影幕、两条竖箱扬声器、吊顶投影、窄顶灯、侧面百叶窗和分体空调。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-517-OFFICE",
+      "state": "documented",
+      "date": "2025 onwards",
+      "title": "266 栋 517 办公地点",
+      "url": "https://math.sysu.edu.cn/teacher/3746",
+      "locator": "办公地点字段。",
+      "supports": [
+        "五层 517 教师办公室。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "MATH-L1-LOBBY",
+      "state": "photo_estimated",
+      "date": "2023-01-13 event",
+      "title": "数学楼一楼大厅茶话及活动照片",
+      "url": "https://math.sysu.edu.cn/article/3128",
+      "locator": "正文第一至三张照片 1_119.jpg、2_74.jpg、3_43.jpg。",
+      "supports": [
+        "红砖柱、釉面方砖、深色金属框玻璃、明敷横管与可移动桌椅。大堂的活动式家具用于空间表达，非永久数量。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "FLYBY-2021-NORTH",
+      "state": "photo_estimated",
+      "date": "2021-08-28",
+      "title": "空中俯望中山大学南校区，从锡昌堂北偏东方向远望数学楼",
+      "url": "https://www.bilibili.com/video/BV1Y3411i7wY/?t=378",
+      "locator": "06:14–06:20，06:16 和 06:18 可辨白顶锡昌堂居前，三座砖屋架的 266 居后。",
+      "supports": [
+        "三座开孔砖围屏在 2024 门厅改造前已存在。北翼露出的砖端上部有少量成组开口，底部和北面近地受到锡昌堂及树冠遮挡。"
+      ],
+      "distribution": "link_only"
+    },
+    {
+      "id": "NEIGHBOR-XICHANG-SAVE",
+      "state": "measured",
+      "date": "2026-12-04",
+      "title": "269 锡昌堂已验收保存网格",
+      "url": "空间标定/V02/全校高精度白模/批次17/000071_哲学楼/model.blend",
+      "locator": "Campus_Model/site-terrain-and-xichang-court-transition",
+      "supports": [
+        "邻栋已接受网格的坐标、投影边界和保存场地面，供工程接边。"
+      ],
+      "distribution": "repository_reference"
+    },
+    {
+      "id": "NEIGHBOR-ZIJING-SAVE",
+      "state": "measured",
+      "date": "2026-12-04",
+      "title": "259 紫荆园已验收保存网格",
+      "url": "空间标定/V02/全校高精度白模/批次17/000273_紫荆园/model.blend",
+      "locator": "Campus_Model/site-v01-adjustment",
+      "supports": [
+        "邻栋已接受网格的坐标、投影边界和保存场地面，供工程接边。"
+      ],
+      "distribution": "repository_reference"
+    }
+  ]
+}

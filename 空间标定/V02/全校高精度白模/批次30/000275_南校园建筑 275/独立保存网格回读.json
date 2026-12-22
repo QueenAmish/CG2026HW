@@ -1,0 +1,580 @@
+{
+  "passed": true,
+  "part_id": "SYSU-SC-DRAFT-PART-000275",
+  "blender_version": "5.2.3 LTS",
+  "topology_edges_per_face_count": {
+    "Roof.slab": {
+      "2": 18
+    },
+    "Stair.lower.body": {
+      "2": 69
+    },
+    "Stair.upper.body": {
+      "2": 69
+    },
+    "Stair.mid.land": {
+      "2": 12
+    },
+    "L2.gallery.floor": {
+      "2": 12
+    }
+  },
+  "doors": {
+    "room_door_openings": [
+      {
+        "room_id": "L1-01",
+        "clear_width_sample_m": 1.1625,
+        "clear_height_sample_m": 2.17,
+        "door_component_id": "L1-01.door",
+        "world_xyz": [
+          571.657661681766,
+          231.0603383719449,
+          14.04
+        ]
+      },
+      {
+        "room_id": "L1-02",
+        "clear_width_sample_m": 1.3125,
+        "clear_height_sample_m": 2.17,
+        "door_component_id": "L1-02.door",
+        "world_xyz": [
+          572.0791340483117,
+          227.43440938143252,
+          13.98
+        ]
+      },
+      {
+        "room_id": "L1-03",
+        "clear_width_sample_m": 1.025,
+        "clear_height_sample_m": 2.17,
+        "door_component_id": "L1-03.door",
+        "world_xyz": [
+          572.7223348758145,
+          223.4995119627569,
+          13.89
+        ]
+      },
+      {
+        "room_id": "L1-04",
+        "clear_width_sample_m": 1.35,
+        "clear_height_sample_m": 2.18,
+        "door_component_id": "L1-04.door",
+        "world_xyz": [
+          573.2875337044887,
+          218.92419227075013,
+          13.8
+        ]
+      },
+      {
+        "room_id": "L1-05",
+        "clear_width_sample_m": 0.9875,
+        "clear_height_sample_m": 2.18,
+        "door_component_id": "L1-05.door",
+        "world_xyz": [
+          574.5015977752721,
+          211.37776606810075,
+          13.65
+        ]
+      },
+      {
+        "room_id": "L1-06",
+        "clear_width_sample_m": 1.1,
+        "clear_height_sample_m": 2.17,
+        "door_component_id": "L1-06.door",
+        "world_xyz": [
+          574.7642094218222,
+          207.03534334304322,
+          13.62
+        ]
+      },
+      {
+        "room_id": "L1-07",
+        "clear_width_sample_m": 1.1,
+        "clear_height_sample_m": 2.17,
+        "door_component_id": "L1-07.door",
+        "world_xyz": [
+          575.3669285504186,
+          203.25652677538292,
+          13.7
+        ]
+      },
+      {
+        "room_id": "L1-08",
+        "clear_width_sample_m": 1.325,
+        "clear_height_sample_m": 2.17,
+        "door_component_id": "L1-08.door",
+        "world_xyz": [
+          575.9278860239598,
+          198.17139632347923,
+          13.84
+        ]
+      },
+      {
+        "room_id": "L1-09",
+        "clear_width_sample_m": 1.375,
+        "clear_height_sample_m": 2.17,
+        "door_component_id": "L1-09.door",
+        "world_xyz": [
+          576.5307760791685,
+          194.23629485320802,
+          14.04
+        ]
+      },
+      {
+        "room_id": "L1-10",
+        "clear_width_sample_m": 1.0375,
+        "clear_height_sample_m": 2.17,
+        "door_component_id": "L1-10.door",
+        "world_xyz": [
+          577.347872318428,
+          188.42282328658692,
+          14.24
+        ]
+      },
+      {
+        "room_id": "L2-01",
+        "clear_width_sample_m": 1.15,
+        "clear_height_sample_m": 2.13,
+        "door_component_id": "L2-01.door",
+        "world_xyz": [
+          572.964924272325,
+          231.3212301489805,
+          17.25
+        ]
+      },
+      {
+        "room_id": "L2-02",
+        "clear_width_sample_m": 1.2875,
+        "clear_height_sample_m": 2.13,
+        "door_component_id": "L2-02.door",
+        "world_xyz": [
+          573.7544711077159,
+          225.7969278586705,
+          17.25
+        ]
+      },
+      {
+        "room_id": "L2-03",
+        "clear_width_sample_m": 0.9875,
+        "clear_height_sample_m": 2.13,
+        "door_component_id": "L2-03.door",
+        "world_xyz": [
+          574.4431939757444,
+          219.7300764667989,
+          17.25
+        ]
+      },
+      {
+        "room_id": "L2-04",
+        "clear_width_sample_m": 1.0625,
+        "clear_height_sample_m": 2.13,
+        "door_component_id": "L2-04.door",
+        "world_xyz": [
+          575.750663289977,
+          210.14868700637408,
+          17.25
+        ]
+      },
+      {
+        "room_id": "L2-05",
+        "clear_width_sample_m": 0.9750000000000001,
+        "clear_height_sample_m": 2.13,
+        "door_component_id": "L2-05.door",
+        "world_xyz": [
+          576.2773162590553,
+          205.71457360568604,
+          17.25
+        ]
+      },
+      {
+        "room_id": "L2-06",
+        "clear_width_sample_m": 1.0375,
+        "clear_height_sample_m": 2.13,
+        "door_component_id": "L2-06.door",
+        "world_xyz": [
+          577.251716535251,
+          199.07984157630088,
+          17.25
+        ]
+      },
+      {
+        "room_id": "L2-07",
+        "clear_width_sample_m": 1.025,
+        "clear_height_sample_m": 2.13,
+        "door_component_id": "L2-07.door",
+        "world_xyz": [
+          577.6634156319906,
+          194.4442074391257,
+          17.25
+        ]
+      },
+      {
+        "room_id": "L2-08",
+        "clear_width_sample_m": 1.0,
+        "clear_height_sample_m": 2.13,
+        "door_component_id": "L2-08.door",
+        "world_xyz": [
+          578.4404382755348,
+          188.70619517893164,
+          17.25
+        ]
+      }
+    ],
+    "minimum_cleared_width_m": 0.9750000000000001,
+    "minimum_cleared_height_m": 2.13,
+    "street_stair_portal_clearance_rays": 20
+  },
+  "site": {
+    "west_to_east_asphalt_min_m": 1.739857427078089,
+    "most_westward_saved_offset_m": -0.8200302682344107,
+    "entry_edge_vertices_max_delta_m": 3.1016392782134673e-05,
+    "public_tie_source_samples": 121,
+    "public_tie_source_max_delta_m": 0.007484077016188806,
+    "rear_foundation_samples": 94,
+    "rear_foundation_min_embedment_m": 0.22017809155596701,
+    "rear_foundation_surface_sources": {
+      "R17 · 校园土草过渡 b3821b876a · 全校 · 背景地表": 90,
+      "V01 冻结地形": 4
+    },
+    "under_shop_floor_samples": 1785,
+    "minimum_saved_floor_over_public_display_terrain_m": 0.056447759931819164,
+    "walk_edge_and_step_nosing_rows": [
+      {
+        "id": "L1-01",
+        "toe_xyz_m": [
+          570.4577805329162,
+          230.90418066757155,
+          13.955883501313638
+        ],
+        "threshold_xyz_m": [
+          571.7270762936829,
+          231.06937228872684,
+          14.04
+        ],
+        "nosing_points": 0
+      },
+      {
+        "id": "L1-02",
+        "toe_xyz_m": [
+          570.9288347651169,
+          227.28470447476053,
+          13.885030991033151
+        ],
+        "threshold_xyz_m": [
+          572.1485486602286,
+          227.44344329821445,
+          13.98
+        ],
+        "nosing_points": 0
+      },
+      {
+        "id": "L1-03",
+        "toe_xyz_m": [
+          571.4431227419168,
+          223.33302978206135,
+          13.799210186815968
+        ],
+        "threshold_xyz_m": [
+          572.7917494877314,
+          223.50854587953884,
+          13.89
+        ],
+        "nosing_points": 0
+      },
+      {
+        "id": "L1-04",
+        "toe_xyz_m": [
+          572.038070689984,
+          218.76158176867537,
+          13.700094206570217
+        ],
+        "threshold_xyz_m": [
+          573.3569483164056,
+          218.93322618753206,
+          13.8
+        ],
+        "nosing_points": 0
+      },
+      {
+        "id": "L1-STAIR",
+        "toe_xyz_m": [
+          572.4020084803418,
+          215.96516454573643,
+          13.63955323175478
+        ],
+        "threshold_xyz_m": [
+          574.3357012408848,
+          216.2168236560902,
+          13.72
+        ],
+        "nosing_points": 0
+      },
+      {
+        "id": "L1-05",
+        "toe_xyz_m": [
+          573.0240581787547,
+          211.18547269659967,
+          13.5790657428447
+        ],
+        "threshold_xyz_m": [
+          574.5710123871891,
+          211.38679998488269,
+          13.65
+        ],
+        "nosing_points": 0
+      },
+      {
+        "id": "L1-06",
+        "toe_xyz_m": [
+          573.5841610192344,
+          206.8817667577504,
+          13.544334809440796
+        ],
+        "threshold_xyz_m": [
+          574.8336240337392,
+          207.04437725982515,
+          13.62
+        ],
+        "nosing_points": 0
+      },
+      {
+        "id": "L1-07",
+        "toe_xyz_m": [
+          574.07780004339,
+          203.08875403514708,
+          13.609702717954281
+        ],
+        "threshold_xyz_m": [
+          575.4363431623356,
+          203.26556069216485,
+          13.7
+        ],
+        "nosing_points": 0
+      },
+      {
+        "id": "L1-08",
+        "toe_xyz_m": [
+          574.737921248241,
+          198.01652917864612,
+          13.724132400371829
+        ],
+        "threshold_xyz_m": [
+          575.9973006358767,
+          198.18043024026116,
+          13.84
+        ],
+        "nosing_points": 0
+      },
+      {
+        "id": "L1-09",
+        "toe_xyz_m": [
+          575.2515639452708,
+          194.06981267251246,
+          13.88361905427775
+        ],
+        "threshold_xyz_m": [
+          576.6001906910855,
+          194.24532876998995,
+          14.04
+        ],
+        "nosing_points": 14
+      },
+      {
+        "id": "L1-10",
+        "toe_xyz_m": [
+          576.0091619457444,
+          188.2485977486497,
+          14.123635147638076
+        ],
+        "threshold_xyz_m": [
+          577.4172869303449,
+          188.43185720336885,
+          14.24
+        ],
+        "nosing_points": 0
+      }
+    ]
+  },
+  "stair": {
+    "treads": [
+      {
+        "flight": "lower",
+        "stations": 90,
+        "max_tread_height_error_m": 6.790161144465401e-07,
+        "minimum_actual_headroom_at_treads_m": 2.9470004577636715,
+        "riser_m": 0.17649999999999988,
+        "tread_m": 0.296
+      },
+      {
+        "flight": "upper",
+        "stations": 90,
+        "max_tread_height_error_m": 1.602172851278283e-06,
+        "minimum_actual_headroom_at_treads_m": 2.9750003814697266,
+        "riser_m": 0.17650000000000005,
+        "tread_m": 0.25
+      }
+    ],
+    "mid_landing_inserted_wall_samples": 6,
+    "worst_landing_seat_m": 0.018005684975445746
+  },
+  "continuous_pipes": [
+    {
+      "component": "East.drain.pipe.0",
+      "closed_rings": 28,
+      "radius_m": 0.034,
+      "radius_max_error_m": 7.256196383198521e-07,
+      "nonadjacent_centerline_min_m": 0.17014863921206322
+    },
+    {
+      "component": "East.drain.pipe.1",
+      "closed_rings": 28,
+      "radius_m": 0.034,
+      "radius_max_error_m": 8.673034891867881e-07,
+      "nonadjacent_centerline_min_m": 0.1701486392120663
+    },
+    {
+      "component": "East.drain.pipe.2",
+      "closed_rings": 28,
+      "radius_m": 0.034,
+      "radius_max_error_m": 9.568654714409153e-07,
+      "nonadjacent_centerline_min_m": 0.1701486392120663
+    },
+    {
+      "component": "East.drain.pipe.3",
+      "closed_rings": 28,
+      "radius_m": 0.034,
+      "radius_max_error_m": 1.541650761820168e-06,
+      "nonadjacent_centerline_min_m": 0.1701486392120658
+    },
+    {
+      "component": "Stair.turn.outer.rail",
+      "closed_rings": 50,
+      "radius_m": 0.024,
+      "radius_max_error_m": 1.2853980767175976e-06,
+      "nonadjacent_centerline_min_m": 0.1654634602059905
+    },
+    {
+      "component": "Stair.turn.outer.chord",
+      "closed_rings": 50,
+      "radius_m": 0.016,
+      "radius_max_error_m": 9.744717358421695e-07,
+      "nonadjacent_centerline_min_m": 0.16546346020617425
+    },
+    {
+      "component": "Stair.turn.inner.rail",
+      "closed_rings": 50,
+      "radius_m": 0.024,
+      "radius_max_error_m": 1.199748064492634e-06,
+      "nonadjacent_centerline_min_m": 0.1718568703975986
+    },
+    {
+      "component": "Stair.turn.inner.chord",
+      "closed_rings": 50,
+      "radius_m": 0.016,
+      "radius_max_error_m": 9.744717462262242e-07,
+      "nonadjacent_centerline_min_m": 0.17185687039748584
+    }
+  ],
+  "rod_and_plate_connections": {
+    "post_to_handrail_rays": 144,
+    "post_to_tread_rays": 96,
+    "least_handrail_insert_m": 0.015367507934570312,
+    "worst_handrail_join_xyz_m": [
+      576.9208685428536,
+      215.86450858796144,
+      16.323219299316406
+    ],
+    "max_plate_to_tread_delta_m": 0.0030002593994140625
+  },
+  "outdoor_unit_mounts": {
+    "outdoor_units": 7,
+    "mounting_plate_edge_rays": 84,
+    "min_wall_insertion_m": 0.016925903706578538,
+    "minimum_sample_location": {
+      "component_id": "East.hvac.1",
+      "seat_xyz_m": [
+        578.9584350585938,
+        223.7010040283203,
+        18.697999954223633
+      ]
+    }
+  },
+  "files": {
+    "model.blend": "aa1c38c4080d16e35d621a3306297825be263c06f0f70994f7c8533a4071755d",
+    "scene.blend": "58ea3ae5b6ea302d9d0c760d36b6981bc2e5b269c0c546aab6a9e7a0688ae399",
+    "model.json": "15eb747f1063ca6e46c5fff714dfc61d6adceaa6995f61b89069804b2729a9f6",
+    "evidence.json": "593da0a156ac570626a4ad71d973a03e291c69c0ddb63c715b51ede1bd4193c3",
+    "site_handoff.geojson": "bbd5a20d1e34d23a638a57fda16b2c878a6f8265c1f38525ba91ba034efb2221"
+  },
+  "variants": {
+    "collection_components": {
+      "R172_Out_000275": 315,
+      "R172_In_000275": 112
+    },
+    "same_world_max_m": 0.0,
+    "same_face_index_order": true,
+    "both_standalone_without_libraries_or_external_images": true
+  },
+  "neighbor_saved_meshes": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000133",
+      "relative_building": "批次30\\000133_南校园建筑 133",
+      "blender_sha256": "7ffe88c94dba81dbcb60edf90ad3d9c1d2de275792a16e23e865ca776625f417",
+      "face_overlap_pairs": 0,
+      "samples": 114,
+      "closest_observed_pair": {
+        "distance_m": 19.87230110168457,
+        "275_sample_xyz": [
+          570.9181518554688,
+          233.5809783935547,
+          20.269001007080078
+        ],
+        "adjacent_sample_xyz": [
+          551.1625366210938,
+          231.4306182861328,
+          20.269001007080078
+        ]
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000028",
+      "relative_building": "批次11\\000028_南校园建筑 028",
+      "blender_sha256": "e05e2c61d73f9bde26b616fbb0958f74d1bd364e53cdb5e071bb25cc516afd4c",
+      "face_overlap_pairs": 0,
+      "samples": 39,
+      "closest_observed_pair": {
+        "distance_m": 5.716709136962891,
+        "275_sample_xyz": [
+          580.1382446289062,
+          214.7984619140625,
+          20.28002166748047
+        ],
+        "adjacent_sample_xyz": [
+          585.8215942382812,
+          215.41514587402344,
+          20.28002166748047
+        ]
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000021",
+      "relative_building": "批次10\\000021_南校园建筑 021",
+      "blender_sha256": "b96550d2ea2818dcd788afab5675996d1fa243178ca8a714ca9830debcda4122",
+      "face_overlap_pairs": 0,
+      "samples": 36,
+      "closest_observed_pair": {
+        "distance_m": 5.652698993682861,
+        "275_sample_xyz": [
+          583.6685791015625,
+          187.67193603515625,
+          20.280000686645508
+        ],
+        "adjacent_sample_xyz": [
+          589.2973022460938,
+          188.1920166015625,
+          20.280000686645508
+        ]
+      }
+    }
+  ]
+}

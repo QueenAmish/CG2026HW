@@ -1,0 +1,3290 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000278",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000278",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000278-R001",
+  "osm_id": "way/947167551",
+  "display_revision": "SONGTAO-359-R03",
+  "display_name": "松涛园食堂（359 栋）",
+  "scene": "松涛园食堂 359",
+  "collection": "Campus_Model",
+  "units": "m",
+  "crs": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "levels": [
+    {
+      "id": "B1",
+      "floor_z_m": 9.05,
+      "state": "inferred",
+      "function": "中央备料、储存、烹制和洗消",
+      "function_source_ids": [
+        "ST359-B1"
+      ]
+    },
+    {
+      "id": "L1",
+      "floor_z_m": 13.45,
+      "state": "inferred",
+      "function": "大众分餐、茶饮水吧和小卖部",
+      "function_source_ids": [
+        "ST359-F1",
+        "ST359-F1-DEV"
+      ]
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 17.6,
+      "state": "inferred",
+      "function": "称重自选餐和特色出餐档",
+      "function_source_ids": [
+        "ST359-F2",
+        "ST359-F23"
+      ]
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 21.55,
+      "state": "inferred",
+      "function": "风味套餐和档口供餐",
+      "function_source_ids": [
+        "ST359-F3",
+        "ST359-F3-2026"
+      ]
+    },
+    {
+      "id": "L4",
+      "floor_z_m": 25.5,
+      "state": "inferred",
+      "function": "中西餐厅与自助",
+      "function_source_ids": [
+        "ST359-F4",
+        "ST359-F4-2025"
+      ]
+    },
+    {
+      "id": "L5",
+      "floor_z_m": 29.4,
+      "state": "inferred",
+      "function": "面点制作、后勤和露台",
+      "function_source_ids": [
+        "ST359-F5-PASTRY",
+        "ST359-ROOF"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "B1-RECEIVING",
+      "level": "B1",
+      "name": "西翼配送理货",
+      "use": "store",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-RECEIVING"
+      ],
+      "bounds_xy_m": [
+        354.0,
+        330.1,
+        368.0,
+        342.6
+      ]
+    },
+    {
+      "id": "B1-WEST-PREP",
+      "level": "B1",
+      "name": "清洗周转",
+      "use": "food_prep",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-WEST-PREP"
+      ],
+      "bounds_xy_m": [
+        365.7,
+        318.4,
+        376.6,
+        327.0
+      ]
+    },
+    {
+      "id": "B1-DRY-SECOND",
+      "level": "B1",
+      "name": "南弧周转物料",
+      "use": "store",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-DRY-SECOND"
+      ],
+      "bounds_xy_m": [
+        390.6,
+        307.2,
+        412.0,
+        316.5
+      ]
+    },
+    {
+      "id": "B1-CARTS",
+      "level": "B1",
+      "name": "设备和推车暂放",
+      "use": "store",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-CARTS"
+      ],
+      "bounds_xy_m": [
+        427.1,
+        332.2,
+        435.8,
+        339.9
+      ]
+    },
+    {
+      "id": "B1-STORAGE",
+      "level": "B1",
+      "name": "入库与干货",
+      "use": "store",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-STORAGE"
+      ],
+      "bounds_xy_m": [
+        379.0,
+        345.3,
+        391.9,
+        353.8
+      ]
+    },
+    {
+      "id": "B1-COOL",
+      "level": "B1",
+      "name": "冷藏和分类周转",
+      "use": "cold_store",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-COOL"
+      ],
+      "bounds_xy_m": [
+        396.0,
+        346.85,
+        409.0,
+        353.7
+      ]
+    },
+    {
+      "id": "B1-PREP",
+      "level": "B1",
+      "name": "食材分洗与备料",
+      "use": "food_prep",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-PREP"
+      ],
+      "bounds_xy_m": [
+        372.0,
+        332.7,
+        387.1,
+        340.9
+      ]
+    },
+    {
+      "id": "B1-HOT",
+      "level": "B1",
+      "name": "中央烹调",
+      "use": "commercial_kitchen",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-HOT"
+      ],
+      "bounds_xy_m": [
+        394.4,
+        325.4,
+        420.5,
+        339.9
+      ]
+    },
+    {
+      "id": "B1-WASH",
+      "level": "B1",
+      "name": "餐具洗消",
+      "use": "dishwashing",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-WASH"
+      ],
+      "bounds_xy_m": [
+        415.7,
+        345.1,
+        429.9,
+        352.6
+      ]
+    },
+    {
+      "id": "B1-STAFF",
+      "level": "B1",
+      "name": "后勤换装及值班",
+      "use": "staff_support",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-STAFF"
+      ],
+      "bounds_xy_m": [
+        426.1,
+        319.4,
+        437.0,
+        326.1
+      ]
+    },
+    {
+      "id": "B1-MACHINE",
+      "level": "B1",
+      "name": "机电与抽排设备",
+      "use": "mechanical",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-B1",
+        "ST359-VENT26"
+      ],
+      "fixture_ids": [
+        "fixtures-B1-MACHINE"
+      ],
+      "bounds_xy_m": [
+        447.4,
+        337.9,
+        452.5,
+        345.9
+      ]
+    },
+    {
+      "id": "L1-SHOP",
+      "level": "L1",
+      "name": "茶饮旁小卖部",
+      "use": "retail",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F1",
+        "ST359-OPEN"
+      ],
+      "fixture_ids": [
+        "fixtures-L1-SHOP"
+      ],
+      "bounds_xy_m": [
+        379.7,
+        349.5,
+        388.2,
+        354.0
+      ]
+    },
+    {
+      "id": "L1-PREP",
+      "level": "L1",
+      "name": "大众档后备餐间",
+      "use": "food_prep",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F1",
+        "ST359-F1-NUTRI",
+        "ST359-ADD-L1-26"
+      ],
+      "fixture_ids": [
+        "fixtures-L1-PREP"
+      ],
+      "bounds_xy_m": [
+        418.0,
+        352.0,
+        430.5,
+        356.1
+      ]
+    },
+    {
+      "id": "L1-WASH",
+      "level": "L1",
+      "name": "首层洗手及无障碍卫生间",
+      "use": "restroom",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN",
+        "ST359-VIDEO"
+      ],
+      "fixture_ids": [
+        "fixtures-L1-WASH"
+      ],
+      "bounds_xy_m": [
+        446.0,
+        336.2,
+        452.0,
+        342.4
+      ]
+    },
+    {
+      "id": "L1-RETURN",
+      "level": "L1",
+      "name": "回收及清洁",
+      "use": "dishwashing",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F1",
+        "ST359-VIDEO"
+      ],
+      "fixture_ids": [
+        "fixtures-L1-RETURN"
+      ],
+      "bounds_xy_m": [
+        371.55,
+        319.1,
+        380.0,
+        324.8
+      ]
+    },
+    {
+      "id": "L2-WASH",
+      "level": "L2",
+      "name": "西侧洗手及便所",
+      "use": "restroom",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN"
+      ],
+      "fixture_ids": [
+        "fixtures-L2-WASH"
+      ],
+      "bounds_xy_m": [
+        365.7,
+        336.1,
+        374.8,
+        342.4
+      ]
+    },
+    {
+      "id": "L2-PREP",
+      "level": "L2",
+      "name": "自选餐后区",
+      "use": "food_prep",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F2",
+        "ST359-F23"
+      ],
+      "fixture_ids": [
+        "fixtures-L2-PREP"
+      ],
+      "bounds_xy_m": [
+        413.6,
+        352.3,
+        427.3,
+        358.4
+      ]
+    },
+    {
+      "id": "L2-SUPPLY",
+      "level": "L2",
+      "name": "出餐物料与餐盘",
+      "use": "store",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F2"
+      ],
+      "fixture_ids": [
+        "fixtures-L2-SUPPLY"
+      ],
+      "bounds_xy_m": [
+        427.0,
+        319.1,
+        435.8,
+        324.3
+      ]
+    },
+    {
+      "id": "L2-RETURN",
+      "level": "L2",
+      "name": "收碗与回送",
+      "use": "dishwashing",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F2"
+      ],
+      "fixture_ids": [
+        "fixtures-L2-RETURN"
+      ],
+      "bounds_xy_m": [
+        446.0,
+        337.2,
+        452.7,
+        343.0
+      ]
+    },
+    {
+      "id": "L3-NOODLE",
+      "level": "L3",
+      "name": "面点与沸煮操作间",
+      "use": "commercial_kitchen",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F3",
+        "ST359-OPEN"
+      ],
+      "fixture_ids": [
+        "fixtures-L3-NOODLE"
+      ],
+      "bounds_xy_m": [
+        370.1,
+        338.4,
+        381.8,
+        347.0
+      ]
+    },
+    {
+      "id": "L3-GRIDDLE",
+      "level": "L3",
+      "name": "热台与专档备餐",
+      "use": "commercial_kitchen",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F23",
+        "ST359-F3-2026"
+      ],
+      "fixture_ids": [
+        "fixtures-L3-GRIDDLE"
+      ],
+      "bounds_xy_m": [
+        422.1,
+        349.0,
+        437.1,
+        354.4
+      ]
+    },
+    {
+      "id": "L3-WASH",
+      "level": "L3",
+      "name": "回廊边便所",
+      "use": "restroom",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN"
+      ],
+      "fixture_ids": [
+        "fixtures-L3-WASH"
+      ],
+      "bounds_xy_m": [
+        446.1,
+        337.0,
+        453.0,
+        343.1
+      ]
+    },
+    {
+      "id": "L3-STORE",
+      "level": "L3",
+      "name": "风味档备品",
+      "use": "store",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F3",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-L3-STORE"
+      ],
+      "bounds_xy_m": [
+        372.7,
+        318.5,
+        382.2,
+        324.9
+      ]
+    },
+    {
+      "id": "L4-WASH",
+      "level": "L4",
+      "name": "餐厅卫生间",
+      "use": "restroom",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN"
+      ],
+      "fixture_ids": [
+        "fixtures-L4-WASH"
+      ],
+      "bounds_xy_m": [
+        366.6,
+        337.1,
+        374.6,
+        345.0
+      ]
+    },
+    {
+      "id": "L4-PREP",
+      "level": "L4",
+      "name": "自助餐备餐",
+      "use": "food_prep",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F4"
+      ],
+      "fixture_ids": [
+        "fixtures-L4-PREP"
+      ],
+      "bounds_xy_m": [
+        411.4,
+        351.4,
+        424.6,
+        357.1
+      ]
+    },
+    {
+      "id": "L4-RETURN",
+      "level": "L4",
+      "name": "餐厅洗消",
+      "use": "dishwashing",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F4"
+      ],
+      "fixture_ids": [
+        "fixtures-L4-RETURN"
+      ],
+      "bounds_xy_m": [
+        446.0,
+        336.1,
+        452.3,
+        342.8
+      ]
+    },
+    {
+      "id": "L4-BANQUET",
+      "level": "L4",
+      "name": "中餐小活动室",
+      "use": "banquet",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L4-25",
+        "ST359-F4"
+      ],
+      "fixture_ids": [
+        "fixtures-L4-BANQUET"
+      ],
+      "bounds_xy_m": [
+        376.0,
+        346.08,
+        386.3,
+        353.84
+      ]
+    },
+    {
+      "id": "L5-PASTRY-OVENS",
+      "level": "L5",
+      "name": "醒发及蒸烤",
+      "use": "pastry",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F5-PASTRY",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-L5-PASTRY-OVENS"
+      ],
+      "bounds_xy_m": [
+        384.8,
+        350.4,
+        395.5,
+        358.2
+      ]
+    },
+    {
+      "id": "L5-STAFF-TEA",
+      "level": "L5",
+      "name": "餐饮备品与配膳",
+      "use": "food_prep",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F5-PASTRY",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-L5-STAFF-TEA"
+      ],
+      "bounds_xy_m": [
+        397.6,
+        349.8,
+        409.7,
+        356.2
+      ]
+    },
+    {
+      "id": "L5-PASTRY",
+      "level": "L5",
+      "name": "面点制作间",
+      "use": "pastry",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F5-PASTRY"
+      ],
+      "fixture_ids": [
+        "fixtures-L5-PASTRY"
+      ],
+      "bounds_xy_m": [
+        368.7,
+        340.5,
+        383.2,
+        350.7
+      ]
+    },
+    {
+      "id": "L5-PANTRY",
+      "level": "L5",
+      "name": "面点干货及醒发储存",
+      "use": "store",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F5-PASTRY",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-L5-PANTRY"
+      ],
+      "bounds_xy_m": [
+        361.2,
+        331.7,
+        369.5,
+        338.5
+      ]
+    },
+    {
+      "id": "L5-SUPPORT",
+      "level": "L5",
+      "name": "面点备餐及值班",
+      "use": "staff_support",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-L5-SUPPORT"
+      ],
+      "bounds_xy_m": [
+        417.5,
+        350.9,
+        426.3,
+        356.5
+      ]
+    },
+    {
+      "id": "L5-ROOM-A",
+      "level": "L5",
+      "name": "餐饮小包间一",
+      "use": "banquet",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F5-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-L5-ROOM-A"
+      ],
+      "bounds_xy_m": [
+        428.2,
+        347.7,
+        436.0,
+        353.5
+      ]
+    },
+    {
+      "id": "L5-ROOM-B",
+      "level": "L5",
+      "name": "餐饮小包间二",
+      "use": "banquet",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F5-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-L5-ROOM-B"
+      ],
+      "bounds_xy_m": [
+        437.4,
+        346.0,
+        445.8,
+        351.9
+      ]
+    },
+    {
+      "id": "L5-WASH",
+      "level": "L5",
+      "name": "五层茶歇与清洁",
+      "use": "dishwashing",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-F5-PASTRY",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "fixtures-L5-WASH"
+      ],
+      "bounds_xy_m": [
+        445.6,
+        338.6,
+        448.65,
+        344.0
+      ]
+    },
+    {
+      "id": "L1-SOUTH",
+      "level": "L1",
+      "name": "南窗带就餐",
+      "use": "dining",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L1-26",
+        "ST359-ADD-L1-20"
+      ],
+      "fixture_ids": [
+        "L1-SOUTH-tables"
+      ]
+    },
+    {
+      "id": "L1-WEST",
+      "level": "L1",
+      "name": "湖侧木桌用餐区",
+      "use": "dining",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L1-26",
+        "ST359-ADD-L1-20"
+      ],
+      "fixture_ids": [
+        "L1-WEST-tables"
+      ]
+    },
+    {
+      "id": "L1-EAST",
+      "level": "L1",
+      "name": "东厅木桌区",
+      "use": "dining",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L1-26",
+        "ST359-F1"
+      ],
+      "fixture_ids": [
+        "L1-EAST-tables"
+      ]
+    },
+    {
+      "id": "L2-WINDOWS",
+      "level": "L2",
+      "name": "自选厅长桌与靠窗座",
+      "use": "dining",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L2-21",
+        "ST359-ADD-L2-CAMPUS-24"
+      ],
+      "fixture_ids": [
+        "L2-WINDOWS-tables"
+      ]
+    },
+    {
+      "id": "L3-WINDOWS",
+      "level": "L3",
+      "name": "三层风味档靠窗用餐",
+      "use": "dining",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-ESC-L3-21",
+        "ST359-F3",
+        "ST359-ADD-L3-25"
+      ],
+      "fixture_ids": [
+        "L3-WINDOWS-tables"
+      ]
+    },
+    {
+      "id": "L4-ROUND",
+      "level": "L4",
+      "name": "四层中式活动餐厅",
+      "use": "dining",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L4-23",
+        "ST359-ADD-L4-25"
+      ],
+      "fixture_ids": [
+        "L4-ROUND-tables"
+      ]
+    },
+    {
+      "id": "L4-CASUAL",
+      "level": "L4",
+      "name": "四层西翼散座",
+      "use": "dining",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L4-GEO25",
+        "ST359-F4"
+      ],
+      "fixture_ids": [
+        "L4-CASUAL-tables"
+      ]
+    },
+    {
+      "id": "L1-ATRIUM",
+      "level": "L1",
+      "name": "首层通高中庭与活动钢琴",
+      "use": "event_hall",
+      "state": "documented",
+      "source_ids": [
+        "ST359-ADD-L1-26",
+        "ST359-ADD-PIANO-26",
+        "ST359-ADD-COURT-26"
+      ],
+      "fixture_ids": [
+        "atrium-wood-grand"
+      ]
+    },
+    {
+      "id": "L1-WICKER-SIDE",
+      "level": "L1",
+      "name": "中庭外围藤家具活动组",
+      "use": "dining",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L1-20",
+        "ST359-ADD-L1-26"
+      ],
+      "fixture_ids": [
+        "atrium-historic-wicker-three"
+      ]
+    },
+    {
+      "id": "L4-WESTERN",
+      "level": "L4",
+      "name": "西餐卡座与分隔花台",
+      "use": "dining",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L4-25",
+        "ST359-F4"
+      ],
+      "fixture_ids": [
+        "L4-western-booths"
+      ]
+    },
+    {
+      "id": "L1-FOOD",
+      "level": "L1",
+      "name": "首层长档口及早餐选餐线",
+      "use": "service_counter",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L1-26",
+        "ST359-ADD-L3-25",
+        "ST359-ADD-csu-exchange-photo-02"
+      ],
+      "fixture_ids": [
+        "L1-FOOD-base",
+        "L1-FOOD-rear"
+      ]
+    },
+    {
+      "id": "L2-SELF",
+      "level": "L2",
+      "name": "二层沿回廊的称重自选柜",
+      "use": "service_counter",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L2-21",
+        "ST359-ADD-L2-CAMPUS-24"
+      ],
+      "fixture_ids": [
+        "L2-SELF-base",
+        "L2-SELF-rear"
+      ]
+    },
+    {
+      "id": "L3-FLAVOUR",
+      "level": "L3",
+      "name": "三层风味餐口连续窗线",
+      "use": "service_counter",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-ESC-L3-21",
+        "ST359-ADD-L3-25",
+        "ST359-F3-2026"
+      ],
+      "fixture_ids": [
+        "L3-FLAVOUR-base",
+        "L3-FLAVOUR-rear"
+      ]
+    },
+    {
+      "id": "L1-WATER",
+      "level": "L1",
+      "name": "扶梯下厅侧饮品区",
+      "use": "service_counter",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L1-26",
+        "ST359-F1"
+      ],
+      "fixture_ids": [
+        "L1-WATER-counter"
+      ]
+    },
+    {
+      "id": "L4-BUFFET",
+      "level": "L4",
+      "name": "四层自助餐岛台",
+      "use": "service_counter",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ADD-L4-25",
+        "ST359-F4"
+      ],
+      "fixture_ids": [
+        "L4-BUFFET-counter"
+      ]
+    },
+    {
+      "id": "L1-ENTRY",
+      "level": "L1",
+      "name": "北门洗手与校园卡服务",
+      "use": "service",
+      "state": "documented",
+      "source_ids": [
+        "ST359-F1-DEV",
+        "ST359-ADD-L1-26"
+      ],
+      "fixture_ids": [
+        "north-entry-service"
+      ]
+    },
+    {
+      "id": "L5-TERRACE",
+      "level": "L5",
+      "name": "南退台活动露台",
+      "use": "terrace",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-ROOF",
+        "ST359-ADD-L5-20"
+      ],
+      "fixture_ids": [
+        "terrace-planters"
+      ]
+    },
+    {
+      "id": "B1-LIFT",
+      "level": "B1",
+      "name": "电梯与厅门",
+      "use": "equipment",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN",
+        "ST359-ADD-L1-26",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "B1-lift-doors"
+      ]
+    },
+    {
+      "id": "L1-LIFT",
+      "level": "L1",
+      "name": "电梯与厅门",
+      "use": "equipment",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN",
+        "ST359-ADD-L1-26",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "L1-lift-doors"
+      ]
+    },
+    {
+      "id": "L2-LIFT",
+      "level": "L2",
+      "name": "电梯与厅门",
+      "use": "equipment",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN",
+        "ST359-ADD-L1-26",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "L2-lift-doors"
+      ]
+    },
+    {
+      "id": "L3-LIFT",
+      "level": "L3",
+      "name": "电梯与厅门",
+      "use": "equipment",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN",
+        "ST359-ADD-L1-26",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "L3-lift-doors"
+      ]
+    },
+    {
+      "id": "L4-LIFT",
+      "level": "L4",
+      "name": "电梯与厅门",
+      "use": "equipment",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN",
+        "ST359-ADD-L1-26",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "L4-lift-doors"
+      ]
+    },
+    {
+      "id": "L5-LIFT",
+      "level": "L5",
+      "name": "电梯与厅门",
+      "use": "equipment",
+      "state": "inferred",
+      "source_ids": [
+        "ST359-OPEN",
+        "ST359-ADD-L1-26",
+        "ST359-ROOMS"
+      ],
+      "fixture_ids": [
+        "L5-lift-doors"
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "east-lane-to-service-L1",
+      "level": "L1",
+      "points": [
+        [
+          456.6757107384458,
+          333.2781391340561,
+          11.69574818158109
+        ],
+        [
+          456.2366473966733,
+          333.46710310393286,
+          11.890665050294302
+        ],
+        [
+          455.96843297031853,
+          333.582537160845,
+          12.085581919007515
+        ],
+        [
+          455.70021854396384,
+          333.6979712177572,
+          12.280498787720726
+        ],
+        [
+          455.4320041176091,
+          333.8134052746693,
+          12.475415656433938
+        ],
+        [
+          455.16378969125435,
+          333.9288393315815,
+          12.67033252514715
+        ],
+        [
+          454.8955752648996,
+          334.04427338849365,
+          12.865249393860363
+        ],
+        [
+          454.62736083854486,
+          334.15970744540584,
+          13.060166262573574
+        ],
+        [
+          454.35914641219017,
+          334.275141502318,
+          13.255083131286787
+        ],
+        [
+          454.0909319858354,
+          334.3905755592302,
+          13.45
+        ],
+        [
+          453.7639308358961,
+          334.531310231356,
+          13.45
+        ],
+        [
+          453.1485073233698,
+          334.7961760468736,
+          13.45
+        ],
+        [
+          451.3940910413919,
+          335.5512412821552,
+          13.45
+        ]
+      ],
+      "clearance_m": 0.24
+    },
+    {
+      "id": "room-case-B1-RECEIVING",
+      "level": "B1",
+      "points": [
+        [
+          369.08,
+          336.35,
+          9.05
+        ],
+        [
+          368.0,
+          336.35,
+          9.05
+        ],
+        [
+          367.08,
+          336.35,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-WEST-PREP",
+      "level": "B1",
+      "points": [
+        [
+          371.15,
+          328.08,
+          9.05
+        ],
+        [
+          371.15,
+          327.0,
+          9.05
+        ],
+        [
+          371.15,
+          326.08,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-DRY-SECOND",
+      "level": "B1",
+      "points": [
+        [
+          401.3,
+          317.58,
+          9.05
+        ],
+        [
+          401.3,
+          316.5,
+          9.05
+        ],
+        [
+          401.3,
+          315.58,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-CARTS",
+      "level": "B1",
+      "points": [
+        [
+          431.45000000000005,
+          340.97999999999996,
+          9.05
+        ],
+        [
+          431.45000000000005,
+          339.9,
+          9.05
+        ],
+        [
+          431.45000000000005,
+          338.97999999999996,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-STORAGE",
+      "level": "B1",
+      "points": [
+        [
+          385.45,
+          344.22,
+          9.05
+        ],
+        [
+          385.45,
+          345.3,
+          9.05
+        ],
+        [
+          385.45,
+          346.22,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-COOL",
+      "level": "B1",
+      "points": [
+        [
+          402.5,
+          345.77000000000004,
+          9.05
+        ],
+        [
+          402.5,
+          346.85,
+          9.05
+        ],
+        [
+          402.5,
+          347.77000000000004,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-PREP",
+      "level": "B1",
+      "points": [
+        [
+          388.18,
+          336.79999999999995,
+          9.05
+        ],
+        [
+          387.1,
+          336.79999999999995,
+          9.05
+        ],
+        [
+          386.18,
+          336.79999999999995,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-HOT",
+      "level": "B1",
+      "points": [
+        [
+          407.45,
+          340.97999999999996,
+          9.05
+        ],
+        [
+          407.45,
+          339.9,
+          9.05
+        ],
+        [
+          407.45,
+          338.97999999999996,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-WASH",
+      "level": "B1",
+      "points": [
+        [
+          424.33,
+          344.02000000000004,
+          9.05
+        ],
+        [
+          424.33,
+          345.1,
+          9.05
+        ],
+        [
+          424.33,
+          346.02000000000004,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-STAFF",
+      "level": "B1",
+      "points": [
+        [
+          425.02000000000004,
+          322.75,
+          9.05
+        ],
+        [
+          426.1,
+          322.75,
+          9.05
+        ],
+        [
+          427.02000000000004,
+          322.75,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-B1-MACHINE",
+      "level": "B1",
+      "points": [
+        [
+          446.32,
+          341.9,
+          9.05
+        ],
+        [
+          447.4,
+          341.9,
+          9.05
+        ],
+        [
+          448.32,
+          341.9,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L1-SHOP",
+      "level": "L1",
+      "points": [
+        [
+          383.95,
+          348.42,
+          13.45
+        ],
+        [
+          383.95,
+          349.5,
+          13.45
+        ],
+        [
+          383.95,
+          350.42,
+          13.45
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L1-PREP",
+      "level": "L1",
+      "points": [
+        [
+          424.25,
+          357.18,
+          13.45
+        ],
+        [
+          424.25,
+          356.1,
+          13.45
+        ],
+        [
+          424.25,
+          355.18,
+          13.45
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L1-WASH",
+      "level": "L1",
+      "points": [
+        [
+          444.92,
+          339.29999999999995,
+          13.45
+        ],
+        [
+          446.0,
+          339.29999999999995,
+          13.45
+        ],
+        [
+          446.92,
+          339.29999999999995,
+          13.45
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L1-RETURN",
+      "level": "L1",
+      "points": [
+        [
+          381.08,
+          321.95000000000005,
+          13.45
+        ],
+        [
+          380.0,
+          321.95000000000005,
+          13.45
+        ],
+        [
+          379.08,
+          321.95000000000005,
+          13.45
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L2-WASH",
+      "level": "L2",
+      "points": [
+        [
+          375.88,
+          339.25,
+          17.6
+        ],
+        [
+          374.8,
+          339.25,
+          17.6
+        ],
+        [
+          373.88,
+          339.25,
+          17.6
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L2-PREP",
+      "level": "L2",
+      "points": [
+        [
+          420.45000000000005,
+          351.22,
+          17.6
+        ],
+        [
+          420.45000000000005,
+          352.3,
+          17.6
+        ],
+        [
+          420.45000000000005,
+          353.22,
+          17.6
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L2-SUPPLY",
+      "level": "L2",
+      "points": [
+        [
+          431.4,
+          325.38,
+          17.6
+        ],
+        [
+          431.4,
+          324.3,
+          17.6
+        ],
+        [
+          431.4,
+          323.38,
+          17.6
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L2-RETURN",
+      "level": "L2",
+      "points": [
+        [
+          444.92,
+          340.1,
+          17.6
+        ],
+        [
+          446.0,
+          340.1,
+          17.6
+        ],
+        [
+          446.92,
+          340.1,
+          17.6
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L3-NOODLE",
+      "level": "L3",
+      "points": [
+        [
+          382.88,
+          342.7,
+          21.55
+        ],
+        [
+          381.8,
+          342.7,
+          21.55
+        ],
+        [
+          380.88,
+          342.7,
+          21.55
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L3-GRIDDLE",
+      "level": "L3",
+      "points": [
+        [
+          429.6,
+          347.92,
+          21.55
+        ],
+        [
+          429.6,
+          349.0,
+          21.55
+        ],
+        [
+          429.6,
+          349.92,
+          21.55
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L3-WASH",
+      "level": "L3",
+      "points": [
+        [
+          445.02000000000004,
+          340.05,
+          21.55
+        ],
+        [
+          446.1,
+          340.05,
+          21.55
+        ],
+        [
+          447.02000000000004,
+          340.05,
+          21.55
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L3-STORE",
+      "level": "L3",
+      "points": [
+        [
+          383.28,
+          321.7,
+          21.55
+        ],
+        [
+          382.2,
+          321.7,
+          21.55
+        ],
+        [
+          381.28,
+          321.7,
+          21.55
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L4-WASH",
+      "level": "L4",
+      "points": [
+        [
+          375.68,
+          341.05,
+          25.5
+        ],
+        [
+          374.6,
+          341.05,
+          25.5
+        ],
+        [
+          373.68,
+          341.05,
+          25.5
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L4-PREP",
+      "level": "L4",
+      "points": [
+        [
+          418.0,
+          350.32,
+          25.5
+        ],
+        [
+          418.0,
+          351.4,
+          25.5
+        ],
+        [
+          418.0,
+          352.32,
+          25.5
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L4-RETURN",
+      "level": "L4",
+      "points": [
+        [
+          444.92,
+          339.45000000000005,
+          25.5
+        ],
+        [
+          446.0,
+          339.45000000000005,
+          25.5
+        ],
+        [
+          446.92,
+          339.45000000000005,
+          25.5
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L4-BANQUET",
+      "level": "L4",
+      "points": [
+        [
+          381.15,
+          345.0,
+          25.5
+        ],
+        [
+          381.15,
+          346.08,
+          25.5
+        ],
+        [
+          381.15,
+          347.0,
+          25.5
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L5-PASTRY-OVENS",
+      "level": "L5",
+      "points": [
+        [
+          390.15,
+          349.32,
+          29.4
+        ],
+        [
+          390.15,
+          350.4,
+          29.4
+        ],
+        [
+          390.15,
+          351.32,
+          29.4
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L5-STAFF-TEA",
+      "level": "L5",
+      "points": [
+        [
+          403.65,
+          348.72,
+          29.4
+        ],
+        [
+          403.65,
+          349.8,
+          29.4
+        ],
+        [
+          403.65,
+          350.72,
+          29.4
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L5-PASTRY",
+      "level": "L5",
+      "points": [
+        [
+          384.28,
+          345.6,
+          29.4
+        ],
+        [
+          383.2,
+          345.6,
+          29.4
+        ],
+        [
+          382.28,
+          345.6,
+          29.4
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L5-PANTRY",
+      "level": "L5",
+      "points": [
+        [
+          370.58,
+          335.1,
+          29.4
+        ],
+        [
+          369.5,
+          335.1,
+          29.4
+        ],
+        [
+          368.58,
+          335.1,
+          29.4
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L5-SUPPORT",
+      "level": "L5",
+      "points": [
+        [
+          421.9,
+          349.82,
+          29.4
+        ],
+        [
+          421.9,
+          350.9,
+          29.4
+        ],
+        [
+          421.9,
+          351.82,
+          29.4
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L5-ROOM-A",
+      "level": "L5",
+      "points": [
+        [
+          432.1,
+          346.62,
+          29.4
+        ],
+        [
+          432.1,
+          347.7,
+          29.4
+        ],
+        [
+          432.1,
+          348.62,
+          29.4
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L5-ROOM-B",
+      "level": "L5",
+      "points": [
+        [
+          441.6,
+          344.92,
+          29.4
+        ],
+        [
+          441.6,
+          346.0,
+          29.4
+        ],
+        [
+          441.6,
+          346.92,
+          29.4
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "room-case-L5-WASH",
+      "level": "L5",
+      "points": [
+        [
+          447.125,
+          337.52000000000004,
+          29.4
+        ],
+        [
+          447.125,
+          338.6,
+          29.4
+        ],
+        [
+          447.125,
+          339.52000000000004,
+          29.4
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "north-court-to-L1-core",
+      "level": "L1",
+      "points": [
+        [
+          402.0,
+          388.0,
+          9.134022938367645
+        ],
+        [
+          402.0,
+          382.3,
+          10.599224665491622
+        ],
+        [
+          402.0,
+          377.0,
+          11.600144527480975
+        ],
+        [
+          402.0,
+          374.3,
+          11.702599999999999
+        ],
+        [
+          402.0,
+          373.90999999999997,
+          11.875
+        ],
+        [
+          402.0,
+          373.42999999999995,
+          12.049999999999999
+        ],
+        [
+          402.0,
+          372.95,
+          12.225
+        ],
+        [
+          402.0,
+          372.46999999999997,
+          12.399999999999999
+        ],
+        [
+          402.0,
+          371.98999999999995,
+          12.575
+        ],
+        [
+          402.0,
+          371.51,
+          12.75
+        ],
+        [
+          402.0,
+          371.03,
+          12.924999999999999
+        ],
+        [
+          402.0,
+          370.54999999999995,
+          13.1
+        ],
+        [
+          402.0,
+          370.07,
+          13.274999999999999
+        ],
+        [
+          402.0,
+          369.59,
+          13.45
+        ],
+        [
+          402.0,
+          368.12,
+          13.45
+        ],
+        [
+          402.0,
+          366.3,
+          13.45
+        ],
+        [
+          402.0,
+          364.8,
+          13.45
+        ],
+        [
+          402.0,
+          361.25,
+          13.45
+        ],
+        [
+          402.0,
+          354.1,
+          13.45
+        ],
+        [
+          402.0,
+          347.03,
+          13.45
+        ],
+        [
+          431.55,
+          346.45,
+          13.45
+        ],
+        [
+          431.55,
+          332.84,
+          13.45
+        ],
+        [
+          439.8,
+          332.84,
+          13.45
+        ],
+        [
+          439.8,
+          335.58,
+          13.45
+        ]
+      ],
+      "clearance_m": 0.25
+    },
+    {
+      "id": "south-court-to-L1-lobby",
+      "level": "L1",
+      "points": [
+        [
+          406.8119114978329,
+          297.9895877052976,
+          13.013336776907051
+        ],
+        [
+          406.5494984967205,
+          299.7299150931322,
+          12.980104707157032
+        ],
+        [
+          406.5062599908554,
+          300.0166735831731,
+          13.15
+        ],
+        [
+          406.44811165538164,
+          300.40231431115916,
+          13.3
+        ],
+        [
+          406.38996331990785,
+          300.7879550391453,
+          13.45
+        ],
+        [
+          406.2706846830386,
+          301.57901294270647,
+          13.45
+        ],
+        [
+          406.12904130175633,
+          302.5183942031853,
+          13.45
+        ],
+        [
+          405.78611522075715,
+          304.79268567592374,
+          13.45
+        ]
+      ],
+      "clearance_m": 0.24
+    },
+    {
+      "id": "main-stair-to-L2",
+      "level": "L2",
+      "points": [
+        [
+          439.8,
+          335.62,
+          13.45
+        ],
+        [
+          438.5,
+          336.09,
+          13.45
+        ],
+        [
+          438.5,
+          336.93,
+          13.45
+        ],
+        [
+          438.5,
+          337.3588461538462,
+          13.609615384615385
+        ],
+        [
+          438.5,
+          337.71653846153845,
+          13.769230769230768
+        ],
+        [
+          438.5,
+          338.0742307692308,
+          13.928846153846154
+        ],
+        [
+          438.5,
+          338.4319230769231,
+          14.088461538461537
+        ],
+        [
+          438.5,
+          338.7896153846154,
+          14.248076923076923
+        ],
+        [
+          438.5,
+          339.14730769230766,
+          14.407692307692308
+        ],
+        [
+          438.5,
+          339.505,
+          14.567307692307692
+        ],
+        [
+          438.5,
+          339.8626923076923,
+          14.726923076923077
+        ],
+        [
+          438.5,
+          340.2203846153846,
+          14.886538461538462
+        ],
+        [
+          438.5,
+          340.5780769230769,
+          15.046153846153846
+        ],
+        [
+          438.5,
+          340.9357692307692,
+          15.205769230769231
+        ],
+        [
+          438.5,
+          341.29346153846154,
+          15.365384615384615
+        ],
+        [
+          438.5,
+          341.6511538461538,
+          15.525
+        ],
+        [
+          438.5,
+          342.32,
+          15.525
+        ],
+        [
+          441.1,
+          342.32,
+          15.525
+        ],
+        [
+          441.1,
+          341.6511538461538,
+          15.684615384615386
+        ],
+        [
+          441.1,
+          341.29346153846154,
+          15.84423076923077
+        ],
+        [
+          441.1,
+          340.9357692307692,
+          16.003846153846155
+        ],
+        [
+          441.1,
+          340.5780769230769,
+          16.16346153846154
+        ],
+        [
+          441.1,
+          340.2203846153846,
+          16.323076923076925
+        ],
+        [
+          441.1,
+          339.8626923076923,
+          16.482692307692307
+        ],
+        [
+          441.1,
+          339.505,
+          16.642307692307693
+        ],
+        [
+          441.1,
+          339.14730769230766,
+          16.801923076923078
+        ],
+        [
+          441.1,
+          338.7896153846154,
+          16.961538461538463
+        ],
+        [
+          441.1,
+          338.4319230769231,
+          17.12115384615385
+        ],
+        [
+          441.1,
+          338.0742307692308,
+          17.28076923076923
+        ],
+        [
+          441.1,
+          337.71653846153845,
+          17.440384615384616
+        ],
+        [
+          441.1,
+          337.3588461538462,
+          17.6
+        ],
+        [
+          441.1,
+          336.94,
+          17.6
+        ],
+        [
+          441.1,
+          335.89,
+          17.6
+        ],
+        [
+          439.8,
+          335.62,
+          17.6
+        ],
+        [
+          439.8,
+          332.78,
+          17.6
+        ]
+      ],
+      "clearance_m": 0.28
+    },
+    {
+      "id": "main-stair-to-L3",
+      "level": "L3",
+      "points": [
+        [
+          439.8,
+          335.62,
+          17.6
+        ],
+        [
+          438.5,
+          336.09,
+          17.6
+        ],
+        [
+          438.5,
+          336.93,
+          17.6
+        ],
+        [
+          438.5,
+          337.37375,
+          17.764583333333334
+        ],
+        [
+          438.5,
+          337.76125,
+          17.929166666666667
+        ],
+        [
+          438.5,
+          338.14874999999995,
+          18.09375
+        ],
+        [
+          438.5,
+          338.53625,
+          18.258333333333336
+        ],
+        [
+          438.5,
+          338.92375000000004,
+          18.42291666666667
+        ],
+        [
+          438.5,
+          339.31125,
+          18.587500000000002
+        ],
+        [
+          438.5,
+          339.69875,
+          18.752083333333335
+        ],
+        [
+          438.5,
+          340.08624999999995,
+          18.916666666666668
+        ],
+        [
+          438.5,
+          340.47375,
+          19.081250000000004
+        ],
+        [
+          438.5,
+          340.86125000000004,
+          19.245833333333337
+        ],
+        [
+          438.5,
+          341.24875,
+          19.41041666666667
+        ],
+        [
+          438.5,
+          341.63625,
+          19.575000000000003
+        ],
+        [
+          438.5,
+          342.32,
+          19.575000000000003
+        ],
+        [
+          441.1,
+          342.32,
+          19.575000000000003
+        ],
+        [
+          441.1,
+          341.63625,
+          19.739583333333336
+        ],
+        [
+          441.1,
+          341.24875,
+          19.90416666666667
+        ],
+        [
+          441.1,
+          340.86125000000004,
+          20.06875
+        ],
+        [
+          441.1,
+          340.47375,
+          20.233333333333334
+        ],
+        [
+          441.1,
+          340.08624999999995,
+          20.397916666666667
+        ],
+        [
+          441.1,
+          339.69875,
+          20.5625
+        ],
+        [
+          441.1,
+          339.31125,
+          20.727083333333336
+        ],
+        [
+          441.1,
+          338.92375000000004,
+          20.89166666666667
+        ],
+        [
+          441.1,
+          338.53625,
+          21.056250000000002
+        ],
+        [
+          441.1,
+          338.14874999999995,
+          21.220833333333335
+        ],
+        [
+          441.1,
+          337.76125,
+          21.385416666666668
+        ],
+        [
+          441.1,
+          337.37375,
+          21.55
+        ],
+        [
+          441.1,
+          336.94,
+          21.55
+        ],
+        [
+          441.1,
+          335.89,
+          21.55
+        ],
+        [
+          439.8,
+          335.62,
+          21.55
+        ],
+        [
+          439.8,
+          332.78,
+          21.55
+        ]
+      ],
+      "clearance_m": 0.28
+    },
+    {
+      "id": "main-stair-to-L4",
+      "level": "L4",
+      "points": [
+        [
+          439.8,
+          335.62,
+          21.55
+        ],
+        [
+          438.5,
+          336.09,
+          21.55
+        ],
+        [
+          438.5,
+          336.93,
+          21.55
+        ],
+        [
+          438.5,
+          337.37375,
+          21.714583333333334
+        ],
+        [
+          438.5,
+          337.76125,
+          21.879166666666666
+        ],
+        [
+          438.5,
+          338.14874999999995,
+          22.04375
+        ],
+        [
+          438.5,
+          338.53625,
+          22.208333333333332
+        ],
+        [
+          438.5,
+          338.92375000000004,
+          22.372916666666665
+        ],
+        [
+          438.5,
+          339.31125,
+          22.5375
+        ],
+        [
+          438.5,
+          339.69875,
+          22.702083333333334
+        ],
+        [
+          438.5,
+          340.08624999999995,
+          22.866666666666667
+        ],
+        [
+          438.5,
+          340.47375,
+          23.03125
+        ],
+        [
+          438.5,
+          340.86125000000004,
+          23.195833333333333
+        ],
+        [
+          438.5,
+          341.24875,
+          23.360416666666666
+        ],
+        [
+          438.5,
+          341.63625,
+          23.525
+        ],
+        [
+          438.5,
+          342.32,
+          23.525
+        ],
+        [
+          441.1,
+          342.32,
+          23.525
+        ],
+        [
+          441.1,
+          341.63625,
+          23.68958333333333
+        ],
+        [
+          441.1,
+          341.24875,
+          23.854166666666664
+        ],
+        [
+          441.1,
+          340.86125000000004,
+          24.018749999999997
+        ],
+        [
+          441.1,
+          340.47375,
+          24.183333333333334
+        ],
+        [
+          441.1,
+          340.08624999999995,
+          24.347916666666666
+        ],
+        [
+          441.1,
+          339.69875,
+          24.5125
+        ],
+        [
+          441.1,
+          339.31125,
+          24.677083333333332
+        ],
+        [
+          441.1,
+          338.92375000000004,
+          24.841666666666665
+        ],
+        [
+          441.1,
+          338.53625,
+          25.00625
+        ],
+        [
+          441.1,
+          338.14874999999995,
+          25.170833333333334
+        ],
+        [
+          441.1,
+          337.76125,
+          25.335416666666667
+        ],
+        [
+          441.1,
+          337.37375,
+          25.5
+        ],
+        [
+          441.1,
+          336.94,
+          25.5
+        ],
+        [
+          441.1,
+          335.89,
+          25.5
+        ],
+        [
+          439.8,
+          335.62,
+          25.5
+        ],
+        [
+          439.8,
+          332.78,
+          25.5
+        ]
+      ],
+      "clearance_m": 0.28
+    },
+    {
+      "id": "main-stair-to-L5",
+      "level": "L5",
+      "points": [
+        [
+          439.8,
+          335.62,
+          25.5
+        ],
+        [
+          438.5,
+          336.09,
+          25.5
+        ],
+        [
+          438.5,
+          336.93,
+          25.5
+        ],
+        [
+          438.5,
+          337.37375,
+          25.6625
+        ],
+        [
+          438.5,
+          337.76125,
+          25.825
+        ],
+        [
+          438.5,
+          338.14874999999995,
+          25.9875
+        ],
+        [
+          438.5,
+          338.53625,
+          26.15
+        ],
+        [
+          438.5,
+          338.92375000000004,
+          26.3125
+        ],
+        [
+          438.5,
+          339.31125,
+          26.475
+        ],
+        [
+          438.5,
+          339.69875,
+          26.6375
+        ],
+        [
+          438.5,
+          340.08624999999995,
+          26.8
+        ],
+        [
+          438.5,
+          340.47375,
+          26.9625
+        ],
+        [
+          438.5,
+          340.86125000000004,
+          27.125
+        ],
+        [
+          438.5,
+          341.24875,
+          27.287499999999998
+        ],
+        [
+          438.5,
+          341.63625,
+          27.45
+        ],
+        [
+          438.5,
+          342.32,
+          27.45
+        ],
+        [
+          441.1,
+          342.32,
+          27.45
+        ],
+        [
+          441.1,
+          341.63625,
+          27.6125
+        ],
+        [
+          441.1,
+          341.24875,
+          27.775
+        ],
+        [
+          441.1,
+          340.86125000000004,
+          27.9375
+        ],
+        [
+          441.1,
+          340.47375,
+          28.099999999999998
+        ],
+        [
+          441.1,
+          340.08624999999995,
+          28.2625
+        ],
+        [
+          441.1,
+          339.69875,
+          28.424999999999997
+        ],
+        [
+          441.1,
+          339.31125,
+          28.5875
+        ],
+        [
+          441.1,
+          338.92375000000004,
+          28.75
+        ],
+        [
+          441.1,
+          338.53625,
+          28.912499999999998
+        ],
+        [
+          441.1,
+          338.14874999999995,
+          29.075
+        ],
+        [
+          441.1,
+          337.76125,
+          29.237499999999997
+        ],
+        [
+          441.1,
+          337.37375,
+          29.4
+        ],
+        [
+          441.1,
+          336.94,
+          29.4
+        ],
+        [
+          441.1,
+          335.89,
+          29.4
+        ],
+        [
+          439.8,
+          335.62,
+          29.4
+        ],
+        [
+          439.8,
+          332.78,
+          29.4
+        ]
+      ],
+      "clearance_m": 0.28
+    },
+    {
+      "id": "main-stair-to-B1",
+      "level": "B1",
+      "points": [
+        [
+          439.8,
+          335.62,
+          13.45
+        ],
+        [
+          441.1,
+          335.96,
+          13.45
+        ],
+        [
+          441.1,
+          336.94,
+          13.45
+        ],
+        [
+          441.1,
+          337.3588461538462,
+          13.45
+        ],
+        [
+          441.1,
+          337.71653846153845,
+          13.28076923076923
+        ],
+        [
+          441.1,
+          338.0742307692308,
+          13.11153846153846
+        ],
+        [
+          441.1,
+          338.4319230769231,
+          12.942307692307692
+        ],
+        [
+          441.1,
+          338.7896153846154,
+          12.773076923076923
+        ],
+        [
+          441.1,
+          339.14730769230766,
+          12.603846153846153
+        ],
+        [
+          441.1,
+          339.505,
+          12.434615384615384
+        ],
+        [
+          441.1,
+          339.8626923076923,
+          12.265384615384615
+        ],
+        [
+          441.1,
+          340.2203846153846,
+          12.096153846153847
+        ],
+        [
+          441.1,
+          340.5780769230769,
+          11.926923076923076
+        ],
+        [
+          441.1,
+          340.9357692307692,
+          11.757692307692308
+        ],
+        [
+          441.1,
+          341.29346153846154,
+          11.588461538461539
+        ],
+        [
+          441.1,
+          341.6511538461538,
+          11.419230769230769
+        ],
+        [
+          441.1,
+          342.32,
+          11.25
+        ],
+        [
+          438.5,
+          342.32,
+          11.25
+        ],
+        [
+          438.5,
+          341.6511538461538,
+          11.25
+        ],
+        [
+          438.5,
+          341.29346153846154,
+          11.080769230769231
+        ],
+        [
+          438.5,
+          340.9357692307692,
+          10.911538461538461
+        ],
+        [
+          438.5,
+          340.5780769230769,
+          10.742307692307692
+        ],
+        [
+          438.5,
+          340.2203846153846,
+          10.573076923076924
+        ],
+        [
+          438.5,
+          339.8626923076923,
+          10.403846153846153
+        ],
+        [
+          438.5,
+          339.505,
+          10.234615384615385
+        ],
+        [
+          438.5,
+          339.14730769230766,
+          10.065384615384616
+        ],
+        [
+          438.5,
+          338.7896153846154,
+          9.896153846153847
+        ],
+        [
+          438.5,
+          338.4319230769231,
+          9.726923076923077
+        ],
+        [
+          438.5,
+          338.0742307692308,
+          9.557692307692308
+        ],
+        [
+          438.5,
+          337.71653846153845,
+          9.38846153846154
+        ],
+        [
+          438.5,
+          337.3588461538462,
+          9.21923076923077
+        ],
+        [
+          438.5,
+          336.93,
+          9.05
+        ],
+        [
+          438.5,
+          335.89,
+          9.05
+        ],
+        [
+          439.8,
+          335.63,
+          9.05
+        ],
+        [
+          439.8,
+          332.8,
+          9.05
+        ]
+      ],
+      "clearance_m": 0.28
+    },
+    {
+      "id": "atrium-gallery-return-L2",
+      "level": "L2",
+      "points": [
+        [
+          388.63,
+          338.2,
+          17.6
+        ],
+        [
+          388.63,
+          340.3,
+          17.6
+        ],
+        [
+          384.45,
+          338.7,
+          17.6
+        ],
+        [
+          381.94,
+          336.74,
+          17.6
+        ],
+        [
+          378.25,
+          334.55,
+          17.6
+        ],
+        [
+          377.47,
+          331.22,
+          17.6
+        ],
+        [
+          378.9,
+          327.0,
+          17.6
+        ],
+        [
+          383.46,
+          325.72,
+          17.6
+        ],
+        [
+          389.74,
+          325.51,
+          17.6
+        ],
+        [
+          389.74,
+          328.13,
+          17.6
+        ]
+      ],
+      "clearance_m": 0.245
+    },
+    {
+      "id": "atrium-gallery-return-L3",
+      "level": "L3",
+      "points": [
+        [
+          389.74,
+          338.2,
+          21.55
+        ],
+        [
+          389.74,
+          340.3,
+          21.55
+        ],
+        [
+          384.45,
+          338.7,
+          21.55
+        ],
+        [
+          381.94,
+          336.74,
+          21.55
+        ],
+        [
+          378.25,
+          334.55,
+          21.55
+        ],
+        [
+          377.47,
+          331.22,
+          21.55
+        ],
+        [
+          378.9,
+          327.0,
+          21.55
+        ],
+        [
+          383.46,
+          325.72,
+          21.55
+        ],
+        [
+          390.7,
+          325.51,
+          21.55
+        ],
+        [
+          390.7,
+          328.13,
+          21.55
+        ]
+      ],
+      "clearance_m": 0.245
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "north-step-base",
+      "xyz": [
+        402.0,
+        374.3,
+        11.702599999999999
+      ],
+      "frozen_z_m": 9.835023713100563
+    },
+    {
+      "id": "west-wall-foot",
+      "xyz": [
+        347.7,
+        328.3,
+        12.575284698758052
+      ],
+      "frozen_z_m": 12.575284698758052
+    },
+    {
+      "id": "east-wall-foot",
+      "xyz": [
+        457.1,
+        337.8,
+        11.535104470371843
+      ],
+      "frozen_z_m": 11.535104470371843
+    },
+    {
+      "id": "south-wall-foot",
+      "xyz": [
+        390.9,
+        299.3,
+        13.22945871563714
+      ],
+      "frozen_z_m": 13.829409713360096
+    },
+    {
+      "id": "north-west-foot",
+      "xyz": [
+        371.1,
+        354.9,
+        10.754744374019852
+      ],
+      "frozen_z_m": 10.744730790779245
+    },
+    {
+      "id": "north-east-foot",
+      "xyz": [
+        451.0,
+        354.1,
+        10.703131779303881
+      ],
+      "frozen_z_m": 10.703131779303881
+    },
+    {
+      "id": "east-service-approach",
+      "xyz": [
+        456.6757107384458,
+        333.2781391340561,
+        11.69574818158109
+      ],
+      "frozen_z_m": 11.69574818158109
+    },
+    {
+      "id": "north-middle-threshold",
+      "xyz": [
+        402.0,
+        368.0,
+        13.45
+      ]
+    },
+    {
+      "id": "south-door-ledge",
+      "xyz": [
+        406.2706846830386,
+        301.57901294270647,
+        13.45
+      ]
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "slab-B1",
+      "vertex_index": 82,
+      "expected_xyz": [
+        360.0,
+        319.8500061035156,
+        8.779999732971191
+      ]
+    },
+    {
+      "component_id": "slab-L5",
+      "vertex_index": 82,
+      "expected_xyz": [
+        360.0,
+        319.8500061035156,
+        29.1299991607666
+      ]
+    },
+    {
+      "component_id": "north-west-walls",
+      "vertex_index": 0,
+      "expected_xyz": [
+        344.6391296386719,
+        337.21209716796875,
+        10.25
+      ]
+    },
+    {
+      "component_id": "north-arcade-platform",
+      "vertex_index": 0,
+      "expected_xyz": [
+        385.8500061035156,
+        362.7240905761719,
+        13.029999732971191
+      ]
+    },
+    {
+      "component_id": "south-walls",
+      "vertex_index": 16,
+      "expected_xyz": [
+        441.7747802734375,
+        325.1191711425781,
+        13.859999656677246
+      ]
+    },
+    {
+      "component_id": "east-walls",
+      "vertex_index": 0,
+      "expected_xyz": [
+        459.29998779296875,
+        350.0,
+        10.199999809265137
+      ]
+    }
+  ],
+  "display_geometry": {
+    "method": "同栋启用实照、空中照片和世界坐标复原，照片遮挡的部分沿本栋尺寸与功能推定",
+    "maximum_reported_relative_height_m": 23.85,
+    "north_entry_display_floor_z_m": 13.45,
+    "north_entry_local_grade_z_m": 11.7,
+    "display_crest_target_z_m": 35.55,
+    "height_state": "inferred",
+    "height_note": "23.85 m 为建设通报最大高度，未见竣工口径。试显最高体量按北广场参照标高加公布尺度约束。",
+    "frozen_roof_z_m": 29.39584627826195,
+    "candidate_outline_area_m2": 4840.69,
+    "candidate_l5_wall_extent_area_m2": 3485.495,
+    "atrium_clear_cut_area_before_landings_m2": 666.591,
+    "site": {
+      "fill_m3_estimate": 1604.042,
+      "cut_m3_estimate": 131.857,
+      "minimum_delta_m": -0.965,
+      "maximum_delta_m": 2.076,
+      "bounds_xy_m": [
+        329.2,
+        282.2,
+        472.0,
+        391.5
+      ]
+    }
+  },
+  "modelled_public_dining_hall_seats_by_floor": {
+    "L1": 336,
+    "L2": 366,
+    "L3": 452,
+    "L4": 308
+  },
+  "room_and_seat_note": "实物为试显设计数量。只计大众和餐厅桌椅；独立房、回廊和露台陈设各自登记。"
+}

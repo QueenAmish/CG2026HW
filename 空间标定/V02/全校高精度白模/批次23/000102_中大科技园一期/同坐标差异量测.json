@@ -1,0 +1,175 @@
+{
+  "stage": "候选显示工程几何",
+  "blend_geometry_revision": "628-A-PHOTO-WALL-20261204-R02",
+  "axis_origin_world": [
+    -645.720963123953,
+    -456.5549746793695
+  ],
+  "source_ids": [
+    "A-2024-LEASE",
+    "A-GOOGLE",
+    "A-ESRI",
+    "A-CAMPUS-2024",
+    "A-MAP"
+  ],
+  "frozen_outline_area_m2": 1080.4905,
+  "podium_outline_area_m2": 1793.945,
+  "office_outline_area_m2": 1697.1015,
+  "office_outside_frozen_m2": 668.3809,
+  "frozen_outside_office_m2": 51.77,
+  "floor_plan_rental_scale_anchors": {
+    "plan_2024_A13_px_area": 208436,
+    "plan_2024_A11_px_area": 367010,
+    "rent_area_ratio_m_per_px": [
+      0.02224,
+      0.02228
+    ],
+    "a13_north_edge_pixel_anchors": [
+      [
+        118,
+        152
+      ],
+      [
+        2951,
+        164
+      ]
+    ],
+    "a13_south_wall_edge_pixel_anchors": [
+      [
+        859,
+        1315
+      ],
+      [
+        2945,
+        1322
+      ]
+    ]
+  },
+  "east_mid_axis_is_utm_not_facade_normal": true,
+  "nearest_EPSG_ground_polygon_distance_to_neighbor_frozen_113_m": 16.9216,
+  "plan_sections": [
+    {
+      "station_u_m": 8.4,
+      "north_office_extension_m": 10.255,
+      "south_office_recession_m": -0.297,
+      "north_plinth_extension_m": 9.495,
+      "office_to_north_lane_center_y_m": 2.046,
+      "plinth_to_north_lane_center_y_m": 2.805,
+      "office_local_v_interval_m": [
+        -0.297,
+        26.7
+      ],
+      "plinth_local_v_interval_m": [
+        -1.25,
+        25.941
+      ]
+    },
+    {
+      "station_u_m": 28.3,
+      "north_office_extension_m": 10.255,
+      "south_office_recession_m": 0.12,
+      "north_plinth_extension_m": 9.713,
+      "office_to_north_lane_center_y_m": 3.342,
+      "plinth_to_north_lane_center_y_m": 3.884,
+      "office_local_v_interval_m": [
+        0.12,
+        26.7
+      ],
+      "plinth_local_v_interval_m": [
+        -1.25,
+        26.159
+      ]
+    },
+    {
+      "station_u_m": 48.0,
+      "north_office_extension_m": 10.255,
+      "south_office_recession_m": 0.12,
+      "north_plinth_extension_m": 9.929,
+      "office_to_north_lane_center_y_m": 4.625,
+      "plinth_to_north_lane_center_y_m": 4.951,
+      "office_local_v_interval_m": [
+        0.12,
+        26.7
+      ],
+      "plinth_local_v_interval_m": [
+        -1.25,
+        26.374
+      ]
+    },
+    {
+      "station_u_m": 59.0,
+      "north_office_extension_m": 10.255,
+      "south_office_recession_m": 0.12,
+      "north_plinth_extension_m": 10.049,
+      "office_to_north_lane_center_y_m": 5.248,
+      "plinth_to_north_lane_center_y_m": 5.454,
+      "office_local_v_interval_m": [
+        0.12,
+        26.7
+      ],
+      "plinth_local_v_interval_m": [
+        -1.25,
+        26.495
+      ]
+    }
+  ],
+  "georeferenced_roof_observation_before_parallax_compensation_local_m": {
+    "google_z21": {
+      "west": [
+        15.93,
+        0.76
+      ],
+      "east": [
+        70.28,
+        -4.46
+      ],
+      "east_minus_west": [
+        54.35,
+        -5.22
+      ]
+    },
+    "esri_z19": {
+      "west": [
+        1.01,
+        21.77
+      ],
+      "east": [
+        53.13,
+        13.71
+      ],
+      "east_minus_west": [
+        52.12,
+        -8.06
+      ]
+    }
+  },
+  "chosen_ring_centers_local": {
+    "east": [
+      60.24,
+      3.37
+    ],
+    "west": [
+      8.15,
+      8.9
+    ]
+  },
+  "low_anchors_world": {
+    "west_stair_path_from_west_gate": [
+      -653.57061,
+      -441.49223
+    ],
+    "east_hall": [
+      -578.84296,
+      -457.67586
+    ],
+    "metro_exit": [
+      -632.42002,
+      -460.71451
+    ],
+    "west_car_entrance": [
+      -644.36808,
+      -450.7805
+    ]
+  },
+  "scope": "房源平面没有工程比例标版，按标注面积校尺；塔顶在两套坐标中的位移只作视差约束。北墙定位依赖低处固定边界与园南路，在现场复核前作为显示候选。"
+}

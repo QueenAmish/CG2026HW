@@ -1,0 +1,278 @@
+{
+  "sha256": "e2ddfebc22181a4a9bd0c1fb204047acafa5cbeec4ea241aa312d351e7a47bf3",
+  "scene_sha256": "dafad2cdba6755ec9af4026a4efcfcfb3783a2cc2618eb72fe642a1ed0853070",
+  "scope": "Reopened mesh geometry in V01 metres. No scripts enabled. Headroom limit of probe 4.12 m. Wall opening probes ignore frames and hinged leaves.",
+  "joints": [
+    {
+      "component": "entry.iron0",
+      "post_count": 7,
+      "thin_ends": 34,
+      "max_axis_gap_m": 1.0995784107209024e-06,
+      "max_post_to_step_m": 2.86102294921875e-06
+    },
+    {
+      "component": "entry.iron1",
+      "post_count": 7,
+      "thin_ends": 34,
+      "max_axis_gap_m": 1.2817709642775577e-06,
+      "max_post_to_step_m": 2.384185791015625e-06
+    },
+    {
+      "component": "flight.B1.A.rails",
+      "post_count": 20,
+      "thin_ends": 36,
+      "max_axis_gap_m": 4.47497565572971e-07,
+      "max_post_to_step_m": 0.0
+    },
+    {
+      "component": "flight.B1.B.rails",
+      "post_count": 20,
+      "thin_ends": 36,
+      "max_axis_gap_m": 8.833237499224462e-07,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "guard.bottom",
+      "post_count": 2,
+      "thin_ends": 18,
+      "max_axis_gap_m": 5.684341886080802e-14,
+      "max_post_to_step_m": 4.76837158203125e-07
+    },
+    {
+      "component": "flight.L1.A.rails",
+      "post_count": 20,
+      "thin_ends": 36,
+      "max_axis_gap_m": 8.83823156332422e-07,
+      "max_post_to_step_m": 9.5367431640625e-07
+    },
+    {
+      "component": "flight.L1.B.rails",
+      "post_count": 20,
+      "thin_ends": 36,
+      "max_axis_gap_m": 8.827310936646482e-07,
+      "max_post_to_step_m": 2.86102294921875e-06
+    },
+    {
+      "component": "guard.top",
+      "post_count": 2,
+      "thin_ends": 18,
+      "max_axis_gap_m": 1.1718571004216928e-13,
+      "max_post_to_step_m": 0.0
+    }
+  ],
+  "routes": [
+    {
+      "id": "road_to_L1",
+      "vertical_tests": 1131,
+      "headroom_m": 2.2399986934661866,
+      "max_ramp_to_step_delta_m": 0.09815611267089963,
+      "missing_support": []
+    },
+    {
+      "id": "gallery_to_B1",
+      "vertical_tests": 774,
+      "headroom_m": 2.8166371536254884,
+      "max_ramp_to_step_delta_m": 0.0703411865234358,
+      "missing_support": []
+    },
+    {
+      "id": "gallery_to_L2",
+      "vertical_tests": 726,
+      "headroom_m": 2.228999252319336,
+      "max_ramp_to_step_delta_m": 0.0809102006392024,
+      "missing_support": []
+    },
+    {
+      "id": "to_B1.cases",
+      "vertical_tests": 192,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.1444091718715299e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_B1.sort",
+      "vertical_tests": 324,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.1444091718715299e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_B1.plant",
+      "vertical_tests": 465,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.1444091718715299e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L1.oral",
+      "vertical_tests": 114,
+      "headroom_m": 2.105998034477234,
+      "max_ramp_to_step_delta_m": 3.8146972514141453e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L1.salon",
+      "vertical_tests": 177,
+      "headroom_m": 2.1059981536865235,
+      "max_ramp_to_step_delta_m": 3.8146972514141453e-07,
+      "missing_support": []
+    },
+    {
+      "id": "seminar.public.aisle",
+      "vertical_tests": 354,
+      "headroom_m": 2.105998034477234,
+      "max_ramp_to_step_delta_m": 3.8146972514141453e-07,
+      "missing_support": []
+    },
+    {
+      "id": "seminar.rostrum",
+      "vertical_tests": 147,
+      "headroom_m": 3.359997386932373,
+      "max_ramp_to_step_delta_m": 3.8146972514141453e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2.office",
+      "vertical_tests": 222,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.5258789076710855e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2.data",
+      "vertical_tests": 369,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.5258789076710855e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2.wash",
+      "vertical_tests": 525,
+      "headroom_m": 2.1060000610351564,
+      "max_ramp_to_step_delta_m": 1.5258789076710855e-07,
+      "missing_support": []
+    }
+  ],
+  "connections": {
+    "perimeter": [
+      {
+        "samples": 145,
+        "wall_surface_gap": 0.018014879897236824
+      },
+      {
+        "samples": 82,
+        "wall_surface_gap": 0.01800203137099743
+      },
+      {
+        "samples": 145,
+        "wall_surface_gap": 0.0180299561470747
+      },
+      {
+        "samples": 82,
+        "wall_surface_gap": 0.01801183633506298
+      }
+    ],
+    "vent_clearances": [
+      [
+        "S.low.0",
+        0.2871471643447876
+      ],
+      [
+        "S.low.1",
+        0.1291137933731079
+      ],
+      [
+        "S.low.2",
+        0.12657707929611206
+      ],
+      [
+        "S.low.3",
+        0.126575767993927
+      ],
+      [
+        "S.low.4",
+        0.1259746253490448
+      ],
+      [
+        "E.B1.2",
+        0.0955805778503418
+      ],
+      [
+        "E.B1.3",
+        0.09558233618736267
+      ]
+    ],
+    "entry": [
+      {
+        "component": "entry.1",
+        "contacts": 8,
+        "embedment_bound_m": 0.0020042210817337036
+      },
+      {
+        "component": "entry.2",
+        "contacts": 6,
+        "embedment_bound_m": 0.0020000040531158447
+      },
+      {
+        "component": "entry.3",
+        "contacts": 6,
+        "embedment_bound_m": 0.0019998550415039062
+      },
+      {
+        "component": "entry.4",
+        "contacts": 6,
+        "embedment_bound_m": 0.0019999444484710693
+      },
+      {
+        "component": "entry.5",
+        "contacts": 6,
+        "embedment_bound_m": 0.001999408006668091
+      },
+      {
+        "component": "entry.apron",
+        "contacts": 6,
+        "embedment_bound_m": 0.002002894878387451
+      }
+    ],
+    "entry_foot_stations": 38
+  },
+  "clear": {
+    "fixture_pairs": 117,
+    "actual_intersections": [],
+    "flush_mounted_contacts": [
+      [
+        "L1.salon.projection_screen",
+        "L1.wall.salon_back",
+        6.0749803196813446e-06
+      ],
+      [
+        "L1.salon.speaker0",
+        "L1.wall.salon_back",
+        1.3364999347231787e-06
+      ],
+      [
+        "L1.salon.speaker1",
+        "L1.wall.salon_back",
+        -6.5188376368041645e-06
+      ]
+    ],
+    "door_sweep_stations": 209,
+    "swing_hits": []
+  },
+  "holes": {
+    "traces": 189,
+    "wall_hits": []
+  },
+  "import": {
+    "counts": {
+      "R172_Out_000044": 217,
+      "R172_In_000044": 146
+    },
+    "clean": true,
+    "local_pbr": true,
+    "geometry_exact": true,
+    "meshes": 363,
+    "vertices": 340344
+  },
+  "passed": true
+}

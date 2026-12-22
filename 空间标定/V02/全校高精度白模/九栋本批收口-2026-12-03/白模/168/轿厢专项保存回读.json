@@ -1,0 +1,260 @@
+{
+  "passed": true,
+  "scope": "saved-mesh comparison and interior fitout geometry. Installed finish and product layout remain unverified.",
+  "candidate_sha256": "a908bb1d9880821be9a8c09c99e0b40b7118d2cfeeebdfdd9212a5728aa94181",
+  "baseline_sha256": "3e32d06cc2ea19a29da6a2038162e5c65350fe074588652710719667e6eaefca",
+  "unchanged_scope": {
+    "passed": true,
+    "unchanged_mesh_components": 3664,
+    "changed_mesh_components": [
+      "L1_east_lift_stationed_cabin_floor_panel_ceiling_and_rail",
+      "L1_west_lift_stationed_cabin_floor_panel_ceiling_and_rail"
+    ],
+    "added_mesh_components": [
+      "L1_east_lift_cabin_artificial_marble_finish",
+      "L1_east_lift_cabin_control_housing",
+      "L1_east_lift_cabin_control_s304_skin",
+      "L1_east_lift_cabin_floor_and_accessible_buttons",
+      "L1_east_lift_cabin_lcd_active_area",
+      "L1_east_lift_cabin_lcd_bezel",
+      "L1_east_lift_cabin_rear_mounted_handrail",
+      "L1_east_lift_cabin_rear_s304_mirror",
+      "L1_west_lift_cabin_artificial_marble_finish",
+      "L1_west_lift_cabin_control_housing",
+      "L1_west_lift_cabin_control_s304_skin",
+      "L1_west_lift_cabin_floor_and_accessible_buttons",
+      "L1_west_lift_cabin_lcd_active_area",
+      "L1_west_lift_cabin_lcd_bezel",
+      "L1_west_lift_cabin_rear_mounted_handrail",
+      "L1_west_lift_cabin_rear_s304_mirror"
+    ],
+    "removed_mesh_components": [],
+    "identical_manifest_fields": {
+      "part_id": true,
+      "entity_id": true,
+      "geometry_revision": true,
+      "coordinates": true,
+      "reconstruction_frame": true,
+      "levels": true,
+      "paths": true,
+      "site_contacts": true,
+      "openings": true,
+      "rooms": true
+    }
+  },
+  "stops_verified": 18,
+  "cabin_fitout": [
+    {
+      "passed": true,
+      "mesh_coordinate_tolerance_m": 0.00018,
+      "side": "west",
+      "lcd_active_diagonal_m": 0.13969274101403484,
+      "steel_skin_thickness_m": 0.0015278607606887817,
+      "artificial_marble_thickness_m": 0.0149993896484375,
+      "handrail_mounts_wall_embed_m": [
+        0.001007080078125,
+        0.0009765625
+      ],
+      "button_center_rays": 12,
+      "floor_support": [
+        {
+          "mesh_sample_xy": [
+            21.33,
+            14.33
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            20.520999999999997,
+            14.33
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            22.139,
+            14.33
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            21.33,
+            13.485
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            21.33,
+            15.105
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            21.33,
+            13.551
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            22.09,
+            14.85
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        }
+      ],
+      "checks_absolute_error_m": {
+        "lcd_diagonal": 7.258985965152842e-06,
+        "steel_thickness": 2.7860760688781707e-05,
+        "finish_thickness": 6.103515624994449e-07,
+        "lcd_backs_to_steel": 1.0117888450622559e-05,
+        "steel_backs_to_housing": 1.6689300537109375e-06,
+        "panel_into_lining_by_design_2mm": 4.5578598976135296e-05,
+        "mirror_backs_to_rear_lining": 3.0517578125e-05,
+        "rail_embeds_into_rear_lining_by_design_1mm": 2.343750000000002e-05,
+        "floor_underside_backs_to_structure": 0.0,
+        "floor_top_matches_display_height_6mm": 3.967285164777762e-07,
+        "floor_piece_thickness_samples": 6.103515624994449e-07,
+        "button_caps_6p5mm_proud_of_face": 5.109035968780488e-05
+      },
+      "vertical_clearance_floor_to_ceiling_and_light_m": {
+        "baseline": {
+          "plain_ceiling": 2.3419999773463664,
+          "lamp_center": 2.3260001912727835,
+          "lamp_left": 2.3260001912727835,
+          "lamp_right": 2.3260001912727835
+        },
+        "candidate": {
+          "plain_ceiling": 2.3419999773463664,
+          "lamp_center": 2.3340006169348575,
+          "lamp_left": 2.3340006169348575,
+          "lamp_right": 2.3340006169348575
+        }
+      }
+    },
+    {
+      "passed": true,
+      "mesh_coordinate_tolerance_m": 0.00018,
+      "side": "east",
+      "lcd_active_diagonal_m": 0.13971087165605883,
+      "steel_skin_thickness_m": 0.0015261918306350708,
+      "artificial_marble_thickness_m": 0.0149993896484375,
+      "handrail_mounts_wall_embed_m": [
+        0.001007080078125,
+        0.0009765625
+      ],
+      "button_center_rays": 12,
+      "floor_support": [
+        {
+          "mesh_sample_xy": [
+            48.65,
+            14.33
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            47.841,
+            14.33
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            49.458999999999996,
+            14.33
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            48.65,
+            13.485
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            48.65,
+            15.105
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            48.65,
+            13.551
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        },
+        {
+          "mesh_sample_xy": [
+            49.41,
+            14.85
+          ],
+          "finish_thickness_m": 0.0149993896484375,
+          "support_gap_m": 0.0,
+          "walking_surface_above_level_m": 0.005999603271483522
+        }
+      ],
+      "checks_absolute_error_m": {
+        "lcd_diagonal": 1.0871656058841772e-05,
+        "steel_thickness": 2.619183063507077e-05,
+        "finish_thickness": 6.103515624994449e-07,
+        "lcd_backs_to_steel": 1.0117888450622559e-05,
+        "steel_backs_to_housing": 5.936622619628906e-05,
+        "panel_into_lining_by_design_2mm": 1.5128731727600056e-05,
+        "mirror_backs_to_rear_lining": 0.0,
+        "rail_embeds_into_rear_lining_by_design_1mm": 2.343750000000002e-05,
+        "floor_underside_backs_to_structure": 0.0,
+        "floor_top_matches_display_height_6mm": 3.967285164777762e-07,
+        "floor_piece_thickness_samples": 6.103515624994449e-07,
+        "button_caps_6p5mm_proud_of_face": 3.024017810821563e-05
+      },
+      "vertical_clearance_floor_to_ceiling_and_light_m": {
+        "baseline": {
+          "plain_ceiling": 2.3419999773463664,
+          "lamp_center": 2.3260001912727835,
+          "lamp_left": 2.3260001912727835,
+          "lamp_right": 2.3260001912727835
+        },
+        "candidate": {
+          "plain_ceiling": 2.3419999773463664,
+          "lamp_center": 2.3340006169348575,
+          "lamp_left": 2.3340006169348575,
+          "lamp_right": 2.3340006169348575
+        }
+      }
+    }
+  ]
+}

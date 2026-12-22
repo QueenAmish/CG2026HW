@@ -31,7 +31,7 @@ def run_blender(exe, script, arguments, cwd):
 
 def archive_files(batch, entries):
     paths=dict.fromkeys((PROGRAM/"单栋制作与验收.md",PROGRAM/"全校建筑推进台账.json"))
-    for source in (HERE,*[PROGRAM/part["directory"] for part in entries]):
+    for source in (HERE, batch/"分片共享", *[PROGRAM/part["directory"] for part in entries]):
         for item in source.rglob("*"):
             private = set(item.relative_to(source).parts) & LOCAL_REFERENCE_FOLDERS
             if item.is_file() and not private and not item.name.endswith((".blend1",".tmp",".pending",".pyc","_快速.png")):

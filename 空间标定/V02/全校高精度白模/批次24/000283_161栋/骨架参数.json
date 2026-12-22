@@ -1,0 +1,180 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000283",
+  "display_revision": "161-DISPLAY-R02",
+  "state": "photo_estimated",
+  "origin_xy_m": [
+    591.45,
+    315.03
+  ],
+  "axis_deg_east_to_north": 6.08,
+  "width_m": 19.15,
+  "length_m": 121.16,
+  "basis": {
+    "outline_state": "photo_estimated",
+    "frozen_shape_treatment": "保留原R001，当前白模仅为独立显示候选",
+    "plan_scale_fit": "以173主体南墙形心线两端转换；米制比例尺作检查",
+    "selected_ground_reference": "Esri 19级3x3拼图西南、东南墙脚约(163,557)、(602,517)，对应V01 (591.45,315.03)、(711.93,327.86)；采用6.08°轴角与总平19.15 m进深",
+    "absolute_location_uncertainty_m": 5,
+    "east_means_camera": "正射严格按V01东、北轴，开间按建筑局部轴登记"
+  },
+  "wing_x_spans_m": [
+    [
+      0,
+      55.6
+    ],
+    [
+      55.6,
+      74.5
+    ],
+    [
+      74.5,
+      121.16
+    ]
+  ],
+  "entry": {
+    "facade": "south",
+    "porch_span_x": [
+      52.6,
+      78.3
+    ],
+    "glazed_door_center_x": 66.18,
+    "wall_projection_m": 2.45,
+    "canopy_projection_m": 3.9,
+    "street_reach_v": -9.2,
+    "public_floor_z": 10.62,
+    "sources": [
+      "S161-plan",
+      "S161-entry",
+      "S161-room"
+    ]
+  },
+  "arcade": {
+    "facade": "north",
+    "outside_column_center_v": 18.68,
+    "inner_wall_v": 15.55,
+    "end_bay": 0.6,
+    "column_centres_x": [
+      0.55,
+      5.55,
+      10.9,
+      16.25,
+      21.6,
+      26.95,
+      32.3,
+      37.65,
+      43,
+      48.35,
+      53.7,
+      59.05,
+      63.8,
+      68.55,
+      73.3,
+      78.65,
+      84,
+      89.35,
+      94.7,
+      100.05,
+      105.4,
+      110.75,
+      116.1,
+      120.61
+    ],
+    "approximate": "北向连续骑楼，结构列由同栋总平按比例估读，券拱几何按北面原帧；中央跨结合落地前室实用尺寸推定"
+  },
+  "center_wall_recess_m": {
+    "north": 0.88,
+    "south": 0.62
+  },
+  "wings_typical_bays": [
+    {
+      "name": "west",
+      "x0": 0.28,
+      "x1": 55.6,
+      "count": 14
+    },
+    {
+      "name": "east",
+      "x0": 74.5,
+      "x1": 120.88,
+      "count": 12
+    }
+  ],
+  "slabs": {
+    "entry_z": 10.62,
+    "ground_floor_rise": 4.2,
+    "typical_floor_rise": 3.2,
+    "main_roof_z": 53.22,
+    "parapet_top_z": 54.22,
+    "penthouse_roof_top_z": 56.32,
+    "plant_top_candidate_z": 57.04,
+    "state": "inferred"
+  },
+  "core": {
+    "corridor_y": [
+      8.5,
+      10.65
+    ],
+    "lift_lobby_x": [
+      55.6,
+      74.5
+    ],
+    "stair_centres_x": [
+      19.9,
+      66,
+      101.56
+    ],
+    "side_stair_y": [
+      10.65,
+      15.35
+    ],
+    "mid_stair_y": [
+      4,
+      8.5
+    ],
+    "stair_direction": "折返双跑，西／东靠北套间列，中央南侧，屋面可达",
+    "elevator_count_candidate": 3
+  },
+  "roof": {
+    "west_headhouse_x": [
+      14.2,
+      23.8
+    ],
+    "east_headhouse_x": [
+      96.1,
+      106.5
+    ],
+    "central_overrun_x": [
+      58.1,
+      72.6
+    ],
+    "side_headhouse_y": [
+      12.1,
+      18.74
+    ],
+    "central_overrun_y": [
+      2.5,
+      18.1
+    ],
+    "roof_observed": "两翼平顶屋面、中央红砖突出体、西东小机房、机电排架、成排太阳热水板及排气端帽；高度和机械设备规格待核"
+  },
+  "ground_program": {
+    "south": "中央入口及值班门厅；其余在独立入口两侧安排单人寝室、若干无障碍房、设备储物与清洁；北侧面向骑楼分段安排常用活动和服务功能",
+    "north": "有实测截面的步廊、室内填筑边界、北向辅助门、社区接边为白模展示。共用中间路段保留冻结地形。"
+  },
+  "program_status": {
+    "L1": "首层无障碍独立寝室与门厅有本栋文字和照片，具体落位同层各房推定",
+    "L2-L3": "居住套间，补绘类型与公共功能区为推定",
+    "L4-L8": "博士单人间分配有院系文字；套间位置与实数待核",
+    "L9-L13": "按单人宿舍公示补出套间并配内部公共支持房",
+    "RF": "仅设备及维护层；中央设备体、东西小机房及屋面装置可见，尺寸与登临布置推定"
+  },
+  "site": {
+    "north_strip_max_v": 23,
+    "typical_south_return_v": -2.6,
+    "south_approach_return_v": -9.2,
+    "end_return_m": 3.4,
+    "first_floor_design_z_m": 10.62,
+    "register": "西端冻结地面约12.0 m，东端约7.7 m；以相接亭廊／勒脚和局部挡墙保持地势，东端低侧不将共用中街整体抬高。"
+  },
+  "display_revision_note": "首层大堂告示、导引、等候设施与每间独卫的同类卫浴构件深化。保留已经核对的外廓、场地设计、原有通路和冻结输入。"
+}

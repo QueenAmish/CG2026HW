@@ -1,0 +1,114 @@
+from scope19 import *
+# Key, visible wall family and colour, roof family and colour, frame, decorative detail, wear scale.
+profiles="""
+001 B a45040 D a6a9a3 465758 d0c5ae 65
+002 B 9b583e D 888477 454c49 c6bca9 69
+003 B a25540 V 345e50 51302b d5c7ad 72
+004 B 914c3b V 365943 44322c d3baa0 78
+006 B a55d4b V 405449 4c4c46 d7caba 62
+007 B 98523e V 41594e 504641 cdbca4 66
+008 B 955644 D 838684 485557 c5bba7 49
+009 B 99533d V 44594e 51372e d0b98d 85
+010 T d7c9af D 999388 435254 c5b699 51
+011 B b4734c D 898875 4b4943 cfb99f 48
+012 B 974c39 V 405c54 473b32 d9cbb2 68
+013 S c6b49a D 87857d 525b59 d6ccb8 71
+015 S c8af91 D 898878 55534b cec7b1 84
+016 S bda887 D 7d7f78 4a504a ccc4ae 89
+017 S c8b298 D 8c8b81 545b56 d6cbb0 76
+018 S c2a588 D 858880 4a5049 cfc1ab 82
+019 S c4a185 D 838783 484e4d d9cdb5 74
+020 S b8967e D 84837a 505756 ccc4ab 79
+021 S c0aa8d D 7c807a 475454 ccc7b2 85
+022 S c7b49c D 8c8a7d 555f58 d8ccb7 76
+023 S bca489 D 898678 485350 d1c9b5 78
+024 B ab6349 D 89887b 4f473e d0c1ab 69
+025 T c2ad93 D 85827b 4b5553 d4c9ba 69
+026 T c4a589 D 88887e 485456 d5caba 65
+027 T cab69c D 828382 515854 d4cebb 69
+028 T bca28c D 7f8178 4d5751 cdc3b1 78
+029 T c6b297 D 8b8880 4f5559 c7bfae 65
+030 T c1a78c D 8a887c 495756 d2c6b3 72
+037 T c38d6d D 837e72 47473f cdbba2 57
+038 S b4775a D 8d8c85 48605a d1c3ac 47
+040 B a25641 V 495e52 523c31 d2c1a9 81
+043 B 9d593e V 825344 59443c cbbda7 71
+047 B 985844 V 3f6354 473b35 c5b99f 51
+049 B 9e543f D 807f72 4e413c d1bea1 49
+051 B 9d4f41 V 305b4c 503d33 d5c7ac 69
+052 B 994f3e V 386552 46352a cfc0a6 70
+059 S bba48e D 8b877b 4d5454 c9c2af 87
+060 S c1ad91 D 80817a 495052 d3c6ae 81
+063 S c09c81 V 9e533a 54453d d5c5ab 83
+064 B b37356 D 8a877f 5d4d42 cabda8 76
+065 T c3aa8c D 848481 505956 d7cbb5 65
+066 T b9967c D 8b8a7d 4b514b d4ccb7 75
+067 B 994e38 V 405744 532c24 cdb9a1 86
+068 B 924938 V 485a4e 4e322b cab699 89
+070 B 93503b V 4a6155 513830 cdbda1 72
+071 B 984e3c D 868576 4a3e34 c6b9a5 65
+072 T ccac8e D 8a867d 444f4e d8cfbf 62
+074 B 9d5142 V 386050 42372f c9bca7 70
+075 S c5ad8e D 818176 575951 d1c3ab 91
+076 S c7b198 D 868379 4f5452 cdc5b5 88
+091 B 764833 V 375948 402e27 c1af94 88
+094 B b07e69 D 8a8780 49514e d4cabb 53
+096 B 90543e V 414f45 563730 caba9d 83
+098 B 8f493a V 405649 4c3228 cdbca2 78
+102 T c3aa99 D 8b8e8b 45606a d1c6b9 46
+106 B 9c503c V 3f584f 563328 d1bd9f 84
+113 S a69580 D 878a86 364950 c8c8bd 30
+114 B 9a4b39 V 35625a 50312c d4bc9e 65
+122 B 9e6049 D 8d8b82 414e4d d0c5b5 51
+127 T c5a584 D 8b877a 465451 ccc4b3 55
+129 B 984c37 V 386151 492c26 cfbd9c 74
+130 B ad634e D 84877c 475752 d7c9af 70
+135 T c59979 D 818176 4a5454 d6c9b6 76
+136 B 9a4e3a V 355849 4b352c d5c5af 65
+137 T bf926e D 827f77 474f4c d5c5ab 62
+138 T b6a18c D 85857c 46535b ccc3b3 53
+139 B 8c4638 V 484c45 4f2d21 c9b694 79
+140 B a35242 V 326252 473831 e1d2b8 51
+141 B 9f5741 V 466653 544440 d0c9b1 56
+173 B 98533f V 445e4f 4b4940 cbc4b3 68
+218 T c59f7c D 7d827b 494f51 d6c9b5 49
+220 T cda870 D a39174 4d514b e3d5bb 49
+223 B af6d56 D 797c72 525654 d0c6b3 75
+266 B a46046 V 3b5947 554339 c9bfa5 52
+267 B a06856 D 7b8079 4d4944 cbbba4 60
+268 B 8e4f3b D 858178 474c4c cdc3b3 54
+269 T b2977e D 82857d 495256 c4baa9 75
+270 B 9a523f D 84837c 3e5355 cdbca3 50
+271 T cdc5b6 D 808985 324951 d5cab4 52
+272 S c7b799 V 475651 454e50 cbc5b4 62
+273 T c8785c D 9b9387 5d4936 e3d3b5 61
+274 B 9a533c V 484942 46342a c7b99f 76
+276 B 9b5039 V 3b584a 503929 cbb89f 71
+277 B 9b5141 M 295949 3f4e4b c6c0af 39
+278 B 994934 V 295c49 303e3f d3c4ae 40
+280 S ccb595 D 8e8d83 475451 d1c7b4 76
+282 B ae5540 D a09e96 455557 d6c9b7 29
+283 B b05741 D 9b9c93 4a5455 d9cdbc 32
+284 B 9f523e D b2ab9d 474e51 cec4ad 46
+287 B aa5540 D 929489 484a4c dbceba 56
+288 B 95513c M 476661 404949 cdb99b 57
+289 B a76851 D 878680 425451 d3c7b4 40
+290 T ccbfa8 D 87877c 466450 d5cebb 57
+291 T cfc7b7 D 909289 505957 d9d3bf 64
+292 B a45439 D 828079 59544a cec3ad 68
+294 B 984c39 D 7e8178 514940 c8bcaa 71
+295 T bd7562 D 86877f 3f5855 decdb3 56
+296 S b66957 V 3d6758 686759 d6ccbc 54
+"""
+def lookup():
+ records={}
+ for line in profiles.strip().splitlines():
+    k,style,wall,mode,roof,frame,border,wear=line.split()
+    code=comp(k)
+    records[code]=dict(style=style,wall=wall,mode=mode,roof=roof,frame=frame,trim=border,age=float(wear)*.01)
+ assert len(records)==98,(set(CODES)-set(records),len(records))
+ for k in sorted(set(CODES)-set(records)):
+    # Keep the hand-reviewed clay/tile assignments of the later residences.
+    records[k]=dict(style='K',wall='9b583f',mode='K',roof='596050',frame='51423a',trim='cbb89d',age=.69)
+ return records
+PROFILES=lookup()

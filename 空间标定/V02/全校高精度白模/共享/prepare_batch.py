@@ -146,7 +146,7 @@ def prepare():
         if previous.keys() != {entry["part_id"] for entry in queue}:
             raise ValueError("推进台账已有不同的建筑基线，请核对版本后再重建")
         for entry in queue:
-            for key in ("state", "batch", "owner", "directory", "review_status", "review_file",
+            for key in ("state", "batch", "owner", "work_slice", "directory", "review_status", "review_file",
                         "active_model_directory", "active_asset_review"):
                 if key in previous[entry["part_id"]]:
                     entry[key] = previous[entry["part_id"]][key]
@@ -158,42 +158,76 @@ def prepare():
 
 
 def assign_building(batch, part_id, owner):
+    assign_buildings(batch, [part_id], owner)
+
+
+def assign_buildings(batch, part_ids, owner, work_slice=None):
     if not re.fullmatch(r"[0-9]{2}", batch) or int(batch) == 0:
         raise ValueError("批次编号使用两位正整数字符")
     owner = owner.strip()
     if not owner:
-        raise ValueError("填写此栋的单一负责人")
+        raise ValueError("填写任务的单一负责人")
+    if len(part_ids) != len(set(part_ids)):
+        raise ValueError("任务包含重复的部件 ID")
+    if work_slice is not None:
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,47}", work_slice) or len(part_ids) < 2:
+            raise ValueError("分片使用数字、小写字母和连字符，至少包含两栋")
+    elif len(part_ids) != 1:
+        raise ValueError("单栋任务只接受一个部件 ID")
     ledger = PROGRAM / "全校建筑推进台账.json"
     data = read(ledger)
     if lock_inputs() != data["frozen_inputs_sha256"]:
         raise ValueError("冻结数据与现有台账不一致")
-    row = next((record for record in data["parts"] if record["part_id"] == part_id), None)
-    if row is None or row["state"] not in {"queued", "identity_to_check"}:
-        raise ValueError(f"该建筑当前不可分配 {part_id}")
+    if work_slice is not None and any(
+        row.get("batch") == batch and row.get("work_slice") == work_slice for row in data["parts"]
+    ):
+        raise ValueError(f"该批已有分片 {work_slice}")
+    records = {row["part_id"]: row for row in data["parts"]}
+    for part_id in part_ids:
+        row = records.get(part_id)
+        if row is None or row["state"] not in {"queued", "identity_to_check"}:
+            raise ValueError(f"该建筑当前不可分配 {part_id}")
     active = [record for record in data["parts"] if record["state"] in {"research", "modeling", "revision_required"}]
     if any(record["owner"] == owner for record in active):
-        raise ValueError(f"负责人还有一栋在制作或返工 {owner}")
-    if len(active) >= 4:
+        raise ValueError(f"负责人还有一个活动任务 {owner}")
+    tasks = {(row["batch"], row.get("work_slice", row["part_id"])) for row in active}
+    if len(tasks) >= 4:
         raise ValueError("四个制作席位均已占用")
     context_data = load_campus()
     _, _, index, _, rows, _ = context_data
-    source = next(record for record in rows if record["part_id"] == part_id)
-    suffix = part_id.rsplit("-", 1)[-1]
-    safe_name = re.sub(r'[<>:"/\\|?*]', "_", source["name"]).strip(". ")
-    local_dir = PROGRAM / ("批次" + batch) / (suffix + "_" + safe_name)
-    extract_building(local_dir, source, index[part_id], context_data, source["name"])
-    row.update(state="research", batch=batch, owner=owner, directory=local_dir.relative_to(PROGRAM).as_posix())
+    sources = {row["part_id"]: row for row in rows}
+    directories = []
+    for part_id in part_ids:
+        source = sources[part_id]
+        suffix = part_id.rsplit("-", 1)[-1]
+        safe_name = re.sub(r'[<>:"/\\|?*]', "_", source["name"]).strip(". ")
+        local_dir = PROGRAM / ("批次" + batch) / (suffix + "_" + safe_name)
+        extract_building(local_dir, source, index[part_id], context_data, source["name"])
+        row = records[part_id]
+        row.update(state="research", batch=batch, owner=owner, directory=local_dir.relative_to(PROGRAM).as_posix())
+        if work_slice is not None:
+            row["work_slice"] = work_slice
+        directories.append(local_dir)
     pending = ledger.with_suffix(".json.pending")
     save(pending, data)
     pending.replace(ledger)
-    print(local_dir)
+    for directory in directories:
+        print(directory)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--assign", nargs=3, metavar=("BATCH", "PART_ID", "OWNER"))
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--assign", nargs=3, metavar=("BATCH", "PART_ID", "OWNER"))
+    mode.add_argument("--assign-slice", nargs="+", metavar="VALUE",
+                      help="BATCH SLICE_ID OWNER PART_ID PART_ID [PART_ID ...]")
     args = parser.parse_args()
     if args.assign:
         assign_building(*args.assign)
+    elif args.assign_slice:
+        if len(args.assign_slice) < 5:
+            parser.error("--assign-slice 需要批次、分片 ID、负责人和至少两个部件 ID")
+        batch, work_slice, owner, *part_ids = args.assign_slice
+        assign_buildings(batch, part_ids, owner, work_slice)
     else:
         prepare()

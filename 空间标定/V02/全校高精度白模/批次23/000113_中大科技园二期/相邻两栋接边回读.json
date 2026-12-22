@@ -1,0 +1,72 @@
+{
+  "building_A_model_sha256": "d5297b702ea2872509dd08bd9d9462c1fa83a79209fe33a5a072407862f3d164",
+  "building_B_model_sha256": "18509aa5cc1f2d4f094703778b1efadf853b7bb2922708170f113d755006835e",
+  "checker": "共有接边脚本从 A、B 两座最终保存文件独立追加，沿西门五条共同截线复走。",
+  "link": {
+    "passed": true,
+    "append_test_in_blender": "5.2.3 LTS",
+    "part_count": 2,
+    "parts": [
+      {
+        "part_id": "SYSU-SC-DRAFT-PART-000102",
+        "mesh_count": 721,
+        "control_points": 6,
+        "max_error_m": 6.823937919616058e-05,
+        "source_blend": "tech102/model.blend"
+      },
+      {
+        "part_id": "SYSU-SC-DRAFT-PART-000113",
+        "mesh_count": 1433,
+        "control_points": 6,
+        "max_error_m": 0.0,
+        "source_blend": "tech113/model.blend"
+      }
+    ],
+    "scope": "collection_link_and_coordinate_repeatability"
+  },
+  "boundary_profiles": [
+    "2.75",
+    "9.95",
+    "13.06",
+    "17.35",
+    "20.9"
+  ],
+  "frozen_pair_sample_count": 405,
+  "max_frozen_overlap_difference_m": 0.0,
+  "samples_with_both_model_patches": 0,
+  "matching_previous_pair_transitions": true,
+  "maximum_observed_boundary_step_m": 0.02981,
+  "representative_gate_profile_transitions": [
+    {
+      "station": [
+        -17.15,
+        13.06
+      ],
+      "before": "V01",
+      "after": "B",
+      "step_height_m": 0.0067
+    },
+    {
+      "station": [
+        -13.255,
+        13.06
+      ],
+      "before": "B",
+      "after": "V01",
+      "step_height_m": 0.00263
+    },
+    {
+      "station": [
+        -11.0,
+        13.06
+      ],
+      "before": "V01",
+      "after": "A",
+      "step_height_m": 0.00032
+    }
+  ],
+  "full_profile_filename": "西门两栋接边-R002-完整.json",
+  "full_profile_sha256": "11eb75c22d4e6b342b1dca7d97366f9b51977446fac7ad683fbde0465fd294b8",
+  "append_report_filename": "A-B-R002-追加.json",
+  "append_report_sha256": "75dfbfa6cce197f636d7d11cea82cc37d163ca65c30cd2dca0f449dfa2b3e176"
+}

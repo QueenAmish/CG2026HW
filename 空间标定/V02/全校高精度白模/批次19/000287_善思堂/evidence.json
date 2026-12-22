@@ -1,0 +1,630 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000287",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000287",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000287-R001",
+  "building_name_zh": "善思堂",
+  "building_name_en_osm": "Shansi Hall",
+  "campus_number": "386",
+  "research_date": "2026-12-04",
+  "scope": "取证预审，房间布局、精确标高和几何需审定",
+  "geometry_basis": {
+    "origin_xy": [
+      198.8890197610017,
+      360.5459848744795
+    ],
+    "u_axis": [
+      0.9853284462998081,
+      -0.17066883989881187
+    ],
+    "v_axis": [
+      0.17066883989881187,
+      0.9853284462998081
+    ],
+    "grid_azimuth_v_deg": 9.82671,
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008 项目显示",
+    "origin_v01_removed": true
+  },
+  "redistribution": "交付预审图是从冻结工程矢量、地形和候选尺寸生成的独立图件。外部影像和航拍原文件留作本地审阅，交付保留原链接、定位和已下载原图哈希。",
+  "frozen_inputs_sha256": {
+    "campus_input.json": "32c0dd748c9fa4feaf2d343d28db830db59c1bf860a63ed0f8cd12b012fea4d9",
+    "terrain_input.json.gz": "e3344d10a96cb9349a5c605d71915a3de7f58b8b102c2ed6080e06f39d9fcccc"
+  },
+  "records": [
+    {
+      "id": "E-GIS",
+      "title": "冻结轮廓、开敞内院及世界坐标",
+      "publisher": "校园空间标定工作组",
+      "url": "../../../全校高精度白模/批次19/000287_善思堂/campus_input.json",
+      "kind": "frozen_gis",
+      "era": "2026-11-30 快照；OSM relation v3",
+      "evidence_state": "documented",
+      "observations": [
+        "关系 relation/4003339，外环 way/301056112，内环 way/301056117，真实内院结构有照片交叉确认。",
+        "冻结投影为 1902.019684 m²，主南面长约 39.70 m。",
+        "主门定位节点 9858397638，世界 (216.503078, 357.499212)，北轴东偏约 9.83°。"
+      ],
+      "limits": [
+        "线面含檐口、架空体、局部退台可能。冻结关系中的电梯标签缺独立现状核验。"
+      ]
+    },
+    {
+      "id": "E-GBA",
+      "title": "39.545 m 冻结 LoD1 候选",
+      "publisher": "GlobalBuildingAtlas 与 B1.1",
+      "url": "../../../全校高精度白模/批次19/000287_善思堂/campus_input.json",
+      "kind": "frozen_height_candidate",
+      "era": "B1.1 冻结",
+      "evidence_state": "documented",
+      "observations": [
+        "冻结显示屋顶 Z=49.344347 m，显示墙脚地形约 7.769–10.512 m，高度记录 SYSU-SC-DRAFT-HEIGHT-000301。"
+      ],
+      "limits": [
+        "源文件的真实基底和真实建筑高度字段均为空。模型试配标高的语义见预审图。"
+      ]
+    },
+    {
+      "id": "E-LIST",
+      "title": "校方楼栋编号",
+      "publisher": "中山大学网络与信息中心",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "kind": "official_register",
+      "era": "文章始于 2021；页内网络覆盖有 2024 修订",
+      "evidence_state": "documented",
+      "observations": [
+        "386 为善思堂，387 为善衡堂，分列。"
+      ],
+      "limits": [
+        "楼号证据。"
+      ]
+    },
+    {
+      "id": "E-HIST",
+      "title": "管理学院建设和使用沿革",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/9120",
+      "kind": "official_history",
+      "era": "2001–2002 工程；2022 年发布",
+      "evidence_state": "documented",
+      "observations": [
+        "MBA 大楼 2001-09-23 开工，采用同济大学外观设计，2002 年竣工，约 7500 m²，共六层。",
+        "早期资料的善衡堂及善思堂合计功能统计包含一间容量 504 的国际会议厅、实验室和同声传译等设施。"
+      ],
+      "limits": [
+        "两栋总量与早期厅容量随资料时期和统计口径变化。现有 M203 采用 2026 年本室专名条目 410 座。"
+      ]
+    },
+    {
+      "id": "E-GAL-S",
+      "title": "官方图集南阶远景和正面",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/PhotoGallery/School",
+      "kind": "official_photos",
+      "era": "2020-09 图库上传；拍摄具体日期未标",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "SYSBS(3) 高位图从南向北，左侧 387 南翼转角作地理参照。大弧阶上平台、两端实侧墙、两层高玻璃入口、砖门架和相邻临湖低翼均可辨。",
+        "南主楼上部窗带按约八档布置，连续浅色层带、短柱与出挑深檐相接。门架中央宽跨、两侧窄窗槽、深门廊与砖字枋单独表达。",
+        "高位照 SYSBS(3) 1000×562 像素内，南主楼 x约273–653，在 y约225、265、304 处有连续浅梁与窗下挑沿。近地照片 Shansi Hall(3) 1000×669 可见 y约247、302 的梁底、后收窗扇和梁前竖墩。东端短横线另设终止和突出。"
+      ],
+      "limits": [
+        "精准窗玻璃分格和弧阶原踏步数受视角和树遮影响。部分门架字样从右读，外墙标识位置与字体形态按照片比例重建。",
+        "不同仰角下的构造间深度依照对比试配。连续挑出系窗前构件，未据此认定为开放可行走的室外走道。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/2020-09/SYSBS%283%29.jpg",
+          "sha256": "ced276905be6db7dd0d975bf1fb4296d203a790aa20f2e41037850d4a1f7ca4c",
+          "locator": "宽照坐标约 (1000×562) 中间教楼、台阶和湖翼；左缘近景为 387",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        },
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/2020-09/Shansi%20Hall%20%283%29.jpg",
+          "sha256": "645cc431bcc653f8402adb0bfd46c379d0ca95db6b1b0b704d6e9901572f6597",
+          "locator": "地面正面，阶面、门架、侧墙，完整楼高有透视遮挡",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-GAL-SW",
+      "title": "南面西端、侧梯和首层灰空间",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/PhotoGallery/School",
+      "kind": "official_photo",
+      "era": "2020-09 图库上传",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "从西南斜看南门，左缘细长玻璃楼梯槽与砖壁柱清楚；深开窗和空调支架可见。",
+        "非弧阶侧梯、实心阶侧墙、入楼方形深洞、短挡墙和双层玻璃上部悬梁同框。"
+      ],
+      "limits": [
+        "首层低门对应平面入口待核；绘定位置保留模型候选状态。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/2020-09/Shansi%20Hall%20%282%29.jpg",
+          "sha256": "f92606d14c092a444e0e39e8b15c6ae3da6b782a60c7db9c32c9c62d52db0af6",
+          "locator": "图左高层竖向玻璃和空调；图右下灰空间入口；图中心外侧梯及玻璃撑梁",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-GAL-W",
+      "title": "西侧缝隙和波浪顶小塔",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/PhotoGallery/School",
+      "kind": "official_photos",
+      "era": "2020-09 图库上传",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "SYSBS(2) 左侧为 386 的层带、窗托角和有高低变化的小塔，右侧为独立的 387；长向视线投向南门和弧翼。",
+        "SYSBS(4) 从两栋之间看见室外铺地、遮阳桌、386 砖窗腿和临院窗侧空调，保留组团层间灰空间。"
+      ],
+      "limits": [
+        "两栋之间的轻型遮盖归属和结构未见竣工图。以现有轮廓和近景为界，西侧新增物留在 386 一侧。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/2020-09/SYSBS%282%29.jpg",
+          "sha256": "f8197ed7a61821a669be5d12756b82f4b38238c249fdb15e136025a011365d25",
+          "locator": "塔顶、端窗槽和联栋间距离",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        },
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/2020-09/SYSBS%284%29.jpg",
+          "sha256": "5f965e3c066ed5fd8b52d6bb45587901551eb5fa475f0c4e5a06a6a03b8c2ce1",
+          "locator": "386 在画面左侧，西侧间隙地面和两侧独立墙身",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-COURT",
+      "title": "开敞内院、回廊和曲角",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/PhotoGallery/School",
+      "kind": "official_photo",
+      "era": "2020-09 图库上传",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "内院照片可见连续浅色胸墙、角部白色弧墙、门与窗从室内实开到环廊、庭院树丛和铺石步道。",
+        "近机位的楼梯为有栏杆的实体踏段，弧形回廊板和院角扶手形成连续边界。",
+        "照片俯视本栋内孔。黄褐铺石从右侧圆桌台连接内绿地，靠外沿可见连续浅围边。保存版保留铺面和贴合冻结地表的种植岛围边。棕榈为隐藏参考，不进入 Campus_Model。"
+      ],
+      "limits": [
+        "截幅无法确认照片机位的世界坐标、全部院边层数或院内植物数量。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/2020-09/Shansi%20Hall.jpg",
+          "sha256": "1b8e70bb020a9742b2039884e2c71a2b349b83dfa4e9ee8d687b1241ac9bece4",
+          "locator": "Shansi Hall.jpg 高位俯看内院和弧形栏缘",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-LAKE",
+      "title": "临湖圆弧、架空支承和东北楼梯",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/PhotoGallery/School",
+      "kind": "official_photo",
+      "era": "2020-09 图库上传",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "从松园湖东侧向西看，开放水面中的亭及对面组团定位东立面，386 会议/公共弧翼在左，坡高低和北端外折梯在右。",
+        "弧翼宽砖腰、浅边线、成组水平凸带、凹槽和遮檐构成主要识别特征。底部可见数根支柱、中央斜撑和白色低栏平台，主屋上有连续顶部框梁。"
+      ],
+      "limits": [
+        "幕内空间和湖下基础不可见。照片无水面标高；厅与该翼的结合属建筑体量及用途推定。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/2020-09/SYSBS%281%29.jpg",
+          "sha256": "4bd742cb78ed64463b724cad2a49017c9454fe78bb4217b04a91b079e70bc544",
+          "locator": "右岸外折梯、左边楼壳弧段和露柱，湖中亭做朝向参考",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-DRONE",
+      "title": "2024 南校园航拍",
+      "publisher": "Bilibili 投稿者（视频原页）",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=127",
+      "kind": "firsthand_video",
+      "era": "2024-10-23 发布",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "02:06–02:10。通过两栋前后关系和屋面形状识别 386。绿屋面较低且有阶折，内院开口，南长翼有塔头和细分屋架，低的湖翼带独立屋缘。",
+        "02:10 可复核偏北的外墙水平带、独立门窗、塔波形顶和连接段。"
+      ],
+      "limits": [
+        "斜航拍不能给出北向正射。遮挡下北墙首层支承和西翼端部细分待核。"
+      ],
+      "locator": "02:06、02:08、02:10 的帧；学校图集和登记号联合定位。"
+    },
+    {
+      "id": "E-ORTHO",
+      "title": "同地顶部影像互校",
+      "publisher": "Google Maps 卫星；Esri World Imagery",
+      "url": "https://www.google.com/maps/@23.10288,113.29481,20z/data=!3m1!1e3",
+      "kind": "remote_imagery",
+      "era": "分发底图分别读取于 2026-12-04；具体拍摄日期未知",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "当前可见下开口西间隙、北侧绿色阶形双块、东西两细屋带、内院、入口阶顶平台及临湖弧板。两站影像互校；图上水面边缘走势与现场照片独立对比。",
+        "瓦片标称 EPSG:3857，Google 20 级和 Esri 19 级变换至 EPSG:32649/V01。屋面像素受斜视和错位影响，仅用分段和相对尺度。"
+      ],
+      "limits": [
+        "屋面边界的数米级偏移可能包含投影、檐口和地面配准差。原瓦片仅供私有核对，预审图使用校园冻结矢量与候选几何。"
+      ],
+      "locator": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer；楼心约 23.10288,113.29481。"
+    },
+    {
+      "id": "E-GROUND",
+      "title": "场地冻结三角网与邻楼",
+      "publisher": "校园空间标定工作组",
+      "url": "../../../全校高精度白模/批次19/000287_善思堂/terrain_input.json.gz",
+      "kind": "frozen_gis",
+      "era": "2026-12-04 复算",
+      "evidence_state": "documented",
+      "observations": [
+        "同坐标冻结几何平面相距 1.5506 m；386 临湖弧翼与冻结湖线最近约 0.574 m。松园路和从南向北的入阶路线均保留。",
+        "展示地形南阶下沿约 10.29–10.43 m，门架后约 9.81 m，内院开口代表值约 9.47–10.25 m，东北端最低约 7.77 m。",
+        "已记录全高剖面、保存版沿主弧阶和沿湖穿步廊的两条高程剖线。土地显示沿冻结三角面，入口面层抬 0.004 m，水边只在项目显示层局部开水。",
+        "最终岸缘补片直接取冻结地表裁边的真实顶点，上部接地、下部伸至设计水面下约0.017 m。弧翼低房下单独设置白模实体裙基，保留独立支柱和浅步廊。原亮缝机位保存网格射线见模型专项复核。"
+      ],
+      "limits": [
+        "现状地表、实沉水柱或场地完成面没有实测。主阶、局部基础及湖侧灰空间需单独做保存版网格接地。"
+      ]
+    },
+    {
+      "id": "E-387",
+      "title": "相邻 387 栋实际保存件",
+      "publisher": "校园空间标定工作组",
+      "url": "../../../全校高精度白模/批次02/000002_善衡堂/model.blend",
+      "kind": "accepted_neighbor",
+      "era": "第二批封存件",
+      "evidence_state": "documented",
+      "observations": [
+        "仅作为组团边界、通路和保存网格复核参照。其楼号为 387，零件及照片与 386 及 M 房号分开。",
+        "Blender 只读重开 387 的 SHA256 7023cf485efc78a2f017c1b951751ba8c5103de73e80c3751b2f1ee59efe5932。其北翼 roof.north.lintel 与 386 西翼候选的最短 XY 投影净距约 1.444 m，作用层位和接地另验。",
+        "保存件 site.campus_ground 延入 386 局部西缘，在 u≤9、v≤24 的抽样可取得 Z 9.92–10.55 m。新场地补片按实有边界裁接。"
+      ],
+      "limits": [
+        "二楼 386 入口未证有一条跨 387 的相接通道。当前保留相邻独立灰空间。"
+      ]
+    },
+    {
+      "id": "E-FOYER",
+      "title": "二楼大堂和会场路线",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/sites/default/files/2023-11/2023首届粤港澳工商管理案例工作坊及案例论坛会务手册.pdf#page=6",
+      "kind": "official_event_guide",
+      "era": "2023-11",
+      "evidence_state": "documented",
+      "observations": [
+        "第 6/9 页活动报到注明善思堂 MBA 楼二楼大堂；第 30 页路线图定位会场在第二层国际会议厅。"
+      ],
+      "limits": [
+        "公开图没有房间边线、门扇或梯构详图。主入口落于南面由图集和 OSM 入口点独立支持。"
+      ],
+      "locator": "会务手册第 6、9、30 页"
+    },
+    {
+      "id": "E-2026-ROOM-UNIV",
+      "title": "386 栋公共用房容量和设备",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2026-01/附件1.中山大学公共用房共享共用收费信息汇总表.pdf#page=4",
+      "kind": "official_room_schedule",
+      "era": "2026-01 目录",
+      "evidence_state": "documented",
+      "observations": [
+        "M203 多功能国际会议厅 410 座／容量，附多媒体；M201 党校课室 56 座。"
+      ],
+      "limits": [
+        "容量是校方登记口径。实际排数、弹性席及轮椅位分配未公布。"
+      ],
+      "locator": "PDF 第 4 页，按行读取两个带有 386 明确楼号的场地。"
+    },
+    {
+      "id": "E-2026-ROOM-COLLEGE",
+      "title": "善思堂 M 系列教室会议室",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/sites/default/files/2026-06/附件：中山大学管理学院公共用房服务性收费公示表.pdf#page=1",
+      "kind": "official_room_schedule",
+      "era": "2026-06",
+      "evidence_state": "documented",
+      "observations": [
+        "M203，M301、M302，M311、M312，M411、M413、M415，M527、M528、M529、M530、M531，M205、M202。",
+        "表有 N127、N128、N211 连排条目；同校 2025–2026 活动明确 N127、N128 在 387 善衡堂，故不能凭共用收费表分组转入 386。"
+      ],
+      "limits": [
+        "房号和用途查证后，房间边线及排列依据本栋空间试配。未分配 N 系列。"
+      ]
+    },
+    {
+      "id": "E-M203-PHOTO",
+      "title": "2023 级思政首课的二楼礼堂照片",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/10182",
+      "kind": "official_event_photos",
+      "era": "2023-09-02",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "由活动地点可直接归属于 386 二楼国际会议厅。可见弧形天花长带、嵌灯、分块吸声墙、木背壳蓝面固定椅、两侧卡位、成组通道、主席台、屏幕和斜面讲台。"
+      ],
+      "limits": [
+        "图片视角未给准确厅深、朝向、席位排数和设备净距。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/640%20%283%29_24.jpg",
+          "sha256": "cb3731938a1781e150b1f2574d9c6b7efeeb4822375706f2277a76e94a81cb86",
+          "locator": "后排斜看向升高舞台，读取顶灯、分排、墙面、屏幕",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        },
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/640%20%284%29_21.jpg",
+          "sha256": "54ef44880257d28a9d496154a97bb98657ddba1281135abf12b57c76d82ffb6f",
+          "locator": "台口、宽屏与斜头讲台比例",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        },
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/640%20%286%29_18.jpg",
+          "sha256": "d208480e62fb9976c5565e546cfa63b85feb138d36dfea0ea463b621af52ed67",
+          "locator": "木背壳、圆上角软包椅与两座之间扶手",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-M203-HIST",
+      "title": "2018 MBA 专业学位入学礼在善思堂国际会议厅",
+      "publisher": "中山大学管理学院 MBA",
+      "url": "https://bus.sysu.edu.cn/mba/article/448",
+      "kind": "official_event_photos",
+      "era": "2018-09",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "舞台反看观众可辨分区、后排数量和中前方桌列。前景临时仪式台和桌可作为可删除附属家具。"
+      ],
+      "limits": [
+        "活动布置与现在常设席数存在变化，支援大类和形式。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/mba/sites/default/files/inline-images/8_2.jpg",
+          "sha256": "022e280c04dba65917e1ecf74bfd9a5f21275b7b63f88fb68468062d7f1991c7",
+          "locator": "舞台朝观众合影，辅证通道和座椅分区",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-M201-PHOTO",
+      "title": "M201 党课原图",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/8368",
+      "kind": "official_event_photos",
+      "era": "2021-05-20 活动",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "可见多排木面深色挡板桌、独立靠背椅、带大窗和下沿浅盒体、杆式条灯、顶投影、带白板的前墙、幕和实木讲桌。"
+      ],
+      "limits": [
+        "56 取 2026 用房容量。旧照片未给课桌排数和室内净尺寸，陈设按同物实景比例和行走路线试配。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/%E5%9B%BE%E7%89%871_26.png",
+          "sha256": "c565b79704f0a4ab7d6c43b6fe7327cf8ebed6dd48ede9af1e27cbb8ad0495e6",
+          "locator": "对角侧看桌、椅、条灯和窗",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        },
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/%E5%9B%BE%E7%89%872_14.png",
+          "sha256": "81a401a1fcf308391975b8d8b7b4e9d32989d9a12944bdf5277505a6ee8acb66",
+          "locator": "主席台方向的幕、台、音视频设备",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        },
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/%E5%9B%BE%E7%89%873_6.png",
+          "sha256": "1e1129d5d076463105f44c6bcd48937f093528e33fd059a9c49080f7e146bf1d",
+          "locator": "从讲桌反看后排桌椅分组",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-M202-PHOTO",
+      "title": "M202 院情通报会原图",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/9992",
+      "kind": "official_event_photo",
+      "era": "2023-04-12 活动",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "会议室内为闭合折弧端的大会议桌，带深色面板、靠背椅、水平灯、卷帘和显示幕。2025 年答辩安排锁定二楼。"
+      ],
+      "limits": [
+        "活动照片遮住后墙和完整入口，房间位置从二号门名称及临窗条件推定。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/640_7.png",
+          "sha256": "1efdabb91719901a50307b1c36f62790b9fa9a9b4ddfd4669df2cb2e11b0ad03",
+          "locator": "闭合圆角会议桌，连续窗和顶横灯",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-M101-PHOTO",
+      "title": "M101 2026 年管理理论学术研讨会",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/12634",
+      "kind": "official_event_photos",
+      "era": "2026-11-13/14 活动",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "可见满排深色长桌、靠背椅、前墙大块白板和投影、同列灯带、近顶箱式侧扬声器、木饰面讲台及靠右侧木包门套。"
+      ],
+      "limits": [
+        "数量与房间净宽未公示，以活动陈设和照片尺度推定。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/b41adaf4da506bca1879b5c272a96c73.jpg",
+          "sha256": "1c0a965eeac2650deb06be1c20e0f4a616fd34412c2351f9e35684d9a06c58e1",
+          "locator": "教室后部看前场，把门套、课桌、分条灯和幕纳入",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    },
+    {
+      "id": "E-ROOMS-GRAD",
+      "title": "三期毕业活动的课室及组织容量",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/12390",
+      "kind": "official_event_guide",
+      "era": "2023/2024/2026 活动",
+      "evidence_state": "documented",
+      "observations": [
+        "2023 提供 M301、M302 各 102，M311 50、M413 86，M411 80；2024 提供 M105 50、M106 149、M312 50、M415 80；M411 在 2024 通知按活动安排为 78。",
+        "2026 活动明确二楼 M203 及 M102、M301、M302、M311、M312、M403、M411、M413、M527–M531 的公开使用。",
+        "2024 M111 处理服装周转，教室永久用途待核。"
+      ],
+      "limits": [
+        "活动公布人数及 2026 行政用房容量分开登记。无楼层导视，不凭教育活动照片确定 M5 房间门的朝向。"
+      ],
+      "locator": "同看 https://bus.sysu.edu.cn/emba/article/354 及 https://mpacc.sysu.edu.cn/mpacc/activity_detail/2227.html。"
+    },
+    {
+      "id": "E-M102-SCHEDULE",
+      "title": "M102 常用课程及 50 容量",
+      "publisher": "中山大学政治与公共事务管理学院",
+      "url": "https://sog.sysu.edu.cn/sites/default/files/2025-01/2024-2本科课表（发布）.pdf#page=1",
+      "kind": "official_class_schedule",
+      "era": "2024 学年第二学期课表",
+      "evidence_state": "documented",
+      "observations": [
+        "课表中明确南校园善思堂 M102，50 座。"
+      ],
+      "limits": [
+        "排椅未给图纸，参考同栋用途合理落位。"
+      ]
+    },
+    {
+      "id": "E-M105-M403-FURN",
+      "title": "M105 和 M403 报告厅课桌椅采购",
+      "publisher": "中山大学政府采购与招投标管理中心",
+      "url": "https://bidding.sysu.edu.cn/gg/jg?page=376",
+      "kind": "official_procurement_index",
+      "era": "2025 年项目",
+      "evidence_state": "documented",
+      "observations": [
+        "采购结果索引列中大招（货）[2025]197号，标的为管理学院 M105、M403 报告厅课桌椅。"
+      ],
+      "limits": [
+        "材料和供应商具体型号未获，按课堂近景和同用途模块表达。"
+      ]
+    },
+    {
+      "id": "E-L1-MULTI",
+      "title": "善思堂一楼多功能厅的公开活动",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/9822",
+      "kind": "official_event_guide",
+      "era": "2023 春季",
+      "evidence_state": "documented",
+      "observations": [
+        "一楼多功能厅承担健美操，支持开敞地面空间和可移动器材。"
+      ],
+      "limits": [
+        "无房号、户型或器材照片，模型落位及舞蹈扶杆、镜面等设施按用途推定。"
+      ]
+    },
+    {
+      "id": "E-HIST-NORTH",
+      "title": "松园湖北侧指认",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/3924",
+      "kind": "official_history",
+      "era": "2011 校友年活动",
+      "evidence_state": "documented",
+      "observations": [
+        "报道将松园湖植树点描述为善思堂北侧。图库和世界坐标显示湖面主要在东、东北也有湖岸。"
+      ],
+      "limits": [
+        "报道叙述不用于替换可量平面的完整湖界。"
+      ]
+    },
+    {
+      "id": "E-EXCLUSION",
+      "title": "室内和外部同名近似资料排除",
+      "publisher": "中国国际进口博览会及管理学院各公开页面",
+      "url": "https://www.ciie.org/resource/upload/zbh/202109/17173839fkiu.pdf#page=2",
+      "kind": "excluded",
+      "era": "2021 及 2025",
+      "evidence_state": "documented",
+      "observations": [
+        "进博会 M201/M203 的房间表是另一场馆；2025 管院第十五期研修班照片活动地点为东校园；报告封面可有文字地址和拍摄栋号分离。",
+        "招采节点 13528 将善思堂与 S131 共列标题。S131 依 2026 校级用房明确楼号属 387，不引用其设备或房间形制。"
+      ],
+      "limits": [
+        "本条仅供审阅防串楼，任何数值和构造不转入 386。"
+      ],
+      "locator": "东校园活动 https://bus.sysu.edu.cn/article/12059。学院 2013 MBA 报告第 8 页地址和照片须分别核查。"
+    },
+    {
+      "id": "E-OPENING-2002",
+      "title": "2002 年落成照和南侧大阶历史照片",
+      "publisher": "中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11880",
+      "kind": "official_archive_photos",
+      "era": "2002 年落成；2025 周年文章",
+      "evidence_state": "photo_estimated",
+      "observations": [
+        "2002 路入口砖框与双高玻璃、上部出挑檐板和波浪顶的可见构造，与学院后来的同栋图库可交叉对应。"
+      ],
+      "limits": [
+        "剪彩照片有临时装饰。室内房间平面、门厅木作与家具尚无同年准确视图。"
+      ],
+      "images": [
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/image_70.jpeg",
+          "sha256": "0adb88a60e78901222813ef12ec28d1e3fe2ff23574ec8cf3862a78c16960798",
+          "locator": "正门开幕年代的砖框、幕墙、楼层横带和大阶",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        },
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/image_101.png",
+          "sha256": "4d190fcd99ce6a006edb208f8fe83b01bd32db780353d7eaf54855ffd6bf2e6c",
+          "locator": "落成参观过程拍摄于外部阶梯靠西侧，从上往下见邻楼和墙脚",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        },
+        {
+          "url": "https://bus.sysu.edu.cn/sites/default/files/inline-images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20220325154241.jpg",
+          "sha256": "216c39f2c804c7b0fc29840a084b080ab952ee09b4c84a3ef8eb68853cfe9ee0",
+          "locator": "剪彩前景之后见玻璃和踏步的原始形式",
+          "redistribution": "原图仅用于本地取证，交付保留链接和哈希"
+        }
+      ]
+    }
+  ],
+  "state_by_scope": {
+    "identity": "documented",
+    "history_and_floor_count": "documented",
+    "frozen_dimensions": "documented",
+    "exterior_appearance": "photo_estimated",
+    "room_names_and_published_capacities": "documented",
+    "room_positions_and_heights": "inferred",
+    "support_geometry_at_lake": "inferred",
+    "field_survey_heights": null
+  },
+  "model_review_scope": "主审复核后的南面连续构造和内庭独立铺面，所有照片保留出处和像素定位。"
+}

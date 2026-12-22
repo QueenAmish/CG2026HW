@@ -1,0 +1,356 @@
+{
+  "sha256": "d8c49561df6b924d53039969f7a65b90389d157b15aebd13ac73f563fb6d7b9f",
+  "scene_sha256": "e2bd5d005ffc2c43a49c2d90d0a16efb6d3fde02dca6829442b75caf5fde820d",
+  "scope": "Reopened mesh geometry in V01 metres. No scripts enabled. Headroom limit of probe 4.12 m. Wall opening probes ignore frames and hinged leaves.",
+  "joints": [
+    {
+      "component": "entry.iron0",
+      "post_count": 9,
+      "thin_ends": 30,
+      "max_axis_gap_m": 1.0662164170741442e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "entry.iron1",
+      "post_count": 9,
+      "thin_ends": 30,
+      "max_axis_gap_m": 1.0638196994434386e-06,
+      "max_post_to_step_m": 0.0
+    },
+    {
+      "component": "flight.B1.A.rails",
+      "post_count": 18,
+      "thin_ends": 32,
+      "max_axis_gap_m": 9.009259499720921e-07,
+      "max_post_to_step_m": 9.5367431640625e-07
+    },
+    {
+      "component": "flight.B1.B.rails",
+      "post_count": 18,
+      "thin_ends": 32,
+      "max_axis_gap_m": 9.009259575030832e-07,
+      "max_post_to_step_m": 2.86102294921875e-06
+    },
+    {
+      "component": "guard.bottom",
+      "post_count": 2,
+      "thin_ends": 16,
+      "max_axis_gap_m": 5.684341886080802e-14,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "flight.L1.A.rails",
+      "post_count": 18,
+      "thin_ends": 32,
+      "max_axis_gap_m": 8.531853306608136e-07,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "flight.L1.B.rails",
+      "post_count": 18,
+      "thin_ends": 32,
+      "max_axis_gap_m": 8.686258415552269e-07,
+      "max_post_to_step_m": 0.0
+    },
+    {
+      "component": "guard.top",
+      "post_count": 2,
+      "thin_ends": 16,
+      "max_axis_gap_m": 5.684341886080802e-14,
+      "max_post_to_step_m": 0.0
+    }
+  ],
+  "routes": [
+    {
+      "id": "road_to_L1",
+      "vertical_tests": 1149,
+      "headroom_m": 2.2399989318847657,
+      "max_ramp_to_step_delta_m": 0.1015914559124873,
+      "missing_support": []
+    },
+    {
+      "id": "to_B1",
+      "vertical_tests": 576,
+      "headroom_m": 2.5294979763031007,
+      "max_ramp_to_step_delta_m": 0.07175076293945182,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2",
+      "vertical_tests": 576,
+      "headroom_m": 2.995,
+      "max_ramp_to_step_delta_m": 0.08400083923339707,
+      "missing_support": []
+    },
+    {
+      "id": "to_B1.A",
+      "vertical_tests": 159,
+      "headroom_m": 2.1059981536865235,
+      "max_ramp_to_step_delta_m": 1.2969970697440658e-06,
+      "missing_support": []
+    },
+    {
+      "id": "to_B1.B",
+      "vertical_tests": 204,
+      "headroom_m": 2.1059979152679444,
+      "max_ramp_to_step_delta_m": 1.2969970697440658e-06,
+      "missing_support": []
+    },
+    {
+      "id": "to_B1.C",
+      "vertical_tests": 180,
+      "headroom_m": 2.1059981536865235,
+      "max_ramp_to_step_delta_m": 1.2969970697440658e-06,
+      "missing_support": []
+    },
+    {
+      "id": "to_B1.D",
+      "vertical_tests": 216,
+      "headroom_m": 2.105998034477234,
+      "max_ramp_to_step_delta_m": 1.2969970697440658e-06,
+      "missing_support": []
+    },
+    {
+      "id": "to_B1.E",
+      "vertical_tests": 351,
+      "headroom_m": 2.105998272895813,
+      "max_ramp_to_step_delta_m": 1.2969970697440658e-06,
+      "missing_support": []
+    },
+    {
+      "id": "to_L1.F",
+      "vertical_tests": 189,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 2.2888183437430598e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L1.G",
+      "vertical_tests": 336,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 2.2888183437430598e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L1.H",
+      "vertical_tests": 330,
+      "headroom_m": 2.1060000610351564,
+      "max_ramp_to_step_delta_m": 2.2888183437430598e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L1.I",
+      "vertical_tests": 195,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 2.2888183437430598e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L1.J",
+      "vertical_tests": 186,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 2.2888183437430598e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2.K",
+      "vertical_tests": 231,
+      "headroom_m": 2.1059979152679444,
+      "max_ramp_to_step_delta_m": 8.392333974427402e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2.L",
+      "vertical_tests": 105,
+      "headroom_m": 2.105998034477234,
+      "max_ramp_to_step_delta_m": 8.392333974427402e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2.M",
+      "vertical_tests": 162,
+      "headroom_m": 2.105998034477234,
+      "max_ramp_to_step_delta_m": 8.392333974427402e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2.N",
+      "vertical_tests": 294,
+      "headroom_m": 2.105998034477234,
+      "max_ramp_to_step_delta_m": 8.392333974427402e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2.O",
+      "vertical_tests": 249,
+      "headroom_m": 2.1059981536865235,
+      "max_ramp_to_step_delta_m": 8.392333974427402e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_L2.P",
+      "vertical_tests": 165,
+      "headroom_m": 2.1059981536865235,
+      "max_ramp_to_step_delta_m": 8.392333974427402e-07,
+      "missing_support": []
+    }
+  ],
+  "connections": {
+    "perimeter": [
+      {
+        "samples": 174,
+        "wall_surface_gap": 0.01800983026623726
+      },
+      {
+        "samples": 88,
+        "wall_surface_gap": 0.01801210269331932
+      },
+      {
+        "samples": 174,
+        "wall_surface_gap": 0.018009604886174202
+      },
+      {
+        "samples": 88,
+        "wall_surface_gap": 0.01800648495554924
+      }
+    ],
+    "vent_clearances": [
+      [
+        "S.B1.0",
+        0.31019270420074463
+      ],
+      [
+        "S.B1.1",
+        0.24731695652008057
+      ],
+      [
+        "S.B1.2",
+        0.19636023044586182
+      ],
+      [
+        "S.B1.3",
+        0.137062668800354
+      ],
+      [
+        "S.B1.4",
+        0.06192868947982788
+      ],
+      [
+        "W.B1.0",
+        0.19096243381500244
+      ],
+      [
+        "W.B1.1",
+        0.20760023593902588
+      ],
+      [
+        "W.B1.2",
+        0.24047338962554932
+      ],
+      [
+        "W.B1.3",
+        0.28074896335601807
+      ],
+      [
+        "W.B1.4",
+        0.32047712802886963
+      ],
+      [
+        "N.B1.0",
+        0.06000258028507233
+      ],
+      [
+        "N.B1.1",
+        0.06058439612388611
+      ],
+      [
+        "N.B1.2",
+        0.06408149003982544
+      ],
+      [
+        "N.B1.3",
+        0.0679861307144165
+      ],
+      [
+        "N.B1.4",
+        0.09948217868804932
+      ],
+      [
+        "N.B1.5",
+        0.13740789890289307
+      ]
+    ],
+    "entry": [
+      {
+        "component": "entry.1",
+        "contacts": 11,
+        "embedment_bound_m": 0.0020023733377456665
+      },
+      {
+        "component": "entry.2",
+        "contacts": 8,
+        "embedment_bound_m": 0.001998916268348694
+      },
+      {
+        "component": "entry.3",
+        "contacts": 8,
+        "embedment_bound_m": 0.002000376582145691
+      },
+      {
+        "component": "entry.4",
+        "contacts": 12,
+        "embedment_bound_m": 0.0019998252391815186
+      },
+      {
+        "component": "entry.5",
+        "contacts": 16,
+        "embedment_bound_m": 0.0019992291927337646
+      },
+      {
+        "component": "entry.6",
+        "contacts": 12,
+        "embedment_bound_m": 0.0019992589950561523
+      },
+      {
+        "component": "entry.7",
+        "contacts": 8,
+        "embedment_bound_m": 0.001999765634536743
+      },
+      {
+        "component": "entry.apron",
+        "contacts": 12,
+        "embedment_bound_m": 0.0019984841346740723
+      }
+    ],
+    "entry_foot_stations": 87
+  },
+  "clear": {
+    "fixture_pairs": 203,
+    "actual_intersections": [],
+    "flush_mounted_contacts": [
+      [
+        "L2.P.presentation",
+        "L2.wall.stair.1",
+        2.2270982924510463e-06
+      ]
+    ],
+    "door_sweep_stations": 342,
+    "swing_hits": []
+  },
+  "holes": {
+    "traces": 216,
+    "wall_hits": []
+  },
+  "import": {
+    "counts": {
+      "R172_Out_000042": 236,
+      "R172_In_000042": 202
+    },
+    "clean": true,
+    "local_pbr": true,
+    "geometry_exact": true,
+    "meshes": 438,
+    "vertices": 444896
+  },
+  "passed": true
+}

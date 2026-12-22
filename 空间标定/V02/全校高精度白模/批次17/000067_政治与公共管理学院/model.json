@@ -1,0 +1,5145 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000067",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000067",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000067-R001",
+  "osm_id": "way/301184027",
+  "scene": "SYSU South Campus 507",
+  "collection": "Campus_Model",
+  "campus_building_number": "507",
+  "project_title": "岭南大学附中第一寄宿舍 · 人文高等研究院",
+  "display_name": "507 栋 原岭南大学附中第一寄宿舍（现人文高等研究院）",
+  "legacy_register_name": "政治与公共管理学院",
+  "display_revision": "507-2026-白模R02",
+  "era": "2024修缮后、2026使用状态",
+  "selection_state": "white_model_candidate",
+  "coordinate_system": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "survey_status": "本栋实际基底及总高暂无测绘。显示标高与冻结参考分别记录。",
+  "frozen_outline": [
+    [
+      -61.46932266280055,
+      -0.21195681020617485
+    ],
+    [
+      -20.721030144253746,
+      -7.3162975129671395
+    ],
+    [
+      -22.565799226635136,
+      -17.759546786546707
+    ],
+    [
+      -63.314118193578906,
+      -10.655198758933693
+    ],
+    [
+      -61.46932266280055,
+      -0.21195681020617485
+    ]
+  ],
+  "display_option": {
+    "id": "507-2026-显示方案",
+    "main_wall": {
+      "u_m": [
+        0.42,
+        40.96
+      ],
+      "v_m": [
+        0.43,
+        10.23
+      ],
+      "state": "photo_estimated",
+      "sources": [
+        "507-GIS",
+        "507-ROOF"
+      ]
+    },
+    "north_entrance_projection": {
+      "u_m": [
+        14.28,
+        26.68
+      ],
+      "v_m": [
+        10.23,
+        11.73
+      ],
+      "parapet_base_z_m": 25.3,
+      "parapet_crown_z_m": 25.65,
+      "state": "photo_estimated",
+      "sources": [
+        "507-ENCLOSURE",
+        "507-N26",
+        "507-N16"
+      ]
+    },
+    "roof": {
+      "eaves_u_m": [
+        -0.1,
+        41.48
+      ],
+      "eaves_v_m": [
+        -0.15,
+        10.65
+      ],
+      "ridge_u_m": [
+        2.8,
+        38.6
+      ],
+      "ridge_v_m": 5.25,
+      "eaves_z_m": 28.42,
+      "ridge_z_m": 30.65,
+      "segments": [
+        "south main slope",
+        "north main slope",
+        "east hip",
+        "west hip",
+        "low north-entry crown"
+      ],
+      "slope_plane_state": "photo_estimated",
+      "height_state": "inferred",
+      "sources": [
+        "507-ROOF",
+        "507-S26",
+        "507-1916"
+      ]
+    },
+    "north_architectural_revision": {
+      "revision": "507-2026-白模R02",
+      "state": "photo_estimated",
+      "eave_and_pier_basis_ids": [
+        "507-N26",
+        "507-N16",
+        "507-N26-DETAIL-REVIEW"
+      ],
+      "bay_face_offset_from_north_m": -0.038,
+      "north_leaf_setback_m": 0.521,
+      "entrance_outer_step_reach_m": 0.79,
+      "continuous_piers_u_m": [
+        {
+          "wing": "W",
+          "span_m": [
+            0.42,
+            1.65
+          ],
+          "depth_outside_bay_plane_m": 0.129
+        },
+        {
+          "wing": "W",
+          "span_m": [
+            3.808,
+            4.72
+          ],
+          "depth_outside_bay_plane_m": 0.112
+        },
+        {
+          "wing": "W",
+          "span_m": [
+            7.113,
+            8.228
+          ],
+          "depth_outside_bay_plane_m": 0.12
+        },
+        {
+          "wing": "W",
+          "span_m": [
+            10.663,
+            11.747
+          ],
+          "depth_outside_bay_plane_m": 0.115
+        },
+        {
+          "wing": "W",
+          "span_m": [
+            14.092,
+            15.161
+          ],
+          "depth_outside_bay_plane_m": 0.11
+        },
+        {
+          "wing": "E",
+          "span_m": [
+            26.326,
+            27.219
+          ],
+          "depth_outside_bay_plane_m": 0.11
+        },
+        {
+          "wing": "E",
+          "span_m": [
+            29.548,
+            30.499
+          ],
+          "depth_outside_bay_plane_m": 0.116
+        },
+        {
+          "wing": "E",
+          "span_m": [
+            32.87,
+            33.919
+          ],
+          "depth_outside_bay_plane_m": 0.122
+        },
+        {
+          "wing": "E",
+          "span_m": [
+            36.341,
+            37.459
+          ],
+          "depth_outside_bay_plane_m": 0.115
+        },
+        {
+          "wing": "E",
+          "span_m": [
+            39.752,
+            40.96
+          ],
+          "depth_outside_bay_plane_m": 0.134
+        }
+      ],
+      "notes": [
+        "各翼砖墩贯通石基至檐下，局部槛不跨越砖墩。",
+        "砖拱券贴合外墙平面，仅保留石端块、嵌入刻石和后掩细木门。",
+        "北门两道外踏步和门槛共三道显示高差。",
+        "北门短平顶与券后填接连续。二层中拱窗保留嵌入式方石、深窗顶和独立上下横档。"
+      ],
+      "central_upper_frame_setback_from_arch_m": 0.247,
+      "north_entrance_hood_height_m": 2.313
+    },
+    "native_campus_revision_retained": "SYSU-SC-DRAFT-GEOM-000067-R001",
+    "review_plan": "预审/01_平面叠合与屋面.png",
+    "north_refit_sheet": "预审/04_北立面返修剖面.png"
+  },
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 17.96,
+      "state": "inferred"
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 21.46,
+      "state": "inferred"
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 24.86,
+      "state": "inferred"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L1-WC",
+      "level": "L1",
+      "name": "西盥洗",
+      "use": "sanitary",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L1-WC-ROOM-LUMINAIRES",
+        "507-L1-WC-TWO-CUBICLE-SCREENS",
+        "507-L1-WC-WC-LEFT",
+        "507-L1-WC-WC-RIGHT",
+        "507-L1-WC-WASH-STATION"
+      ],
+      "design_uv_bounds_m": [
+        0.65,
+        4.23,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -60.3616661592247,
+        -8.04348922053352,
+        17.96
+      ]
+    },
+    {
+      "id": "L1-W-GROUP",
+      "level": "L1",
+      "name": "小组讨论",
+      "use": "seminar",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L1-W-GROUP-ROOM-LUMINAIRES",
+        "507-L1-W-GROUP-DISCUSSION-TABLE",
+        "507-L1-W-GROUP-DISCUSSION-SEAT-1-S",
+        "507-L1-W-GROUP-DISCUSSION-SEAT-1-N",
+        "507-L1-W-GROUP-DISCUSSION-SEAT-2-S",
+        "507-L1-W-GROUP-DISCUSSION-SEAT-2-N",
+        "507-L1-W-GROUP-MOBILE-WRITING-BOARD",
+        "507-L1-W-GROUP-TOP-DISPLAY"
+      ],
+      "design_uv_bounds_m": [
+        4.23,
+        8.32,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -56.26348588426132,
+        -8.757994735632092,
+        17.96
+      ]
+    },
+    {
+      "id": "L1-W-READ",
+      "level": "L1",
+      "name": "等候阅览",
+      "use": "waiting_reading",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L1-W-READ-ROOM-LUMINAIRES",
+        "507-L1-W-READ-WAITING-BENCHES",
+        "507-L1-W-READ-READING-LOW-SHELF",
+        "507-L1-W-READ-SIDE-TABLE"
+      ],
+      "design_uv_bounds_m": [
+        8.32,
+        12.45,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -52.17515700418968,
+        -9.470782689396291,
+        17.96
+      ]
+    },
+    {
+      "id": "L1-W-ADMIN",
+      "level": "L1",
+      "name": "接待行政",
+      "use": "office",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L1-W-ADMIN-ROOM-LUMINAIRES",
+        "507-L1-W-ADMIN-WORK-DESK-1",
+        "507-L1-W-ADMIN-WORK-CHAIR-1",
+        "507-L1-W-ADMIN-DESK-DISPLAY-1",
+        "507-L1-W-ADMIN-VISITOR-CHAIR-1",
+        "507-L1-W-ADMIN-OFFICE-BOOKCASE"
+      ],
+      "design_uv_bounds_m": [
+        12.45,
+        16.9,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -47.87994883139152,
+        -10.219639431182296,
+        17.96
+      ]
+    },
+    {
+      "id": "L1-105",
+      "level": "L1",
+      "name": "105 研讨室",
+      "use": "assembly",
+      "state": "documented",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-105",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L1-105-ROOM-LUMINAIRES",
+        "507-L1-105-JOINABLE-TABLE-01",
+        "507-L1-105-JOINABLE-TABLE-02",
+        "507-L1-105-JOINABLE-TABLE-03",
+        "507-L1-105-MODERATOR-TABLE",
+        "507-L1-105-SEAT-01",
+        "507-L1-105-SEAT-02",
+        "507-L1-105-SEAT-03",
+        "507-L1-105-SEAT-04",
+        "507-L1-105-SEAT-05",
+        "507-L1-105-SEAT-06",
+        "507-L1-105-SEAT-07",
+        "507-L1-105-SEAT-08",
+        "507-L1-105-SEAT-09",
+        "507-L1-105-SEAT-10",
+        "507-L1-105-SEAT-11",
+        "507-L1-105-SEAT-12",
+        "507-L1-105-SEAT-13",
+        "507-L1-105-SEAT-14",
+        "507-L1-105-SEAT-15",
+        "507-L1-105-SEAT-16",
+        "507-L1-105-SEAT-17",
+        "507-L1-105-SEAT-18",
+        "507-L1-105-SEAT-19",
+        "507-L1-105-SEAT-20",
+        "507-L1-105-SEAT-21",
+        "507-L1-105-SEAT-22",
+        "507-L1-105-SEAT-23",
+        "507-L1-105-SEAT-24",
+        "507-L1-105-DISPLAY-AND-CONFERENCE-CAMERA",
+        "507-L1-105-CONFERENCE-MIC-1",
+        "507-L1-105-CONFERENCE-MIC-2",
+        "507-L1-105-CONFERENCE-MIC-3",
+        "507-L1-105-MOVABLE-MEDIA-CABINET"
+      ],
+      "design_uv_bounds_m": [
+        23.7,
+        31.9,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -35.644516375851815,
+        -12.352850608471782,
+        17.96
+      ]
+    },
+    {
+      "id": "L1-E-WORK",
+      "level": "L1",
+      "name": "工作间",
+      "use": "office",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L1-E-WORK-ROOM-LUMINAIRES",
+        "507-L1-E-WORK-WORK-DESK-1",
+        "507-L1-E-WORK-WORK-CHAIR-1",
+        "507-L1-E-WORK-DESK-DISPLAY-1",
+        "507-L1-E-WORK-VISITOR-CHAIR-1",
+        "507-L1-E-WORK-OFFICE-BOOKCASE"
+      ],
+      "design_uv_bounds_m": [
+        31.9,
+        35.75,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -29.48739456851501,
+        -13.42632644245401,
+        17.96
+      ]
+    },
+    {
+      "id": "L1-E-SUPPORT",
+      "level": "L1",
+      "name": "活动支持",
+      "use": "service",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L1-E-SUPPORT-ROOM-LUMINAIRES",
+        "507-L1-E-SUPPORT-SUPPORT-COUNTER",
+        "507-L1-E-SUPPORT-UTILITY-BASIN",
+        "507-L1-E-SUPPORT-STORAGE"
+      ],
+      "design_uv_bounds_m": [
+        35.75,
+        40.74,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -24.807981994939038,
+        -14.242168076280505,
+        17.96
+      ]
+    },
+    {
+      "id": "L1-CORE",
+      "level": "L1",
+      "name": "中央梯间及平台",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": [
+        "507-L1-LOBBY-FITTING"
+      ]
+    },
+    {
+      "id": "L1-GALLERY",
+      "level": "L1",
+      "name": "南骑廊",
+      "use": "circulation",
+      "state": "photo_estimated",
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-WC",
+      "level": "L2",
+      "name": "西盥洗",
+      "use": "sanitary",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L2-WC-ROOM-LUMINAIRES",
+        "507-L2-WC-TWO-CUBICLE-SCREENS",
+        "507-L2-WC-WC-LEFT",
+        "507-L2-WC-WC-RIGHT",
+        "507-L2-WC-WASH-STATION"
+      ],
+      "design_uv_bounds_m": [
+        0.65,
+        4.23,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -60.3616661592247,
+        -8.04348922053352,
+        21.46
+      ]
+    },
+    {
+      "id": "L2-W-VISIT1",
+      "level": "L2",
+      "name": "驻访办公室",
+      "use": "office",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L2-W-VISIT1-ROOM-LUMINAIRES",
+        "507-L2-W-VISIT1-WORK-DESK-1",
+        "507-L2-W-VISIT1-WORK-CHAIR-1",
+        "507-L2-W-VISIT1-DESK-DISPLAY-1",
+        "507-L2-W-VISIT1-VISITOR-CHAIR-1",
+        "507-L2-W-VISIT1-OFFICE-BOOKCASE"
+      ],
+      "design_uv_bounds_m": [
+        4.23,
+        8.25,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -56.2831886740448,
+        -8.754559612963348,
+        21.46
+      ]
+    },
+    {
+      "id": "L2-W-GROUP",
+      "level": "L2",
+      "name": "学术小组室",
+      "use": "seminar",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L2-W-GROUP-ROOM-LUMINAIRES",
+        "507-L2-W-GROUP-DISCUSSION-TABLE",
+        "507-L2-W-GROUP-DISCUSSION-SEAT-1-S",
+        "507-L2-W-GROUP-DISCUSSION-SEAT-1-N",
+        "507-L2-W-GROUP-DISCUSSION-SEAT-2-S",
+        "507-L2-W-GROUP-DISCUSSION-SEAT-2-N",
+        "507-L2-W-GROUP-MOBILE-WRITING-BOARD",
+        "507-L2-W-GROUP-TOP-DISPLAY"
+      ],
+      "design_uv_bounds_m": [
+        8.25,
+        12.45,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -52.352482112240985,
+        -9.439866585377603,
+        21.46
+      ]
+    },
+    {
+      "id": "L2-W-VISIT2",
+      "level": "L2",
+      "name": "驻访办公室",
+      "use": "office",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L2-W-VISIT2-ROOM-LUMINAIRES",
+        "507-L2-W-VISIT2-WORK-DESK-1",
+        "507-L2-W-VISIT2-WORK-CHAIR-1",
+        "507-L2-W-VISIT2-DESK-DISPLAY-1",
+        "507-L2-W-VISIT2-VISITOR-CHAIR-1",
+        "507-L2-W-VISIT2-OFFICE-BOOKCASE"
+      ],
+      "design_uv_bounds_m": [
+        12.45,
+        16.9,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -47.87994883139152,
+        -10.219639431182296,
+        21.46
+      ]
+    },
+    {
+      "id": "L2-E-ADMIN",
+      "level": "L2",
+      "name": "研究助理",
+      "use": "office",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L2-E-ADMIN-ROOM-LUMINAIRES",
+        "507-L2-E-ADMIN-WORK-DESK-1",
+        "507-L2-E-ADMIN-WORK-CHAIR-1",
+        "507-L2-E-ADMIN-DESK-DISPLAY-1",
+        "507-L2-E-ADMIN-VISITOR-CHAIR-1",
+        "507-L2-E-ADMIN-OFFICE-BOOKCASE"
+      ],
+      "design_uv_bounds_m": [
+        23.7,
+        27.9,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -37.37836187679787,
+        -12.050559813622385,
+        21.46
+      ]
+    },
+    {
+      "id": "L2-E-GROUP",
+      "level": "L2",
+      "name": "研究组讨论",
+      "use": "seminar",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L2-E-GROUP-ROOM-LUMINAIRES",
+        "507-L2-E-GROUP-DISCUSSION-TABLE",
+        "507-L2-E-GROUP-DISCUSSION-SEAT-1-S",
+        "507-L2-E-GROUP-DISCUSSION-SEAT-1-N",
+        "507-L2-E-GROUP-DISCUSSION-SEAT-2-S",
+        "507-L2-E-GROUP-DISCUSSION-SEAT-2-N",
+        "507-L2-E-GROUP-MOBILE-WRITING-BOARD",
+        "507-L2-E-GROUP-TOP-DISPLAY"
+      ],
+      "design_uv_bounds_m": [
+        27.9,
+        32.15,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -33.290032996726225,
+        -12.763347767386586,
+        21.46
+      ]
+    },
+    {
+      "id": "L2-E-ARCHIVE",
+      "level": "L2",
+      "name": "资料整理",
+      "use": "archive",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L2-E-ARCHIVE-ROOM-LUMINAIRES",
+        "507-L2-E-ARCHIVE-TABLE-AND-ENGINEERING-DESK",
+        "507-L2-E-ARCHIVE-WORK-SEAT-1",
+        "507-L2-E-ARCHIVE-WORK-SEAT-2",
+        "507-L2-E-ARCHIVE-REFERENCE-SHELVING",
+        "507-L2-E-ARCHIVE-DOCUMENT-SCANNER"
+      ],
+      "design_uv_bounds_m": [
+        32.15,
+        36.35,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -29.172149931979366,
+        -13.481288405153899,
+        21.46
+      ]
+    },
+    {
+      "id": "L2-E-VISIT",
+      "level": "L2",
+      "name": "驻访工作间",
+      "use": "office",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L2-E-VISIT-ROOM-LUMINAIRES",
+        "507-L2-E-VISIT-WORK-DESK-1",
+        "507-L2-E-VISIT-WORK-CHAIR-1",
+        "507-L2-E-VISIT-DESK-DISPLAY-1",
+        "507-L2-E-VISIT-VISITOR-CHAIR-1",
+        "507-L2-E-VISIT-OFFICE-BOOKCASE"
+      ],
+      "design_uv_bounds_m": [
+        36.35,
+        40.74,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -24.798130600047298,
+        -14.243885637614875,
+        21.46
+      ]
+    },
+    {
+      "id": "L2-CORE",
+      "level": "L2",
+      "name": "中央梯间及平台",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": [
+        "507-L2-LOBBY-FITTING"
+      ]
+    },
+    {
+      "id": "L2-GALLERY",
+      "level": "L2",
+      "name": "南骑廊",
+      "use": "circulation",
+      "state": "photo_estimated",
+      "fixture_ids": []
+    },
+    {
+      "id": "L3-WC",
+      "level": "L3",
+      "name": "西盥洗",
+      "use": "sanitary",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L3-WC-ROOM-LUMINAIRES",
+        "507-L3-WC-TWO-CUBICLE-SCREENS",
+        "507-L3-WC-WC-LEFT",
+        "507-L3-WC-WC-RIGHT",
+        "507-L3-WC-WASH-STATION"
+      ],
+      "design_uv_bounds_m": [
+        0.65,
+        4.2,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -60.3616661592247,
+        -8.04348922053352,
+        24.86
+      ]
+    },
+    {
+      "id": "L3-W-FORUM",
+      "level": "L3",
+      "name": "研究讨论",
+      "use": "seminar",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L3-W-FORUM-ROOM-LUMINAIRES",
+        "507-L3-W-FORUM-DISCUSSION-TABLE",
+        "507-L3-W-FORUM-DISCUSSION-SEAT-1-S",
+        "507-L3-W-FORUM-DISCUSSION-SEAT-1-N",
+        "507-L3-W-FORUM-DISCUSSION-SEAT-2-S",
+        "507-L3-W-FORUM-DISCUSSION-SEAT-2-N",
+        "507-L3-W-FORUM-DISCUSSION-SEAT-3-S",
+        "507-L3-W-FORUM-DISCUSSION-SEAT-3-N",
+        "507-L3-W-FORUM-MOBILE-WRITING-BOARD",
+        "507-L3-W-FORUM-TOP-DISPLAY"
+      ],
+      "design_uv_bounds_m": [
+        4.2,
+        10.3,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -56.21422890980263,
+        -8.766582542303949,
+        24.86
+      ]
+    },
+    {
+      "id": "L3-W-READ",
+      "level": "L3",
+      "name": "寂静阅览",
+      "use": "reading",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L3-W-READ-ROOM-LUMINAIRES",
+        "507-L3-W-READ-TABLE-AND-ENGINEERING-DESK",
+        "507-L3-W-READ-WORK-SEAT-1",
+        "507-L3-W-READ-WORK-SEAT-2",
+        "507-L3-W-READ-REFERENCE-SHELVING",
+        "507-L3-W-READ-DOCUMENT-SCANNER",
+        "507-L3-W-READ-SECOND-REFERENCE-SHELF"
+      ],
+      "design_uv_bounds_m": [
+        10.3,
+        16.9,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -48.42177555043716,
+        -10.12517355779186,
+        24.86
+      ]
+    },
+    {
+      "id": "L3-E-RESEARCH",
+      "level": "L3",
+      "name": "专题研究",
+      "use": "office",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L3-E-RESEARCH-ROOM-LUMINAIRES",
+        "507-L3-E-RESEARCH-WORK-DESK-1",
+        "507-L3-E-RESEARCH-WORK-CHAIR-1",
+        "507-L3-E-RESEARCH-DESK-DISPLAY-1",
+        "507-L3-E-RESEARCH-VISITOR-CHAIR-1",
+        "507-L3-E-RESEARCH-WORK-DESK-2",
+        "507-L3-E-RESEARCH-WORK-CHAIR-2",
+        "507-L3-E-RESEARCH-LAPTOP-2",
+        "507-L3-E-RESEARCH-VISITOR-CHAIR-2",
+        "507-L3-E-RESEARCH-OFFICE-BOOKCASE"
+      ],
+      "design_uv_bounds_m": [
+        23.7,
+        29.2,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -37.37836187679787,
+        -12.050559813622385,
+        24.86
+      ]
+    },
+    {
+      "id": "L3-E-COLLAB",
+      "level": "L3",
+      "name": "合用研究室",
+      "use": "office",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L3-E-COLLAB-ROOM-LUMINAIRES",
+        "507-L3-E-COLLAB-WORK-DESK-1",
+        "507-L3-E-COLLAB-WORK-CHAIR-1",
+        "507-L3-E-COLLAB-DESK-DISPLAY-1",
+        "507-L3-E-COLLAB-VISITOR-CHAIR-1",
+        "507-L3-E-COLLAB-WORK-DESK-2",
+        "507-L3-E-COLLAB-WORK-CHAIR-2",
+        "507-L3-E-COLLAB-LAPTOP-2",
+        "507-L3-E-COLLAB-VISITOR-CHAIR-2",
+        "507-L3-E-COLLAB-OFFICE-BOOKCASE"
+      ],
+      "design_uv_bounds_m": [
+        29.2,
+        35.05,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -31.66455283958931,
+        -13.046745387557893,
+        24.86
+      ]
+    },
+    {
+      "id": "L3-E-BOOKS",
+      "level": "L3",
+      "name": "图书资料间",
+      "use": "archive",
+      "state": "inferred",
+      "location_state": "inferred",
+      "layout_basis_ids": [
+        "507-GIS",
+        "507-HIST-PLAN",
+        "507-IASH-USE"
+      ],
+      "fixture_ids": [
+        "507-L3-E-BOOKS-ROOM-LUMINAIRES",
+        "507-L3-E-BOOKS-TABLE-AND-ENGINEERING-DESK",
+        "507-L3-E-BOOKS-WORK-SEAT-1",
+        "507-L3-E-BOOKS-WORK-SEAT-2",
+        "507-L3-E-BOOKS-REFERENCE-SHELVING",
+        "507-L3-E-BOOKS-DOCUMENT-SCANNER",
+        "507-L3-E-BOOKS-SECOND-REFERENCE-SHELF"
+      ],
+      "design_uv_bounds_m": [
+        35.05,
+        40.74,
+        3.08,
+        10.23
+      ],
+      "door_xyz": [
+        -24.798130600047298,
+        -14.243885637614875,
+        24.86
+      ]
+    },
+    {
+      "id": "L3-CORE",
+      "level": "L3",
+      "name": "中央梯间及平台",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": [
+        "507-L3-LOBBY-FITTING"
+      ]
+    },
+    {
+      "id": "L3-GALLERY",
+      "level": "L3",
+      "name": "南骑廊",
+      "use": "circulation",
+      "state": "photo_estimated",
+      "fixture_ids": []
+    }
+  ],
+  "paths": [
+    {
+      "id": "SOUTH-CAMPUS-TO-L1",
+      "level": "L1",
+      "points": [
+        [
+          -44.41727271680254,
+          -22.73028974110261,
+          17.334246752621446
+        ],
+        [
+          -44.34212940842379,
+          -22.299291214589033,
+          17.34378349578551
+        ],
+        [
+          -44.26698610004503,
+          -21.868292688075453,
+          17.353321592551826
+        ],
+        [
+          -44.191842791666275,
+          -21.437294161561876,
+          17.362859320153895
+        ],
+        [
+          -44.11669948328752,
+          -21.0062956350483,
+          17.37239913968672
+        ],
+        [
+          -44.04155617490876,
+          -20.575297108534723,
+          17.381935562807566
+        ],
+        [
+          -43.96641286653001,
+          -20.144298582021147,
+          17.391467383781606
+        ],
+        [
+          -43.89126955815125,
+          -19.71330005550757,
+          17.401006415864895
+        ],
+        [
+          -43.816126249772495,
+          -19.282301528993994,
+          17.4108753822948
+        ],
+        [
+          -43.74098294139374,
+          -18.851303002480417,
+          17.422291073004825
+        ],
+        [
+          -43.66583963301498,
+          -18.42030447596684,
+          17.434249070539227
+        ],
+        [
+          -43.59069632463623,
+          -17.989305949453264,
+          17.448530069466944
+        ],
+        [
+          -43.51555301625747,
+          -17.558307422939688,
+          17.47045363394326
+        ],
+        [
+          -43.440409707878715,
+          -17.12730889642611,
+          17.490152890100937
+        ],
+        [
+          -43.36526639949996,
+          -16.696310369912535,
+          17.499643763102693
+        ],
+        [
+          -43.2901230911212,
+          -16.26531184339896,
+          17.500993339735327
+        ],
+        [
+          -43.169464407381604,
+          -15.573251352254301,
+          17.65
+        ],
+        [
+          -43.081009998661465,
+          -15.065904515329748,
+          17.805
+        ],
+        [
+          -42.94789899524767,
+          -14.302421411219985,
+          17.96
+        ],
+        [
+          -42.749520661127754,
+          -13.164585301224143,
+          17.96
+        ],
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ]
+      ],
+      "clearance_m": 0.18,
+      "source_ids": [
+        "507-S26",
+        "507-1916",
+        "507-GIS"
+      ]
+    },
+    {
+      "id": "SOUTH-CAMPUS-TO-L2",
+      "level": "L2",
+      "points": [
+        [
+          -44.41727271680254,
+          -22.73028974110261,
+          17.334246752621446
+        ],
+        [
+          -44.34212940842379,
+          -22.299291214589033,
+          17.34378349578551
+        ],
+        [
+          -44.26698610004503,
+          -21.868292688075453,
+          17.353321592551826
+        ],
+        [
+          -44.191842791666275,
+          -21.437294161561876,
+          17.362859320153895
+        ],
+        [
+          -44.11669948328752,
+          -21.0062956350483,
+          17.37239913968672
+        ],
+        [
+          -44.04155617490876,
+          -20.575297108534723,
+          17.381935562807566
+        ],
+        [
+          -43.96641286653001,
+          -20.144298582021147,
+          17.391467383781606
+        ],
+        [
+          -43.89126955815125,
+          -19.71330005550757,
+          17.401006415864895
+        ],
+        [
+          -43.816126249772495,
+          -19.282301528993994,
+          17.4108753822948
+        ],
+        [
+          -43.74098294139374,
+          -18.851303002480417,
+          17.422291073004825
+        ],
+        [
+          -43.66583963301498,
+          -18.42030447596684,
+          17.434249070539227
+        ],
+        [
+          -43.59069632463623,
+          -17.989305949453264,
+          17.448530069466944
+        ],
+        [
+          -43.51555301625747,
+          -17.558307422939688,
+          17.47045363394326
+        ],
+        [
+          -43.440409707878715,
+          -17.12730889642611,
+          17.490152890100937
+        ],
+        [
+          -43.36526639949996,
+          -16.696310369912535,
+          17.499643763102693
+        ],
+        [
+          -43.2901230911212,
+          -16.26531184339896,
+          17.500993339735327
+        ],
+        [
+          -43.169464407381604,
+          -15.573251352254301,
+          17.65
+        ],
+        [
+          -43.081009998661465,
+          -15.065904515329748,
+          17.805
+        ],
+        [
+          -42.94789899524767,
+          -14.302421411219985,
+          17.96
+        ],
+        [
+          -42.749520661127754,
+          -13.164585301224143,
+          17.96
+        ],
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -42.50390939031262,
+          -11.75583583170548,
+          17.96
+        ],
+        [
+          -42.223946892810055,
+          -10.150058464352043,
+          17.96
+        ],
+        [
+          -43.627770664882846,
+          -9.905305974204094,
+          17.96
+        ],
+        [
+          -43.62261798087973,
+          -9.875751789528877,
+          17.96
+        ],
+        [
+          -43.556014769135764,
+          -9.493736587615892,
+          18.135
+        ],
+        [
+          -43.505251289697675,
+          -9.202573138593387,
+          18.310000000000002
+        ],
+        [
+          -43.45448781025958,
+          -8.911409689570881,
+          18.485
+        ],
+        [
+          -43.40372433082149,
+          -8.620246240548376,
+          18.66
+        ],
+        [
+          -43.35296085138339,
+          -8.32908279152587,
+          18.835
+        ],
+        [
+          -43.3021973719453,
+          -8.037919342503365,
+          19.01
+        ],
+        [
+          -43.25143389250721,
+          -7.74675589348086,
+          19.185000000000002
+        ],
+        [
+          -43.20067041306911,
+          -7.455592444458356,
+          19.36
+        ],
+        [
+          -43.14990693363102,
+          -7.16442899543585,
+          19.535
+        ],
+        [
+          -43.060975424540224,
+          -6.654345659930259,
+          19.71
+        ],
+        [
+          -42.99742565516848,
+          -6.28984404893592,
+          19.71
+        ],
+        [
+          -41.194620389980265,
+          -6.604157773125917,
+          19.71
+        ],
+        [
+          -41.259887720686386,
+          -6.9785107790119945,
+          19.71
+        ],
+        [
+          -41.34710166844281,
+          -7.478742719625847,
+          19.885
+        ],
+        [
+          -41.3978651478809,
+          -7.769906168648353,
+          20.060000000000002
+        ],
+        [
+          -41.448628627318996,
+          -8.061069617670857,
+          20.235
+        ],
+        [
+          -41.499392106757085,
+          -8.352233066693362,
+          20.41
+        ],
+        [
+          -41.55015558619518,
+          -8.643396515715867,
+          20.585
+        ],
+        [
+          -41.60091906563328,
+          -8.934559964738373,
+          20.76
+        ],
+        [
+          -41.65168254507137,
+          -9.225723413760878,
+          20.935000000000002
+        ],
+        [
+          -41.70244602450946,
+          -9.516886862783384,
+          21.11
+        ],
+        [
+          -41.75320950394755,
+          -9.80805031180589,
+          21.285
+        ],
+        [
+          -41.81981271569152,
+          -10.190065513718874,
+          21.46
+        ],
+        [
+          -41.92114883441944,
+          -10.771297812331468,
+          21.46
+        ],
+        [
+          -42.09805765185971,
+          -11.785991486180574,
+          21.46
+        ],
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          21.46
+        ]
+      ],
+      "clearance_m": 0.138,
+      "source_ids": [
+        "507-HIST-PLAN",
+        "507-N26",
+        "507-S26"
+      ]
+    },
+    {
+      "id": "SOUTH-CAMPUS-TO-L3",
+      "level": "L3",
+      "points": [
+        [
+          -44.41727271680254,
+          -22.73028974110261,
+          17.334246752621446
+        ],
+        [
+          -44.34212940842379,
+          -22.299291214589033,
+          17.34378349578551
+        ],
+        [
+          -44.26698610004503,
+          -21.868292688075453,
+          17.353321592551826
+        ],
+        [
+          -44.191842791666275,
+          -21.437294161561876,
+          17.362859320153895
+        ],
+        [
+          -44.11669948328752,
+          -21.0062956350483,
+          17.37239913968672
+        ],
+        [
+          -44.04155617490876,
+          -20.575297108534723,
+          17.381935562807566
+        ],
+        [
+          -43.96641286653001,
+          -20.144298582021147,
+          17.391467383781606
+        ],
+        [
+          -43.89126955815125,
+          -19.71330005550757,
+          17.401006415864895
+        ],
+        [
+          -43.816126249772495,
+          -19.282301528993994,
+          17.4108753822948
+        ],
+        [
+          -43.74098294139374,
+          -18.851303002480417,
+          17.422291073004825
+        ],
+        [
+          -43.66583963301498,
+          -18.42030447596684,
+          17.434249070539227
+        ],
+        [
+          -43.59069632463623,
+          -17.989305949453264,
+          17.448530069466944
+        ],
+        [
+          -43.51555301625747,
+          -17.558307422939688,
+          17.47045363394326
+        ],
+        [
+          -43.440409707878715,
+          -17.12730889642611,
+          17.490152890100937
+        ],
+        [
+          -43.36526639949996,
+          -16.696310369912535,
+          17.499643763102693
+        ],
+        [
+          -43.2901230911212,
+          -16.26531184339896,
+          17.500993339735327
+        ],
+        [
+          -43.169464407381604,
+          -15.573251352254301,
+          17.65
+        ],
+        [
+          -43.081009998661465,
+          -15.065904515329748,
+          17.805
+        ],
+        [
+          -42.94789899524767,
+          -14.302421411219985,
+          17.96
+        ],
+        [
+          -42.749520661127754,
+          -13.164585301224143,
+          17.96
+        ],
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -42.50390939031262,
+          -11.75583583170548,
+          17.96
+        ],
+        [
+          -42.223946892810055,
+          -10.150058464352043,
+          17.96
+        ],
+        [
+          -43.627770664882846,
+          -9.905305974204094,
+          17.96
+        ],
+        [
+          -43.62261798087973,
+          -9.875751789528877,
+          17.96
+        ],
+        [
+          -43.556014769135764,
+          -9.493736587615892,
+          18.135
+        ],
+        [
+          -43.505251289697675,
+          -9.202573138593387,
+          18.310000000000002
+        ],
+        [
+          -43.45448781025958,
+          -8.911409689570881,
+          18.485
+        ],
+        [
+          -43.40372433082149,
+          -8.620246240548376,
+          18.66
+        ],
+        [
+          -43.35296085138339,
+          -8.32908279152587,
+          18.835
+        ],
+        [
+          -43.3021973719453,
+          -8.037919342503365,
+          19.01
+        ],
+        [
+          -43.25143389250721,
+          -7.74675589348086,
+          19.185000000000002
+        ],
+        [
+          -43.20067041306911,
+          -7.455592444458356,
+          19.36
+        ],
+        [
+          -43.14990693363102,
+          -7.16442899543585,
+          19.535
+        ],
+        [
+          -43.060975424540224,
+          -6.654345659930259,
+          19.71
+        ],
+        [
+          -42.99742565516848,
+          -6.28984404893592,
+          19.71
+        ],
+        [
+          -41.194620389980265,
+          -6.604157773125917,
+          19.71
+        ],
+        [
+          -41.259887720686386,
+          -6.9785107790119945,
+          19.71
+        ],
+        [
+          -41.34710166844281,
+          -7.478742719625847,
+          19.885
+        ],
+        [
+          -41.3978651478809,
+          -7.769906168648353,
+          20.060000000000002
+        ],
+        [
+          -41.448628627318996,
+          -8.061069617670857,
+          20.235
+        ],
+        [
+          -41.499392106757085,
+          -8.352233066693362,
+          20.41
+        ],
+        [
+          -41.55015558619518,
+          -8.643396515715867,
+          20.585
+        ],
+        [
+          -41.60091906563328,
+          -8.934559964738373,
+          20.76
+        ],
+        [
+          -41.65168254507137,
+          -9.225723413760878,
+          20.935000000000002
+        ],
+        [
+          -41.70244602450946,
+          -9.516886862783384,
+          21.11
+        ],
+        [
+          -41.75320950394755,
+          -9.80805031180589,
+          21.285
+        ],
+        [
+          -41.81981271569152,
+          -10.190065513718874,
+          21.46
+        ],
+        [
+          -41.9056907824101,
+          -10.682635258305819,
+          21.46
+        ],
+        [
+          -43.70849604759831,
+          -10.368321534115822,
+          21.46
+        ],
+        [
+          -43.62261798087973,
+          -9.875751789528877,
+          21.46
+        ],
+        [
+          -43.556014769135764,
+          -9.493736587615892,
+          21.630000000000003
+        ],
+        [
+          -43.505251289697675,
+          -9.202573138593387,
+          21.8
+        ],
+        [
+          -43.45448781025958,
+          -8.911409689570881,
+          21.97
+        ],
+        [
+          -43.40372433082149,
+          -8.620246240548376,
+          22.14
+        ],
+        [
+          -43.35296085138339,
+          -8.32908279152587,
+          22.310000000000002
+        ],
+        [
+          -43.3021973719453,
+          -8.037919342503365,
+          22.48
+        ],
+        [
+          -43.25143389250721,
+          -7.74675589348086,
+          22.65
+        ],
+        [
+          -43.20067041306911,
+          -7.455592444458356,
+          22.82
+        ],
+        [
+          -43.14990693363102,
+          -7.16442899543585,
+          22.990000000000002
+        ],
+        [
+          -43.060975424540224,
+          -6.654345659930259,
+          23.16
+        ],
+        [
+          -42.99742565516848,
+          -6.28984404893592,
+          23.16
+        ],
+        [
+          -41.194620389980265,
+          -6.604157773125917,
+          23.16
+        ],
+        [
+          -41.259887720686386,
+          -6.9785107790119945,
+          23.16
+        ],
+        [
+          -41.34710166844281,
+          -7.478742719625847,
+          23.33
+        ],
+        [
+          -41.3978651478809,
+          -7.769906168648353,
+          23.5
+        ],
+        [
+          -41.448628627318996,
+          -8.061069617670857,
+          23.67
+        ],
+        [
+          -41.499392106757085,
+          -8.352233066693362,
+          23.84
+        ],
+        [
+          -41.55015558619518,
+          -8.643396515715867,
+          24.009999999999998
+        ],
+        [
+          -41.60091906563328,
+          -8.934559964738373,
+          24.18
+        ],
+        [
+          -41.65168254507137,
+          -9.225723413760878,
+          24.35
+        ],
+        [
+          -41.70244602450946,
+          -9.516886862783384,
+          24.52
+        ],
+        [
+          -41.75320950394755,
+          -9.80805031180589,
+          24.689999999999998
+        ],
+        [
+          -41.81981271569152,
+          -10.190065513718874,
+          24.86
+        ],
+        [
+          -41.91943127308507,
+          -10.761446417439728,
+          24.86
+        ],
+        [
+          -42.099775213194086,
+          -11.795842881072312,
+          24.86
+        ],
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          24.86
+        ]
+      ],
+      "clearance_m": 0.138,
+      "source_ids": [
+        "507-HIST-PLAN",
+        "507-N26",
+        "507-S26"
+      ]
+    },
+    {
+      "id": "SOUTH-HALL-THROUGH-NORTH-ENTRY",
+      "level": "L1",
+      "points": [
+        [
+          -44.41727271680254,
+          -22.73028974110261,
+          17.334246752621446
+        ],
+        [
+          -44.34212940842379,
+          -22.299291214589033,
+          17.34378349578551
+        ],
+        [
+          -44.26698610004503,
+          -21.868292688075453,
+          17.353321592551826
+        ],
+        [
+          -44.191842791666275,
+          -21.437294161561876,
+          17.362859320153895
+        ],
+        [
+          -44.11669948328752,
+          -21.0062956350483,
+          17.37239913968672
+        ],
+        [
+          -44.04155617490876,
+          -20.575297108534723,
+          17.381935562807566
+        ],
+        [
+          -43.96641286653001,
+          -20.144298582021147,
+          17.391467383781606
+        ],
+        [
+          -43.89126955815125,
+          -19.71330005550757,
+          17.401006415864895
+        ],
+        [
+          -43.816126249772495,
+          -19.282301528993994,
+          17.4108753822948
+        ],
+        [
+          -43.74098294139374,
+          -18.851303002480417,
+          17.422291073004825
+        ],
+        [
+          -43.66583963301498,
+          -18.42030447596684,
+          17.434249070539227
+        ],
+        [
+          -43.59069632463623,
+          -17.989305949453264,
+          17.448530069466944
+        ],
+        [
+          -43.51555301625747,
+          -17.558307422939688,
+          17.47045363394326
+        ],
+        [
+          -43.440409707878715,
+          -17.12730889642611,
+          17.490152890100937
+        ],
+        [
+          -43.36526639949996,
+          -16.696310369912535,
+          17.499643763102693
+        ],
+        [
+          -43.2901230911212,
+          -16.26531184339896,
+          17.500993339735327
+        ],
+        [
+          -43.169464407381604,
+          -15.573251352254301,
+          17.65
+        ],
+        [
+          -43.081009998661465,
+          -15.065904515329748,
+          17.805
+        ],
+        [
+          -42.94789899524767,
+          -14.302421411219985,
+          17.96
+        ],
+        [
+          -42.749520661127754,
+          -13.164585301224143,
+          17.96
+        ],
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -42.49360402230639,
+          -11.696727462355048,
+          17.96
+        ],
+        [
+          -42.22222933147568,
+          -10.140207069460303,
+          17.96
+        ],
+        [
+          -39.946557111484,
+          -10.536963737700134,
+          17.96
+        ],
+        [
+          -39.03796716560144,
+          -5.325575839970261,
+          17.96
+        ],
+        [
+          -41.46141030896921,
+          -4.903055751714856,
+          17.96
+        ],
+        [
+          -41.248432703507135,
+          -3.6814827851392327,
+          17.96
+        ],
+        [
+          -41.10072242875118,
+          -2.8342628244496897,
+          17.96
+        ],
+        [
+          -41.04885207645316,
+          -2.5367506987191746,
+          17.96
+        ],
+        [
+          -41.00625655536074,
+          -2.2924361054040485,
+          17.798
+        ],
+        [
+          -40.9547297153296,
+          -1.9968942586518814,
+          17.649
+        ],
+        [
+          -40.86095086647291,
+          -1.459008097562938,
+          17.495055998161064
+        ],
+        [
+          -40.791217876297424,
+          -1.0590414649583408,
+          17.494304614769764
+        ],
+        [
+          -40.72148488612194,
+          -0.6590748323537419,
+          17.489893999965968
+        ],
+        [
+          -40.651751895946454,
+          -0.2591081997491411,
+          17.4815468865854
+        ],
+        [
+          -40.582018905770965,
+          0.14085843285545607,
+          17.4748104408946
+        ],
+        [
+          -40.512285915595484,
+          0.540825065460055,
+          17.47163491049877
+        ],
+        [
+          -40.442552925419996,
+          0.9407916980646558,
+          17.470357279583364
+        ],
+        [
+          -40.37281993524451,
+          1.3407583306692548,
+          17.469552660638982
+        ],
+        [
+          -40.303086945069026,
+          1.7407249632738537,
+          17.46948383857812
+        ],
+        [
+          -40.23335395489354,
+          2.1406915958784527,
+          17.46907694162483
+        ]
+      ],
+      "clearance_m": 0.151,
+      "source_ids": [
+        "507-S26",
+        "507-1916",
+        "507-GIS",
+        "507-N26",
+        "507-N16",
+        "507-ENCLOSURE",
+        "507-N26-DETAIL-REVIEW"
+      ]
+    },
+    {
+      "id": "GALLERY-TO-L1-WC",
+      "level": "L1",
+      "points": [
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -60.540292537999335,
+          -9.068034289274365,
+          17.96
+        ],
+        [
+          -60.4458266646089,
+          -8.526207570228726,
+          17.96
+        ],
+        [
+          -60.284375899177974,
+          -7.60017645040527,
+          17.96
+        ],
+        [
+          -60.162429044437594,
+          -6.900727413091808,
+          17.96
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L1-WC"
+    },
+    {
+      "id": "GALLERY-TO-L1-W-GROUP",
+      "level": "L1",
+      "points": [
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -56.44211226303596,
+          -9.782539804372938,
+          17.96
+        ],
+        [
+          -56.347646389645526,
+          -9.240713085327299,
+          17.96
+        ],
+        [
+          -56.1861956242146,
+          -8.314681965503842,
+          17.96
+        ],
+        [
+          -56.06424876947422,
+          -7.61523292819038,
+          17.96
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L1-W-GROUP"
+    },
+    {
+      "id": "GALLERY-TO-L1-W-READ",
+      "level": "L1",
+      "points": [
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -52.353783382964316,
+          -10.495327758137137,
+          17.96
+        ],
+        [
+          -52.25931750957388,
+          -9.953501039091497,
+          17.96
+        ],
+        [
+          -52.097866744142955,
+          -9.027469919268041,
+          17.96
+        ],
+        [
+          -51.975919889402576,
+          -8.32802088195458,
+          17.96
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L1-W-READ"
+    },
+    {
+      "id": "GALLERY-TO-L1-W-ADMIN",
+      "level": "L1",
+      "points": [
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -48.05857521016616,
+          -11.24418449992314,
+          17.96
+        ],
+        [
+          -47.96410933677573,
+          -10.702357780877502,
+          17.96
+        ],
+        [
+          -47.8026585713448,
+          -9.776326661054046,
+          17.96
+        ],
+        [
+          -47.68071171660442,
+          -9.076877623740584,
+          17.96
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L1-W-ADMIN"
+    },
+    {
+      "id": "GALLERY-TO-L1-105",
+      "level": "L1",
+      "points": [
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -35.82314275462645,
+          -13.377395677212625,
+          17.96
+        ],
+        [
+          -35.72867688123602,
+          -12.835568958166988,
+          17.96
+        ],
+        [
+          -35.56722611580509,
+          -11.909537838343532,
+          17.96
+        ],
+        [
+          -35.44527926106471,
+          -11.21008880103007,
+          17.96
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L1-105"
+    },
+    {
+      "id": "GALLERY-TO-L1-E-WORK",
+      "level": "L1",
+      "points": [
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -29.666020947289656,
+          -14.450871511194855,
+          17.96
+        ],
+        [
+          -29.57155507389922,
+          -13.909044792149217,
+          17.96
+        ],
+        [
+          -29.41010430846829,
+          -12.983013672325761,
+          17.96
+        ],
+        [
+          -29.28815745372791,
+          -12.283564635012299,
+          17.96
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L1-E-WORK"
+    },
+    {
+      "id": "GALLERY-TO-L1-E-SUPPORT",
+      "level": "L1",
+      "points": [
+        [
+          -42.58119965035934,
+          -12.19914860183373,
+          17.96
+        ],
+        [
+          -24.986608373713683,
+          -15.266713145021349,
+          17.96
+        ],
+        [
+          -24.892142500323246,
+          -14.724886425975711,
+          17.96
+        ],
+        [
+          -24.730691734892318,
+          -13.798855306152255,
+          17.96
+        ],
+        [
+          -24.608744880151935,
+          -13.099406268838793,
+          17.96
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L1-E-SUPPORT"
+    },
+    {
+      "id": "GALLERY-TO-L2-WC",
+      "level": "L2",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          21.46
+        ],
+        [
+          -60.540292537999335,
+          -9.068034289274365,
+          21.46
+        ],
+        [
+          -60.4458266646089,
+          -8.526207570228726,
+          21.46
+        ],
+        [
+          -60.284375899177974,
+          -7.60017645040527,
+          21.46
+        ],
+        [
+          -60.162429044437594,
+          -6.900727413091808,
+          21.46
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L2-WC"
+    },
+    {
+      "id": "GALLERY-TO-L2-W-VISIT1",
+      "level": "L2",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          21.46
+        ],
+        [
+          -56.46181505281944,
+          -9.779104681704194,
+          21.46
+        ],
+        [
+          -56.367349179429006,
+          -9.237277962658554,
+          21.46
+        ],
+        [
+          -56.20589841399808,
+          -8.311246842835098,
+          21.46
+        ],
+        [
+          -56.0839515592577,
+          -7.611797805521636,
+          21.46
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L2-W-VISIT1"
+    },
+    {
+      "id": "GALLERY-TO-L2-W-GROUP",
+      "level": "L2",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          21.46
+        ],
+        [
+          -52.53110849101562,
+          -10.464411654118447,
+          21.46
+        ],
+        [
+          -52.43664261762519,
+          -9.922584935072809,
+          21.46
+        ],
+        [
+          -52.27519185219426,
+          -8.996553815249353,
+          21.46
+        ],
+        [
+          -52.15324499745388,
+          -8.29710477793589,
+          21.46
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L2-W-GROUP"
+    },
+    {
+      "id": "GALLERY-TO-L2-W-VISIT2",
+      "level": "L2",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          21.46
+        ],
+        [
+          -48.05857521016616,
+          -11.24418449992314,
+          21.46
+        ],
+        [
+          -47.96410933677573,
+          -10.702357780877502,
+          21.46
+        ],
+        [
+          -47.8026585713448,
+          -9.776326661054046,
+          21.46
+        ],
+        [
+          -47.68071171660442,
+          -9.076877623740584,
+          21.46
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L2-W-VISIT2"
+    },
+    {
+      "id": "GALLERY-TO-L2-E-ADMIN",
+      "level": "L2",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          21.46
+        ],
+        [
+          -37.556988255572506,
+          -13.075104882363231,
+          21.46
+        ],
+        [
+          -37.46252238218207,
+          -12.533278163317592,
+          21.46
+        ],
+        [
+          -37.301071616751145,
+          -11.607247043494135,
+          21.46
+        ],
+        [
+          -37.179124762010765,
+          -10.907798006180673,
+          21.46
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L2-E-ADMIN"
+    },
+    {
+      "id": "GALLERY-TO-L2-E-GROUP",
+      "level": "L2",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          21.46
+        ],
+        [
+          -33.46865937550086,
+          -13.78789283612743,
+          21.46
+        ],
+        [
+          -33.37419350211043,
+          -13.246066117081792,
+          21.46
+        ],
+        [
+          -33.2127427366795,
+          -12.320034997258336,
+          21.46
+        ],
+        [
+          -33.09079588193912,
+          -11.620585959944874,
+          21.46
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L2-E-GROUP"
+    },
+    {
+      "id": "GALLERY-TO-L2-E-ARCHIVE",
+      "level": "L2",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          21.46
+        ],
+        [
+          -29.35077631075401,
+          -14.505833473894743,
+          21.46
+        ],
+        [
+          -29.256310437363574,
+          -13.964006754849105,
+          21.46
+        ],
+        [
+          -29.094859671932646,
+          -13.03797563502565,
+          21.46
+        ],
+        [
+          -28.972912817192263,
+          -12.338526597712187,
+          21.46
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L2-E-ARCHIVE"
+    },
+    {
+      "id": "GALLERY-TO-L2-E-VISIT",
+      "level": "L2",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          21.46
+        ],
+        [
+          -24.976756978821943,
+          -15.26843070635572,
+          21.46
+        ],
+        [
+          -24.882291105431506,
+          -14.726603987310082,
+          21.46
+        ],
+        [
+          -24.720840340000578,
+          -13.800572867486625,
+          21.46
+        ],
+        [
+          -24.598893485260195,
+          -13.101123830173163,
+          21.46
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L2-E-VISIT"
+    },
+    {
+      "id": "GALLERY-TO-L3-WC",
+      "level": "L3",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          24.86
+        ],
+        [
+          -60.540292537999335,
+          -9.068034289274365,
+          24.86
+        ],
+        [
+          -60.4458266646089,
+          -8.526207570228726,
+          24.86
+        ],
+        [
+          -60.284375899177974,
+          -7.60017645040527,
+          24.86
+        ],
+        [
+          -60.162429044437594,
+          -6.900727413091808,
+          24.86
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L3-WC"
+    },
+    {
+      "id": "GALLERY-TO-L3-W-FORUM",
+      "level": "L3",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          24.86
+        ],
+        [
+          -56.392855288577266,
+          -9.791127611044793,
+          24.86
+        ],
+        [
+          -56.29838941518683,
+          -9.249300891999155,
+          24.86
+        ],
+        [
+          -56.136938649755905,
+          -8.3232697721757,
+          24.86
+        ],
+        [
+          -56.014991795015526,
+          -7.623820734862237,
+          24.86
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L3-W-FORUM"
+    },
+    {
+      "id": "GALLERY-TO-L3-W-READ",
+      "level": "L3",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          24.86
+        ],
+        [
+          -48.6004019292118,
+          -11.149718626532703,
+          24.86
+        ],
+        [
+          -48.505936055821365,
+          -10.607891907487065,
+          24.86
+        ],
+        [
+          -48.34448529039044,
+          -9.68186078766361,
+          24.86
+        ],
+        [
+          -48.22253843565006,
+          -8.982411750350147,
+          24.86
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L3-W-READ"
+    },
+    {
+      "id": "GALLERY-TO-L3-E-RESEARCH",
+      "level": "L3",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          24.86
+        ],
+        [
+          -37.556988255572506,
+          -13.075104882363231,
+          24.86
+        ],
+        [
+          -37.46252238218207,
+          -12.533278163317592,
+          24.86
+        ],
+        [
+          -37.301071616751145,
+          -11.607247043494135,
+          24.86
+        ],
+        [
+          -37.179124762010765,
+          -10.907798006180673,
+          24.86
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L3-E-RESEARCH"
+    },
+    {
+      "id": "GALLERY-TO-L3-E-COLLAB",
+      "level": "L3",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          24.86
+        ],
+        [
+          -31.843179218363954,
+          -14.071290456298737,
+          24.86
+        ],
+        [
+          -31.748713344973517,
+          -13.5294637372531,
+          24.86
+        ],
+        [
+          -31.58726257954259,
+          -12.603432617429643,
+          24.86
+        ],
+        [
+          -31.465315724802206,
+          -11.903983580116181,
+          24.86
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L3-E-COLLAB"
+    },
+    {
+      "id": "GALLERY-TO-L3-E-BOOKS",
+      "level": "L3",
+      "points": [
+        [
+          -42.182218157243916,
+          -12.268709835875779,
+          24.86
+        ],
+        [
+          -24.976756978821943,
+          -15.26843070635572,
+          24.86
+        ],
+        [
+          -24.882291105431506,
+          -14.726603987310082,
+          24.86
+        ],
+        [
+          -24.720840340000578,
+          -13.800572867486625,
+          24.86
+        ],
+        [
+          -24.598893485260195,
+          -13.101123830173163,
+          24.86
+        ]
+      ],
+      "clearance_m": 0.175,
+      "room_id": "L3-E-BOOKS"
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "SW",
+      "xyz": [
+        -62.9670495067956,
+        -10.411183752212674,
+        17.502586221518435
+      ],
+      "building_axes_uv": [
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "SE",
+      "xyz": [
+        -22.793061138284397,
+        -17.415398873779925,
+        17.502583997757707
+      ],
+      "building_axes_uv": [
+        41.08,
+        0.3
+      ]
+    },
+    {
+      "id": "NE",
+      "xyz": [
+        -21.04847279567737,
+        -7.467207594458012,
+        17.502586364746094
+      ],
+      "building_axes_uv": [
+        41.09,
+        10.4
+      ]
+    },
+    {
+      "id": "NW",
+      "xyz": [
+        -61.23231255908031,
+        -0.46127491155639255,
+        17.502585114025678
+      ],
+      "building_axes_uv": [
+        0.3,
+        10.4
+      ]
+    },
+    {
+      "id": "S-WALL",
+      "xyz": [
+        -54.081091314447114,
+        -11.960424075815826,
+        17.502586364746094
+      ],
+      "building_axes_uv": [
+        9.32,
+        0.3
+      ]
+    },
+    {
+      "id": "N-PROJECTION",
+      "xyz": [
+        -35.72469447073061,
+        -3.380749680344014,
+        17.500231383327197
+      ],
+      "building_axes_uv": [
+        25.93,
+        11.905000000000001
+      ]
+    },
+    {
+      "id": "南门石阶第一踏面",
+      "xyz": [
+        -43.178910994720646,
+        -15.627434024158866,
+        17.65
+      ],
+      "building_axes_uv": [
+        20.69,
+        -1.44
+      ]
+    },
+    {
+      "id": "北门石阶外支承",
+      "xyz": [
+        -40.88602726195474,
+        -1.6028384629823282,
+        17.49503032981527
+      ],
+      "building_axes_uv": [
+        20.54,
+        12.77
+      ]
+    }
+  ],
+  "site_model": {
+    "basis": "冻结地表三角面保存版；出入口局部低幅顺接",
+    "display_extent_uv_m": [
+      -3.7,
+      45.1,
+      -9.5,
+      16.85
+    ],
+    "spacing_uv_m": [
+      0.3873015873015873,
+      0.3875
+    ],
+    "sampling_cut_m3": 0.16389,
+    "sampling_fill_m3": 0.06688,
+    "maximum_cut_m": 0.0146,
+    "maximum_fill_m": 0.01742,
+    "corner_edge_height_change_m": 0.0,
+    "sections": {
+      "南门—北门": [
+        {
+          "uv": [
+            20.69,
+            -8.5
+          ],
+          "frozen_z_m": 17.32752,
+          "display_z_m": 17.32752
+        },
+        {
+          "uv": [
+            20.69,
+            -7.454166666666667
+          ],
+          "frozen_z_m": 17.35032,
+          "display_z_m": 17.35032
+        },
+        {
+          "uv": [
+            20.69,
+            -6.408333333333333
+          ],
+          "frozen_z_m": 17.37312,
+          "display_z_m": 17.37312
+        },
+        {
+          "uv": [
+            20.69,
+            -5.3625
+          ],
+          "frozen_z_m": 17.39591,
+          "display_z_m": 17.39591
+        },
+        {
+          "uv": [
+            20.69,
+            -4.316666666666666
+          ],
+          "frozen_z_m": 17.42281,
+          "display_z_m": 17.4231
+        },
+        {
+          "uv": [
+            20.69,
+            -3.270833333333333
+          ],
+          "frozen_z_m": 17.46065,
+          "display_z_m": 17.46741
+        },
+        {
+          "uv": [
+            20.69,
+            -2.2249999999999996
+          ],
+          "frozen_z_m": 17.48924,
+          "display_z_m": 17.49068
+        },
+        {
+          "uv": [
+            20.69,
+            -1.1791666666666654
+          ],
+          "frozen_z_m": 17.50084,
+          "display_z_m": 17.49141
+        },
+        {
+          "uv": [
+            20.69,
+            -0.13333333333333286
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.49894
+        },
+        {
+          "uv": [
+            20.69,
+            0.9125000000000014
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            20.69,
+            1.958333333333334
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            20.69,
+            3.0041666666666664
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            20.69,
+            4.050000000000001
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            20.69,
+            5.095833333333333
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            20.69,
+            6.141666666666669
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            20.69,
+            7.1875
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            20.69,
+            8.233333333333334
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            20.69,
+            9.279166666666669
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            20.69,
+            10.325000000000003
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50256
+        },
+        {
+          "uv": [
+            20.69,
+            11.370833333333334
+          ],
+          "frozen_z_m": 17.50223,
+          "display_z_m": 17.49354
+        },
+        {
+          "uv": [
+            20.69,
+            12.416666666666668
+          ],
+          "frozen_z_m": 17.49704,
+          "display_z_m": 17.485
+        },
+        {
+          "uv": [
+            20.69,
+            13.462500000000002
+          ],
+          "frozen_z_m": 17.47978,
+          "display_z_m": 17.48294
+        },
+        {
+          "uv": [
+            20.69,
+            14.508333333333333
+          ],
+          "frozen_z_m": 17.46468,
+          "display_z_m": 17.46478
+        },
+        {
+          "uv": [
+            20.69,
+            15.55416666666667
+          ],
+          "frozen_z_m": 17.45937,
+          "display_z_m": 17.45942
+        },
+        {
+          "uv": [
+            20.69,
+            16.6
+          ],
+          "frozen_z_m": 17.45895,
+          "display_z_m": 17.45852
+        }
+      ],
+      "东墙脚": [
+        {
+          "uv": [
+            41.08,
+            -3.0
+          ],
+          "frozen_z_m": 17.53727,
+          "display_z_m": 17.53727
+        },
+        {
+          "uv": [
+            41.08,
+            -2.3333333333333335
+          ],
+          "frozen_z_m": 17.52079,
+          "display_z_m": 17.52169
+        },
+        {
+          "uv": [
+            41.08,
+            -1.6666666666666667
+          ],
+          "frozen_z_m": 17.50932,
+          "display_z_m": 17.5097
+        },
+        {
+          "uv": [
+            41.08,
+            -1.0
+          ],
+          "frozen_z_m": 17.50395,
+          "display_z_m": 17.50395
+        },
+        {
+          "uv": [
+            41.08,
+            -0.3333333333333335
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            0.3333333333333335
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50258
+        },
+        {
+          "uv": [
+            41.08,
+            1.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50258
+        },
+        {
+          "uv": [
+            41.08,
+            1.666666666666667
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            2.333333333333333
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            3.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            3.666666666666667
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            4.333333333333333
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            5.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            5.666666666666666
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50258
+        },
+        {
+          "uv": [
+            41.08,
+            6.333333333333334
+          ],
+          "frozen_z_m": 17.50258,
+          "display_z_m": 17.50258
+        },
+        {
+          "uv": [
+            41.08,
+            7.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50258
+        },
+        {
+          "uv": [
+            41.08,
+            7.666666666666666
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            8.333333333333334
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            9.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            9.666666666666666
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            10.333333333333334
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            11.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            41.08,
+            11.666666666666666
+          ],
+          "frozen_z_m": 17.50079,
+          "display_z_m": 17.5008
+        },
+        {
+          "uv": [
+            41.08,
+            12.333333333333334
+          ],
+          "frozen_z_m": 17.4943,
+          "display_z_m": 17.4943
+        },
+        {
+          "uv": [
+            41.08,
+            13.0
+          ],
+          "frozen_z_m": 17.47955,
+          "display_z_m": 17.47904
+        }
+      ],
+      "西墙脚": [
+        {
+          "uv": [
+            0.3,
+            -3.0
+          ],
+          "frozen_z_m": 17.37807,
+          "display_z_m": 17.37813
+        },
+        {
+          "uv": [
+            0.3,
+            -2.3333333333333335
+          ],
+          "frozen_z_m": 17.44374,
+          "display_z_m": 17.4412
+        },
+        {
+          "uv": [
+            0.3,
+            -1.6666666666666667
+          ],
+          "frozen_z_m": 17.48428,
+          "display_z_m": 17.48249
+        },
+        {
+          "uv": [
+            0.3,
+            -1.0
+          ],
+          "frozen_z_m": 17.49863,
+          "display_z_m": 17.49863
+        },
+        {
+          "uv": [
+            0.3,
+            -0.3333333333333335
+          ],
+          "frozen_z_m": 17.50258,
+          "display_z_m": 17.50258
+        },
+        {
+          "uv": [
+            0.3,
+            0.3333333333333335
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            1.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            1.666666666666667
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            2.333333333333333
+          ],
+          "frozen_z_m": 17.50258,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            3.0
+          ],
+          "frozen_z_m": 17.50258,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            3.666666666666667
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            4.333333333333333
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            5.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            5.666666666666666
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            6.333333333333334
+          ],
+          "frozen_z_m": 17.50258,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            7.0
+          ],
+          "frozen_z_m": 17.50258,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            7.666666666666666
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            8.333333333333334
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            9.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50258
+        },
+        {
+          "uv": [
+            0.3,
+            9.666666666666666
+          ],
+          "frozen_z_m": 17.50258,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            10.333333333333334
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            11.0
+          ],
+          "frozen_z_m": 17.50259,
+          "display_z_m": 17.50259
+        },
+        {
+          "uv": [
+            0.3,
+            11.666666666666666
+          ],
+          "frozen_z_m": 17.50692,
+          "display_z_m": 17.50698
+        },
+        {
+          "uv": [
+            0.3,
+            12.333333333333334
+          ],
+          "frozen_z_m": 17.52394,
+          "display_z_m": 17.52294
+        },
+        {
+          "uv": [
+            0.3,
+            13.0
+          ],
+          "frozen_z_m": 17.5584,
+          "display_z_m": 17.55896
+        }
+      ]
+    }
+  },
+  "openings": [
+    {
+      "id": "507-N-MAIN-WALL-L1-W-WINDOW-01",
+      "wall_id": "507-N-MAIN-WALL-L1-W",
+      "level": "L1",
+      "span_m": 2.003,
+      "section_xyz": [
+        -58.92431379683036,
+        -1.1966153842546028,
+        19.0
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.933,
+      "curve_rise_m": 0.254
+    },
+    {
+      "id": "507-N-MAIN-WALL-L1-W-WINDOW-02",
+      "wall_id": "507-N-MAIN-WALL-L1-W",
+      "level": "L1",
+      "span_m": 2.0540000000000003,
+      "section_xyz": [
+        -55.762016036582175,
+        -1.7479525725878773,
+        19.0
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.933,
+      "curve_rise_m": 0.254
+    },
+    {
+      "id": "507-N-MAIN-WALL-L1-W-WINDOW-03",
+      "wall_id": "507-N-MAIN-WALL-L1-W",
+      "level": "L1",
+      "span_m": 2.003,
+      "section_xyz": [
+        -52.2450680602314,
+        -2.3611219689585266,
+        19.0
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.933,
+      "curve_rise_m": 0.254
+    },
+    {
+      "id": "507-N-MAIN-WALL-L1-W-WINDOW-04",
+      "wall_id": "507-N-MAIN-WALL-L1-W",
+      "level": "L1",
+      "span_m": 2.003,
+      "section_xyz": [
+        -48.787228453231045,
+        -2.963985997322945,
+        19.0
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.933,
+      "curve_rise_m": 0.254
+    },
+    {
+      "id": "507-N-MAIN-WALL-L1-E-WINDOW-01",
+      "wall_id": "507-N-MAIN-WALL-L1-E",
+      "level": "L1",
+      "span_m": 2.003,
+      "section_xyz": [
+        -33.704742873978795,
+        -5.593572400245815,
+        19.0
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.933,
+      "curve_rise_m": 0.254
+    },
+    {
+      "id": "507-N-MAIN-WALL-L1-E-WINDOW-02",
+      "wall_id": "507-N-MAIN-WALL-L1-E",
+      "level": "L1",
+      "span_m": 2.0540000000000003,
+      "section_xyz": [
+        -30.374971400571056,
+        -6.174108131263402,
+        19.0
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.933,
+      "curve_rise_m": 0.254
+    },
+    {
+      "id": "507-N-MAIN-WALL-L1-E-WINDOW-03",
+      "wall_id": "507-N-MAIN-WALL-L1-E",
+      "level": "L1",
+      "span_m": 2.003,
+      "section_xyz": [
+        -26.976240162921137,
+        -6.766666791621596,
+        19.0
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.933,
+      "curve_rise_m": 0.254
+    },
+    {
+      "id": "507-N-MAIN-WALL-L1-E-WINDOW-04",
+      "wall_id": "507-N-MAIN-WALL-L1-E",
+      "level": "L1",
+      "span_m": 2.003,
+      "section_xyz": [
+        -23.45929218657035,
+        -7.379836187992243,
+        19.0
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.933,
+      "curve_rise_m": 0.254
+    },
+    {
+      "id": "507-N-MAIN-WALL-L2-W-WINDOW-01",
+      "wall_id": "507-N-MAIN-WALL-L2-W",
+      "level": "L2",
+      "span_m": 1.936,
+      "section_xyz": [
+        -58.92431379683036,
+        -1.1966153842546028,
+        22.47
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.412,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L2-W-WINDOW-02",
+      "wall_id": "507-N-MAIN-WALL-L2-W",
+      "level": "L2",
+      "span_m": 1.9869999999999999,
+      "section_xyz": [
+        -55.762016036582175,
+        -1.7479525725878773,
+        22.47
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.412,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L2-W-WINDOW-03",
+      "wall_id": "507-N-MAIN-WALL-L2-W",
+      "level": "L2",
+      "span_m": 1.936,
+      "section_xyz": [
+        -52.2450680602314,
+        -2.3611219689585266,
+        22.47
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.412,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L2-W-WINDOW-04",
+      "wall_id": "507-N-MAIN-WALL-L2-W",
+      "level": "L2",
+      "span_m": 1.936,
+      "section_xyz": [
+        -48.787228453231045,
+        -2.963985997322945,
+        22.47
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.412,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L2-E-WINDOW-01",
+      "wall_id": "507-N-MAIN-WALL-L2-E",
+      "level": "L2",
+      "span_m": 1.936,
+      "section_xyz": [
+        -33.704742873978795,
+        -5.593572400245815,
+        22.47
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.412,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L2-E-WINDOW-02",
+      "wall_id": "507-N-MAIN-WALL-L2-E",
+      "level": "L2",
+      "span_m": 1.9869999999999999,
+      "section_xyz": [
+        -30.374971400571056,
+        -6.174108131263402,
+        22.47
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.412,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L2-E-WINDOW-03",
+      "wall_id": "507-N-MAIN-WALL-L2-E",
+      "level": "L2",
+      "span_m": 1.936,
+      "section_xyz": [
+        -26.976240162921137,
+        -6.766666791621596,
+        22.47
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.412,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L2-E-WINDOW-04",
+      "wall_id": "507-N-MAIN-WALL-L2-E",
+      "level": "L2",
+      "span_m": 1.936,
+      "section_xyz": [
+        -23.45929218657035,
+        -7.379836187992243,
+        22.47
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.412,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-W-WINDOW-01",
+      "wall_id": "507-N-MAIN-WALL-L3-W",
+      "level": "L3",
+      "span_m": 1.903,
+      "section_xyz": [
+        -58.92431379683036,
+        -1.1966153842546028,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-W-WINDOW-02",
+      "wall_id": "507-N-MAIN-WALL-L3-W",
+      "level": "L3",
+      "span_m": 1.954,
+      "section_xyz": [
+        -55.762016036582175,
+        -1.7479525725878773,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-W-WINDOW-03",
+      "wall_id": "507-N-MAIN-WALL-L3-W",
+      "level": "L3",
+      "span_m": 1.903,
+      "section_xyz": [
+        -52.2450680602314,
+        -2.3611219689585266,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-W-WINDOW-04",
+      "wall_id": "507-N-MAIN-WALL-L3-W",
+      "level": "L3",
+      "span_m": 1.903,
+      "section_xyz": [
+        -48.787228453231045,
+        -2.963985997322945,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-E-WINDOW-01",
+      "wall_id": "507-N-MAIN-WALL-L3-E",
+      "level": "L3",
+      "span_m": 1.903,
+      "section_xyz": [
+        -33.704742873978795,
+        -5.593572400245815,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-E-WINDOW-02",
+      "wall_id": "507-N-MAIN-WALL-L3-E",
+      "level": "L3",
+      "span_m": 1.954,
+      "section_xyz": [
+        -30.374971400571056,
+        -6.174108131263402,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-E-WINDOW-03",
+      "wall_id": "507-N-MAIN-WALL-L3-E",
+      "level": "L3",
+      "span_m": 1.903,
+      "section_xyz": [
+        -26.976240162921137,
+        -6.766666791621596,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-E-WINDOW-04",
+      "wall_id": "507-N-MAIN-WALL-L3-E",
+      "level": "L3",
+      "span_m": 1.903,
+      "section_xyz": [
+        -23.45929218657035,
+        -7.379836187992243,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-CENTER_ABOVE-WINDOW-01",
+      "wall_id": "507-N-MAIN-WALL-L3-CENTER_ABOVE",
+      "level": "L3",
+      "span_m": 1.903,
+      "section_xyz": [
+        -45.1028067637207,
+        -3.6063539363779107,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-CENTER_ABOVE-WINDOW-02",
+      "wall_id": "507-N-MAIN-WALL-L3-CENTER_ABOVE",
+      "level": "L3",
+      "span_m": 1.954,
+      "section_xyz": [
+        -41.34942530996818,
+        -4.260744804773479,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-MAIN-WALL-L3-CENTER_ABOVE-WINDOW-03",
+      "wall_id": "507-N-MAIN-WALL-L3-CENTER_ABOVE",
+      "level": "L3",
+      "span_m": 1.903,
+      "section_xyz": [
+        -37.379313168597406,
+        -4.95292202252522,
+        25.93
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 27.698999999999998,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-REVISED-PORCH-L1-WINDOW-1",
+      "wall_id": "507-N-PROJECTING-PORTAL-WALL-L1",
+      "level": "L1",
+      "span_m": 1.66,
+      "section_xyz": [
+        -44.7499832764687,
+        -2.1066674540378134,
+        19.01
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.876,
+      "curve_rise_m": 0.246
+    },
+    {
+      "id": "507-N-STONE-ARCH",
+      "wall_id": "507-N-PROJECTING-PORTAL-WALL-L1",
+      "level": "L1",
+      "span_m": 2.18,
+      "section_xyz": [
+        -41.08526437674183,
+        -2.7456002704240365,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.652,
+      "curve_rise_m": 0.278
+    },
+    {
+      "id": "507-N-REVISED-PORCH-L1-WINDOW-3",
+      "wall_id": "507-N-PROJECTING-PORTAL-WALL-L1",
+      "level": "L1",
+      "span_m": 1.654,
+      "section_xyz": [
+        -37.28262594853062,
+        -3.4085789454914597,
+        19.01
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.855,
+      "curve_rise_m": 0.238
+    },
+    {
+      "id": "507-N-REVISED-PORCH-L2-WINDOW-1",
+      "wall_id": "507-N-PROJECTING-PORTAL-WALL-L2",
+      "level": "L2",
+      "span_m": 1.42,
+      "section_xyz": [
+        -44.86820001516958,
+        -2.086056718025354,
+        22.471
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.062,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-REVISED-PORCH-L2-WINDOW-2",
+      "wall_id": "507-N-PROJECTING-PORTAL-WALL-L2",
+      "level": "L2",
+      "span_m": 0.588,
+      "section_xyz": [
+        -42.4940138462605,
+        -2.4999889996089024,
+        22.465
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.071,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-REVISED-PORCH-L2-WINDOW-3",
+      "wall_id": "507-N-PROJECTING-PORTAL-WALL-L2",
+      "level": "L2",
+      "span_m": 1.3,
+      "section_xyz": [
+        -41.08526437674183,
+        -2.7456002704240365,
+        22.46
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.324,
+      "curve_rise_m": 0.151
+    },
+    {
+      "id": "507-N-REVISED-PORCH-L2-WINDOW-4",
+      "wall_id": "507-N-PROJECTING-PORTAL-WALL-L2",
+      "level": "L2",
+      "span_m": 0.617,
+      "section_xyz": [
+        -39.66272295437474,
+        -2.993616127107291,
+        22.465
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.093,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-REVISED-PORCH-L2-WINDOW-5",
+      "wall_id": "507-N-PROJECTING-PORTAL-WALL-L2",
+      "level": "L2",
+      "span_m": 1.459,
+      "section_xyz": [
+        -37.213666184288456,
+        -3.4206018748320624,
+        22.471
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 24.062,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-N-DEEP-TIMBER-PORTAL",
+      "wall_id": "507-N-DEEP-DOOR-REVEAL",
+      "level": "L1",
+      "span_m": 1.175,
+      "section_xyz": [
+        -41.17474932226259,
+        -3.2588579442836334,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": 1,
+      "top_z_m": 20.192,
+      "curve_rise_m": 0.0
+    },
+    {
+      "id": "507-E-END-WALL-L1-WINDOW-01",
+      "wall_id": "507-E-END-WALL-L1",
+      "level": "L1",
+      "span_m": 1.37,
+      "section_xyz": [
+        -22.213652981859628,
+        -12.694764828179032,
+        19.080000000000002
+      ],
+      "face_axis": "v",
+      "out_sign": 1,
+      "top_z_m": 20.69,
+      "curve_rise_m": 0.23
+    },
+    {
+      "id": "507-E-END-WALL-L1-WINDOW-02",
+      "wall_id": "507-E-END-WALL-L1",
+      "level": "L1",
+      "span_m": 1.51,
+      "section_xyz": [
+        -21.64514018018264,
+        -9.433953119013458,
+        19.080000000000002
+      ],
+      "face_axis": "v",
+      "out_sign": 1,
+      "top_z_m": 20.69,
+      "curve_rise_m": 0.23
+    },
+    {
+      "id": "507-E-END-WALL-L1-WINDOW-03",
+      "wall_id": "507-E-END-WALL-L1",
+      "level": "L1",
+      "span_m": 0.68,
+      "section_xyz": [
+        -22.67739454213995,
+        -15.35464144894853,
+        19.2
+      ],
+      "face_axis": "v",
+      "out_sign": 1,
+      "top_z_m": 20.55,
+      "curve_rise_m": 0.16
+    },
+    {
+      "id": "507-E-END-WALL-L2-WINDOW-01",
+      "wall_id": "507-E-END-WALL-L2",
+      "level": "L2",
+      "span_m": 1.37,
+      "section_xyz": [
+        -22.213652981859628,
+        -12.694764828179032,
+        22.580000000000002
+      ],
+      "face_axis": "v",
+      "out_sign": 1,
+      "top_z_m": 24.19,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-E-END-WALL-L2-WINDOW-02",
+      "wall_id": "507-E-END-WALL-L2",
+      "level": "L2",
+      "span_m": 1.51,
+      "section_xyz": [
+        -21.64514018018264,
+        -9.433953119013458,
+        22.580000000000002
+      ],
+      "face_axis": "v",
+      "out_sign": 1,
+      "top_z_m": 24.19,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-E-END-WALL-L2-WINDOW-03",
+      "wall_id": "507-E-END-WALL-L2",
+      "level": "L2",
+      "span_m": 0.68,
+      "section_xyz": [
+        -22.67739454213995,
+        -15.35464144894853,
+        22.7
+      ],
+      "face_axis": "v",
+      "out_sign": 1,
+      "top_z_m": 24.05,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-E-END-WALL-L3-WINDOW-01",
+      "wall_id": "507-E-END-WALL-L3",
+      "level": "L3",
+      "span_m": 1.37,
+      "section_xyz": [
+        -22.213652981859628,
+        -12.694764828179032,
+        25.98
+      ],
+      "face_axis": "v",
+      "out_sign": 1,
+      "top_z_m": 27.59,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-E-END-WALL-L3-WINDOW-02",
+      "wall_id": "507-E-END-WALL-L3",
+      "level": "L3",
+      "span_m": 1.51,
+      "section_xyz": [
+        -21.64514018018264,
+        -9.433953119013458,
+        25.98
+      ],
+      "face_axis": "v",
+      "out_sign": 1,
+      "top_z_m": 27.59,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-E-END-WALL-L3-WINDOW-03",
+      "wall_id": "507-E-END-WALL-L3",
+      "level": "L3",
+      "span_m": 0.68,
+      "section_xyz": [
+        -22.67739454213995,
+        -15.35464144894853,
+        26.099999999999998
+      ],
+      "face_axis": "v",
+      "out_sign": 1,
+      "top_z_m": 27.45,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-W-END-WALL-L1-WINDOW-01",
+      "wall_id": "507-W-END-WALL-L1",
+      "level": "L1",
+      "span_m": 1.37,
+      "section_xyz": [
+        -61.77565192748327,
+        -4.975029664430767,
+        19.080000000000002
+      ],
+      "face_axis": "v",
+      "out_sign": -1,
+      "top_z_m": 20.69,
+      "curve_rise_m": 0.23
+    },
+    {
+      "id": "507-W-END-WALL-L1-WINDOW-02",
+      "wall_id": "507-W-END-WALL-L1",
+      "level": "L1",
+      "span_m": 1.51,
+      "section_xyz": [
+        -61.32221573520918,
+        -2.3742614130117,
+        19.080000000000002
+      ],
+      "face_axis": "v",
+      "out_sign": -1,
+      "top_z_m": 20.69,
+      "curve_rise_m": 0.23
+    },
+    {
+      "id": "507-W-END-WALL-L1-WINDOW-03",
+      "wall_id": "507-W-END-WALL-L1",
+      "level": "L1",
+      "span_m": 0.68,
+      "section_xyz": [
+        -62.50905061725993,
+        -9.181575283203275,
+        19.2
+      ],
+      "face_axis": "v",
+      "out_sign": -1,
+      "top_z_m": 20.55,
+      "curve_rise_m": 0.16
+    },
+    {
+      "id": "507-W-END-WALL-L2-WINDOW-01",
+      "wall_id": "507-W-END-WALL-L2",
+      "level": "L2",
+      "span_m": 1.37,
+      "section_xyz": [
+        -61.77565192748327,
+        -4.975029664430767,
+        22.580000000000002
+      ],
+      "face_axis": "v",
+      "out_sign": -1,
+      "top_z_m": 24.19,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-W-END-WALL-L2-WINDOW-02",
+      "wall_id": "507-W-END-WALL-L2",
+      "level": "L2",
+      "span_m": 1.51,
+      "section_xyz": [
+        -61.32221573520918,
+        -2.3742614130117,
+        22.580000000000002
+      ],
+      "face_axis": "v",
+      "out_sign": -1,
+      "top_z_m": 24.19,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-W-END-WALL-L2-WINDOW-03",
+      "wall_id": "507-W-END-WALL-L2",
+      "level": "L2",
+      "span_m": 0.68,
+      "section_xyz": [
+        -62.50905061725993,
+        -9.181575283203275,
+        22.7
+      ],
+      "face_axis": "v",
+      "out_sign": -1,
+      "top_z_m": 24.05,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-W-END-WALL-L3-WINDOW-01",
+      "wall_id": "507-W-END-WALL-L3",
+      "level": "L3",
+      "span_m": 1.37,
+      "section_xyz": [
+        -61.77565192748327,
+        -4.975029664430767,
+        25.98
+      ],
+      "face_axis": "v",
+      "out_sign": -1,
+      "top_z_m": 27.59,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-W-END-WALL-L3-WINDOW-02",
+      "wall_id": "507-W-END-WALL-L3",
+      "level": "L3",
+      "span_m": 1.51,
+      "section_xyz": [
+        -61.32221573520918,
+        -2.3742614130117,
+        25.98
+      ],
+      "face_axis": "v",
+      "out_sign": -1,
+      "top_z_m": 27.59,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-W-END-WALL-L3-WINDOW-03",
+      "wall_id": "507-W-END-WALL-L3",
+      "level": "L3",
+      "span_m": 0.68,
+      "section_xyz": [
+        -62.50905061725993,
+        -9.181575283203275,
+        26.099999999999998
+      ],
+      "face_axis": "v",
+      "out_sign": -1,
+      "top_z_m": 27.45,
+      "curve_rise_m": 0
+    },
+    {
+      "id": "507-S-INNER-ARCHED-DOUBLE-DOOR",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 2.48,
+      "section_xyz": [
+        -42.381962535572235,
+        -11.05638679439202,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.72,
+      "curve_rise_m": 0.24
+    },
+    {
+      "id": "507-L1-GALLERY-02",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 0.99,
+      "section_xyz": [
+        -60.34105542321223,
+        -7.925272481832653,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.34,
+      "curve_rise_m": 0.135
+    },
+    {
+      "id": "507-L1-GALLERY-03",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 0.99,
+      "section_xyz": [
+        -56.24287514824886,
+        -8.639777996931226,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.34,
+      "curve_rise_m": 0.135
+    },
+    {
+      "id": "507-L1-GALLERY-04",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 1.4149999999999996,
+      "section_xyz": [
+        -57.703344440949145,
+        -8.38514952911064,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L1-GALLERY-05",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 0.99,
+      "section_xyz": [
+        -52.154546268177214,
+        -9.352565950695425,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.34,
+      "curve_rise_m": 0.135
+    },
+    {
+      "id": "507-L1-GALLERY-06",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 1.4749999999999992,
+      "section_xyz": [
+        -53.64456974555272,
+        -9.092784798871726,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L1-GALLERY-07",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 0.99,
+      "section_xyz": [
+        -47.85933809537906,
+        -10.10142269248143,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.34,
+      "curve_rise_m": 0.135
+    },
+    {
+      "id": "507-L1-GALLERY-08",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 1.55,
+      "section_xyz": [
+        -49.386304303598585,
+        -9.835200685653836,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L1-GALLERY-09",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 0.7949999999999977,
+      "section_xyz": [
+        -46.704262044322675,
+        -10.302806758936494,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L1-GALLERY-10",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 1.56,
+      "section_xyz": [
+        -35.62390563983935,
+        -12.234633869770915,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.34,
+      "curve_rise_m": 0.135
+    },
+    {
+      "id": "507-L1-GALLERY-11",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 1.55,
+      "section_xyz": [
+        -37.431636602473446,
+        -11.919461364913731,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L1-GALLERY-12",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 1.55,
+      "section_xyz": [
+        -33.81617467720527,
+        -12.549806374628098,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L1-GALLERY-13",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 0.99,
+      "section_xyz": [
+        -29.466783832502554,
+        -13.308109703753145,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.34,
+      "curve_rise_m": 0.135
+    },
+    {
+      "id": "507-L1-GALLERY-14",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 0.9249999999999985,
+      "section_xyz": [
+        -30.68589395035524,
+        -13.095561488624663,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L1-GALLERY-15",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 0.9750000000000028,
+      "section_xyz": [
+        -28.223045227420517,
+        -13.524951822217554,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L1-GALLERY-16",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 0.99,
+      "section_xyz": [
+        -24.78737125892658,
+        -14.123951337579639,
+        18.48
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.34,
+      "curve_rise_m": 0.135
+    },
+    {
+      "id": "507-L1-GALLERY-17",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 1.55,
+      "section_xyz": [
+        -26.314337467146107,
+        -13.857729330752045,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L1-GALLERY-18",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L1",
+      "level": "L1",
+      "span_m": 1.2150000000000047,
+      "section_xyz": [
+        -23.425415915143677,
+        -14.361404192056506,
+        19.36
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 20.42,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-01",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.88,
+      "section_xyz": [
+        -41.987906739902684,
+        -11.125089247766882,
+        21.98
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 24.22,
+      "curve_rise_m": 0.24
+    },
+    {
+      "id": "507-L2-GALLERY-02",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.99,
+      "section_xyz": [
+        -60.34105542321223,
+        -7.925272481832653,
+        21.98
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.84,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L2-GALLERY-03",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.99,
+      "section_xyz": [
+        -56.26257793803234,
+        -8.636342874262482,
+        21.98
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.84,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L2-GALLERY-04",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.3949999999999991,
+      "section_xyz": [
+        -57.713195835840885,
+        -8.38343196777627,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-05",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.99,
+      "section_xyz": [
+        -52.33187137622852,
+        -9.321649846676737,
+        21.98
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.84,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L2-GALLERY-06",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.3649999999999998,
+      "section_xyz": [
+        -53.76771218169946,
+        -9.071315282192081,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-07",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.8849999999999993,
+      "section_xyz": [
+        -51.13246404815931,
+        -9.530762939136475,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-08",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.99,
+      "section_xyz": [
+        -47.85933809537906,
+        -10.10142269248143,
+        21.98
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.84,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L2-GALLERY-09",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.55,
+      "section_xyz": [
+        -49.386304303598585,
+        -9.835200685653836,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-10",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.7949999999999977,
+      "section_xyz": [
+        -46.704262044322675,
+        -10.302806758936494,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-11",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.99,
+      "section_xyz": [
+        -37.3577511407854,
+        -11.93234307492152,
+        21.98
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.84,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L2-GALLERY-12",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.1149999999999998,
+      "section_xyz": [
+        -38.670449510109606,
+        -11.703478027116509,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-13",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.1349999999999993,
+      "section_xyz": [
+        -36.035201376569454,
+        -12.162925684060902,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-14",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.99,
+      "section_xyz": [
+        -33.26942226071376,
+        -12.64513102868572,
+        21.98
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.84,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L2-GALLERY-15",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.0650000000000026,
+      "section_xyz": [
+        -34.55749214280862,
+        -12.420559884216637,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-16",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.2349999999999972,
+      "section_xyz": [
+        -31.89761552203912,
+        -12.88430144449696,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-17",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.99,
+      "section_xyz": [
+        -29.151539195966908,
+        -13.363071666453033,
+        21.98
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.84,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L2-GALLERY-18",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.9949999999999988,
+      "section_xyz": [
+        -30.405129195940685,
+        -13.144511986654253,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-19",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.255000000000004,
+      "section_xyz": [
+        -27.769881062400525,
+        -13.603959643598644,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-20",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 0.99,
+      "section_xyz": [
+        -24.77751986403484,
+        -14.12566889891401,
+        21.98
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.84,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L2-GALLERY-21",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.2350000000000008,
+      "section_xyz": [
+        -26.149326602709476,
+        -13.886498483102772,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L2-GALLERY-22",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L2",
+      "level": "L2",
+      "span_m": 1.2049999999999996,
+      "section_xyz": [
+        -23.420490217697807,
+        -14.362262972723693,
+        22.86
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 23.92,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-01",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.88,
+      "section_xyz": [
+        -41.987906739902684,
+        -11.125089247766882,
+        25.38
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.619999999999997,
+      "curve_rise_m": 0.24
+    },
+    {
+      "id": "507-L3-GALLERY-02",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 0.99,
+      "section_xyz": [
+        -60.34105542321223,
+        -7.925272481832653,
+        25.38
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.24,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L3-GALLERY-03",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 0.99,
+      "section_xyz": [
+        -56.19361817379016,
+        -8.648365803603083,
+        25.38
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.24,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L3-GALLERY-04",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.4949999999999997,
+      "section_xyz": [
+        -57.693493046057405,
+        -8.386867090445012,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-05",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.55,
+      "section_xyz": [
+        -54.66665196557064,
+        -8.914587810430676,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-06",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 0.99,
+      "section_xyz": [
+        -48.401164814424696,
+        -10.006956819090993,
+        25.38
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.24,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L3-GALLERY-07",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.55,
+      "section_xyz": [
+        -49.92813102264422,
+        -9.7407348122634,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-08",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.3449999999999984,
+      "section_xyz": [
+        -46.9751754038455,
+        -10.255573822241276,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-09",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 0.99,
+      "section_xyz": [
+        -37.3577511407854,
+        -11.93234307492152,
+        25.38
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.24,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L3-GALLERY-10",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.1149999999999998,
+      "section_xyz": [
+        -38.670449510109606,
+        -11.703478027116509,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-11",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.55,
+      "section_xyz": [
+        -35.83078493256588,
+        -12.198565081749111,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-12",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 0.99,
+      "section_xyz": [
+        -31.64394210357685,
+        -12.928528648857027,
+        25.38
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.24,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L3-GALLERY-13",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.4150000000000005,
+      "section_xyz": [
+        -33.104411396277136,
+        -12.673900181036442,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-14",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.55,
+      "section_xyz": [
+        -30.116975895357317,
+        -13.19475065568462,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-15",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 0.99,
+      "section_xyz": [
+        -24.77751986403484,
+        -14.12566889891401,
+        25.38
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.24,
+      "curve_rise_m": 0.089
+    },
+    {
+      "id": "507-L3-GALLERY-16",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.55,
+      "section_xyz": [
+        -26.30448607225436,
+        -13.85944689208642,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    },
+    {
+      "id": "507-L3-GALLERY-17",
+      "wall_id": "507-S-RECESSED-INTERIOR-WALL-L3",
+      "level": "L3",
+      "span_m": 1.2049999999999996,
+      "section_xyz": [
+        -23.420490217697807,
+        -14.362262972723693,
+        26.259999999999998
+      ],
+      "face_axis": "u",
+      "out_sign": -1,
+      "top_z_m": 27.32,
+      "curve_rise_m": 0.12
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "507-L1-STRUCTURAL-SLAB",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -62.368774375137875,
+        -7.6783296159841115,
+        17.713
+      ]
+    },
+    {
+      "component_id": "507-L2-SOUTH-GALLERY-DECK",
+      "vertex_index": 5,
+      "expected_xyz": [
+        -22.888949579638428,
+        -17.266720004174857,
+        21.46
+      ]
+    },
+    {
+      "component_id": "507-N-PROJECTING-PORTAL-WALL-L1",
+      "vertex_index": 3,
+      "expected_xyz": [
+        -47.29861173499841,
+        -1.9363945371843876,
+        17.96
+      ]
+    },
+    {
+      "component_id": "507-ROOF-DECK-SOUTH",
+      "vertex_index": 6,
+      "expected_xyz": [
+        -24.386014210921708,
+        -12.113003191445024,
+        30.653
+      ]
+    },
+    {
+      "component_id": "507-S-FULL-HEIGHT-BRICK-PIER-2",
+      "vertex_index": 6,
+      "expected_xyz": [
+        -40.59012440019566,
+        -13.611110444072633,
+        27.930000000000003
+      ]
+    }
+  ]
+}

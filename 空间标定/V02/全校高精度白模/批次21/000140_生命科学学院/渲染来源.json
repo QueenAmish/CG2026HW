@@ -1,0 +1,538 @@
+{
+  "blend_sha256": "a7f00efd965c7c9578e5a57958fbf8e84c75d554ab0d2bcf8de7f94a62ab06d2",
+  "blender": "5.2.3 LTS",
+  "renders": {
+    "north": {
+      "camera_uvz_m": [
+        47.3,
+        68,
+        33.5
+      ],
+      "target_uvz_m": [
+        47.3,
+        0,
+        23.4
+      ],
+      "canvas": [
+        1640,
+        790
+      ],
+      "projection": "ORTHO",
+      "cut": "open",
+      "sha256": "05cc50413d8bda1ba4a92083ced6c7751dda76ee26924d8b748afa1dfd5db8da"
+    },
+    "south": {
+      "camera_uvz_m": [
+        47.3,
+        -67,
+        32.5
+      ],
+      "target_uvz_m": [
+        47.3,
+        0,
+        23.4
+      ],
+      "canvas": [
+        1640,
+        790
+      ],
+      "projection": "ORTHO",
+      "cut": "open",
+      "sha256": "d2ad9e602d9a71c08d1db41246d52ced43d7309551e4303cd7de515279b8a7a2"
+    },
+    "east": {
+      "camera_uvz_m": [
+        130,
+        -0.1,
+        24.4
+      ],
+      "target_uvz_m": [
+        68,
+        -0.1,
+        24.4
+      ],
+      "canvas": [
+        1130,
+        900
+      ],
+      "projection": "ORTHO",
+      "cut": "open",
+      "sha256": "55b32d6ad4b598a92c31cbe383ff90da2142d8861e185a20ada8def2f153a435"
+    },
+    "west": {
+      "camera_uvz_m": [
+        -35,
+        -0.1,
+        24.4
+      ],
+      "target_uvz_m": [
+        21,
+        -0.1,
+        24.4
+      ],
+      "canvas": [
+        1130,
+        900
+      ],
+      "projection": "ORTHO",
+      "cut": "open",
+      "sha256": "985bf9c3a6aa3965526efa03920bd666be4d5c61505fe893981cf2c9dbc61fd3"
+    },
+    "exterior": {
+      "camera_uvz_m": [
+        106,
+        83,
+        64
+      ],
+      "target_uvz_m": [
+        46.9,
+        -0.1,
+        21.1
+      ],
+      "canvas": [
+        1600,
+        970
+      ],
+      "projection": "ORTHO",
+      "cut": "open",
+      "sha256": "3796b8e028ef4022eb1c2f29ecc77110ee0af6cfabfb48c97753706a3b1f67bd"
+    },
+    "roof": {
+      "camera_uvz_m": [
+        47.3,
+        0,
+        105
+      ],
+      "target_uvz_m": [
+        47.3,
+        0,
+        25.1
+      ],
+      "canvas": [
+        1450,
+        780
+      ],
+      "projection": "ORTHO",
+      "cut": "plan_roof",
+      "sha256": "46e47f360970a4a1d2a55366d5ef83b414d50391007c4fb192e96a7a9ad093b5"
+    },
+    "wall_site": {
+      "camera_uvz_m": [
+        54.8,
+        34.7,
+        22.0
+      ],
+      "target_uvz_m": [
+        47.3,
+        9.7,
+        20.6
+      ],
+      "canvas": [
+        1300,
+        850
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "104dec483bca8d98200e82a4e051b32f03df0badf0be5438a596a2e94dcbf189"
+    },
+    "north_reference": {
+      "camera_uvz_m": [
+        47.35,
+        39.5,
+        17.12
+      ],
+      "target_uvz_m": [
+        47.35,
+        8.36,
+        24.03
+      ],
+      "canvas": [
+        900,
+        1200
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "8f8232522bf31c6c3f7d71ba82ebe93c9bb222a354c39f915ec35449da4cb442"
+    },
+    "west_stair": {
+      "camera_uvz_m": [
+        6.19,
+        0.84,
+        17.59
+      ],
+      "target_uvz_m": [
+        1.65,
+        0.48,
+        18.580000000000002
+      ],
+      "canvas": [
+        1270,
+        850
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "564cfc297effeebb4bd58481aa4f2cba67d64bb8154e19bba267f7da739515f1"
+    },
+    "north_entry": {
+      "camera_uvz_m": [
+        47.1,
+        25.8,
+        18.3
+      ],
+      "target_uvz_m": [
+        47.4,
+        8.1,
+        19.03
+      ],
+      "canvas": [
+        1300,
+        900
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "16d5b209bbaa2d927e6c7a14eb7c82426d51f76b05158390e4a977476faeeb33"
+    },
+    "north_brackets": {
+      "camera_uvz_m": [
+        58.3,
+        15.6,
+        29.6
+      ],
+      "target_uvz_m": [
+        52.0,
+        8.32,
+        30.9
+      ],
+      "canvas": [
+        1150,
+        880
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "a8265478dce1e5589a1ff77f5083e10a7d98271875dd37ff8545ac6a6780964c"
+    },
+    "south_entry": {
+      "camera_uvz_m": [
+        57.8,
+        -27.8,
+        20.0
+      ],
+      "target_uvz_m": [
+        47.3,
+        -8.7,
+        20.3
+      ],
+      "canvas": [
+        1320,
+        840
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "d72febeec8f0fdce35d999954f6015af6757c5419ef708f97d3436ed411ec12b"
+    },
+    "east_corner": {
+      "camera_uvz_m": [
+        111,
+        18,
+        25.5
+      ],
+      "target_uvz_m": [
+        86.9,
+        2,
+        23.75
+      ],
+      "canvas": [
+        1320,
+        840
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "4094fa3520f7697d72d03733bb0c93dfa7cc6ba2fb86ddce720c135ee0df8948"
+    },
+    "west_corner": {
+      "camera_uvz_m": [
+        -15,
+        -22,
+        26.5
+      ],
+      "target_uvz_m": [
+        7.8,
+        -0.4,
+        22.7
+      ],
+      "canvas": [
+        1320,
+        840
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "4ecba11bbfaaf65a17ee99c5f92883150f871474db96b99a415a91654a5c8374"
+    },
+    "section": {
+      "camera_uvz_m": [
+        47.8,
+        -48,
+        44
+      ],
+      "target_uvz_m": [
+        47.2,
+        0,
+        22.3
+      ],
+      "canvas": [
+        1640,
+        870
+      ],
+      "projection": "ORTHO",
+      "cut": "section",
+      "sha256": "44e960fc305829de0dfb11ff317816a621897db0719231553ef8f58aac60848b"
+    },
+    "interior": {
+      "camera_uvz_m": [
+        8.45,
+        -2.53,
+        17.52
+      ],
+      "target_uvz_m": [
+        21.1,
+        -2.22,
+        17.6
+      ],
+      "canvas": [
+        1380,
+        835
+      ],
+      "projection": "PERSP",
+      "cut": "hall",
+      "sha256": "8313ed92fc71a7703022687943171d33a9c62b9709034a63f1537306158e6cb8"
+    },
+    "hall_stage": {
+      "camera_uvz_m": [
+        24.88,
+        -2.64,
+        18.2
+      ],
+      "target_uvz_m": [
+        8.05,
+        -2.22,
+        17.400000000000002
+      ],
+      "canvas": [
+        1380,
+        835
+      ],
+      "projection": "PERSP",
+      "cut": "hall",
+      "sha256": "b796866e8541ebaf24b9cb582d04c6135f2768e568a42b342519fe275f3e92fe"
+    },
+    "room_417": {
+      "camera_uvz_m": [
+        40.85,
+        3.12,
+        29.04
+      ],
+      "target_uvz_m": [
+        30.13,
+        5.04,
+        28.95
+      ],
+      "canvas": [
+        1270,
+        840
+      ],
+      "projection": "PERSP",
+      "cut": "417",
+      "sha256": "f6d2ac94333be32c7684bee2cfa078b06694ddd0806afc374f91101ba41414e4"
+    },
+    "darwin_signature": {
+      "camera_uvz_m": [
+        47.29,
+        26.08,
+        16.45
+      ],
+      "target_uvz_m": [
+        47.31,
+        24.43,
+        16.32
+      ],
+      "canvas": [
+        1280,
+        900
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "92a19894352c645e87d3e921d5303da26689d979e49c17d794ae3f89e039751e"
+    },
+    "darwin_front": {
+      "camera_uvz_m": [
+        47.06,
+        28.98,
+        17.51
+      ],
+      "target_uvz_m": [
+        47.35,
+        24.1,
+        16.6
+      ],
+      "canvas": [
+        1050,
+        1050
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "9e9846d6721bf42537aa363c7e9424e5bda43f1803b32acf3626d4406b9351be"
+    },
+    "darwin_three_quarter": {
+      "camera_uvz_m": [
+        50.27,
+        28.68,
+        17.35
+      ],
+      "target_uvz_m": [
+        47.35,
+        24.1,
+        16.6
+      ],
+      "canvas": [
+        1050,
+        1050
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "df0ef992299fe86fcb97dd8f9a42f4222c91ca8c36584a5693cc32c53743a691"
+    },
+    "darwin_east": {
+      "camera_uvz_m": [
+        52.24,
+        24.33,
+        17.27
+      ],
+      "target_uvz_m": [
+        47.35,
+        24.1,
+        16.62
+      ],
+      "canvas": [
+        1050,
+        1050
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "b51161a89fed467bea76ab73ad705e6823e4abf7cbcf50ed5976a3183cbd28aa"
+    },
+    "darwin_west": {
+      "camera_uvz_m": [
+        42.54,
+        24.02,
+        17.3
+      ],
+      "target_uvz_m": [
+        47.35,
+        24.1,
+        16.62
+      ],
+      "canvas": [
+        1050,
+        1050
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "d35caba6940e1af8aa5170f4e24fc832ae203b19c5bc5a866bb693be93681e81"
+    },
+    "darwin_back": {
+      "camera_uvz_m": [
+        46.54,
+        19.25,
+        17.92
+      ],
+      "target_uvz_m": [
+        47.35,
+        24.1,
+        16.67
+      ],
+      "canvas": [
+        1050,
+        1050
+      ],
+      "projection": "PERSP",
+      "cut": "open",
+      "sha256": "0dff400cad48701562a54b8a96993bd7191a4dc6d7920c70928ebe9eb52ec677"
+    },
+    "floor_L1": {
+      "camera_uvz_m": [
+        47.3,
+        0,
+        83
+      ],
+      "target_uvz_m": [
+        47.3,
+        0,
+        15.8
+      ],
+      "canvas": [
+        1600,
+        735
+      ],
+      "projection": "ORTHO",
+      "cut": "L1",
+      "sha256": "933211c7eb839dd3892d5ecb21ae3f3ac9fcd4cb7be11726c5bde88c2e651d20"
+    },
+    "floor_L2": {
+      "camera_uvz_m": [
+        47.3,
+        0,
+        83
+      ],
+      "target_uvz_m": [
+        47.3,
+        0,
+        19.82
+      ],
+      "canvas": [
+        1600,
+        735
+      ],
+      "projection": "ORTHO",
+      "cut": "L2",
+      "sha256": "793e89fe71f008f1fc0d96d0615e9ea3515fd67b1683a942a6573d114ba91f15"
+    },
+    "floor_L3": {
+      "camera_uvz_m": [
+        47.3,
+        0,
+        83
+      ],
+      "target_uvz_m": [
+        47.3,
+        0,
+        23.68
+      ],
+      "canvas": [
+        1600,
+        735
+      ],
+      "projection": "ORTHO",
+      "cut": "L3",
+      "sha256": "24a68c2f3736083f33f47d871fe02d88f98948f5fa27e5e6c35381fd421ad272"
+    },
+    "floor_L4": {
+      "camera_uvz_m": [
+        47.3,
+        0,
+        83
+      ],
+      "target_uvz_m": [
+        47.3,
+        0,
+        27.45
+      ],
+      "canvas": [
+        1600,
+        735
+      ],
+      "projection": "ORTHO",
+      "cut": "L4",
+      "sha256": "c0641bac622d4a3d73fc92f3ea6aadee3c6e2b9069b4f667298a159a1ca5aab0"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000140",
+  "component_id": "DARWIN.BUST.TRIPO",
+  "generation_tool": "Tripo",
+  "model": "H3.5 高精度",
+  "task_id": "70b46d01-9f27-4a5a-81ee-7ddae42a7eea",
+  "generation_mode": "同物正面、背面蒙版，项目私密",
+  "input_masks": [
+    {
+      "filename": "front.png",
+      "sha256": "87e9c500bce0378cd5b45b47a02afffd3f94ce0ee503d4dddc08e6d877218ef8",
+      "bytes": 335551,
+      "source_id": "S415-DARWIN-FRONT",
+      "source_url": "https://lifesciences.sysu.edu.cn/sites/default/files/inline-images/01_22.jpg",
+      "scope": "workstation_evidence_only"
+    },
+    {
+      "filename": "rear.png",
+      "sha256": "3735024306d84edbda94070bf2bf5317e19fa3605d3167d467baf8d62813a65a",
+      "bytes": 492374,
+      "source_id": "S415-DARWIN",
+      "source_url": "https://lifesciences.sysu.edu.cn/sites/default/files/inline-images/301_4.png",
+      "scope": "workstation_evidence_only"
+    }
+  ],
+  "original_glb_filename": "SYSU-415-Darwin-H35-front-back.glb",
+  "original_glb_sha256": "0b0f4fc4cee995e4730b7d563a20a64ceab711b34ed4b19763347f8ab8934cc8",
+  "raw_vertices": 96535,
+  "raw_triangles": 193154,
+  "curated_geometry_artifact": "darwin_tripo_mesh.json.gz",
+  "curated_artifact_sha256": "c2c2bca6f15d92e716abcee3701603fdf411a9039b2078aeaba7818ceae5427a",
+  "curated_vertices": 96535,
+  "curated_triangles": 193154,
+  "curated_boundary_or_nonmanifold_edges": 0,
+  "curated_min_area_m2": 2.1340590927544566e-10,
+  "pose_direction": "original +X face toward local +v, upright, no mirror",
+  "size_status": "photo_estimated",
+  "bbox_415_uvw_m": {
+    "min": [
+      46.8063024,
+      23.6649783,
+      16.4527539
+    ],
+    "max": [
+      47.8928908,
+      24.5092281,
+      17.882
+    ],
+    "size": [
+      1.0865884,
+      0.8442498,
+      1.4292461
+    ]
+  },
+  "geometry_adjustments": {
+    "western_sheet_max_normalized_u_shift": 0.06670552962406195,
+    "eastern_sheet_max_normalized_u_shift": 0.03843084099018574,
+    "bottom_sheet_max_normalized_v_shift": 0.061562024918918885,
+    "regional_fairing_iterations": 144,
+    "regional_fairing_displacement_normalized_max": 0.024958204990395538,
+    "regional_fairing_unchanged_vertex_count": 41104,
+    "protected_forehead_eyes_nose_beard_vertices": 6081,
+    "overall_xy_scale": 1.239337542119225,
+    "head_vertical_scale": 1.239337542119225,
+    "raw_top_head_m": 17.882,
+    "local_seat_shift_m": [
+      -0.14996583697239518,
+      0.19450460198875014
+    ],
+    "planned_center_415_uv_m": [
+      47.3602,
+      24.1
+    ],
+    "target_width_m": 1.065,
+    "underbody_clearance_target_m": -0.014,
+    "lower_seat_profile_415_m": [
+      [
+        46.86,
+        16.787
+      ],
+      [
+        47.24,
+        16.787
+      ],
+      [
+        47.46,
+        16.767
+      ],
+      [
+        47.58,
+        16.697
+      ],
+      [
+        47.660000000000004,
+        16.607
+      ],
+      [
+        47.75,
+        16.487
+      ],
+      [
+        47.870000000000005,
+        16.457
+      ]
+    ],
+    "occluded_edge_resection_m": {
+      "rear_max_shift_m": 0.018984700000000743,
+      "front_max_shift_m": 0.017950885240187453,
+      "hidden_lower_surface_lift_m": 0.02941026068856508
+    },
+    "final_seat_reference_point_count": 206,
+    "final_seat_vertical_touch_up_m": [
+      -0.1046514120409423,
+      0.03404926587948719
+    ],
+    "closed_triangles_retained": 193154
+  },
+  "material_postprocess": "one neutral material on final import; Tripo textures removed",
+  "seat_check_before_whole_build": {
+    "count": 241,
+    "within_30mm": 186,
+    "positive_gap_under_30mm": 22,
+    "overlap_contacts": 177,
+    "above_30mm": 42,
+    "below_45mm": 0,
+    "min_signed_z": -0.0443535,
+    "max_signed_z": 0.5478497
+  },
+  "registered_bearing_samples": [
+    {
+      "uv": [
+        47.009,
+        23.915
+      ],
+      "stone_z": 16.7870007,
+      "bust_low_z": 16.7746563,
+      "signed_z": -0.0123444
+    },
+    {
+      "uv": [
+        47.224,
+        24.3
+      ],
+      "stone_z": 16.7870007,
+      "bust_low_z": 16.7808685,
+      "signed_z": -0.0061321
+    },
+    {
+      "uv": [
+        47.353,
+        24.025
+      ],
+      "stone_z": 16.7767277,
+      "bust_low_z": 16.7679081,
+      "signed_z": -0.0088196
+    },
+    {
+      "uv": [
+        47.611,
+        23.97
+      ],
+      "stone_z": 16.662117,
+      "bust_low_z": 16.6497822,
+      "signed_z": -0.0123348
+    },
+    {
+      "uv": [
+        47.697,
+        24.245
+      ],
+      "stone_z": 16.5576706,
+      "bust_low_z": 16.5470867,
+      "signed_z": -0.0105839
+    },
+    {
+      "uv": [
+        47.654,
+        24.08
+      ],
+      "stone_z": 16.6137486,
+      "bust_low_z": 16.6042786,
+      "signed_z": -0.00947
+    }
+  ],
+  "scope_statement": "可分发几何工件只载局部坐标、三角面与装修参数。生成输入蒙版与原下载 GLB 留在工作站。"
+}

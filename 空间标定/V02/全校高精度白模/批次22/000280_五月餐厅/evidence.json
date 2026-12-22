@@ -1,0 +1,269 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000280",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000280",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000280-R001",
+  "scope": "园东区107栋 2026 可核现况与推定复原",
+  "status": "资料预审通过，保存版提交复核",
+  "osm_name": "五月餐厅",
+  "contemporary_name": "亲新餐厅（肯德基）",
+  "location_wgs84": [
+    113.2992954,
+    23.0992273
+  ],
+  "exclusions": [
+    {
+      "url": "https://www.sohu.com/a/251529696_688419",
+      "note": "2018 五月餐厅条目可旁证位于学五右侧。配图 24 是插画，其他配图展示餐品，空间几何仍以西向实拍及卫星核对。"
+    },
+    {
+      "url": "https://ccc.spdb.com.cn/miniSite/1153/ct.shtml",
+      "note": "肯德基中大科技园店明确为蒲园 628 号，地址与园东 107 分开。"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Kv411j758/",
+      "note": "视频在广州东校园第五食堂，与南校园园东区 107 分开。"
+    }
+  ],
+  "unknowns": [
+    "能对到 107 的 2026 门头照片及室内视频",
+    "2026 各层的开放及经营边界",
+    "北、南、东地面照片与窗列尺标",
+    "上层厅及包厢现状布置",
+    "各屋面分块标高、楼梯完整数量和后勤入口布置"
+  ],
+  "records": [
+    {
+      "id": "FROZEN-280",
+      "state": "documented",
+      "type": "frozen_inputs",
+      "locator": "campus_input.json、terrain_input.json.gz",
+      "geometry_area_m2": 532.1727028198766,
+      "support_z_m": [
+        14.367877802167992,
+        15.160964656935864
+      ],
+      "notes": "V01 与 B1.1 的只读工程参考。冻结估高 3.579896 m，冻结平顶 Z 18.246829 m，真高和真基底字段未定。",
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "MAP-SYSU-2026",
+      "state": "documented",
+      "type": "campus_map",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2026-02/20260226162824896560.pdf",
+      "locator": "第 1 页 H5，学生食堂 107、学生宿舍及食堂 109、园东路、301 熊德龙相间的位置",
+      "private_files": [
+        "sysu_exam_map.pdf"
+      ],
+      "notes": "北向上校图用来核实身份和相邻关系，示意比例。",
+      "private_sha256": {
+        "sysu_exam_map.pdf": "4262756458fefbd8b54ff9e4b8804aa027f462d541c63aef84cf69af3cca02c3"
+      },
+      "accessed_at": "2026-12-04",
+      "image_distribution": "可核原址。工作站私有图供验收。"
+    },
+    {
+      "id": "SYSU-2015-107",
+      "state": "documented",
+      "type": "official_notice",
+      "publisher": "中山大学总务处",
+      "url": "https://sese.sysu.edu.cn/article/2719",
+      "locator": "供水建筑名录中相邻的 107 栋清真食堂、109 栋学五食堂及学生宿舍",
+      "notes": "历史用途与栋号。",
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "SYSU-107-HISTORY",
+      "state": "documented",
+      "type": "official_dining",
+      "publisher": "中山大学",
+      "url": "https://www.sysu.edu.cn/info/1171/1611.htm",
+      "locator": "五月餐厅及西北风味食堂条目",
+      "notes": "107 二楼为五月餐厅，首层右侧为西北风味。该服务页以 2025 迁餐及 2026 通知校正时间口径。",
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "SYSU-2019-109",
+      "state": "documented",
+      "type": "official_dining_photo",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/219",
+      "asset_url": "https://zwc.sysu.edu.cn/sites/default/files/inline-images/13_2.png",
+      "locator": "02 学五食堂，图 13",
+      "private_files": [
+        "109_2019.png"
+      ],
+      "notes": "棕色三条横带和中央梯即邻栋 109 的识别特征。用作视向和反例定位。",
+      "private_sha256": {
+        "109_2019.png": "87ad6a41b61053c83e0cb512fbb6d6ab3e1992e11cebbcfe1c6d679149bc083f"
+      },
+      "accessed_at": "2026-12-04",
+      "image_distribution": "可核原址。工作站私有图供验收。"
+    },
+    {
+      "id": "SYSU-2019-107",
+      "state": "documented",
+      "type": "official_dining_photo",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/article/219",
+      "asset_url": "https://zwc.sysu.edu.cn/sites/default/files/inline-images/15_1.png",
+      "locator": "03 西北风味食堂，图 15",
+      "private_files": [
+        "107_2019.png"
+      ],
+      "notes": "同栋历史档口的穿孔台面、加热餐盘、圆形钢盘。厨房整体位置及设备范围由用途推定。",
+      "private_sha256": {
+        "107_2019.png": "e53a66729a333ce3f9dfdeaafebfc545fd26c813d15ed7b0c1de2a993cb65766"
+      },
+      "accessed_at": "2026-12-04",
+      "image_distribution": "可核原址。工作站私有图供验收。"
+    },
+    {
+      "id": "SOHU-2017-FRONT",
+      "state": "photo_estimated",
+      "type": "same_building_photo",
+      "publisher": "广州生活美食圈，经搜狐转载",
+      "date": "2017-04-06",
+      "url": "https://mt.sohu.com/20170406/n486859321.shtml",
+      "asset_url": "https://img.mp.itc.cn/upload/20170406/87aa00099e784511a350d1aea338fc2a_th.jpeg",
+      "locator": "少数民族的天堂——清真餐厅，第一张，西侧向东拍摄",
+      "private_files": [
+        "qingzhen2017_51.jpeg"
+      ],
+      "notes": "上部五月餐厅和电话、下部清真餐厅、左侧高层 109 以及左门右梯可对读。可确认双跨弧棚、弧边宽平台、两级前阶、近端折梯、方细柱、斜撑、白底墙脚、上带横窗及罩面。2026 门头和构造修订范围待查。",
+      "private_sha256": {
+        "qingzhen2017_51.jpeg": "236b30f1627d9d212c5c28b14984e54b054525e4b0c462101799007d9f032118"
+      },
+      "accessed_at": "2026-12-04",
+      "image_distribution": "可核原址。工作站私有图供验收。"
+    },
+    {
+      "id": "SOHU-2017-ROOM",
+      "state": "photo_estimated",
+      "type": "same_building_photo",
+      "publisher": "广州生活美食圈，经搜狐转载",
+      "date": "2017-04-06",
+      "url": "https://mt.sohu.com/20170406/n486859321.shtml",
+      "asset_urls": [
+        "https://img.mp.itc.cn/upload/20170406/e03f97f456f54eb1a03ee5d167377c16_th.jpeg",
+        "https://img.mp.itc.cn/upload/20170406/1de4244c01934e33a4f68646b8320248_th.jpeg"
+      ],
+      "locator": "同段第二、第三张，透龛及首层正厅",
+      "private_files": [
+        "qingzhen2017_52.jpeg",
+        "qingzhen2017_53.jpeg"
+      ],
+      "notes": "首层长形大厅、方柱、墙裙线、面板灯、空调口、四人方桌、拱背金属椅和内装透龛。观察位置不足以判定平面全部开间。",
+      "private_sha256": {
+        "qingzhen2017_52.jpeg": "895dd70510e86b1d36199db41cadbf84fec423166416595caeeb5c6d82d3cc5a",
+        "qingzhen2017_53.jpeg": "acb83ffdde6d11a168ea445aa0ba811b01464380ecb0c230dd9767a8d0ba53ec"
+      },
+      "accessed_at": "2026-12-04",
+      "image_distribution": "可核原址。工作站私有图供验收。"
+    },
+    {
+      "id": "SYSU-NEWSPAPER-L2",
+      "state": "documented",
+      "type": "official_newspaper",
+      "publisher": "中山大学校报",
+      "url": "https://xiaobao.sysu.edu.cn/phone/content.aspx?id=1432",
+      "locator": "第 77 期第二三版，五月餐厅条目",
+      "notes": "107 二层曾设客家菜宴席与三间独立包厢。校报称 300 多餐位，跨时段布置和可核现状席数待定。",
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "SYSU-2024-PAIR",
+      "state": "documented",
+      "type": "official_school_guide",
+      "publisher": "中山大学政治与公共事务管理学院",
+      "url": "https://sog.sysu.edu.cn/node/3623",
+      "locator": "校园饮食段",
+      "notes": "2024 指南将学五与隔壁五月餐厅／西北风味并列。",
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "SYSU-2025-MOVE",
+      "state": "documented",
+      "type": "official_notice",
+      "publisher": "中山大学总务部、产业集团",
+      "date": "2025-09-17",
+      "url": "https://zwc.sysu.edu.cn/article/791",
+      "locator": "原西北风味食堂停餐及调整段",
+      "notes": "原西北风味拟于 2025-09-21 晚餐后停餐，该口味计划转入春晖园东厅二楼。",
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "P-2026-107",
+      "state": "documented",
+      "type": "procurement_transcript",
+      "publisher": "广州中大餐饮管理有限公司采购文件公开转录",
+      "date": "2026-05-27",
+      "url": "https://www.shitangzhaobiao.com.cn/news-53d5bc53c5fffa2cdd6c67c4721ab410/",
+      "locator": "第二部分采购需求，亲新餐厅 107 栋和南学五食堂 109 栋对应行",
+      "notes": "消费场所名称和地址。300 m² 为消杀采购范围，所处具体楼层待证。",
+      "accessed_at": "2026-12-04"
+    },
+    {
+      "id": "SYSU-2026-KFC",
+      "state": "documented",
+      "type": "official_notice",
+      "publisher": "中山大学总务部",
+      "date": "2026-07-15",
+      "url": "https://zwc.sysu.edu.cn/article/926",
+      "locator": "一、广州校区南校园（一）正常供餐食堂和（二）南学五食堂",
+      "private_files": [
+        "sysu_2026.html"
+      ],
+      "notes": "南学五亲新餐厅（肯德基）正常供餐，南学五食堂另外列项，西北风味位于春晖园。107 各层改造状态和经营边界待核。",
+      "private_sha256": {
+        "sysu_2026.html": "7971a5ab2a9a5553de84d00fe93d68d80c4f4c3aa6250c61e0f2af729d309bed"
+      },
+      "accessed_at": "2026-12-04",
+      "image_distribution": "可核原址。工作站私有图供验收。"
+    },
+    {
+      "id": "SAT-G21",
+      "state": "photo_estimated",
+      "type": "satellite",
+      "publisher": "Google 卫星",
+      "url": "https://mt1.google.com/vt/lyrs=s&x=1708592&y=910212&z=21",
+      "locator": "z21，x 1708590–1708594，y 910211–910214，WGS84 经纬度 113.2992954,23.0992273",
+      "private_files": [
+        "google-21-overlay.png"
+      ],
+      "notes": "保留影像水印，影像采集日期未知。可见西侧入口上方小伸出、北侧长屋顶、几条偏南北分界和南伸细翼。像素位置含屋檐视差。",
+      "private_sha256": {
+        "google-21-overlay.png": "9df140bbb8b9f3f0ed7bb063e0cbe94d2ecf49a46abfb1131b420ad3f3dd1367"
+      },
+      "accessed_at": "2026-12-04",
+      "image_distribution": "可核原址。工作站私有图供验收。"
+    },
+    {
+      "id": "SAT-E19",
+      "state": "photo_estimated",
+      "type": "satellite",
+      "publisher": "Esri World Imagery",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227553/427148",
+      "locator": "z19，x 427147–427149，y 227552–227554，V01 C–D–E 南伸轮廓",
+      "private_files": [
+        "esri-19-overlay.png"
+      ],
+      "notes": "同坐标独立底图钳制主体范围、北邻 109 和东邻后场关系，影像日期待核。",
+      "private_sha256": {
+        "esri-19-overlay.png": "6df39fd60b225152cfcf3f0d12092c7f861f07b29708be4202dd6b9a9bd6460e"
+      },
+      "accessed_at": "2026-12-04",
+      "image_distribution": "可核原址。工作站私有图供验收。"
+    },
+    {
+      "id": "INFER-280",
+      "state": "inferred",
+      "type": "model_design",
+      "locator": "骨架与通行草图.json",
+      "notes": "按同栋狭长轮廓、相邻地物、两层分工与西入口构造推定层高、其他三面开间、机电及后厨房间、可通行路线和台阶。",
+      "accessed_at": "2026-12-04"
+    }
+  ],
+  "display_scope": "2026 有来源的经营身份、2017 可辨西入口构造，和逐项标记的室内及其余立面推定",
+  "model_revision": "107-R01"
+}

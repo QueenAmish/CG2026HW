@@ -1,0 +1,4686 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000064",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000064",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000064-R001",
+  "scene": "D116-SYSU-V01",
+  "collection": "Campus_Model",
+  "display_name": "园东 116 栋",
+  "display_design_id": "D116-REBUILD-2026-02-EAVES-01-THREE-FLOOR-WET-L1",
+  "geometry_design_variant": {
+    "tag": "D116",
+    "revision": "D116-REBUILD-2026-02-EAVES-01-THREE-FLOOR-WET-L1",
+    "display_name": "园东 116 栋",
+    "floor_to_floor_m": [
+      2.94,
+      2.88,
+      2.88
+    ],
+    "entry_side": "east",
+    "entry_road": "way/301016423",
+    "entry_half_width_m": 1.06,
+    "road_shoulder_m": 0.97,
+    "pad_clearance_m": 0.2,
+    "low_toe_fill_m": 0,
+    "protected_road_widths_m": {
+      "way/301016423": 1.8,
+      "way/301016542": 5,
+      "way/262345156": 1.4
+    },
+    "corridor_south_m": 4.99,
+    "corridor_center_m": 5.98,
+    "corridor_north_m": 6.98,
+    "roof_eave_m": 0.42,
+    "roof_rise_m": 1.71,
+    "baseline_revision": "D116-REBUILD-2026-02-EAVES-01",
+    "storey_basis_id": "D116-STOREYS-2018",
+    "previous_display_design_id": "D116-REBUILD-2026-02-EAVES-01-THREE-FLOOR"
+  },
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 15.618,
+      "state": "inferred"
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 18.558,
+      "state": "inferred"
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 21.438,
+      "state": "inferred"
+    }
+  ],
+  "floor_count_evidence": {
+    "state": "inferred",
+    "display_floors": 3,
+    "source_floor_count": 3,
+    "source_evidence_id": "D116-STOREYS-2018",
+    "source_scope": "historical official lodging distribution",
+    "current_status": "pending independent contemporary confirmation"
+  },
+  "rooms": [
+    {
+      "id": "D116-L1-west-stair",
+      "level": "L1",
+      "use": "stairwell",
+      "name": "双跑楼梯",
+      "fixture_ids": [],
+      "state": "inferred",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-DESIGN"
+      ]
+    },
+    {
+      "id": "D116-L1-S01",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-S01-bed-1",
+        "D116-L1-S01-desk-1",
+        "D116-L1-S01-chair-1",
+        "D116-L1-S01-wardrobe-1",
+        "D116-L1-S01-bookshelf",
+        "D116-L1-S01-shelf-books",
+        "D116-L1-S01-drapery",
+        "D116-L1-S01-curtain-rail",
+        "D116-L1-S01-network-and-power",
+        "D116-L1-S01-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          0.319,
+          3.477118354919048,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185525
+      }
+    },
+    {
+      "id": "D116-L1-S02",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-S02-bed-1",
+        "D116-L1-S02-desk-1",
+        "D116-L1-S02-chair-1",
+        "D116-L1-S02-wardrobe-1",
+        "D116-L1-S02-bookshelf",
+        "D116-L1-S02-shelf-books",
+        "D116-L1-S02-drapery",
+        "D116-L1-S02-curtain-rail",
+        "D116-L1-S02-network-and-power",
+        "D116-L1-S02-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          3.477118354919048,
+          6.635236709838096,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185525
+      }
+    },
+    {
+      "id": "D116-L1-S03",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-S03-bed-1",
+        "D116-L1-S03-desk-1",
+        "D116-L1-S03-chair-1",
+        "D116-L1-S03-wardrobe-1",
+        "D116-L1-S03-bookshelf",
+        "D116-L1-S03-shelf-books",
+        "D116-L1-S03-drapery",
+        "D116-L1-S03-curtain-rail",
+        "D116-L1-S03-network-and-power",
+        "D116-L1-S03-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          6.635236709838096,
+          9.793355064757145,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185534
+      }
+    },
+    {
+      "id": "D116-L1-S04",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-S04-bed-1",
+        "D116-L1-S04-desk-1",
+        "D116-L1-S04-chair-1",
+        "D116-L1-S04-wardrobe-1",
+        "D116-L1-S04-bookshelf",
+        "D116-L1-S04-shelf-books",
+        "D116-L1-S04-drapery",
+        "D116-L1-S04-curtain-rail",
+        "D116-L1-S04-network-and-power",
+        "D116-L1-S04-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          9.793355064757145,
+          12.951473419676192,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.616956597718552
+      }
+    },
+    {
+      "id": "D116-L1-S05",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-S05-bed-1",
+        "D116-L1-S05-desk-1",
+        "D116-L1-S05-chair-1",
+        "D116-L1-S05-wardrobe-1",
+        "D116-L1-S05-bookshelf",
+        "D116-L1-S05-shelf-books",
+        "D116-L1-S05-drapery",
+        "D116-L1-S05-curtain-rail",
+        "D116-L1-S05-network-and-power",
+        "D116-L1-S05-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          12.951473419676192,
+          16.109591774595238,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185512
+      }
+    },
+    {
+      "id": "D116-L1-S06",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-S06-bed-1",
+        "D116-L1-S06-desk-1",
+        "D116-L1-S06-chair-1",
+        "D116-L1-S06-wardrobe-1",
+        "D116-L1-S06-bookshelf",
+        "D116-L1-S06-shelf-books",
+        "D116-L1-S06-drapery",
+        "D116-L1-S06-curtain-rail",
+        "D116-L1-S06-network-and-power",
+        "D116-L1-S06-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          16.109591774595238,
+          19.26771012951429,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185538
+      }
+    },
+    {
+      "id": "D116-L1-S07",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-S07-bed-1",
+        "D116-L1-S07-desk-1",
+        "D116-L1-S07-chair-1",
+        "D116-L1-S07-wardrobe-1",
+        "D116-L1-S07-bookshelf",
+        "D116-L1-S07-shelf-books",
+        "D116-L1-S07-drapery",
+        "D116-L1-S07-curtain-rail",
+        "D116-L1-S07-network-and-power",
+        "D116-L1-S07-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          19.26771012951429,
+          22.425828484433335,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.616956597718552
+      }
+    },
+    {
+      "id": "D116-L1-S08",
+      "level": "L1",
+      "use": "reception",
+      "name": "宿管及等候",
+      "fixture_ids": [
+        "D116-L1-S08-service-desk-and-chair",
+        "D116-L1-S08-service-storage",
+        "D116-L1-S08-service-equipment"
+      ],
+      "state": "inferred",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-DESIGN"
+      ]
+    },
+    {
+      "id": "D116-L1-N01",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-N01-bed-1",
+        "D116-L1-N01-desk-1",
+        "D116-L1-N01-chair-1",
+        "D116-L1-N01-wardrobe-1",
+        "D116-L1-N01-bookshelf",
+        "D116-L1-N01-shelf-books",
+        "D116-L1-N01-drapery",
+        "D116-L1-N01-curtain-rail",
+        "D116-L1-N01-network-and-power",
+        "D116-L1-N01-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          3.62,
+          6.757706691336054,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.6065058259640597
+      }
+    },
+    {
+      "id": "D116-L1-N02",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-N02-bed-1",
+        "D116-L1-N02-desk-1",
+        "D116-L1-N02-chair-1",
+        "D116-L1-N02-wardrobe-1",
+        "D116-L1-N02-bookshelf",
+        "D116-L1-N02-shelf-books",
+        "D116-L1-N02-drapery",
+        "D116-L1-N02-curtain-rail",
+        "D116-L1-N02-network-and-power",
+        "D116-L1-N02-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          6.757706691336054,
+          9.895413382672109,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.60650582596406
+      }
+    },
+    {
+      "id": "D116-L1-N03",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-N03-bed-1",
+        "D116-L1-N03-desk-1",
+        "D116-L1-N03-chair-1",
+        "D116-L1-N03-wardrobe-1",
+        "D116-L1-N03-bookshelf",
+        "D116-L1-N03-shelf-books",
+        "D116-L1-N03-drapery",
+        "D116-L1-N03-curtain-rail",
+        "D116-L1-N03-network-and-power",
+        "D116-L1-N03-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          9.895413382672109,
+          13.033120074008163,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.60650582596406
+      }
+    },
+    {
+      "id": "D116-L1-N04",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-N04-bed-1",
+        "D116-L1-N04-desk-1",
+        "D116-L1-N04-chair-1",
+        "D116-L1-N04-wardrobe-1",
+        "D116-L1-N04-bookshelf",
+        "D116-L1-N04-shelf-books",
+        "D116-L1-N04-drapery",
+        "D116-L1-N04-curtain-rail",
+        "D116-L1-N04-network-and-power",
+        "D116-L1-N04-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          13.033120074008163,
+          16.170826765344216,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.6065058259640592
+      }
+    },
+    {
+      "id": "D116-L1-N05",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-N05-bed-1",
+        "D116-L1-N05-desk-1",
+        "D116-L1-N05-chair-1",
+        "D116-L1-N05-wardrobe-1",
+        "D116-L1-N05-bookshelf",
+        "D116-L1-N05-shelf-books",
+        "D116-L1-N05-drapery",
+        "D116-L1-N05-curtain-rail",
+        "D116-L1-N05-network-and-power",
+        "D116-L1-N05-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          16.170826765344216,
+          19.308533456680273,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.606505825964061
+      }
+    },
+    {
+      "id": "D116-L1-N06",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-N06-bed-1",
+        "D116-L1-N06-desk-1",
+        "D116-L1-N06-chair-1",
+        "D116-L1-N06-wardrobe-1",
+        "D116-L1-N06-bookshelf",
+        "D116-L1-N06-shelf-books",
+        "D116-L1-N06-drapery",
+        "D116-L1-N06-curtain-rail",
+        "D116-L1-N06-network-and-power",
+        "D116-L1-N06-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          19.308533456680273,
+          22.446240148016326,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.6065058259640592
+      }
+    },
+    {
+      "id": "D116-L1-N07",
+      "level": "L1",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L1-N07-bed-1",
+        "D116-L1-N07-desk-1",
+        "D116-L1-N07-chair-1",
+        "D116-L1-N07-wardrobe-1",
+        "D116-L1-N07-bookshelf",
+        "D116-L1-N07-shelf-books",
+        "D116-L1-N07-drapery",
+        "D116-L1-N07-curtain-rail",
+        "D116-L1-N07-network-and-power",
+        "D116-L1-N07-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L1-bath",
+      "room_frame": {
+        "location": [
+          22.446240148016326,
+          25.583946839352382,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.606505825964061
+      }
+    },
+    {
+      "id": "D116-L1-bath",
+      "level": "L1",
+      "use": "public_bath",
+      "name": "共用盥洗、厕位和淋浴",
+      "fixture_ids": [
+        "D116-L1-bath-wash-basins",
+        "D116-L1-bath-toilets",
+        "D116-L1-bath-showers",
+        "D116-L1-bath-water-heater",
+        "D116-L1-bath-bath-partitions",
+        "D116-L1-bath-south-hw-shell",
+        "D116-L1-bath-south-hw-control-bezel",
+        "D116-L1-bath-south-hw-control-and-indicator",
+        "D116-L1-bath-south-hw-wall-plate-west",
+        "D116-L1-bath-south-hw-bearing-west",
+        "D116-L1-bath-south-hw-wall-plate-east",
+        "D116-L1-bath-south-hw-bearing-east",
+        "D116-L1-bath-south-hw-cold-pipe",
+        "D116-L1-bath-south-hw-hot-pipe",
+        "D116-L1-bath-south-hw-wall-unions",
+        "D116-L1-bath-south-hw-tank-unions",
+        "D116-L1-bath-south-hw-pipe-saddles",
+        "D116-L1-bath-south-hw-cold-isolation-valve",
+        "D116-L1-bath-south-hw-temperature-pressure-relief-valve",
+        "D116-L1-bath-south-hw-relief-discharge",
+        "D116-L1-bath-south-hw-relief-wall-saddles"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT",
+        "D116-FIT-2025-WATER"
+      ]
+    },
+    {
+      "id": "D116-L1-corridor",
+      "level": "L1",
+      "use": "corridor",
+      "name": "公共通廊",
+      "fixture_ids": [
+        "D116-L1-corridor-strip-luminaires"
+      ],
+      "state": "inferred",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-DESIGN"
+      ]
+    },
+    {
+      "id": "D116-L2-west-stair",
+      "level": "L2",
+      "use": "stairwell",
+      "name": "双跑楼梯",
+      "fixture_ids": [],
+      "state": "inferred",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-DESIGN"
+      ]
+    },
+    {
+      "id": "D116-L2-S01",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-S01-bed-1",
+        "D116-L2-S01-desk-1",
+        "D116-L2-S01-chair-1",
+        "D116-L2-S01-wardrobe-1",
+        "D116-L2-S01-bookshelf",
+        "D116-L2-S01-shelf-books",
+        "D116-L2-S01-drapery",
+        "D116-L2-S01-curtain-rail",
+        "D116-L2-S01-network-and-power",
+        "D116-L2-S01-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          0.319,
+          3.477118354919048,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185525
+      }
+    },
+    {
+      "id": "D116-L2-S02",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-S02-bed-1",
+        "D116-L2-S02-desk-1",
+        "D116-L2-S02-chair-1",
+        "D116-L2-S02-wardrobe-1",
+        "D116-L2-S02-bookshelf",
+        "D116-L2-S02-shelf-books",
+        "D116-L2-S02-drapery",
+        "D116-L2-S02-curtain-rail",
+        "D116-L2-S02-network-and-power",
+        "D116-L2-S02-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          3.477118354919048,
+          6.635236709838096,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185525
+      }
+    },
+    {
+      "id": "D116-L2-S03",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-S03-bed-1",
+        "D116-L2-S03-desk-1",
+        "D116-L2-S03-chair-1",
+        "D116-L2-S03-wardrobe-1",
+        "D116-L2-S03-bookshelf",
+        "D116-L2-S03-shelf-books",
+        "D116-L2-S03-drapery",
+        "D116-L2-S03-curtain-rail",
+        "D116-L2-S03-network-and-power",
+        "D116-L2-S03-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          6.635236709838096,
+          9.793355064757145,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185534
+      }
+    },
+    {
+      "id": "D116-L2-S04",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-S04-bed-1",
+        "D116-L2-S04-desk-1",
+        "D116-L2-S04-chair-1",
+        "D116-L2-S04-wardrobe-1",
+        "D116-L2-S04-bookshelf",
+        "D116-L2-S04-shelf-books",
+        "D116-L2-S04-drapery",
+        "D116-L2-S04-curtain-rail",
+        "D116-L2-S04-network-and-power",
+        "D116-L2-S04-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          9.793355064757145,
+          12.951473419676192,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.616956597718552
+      }
+    },
+    {
+      "id": "D116-L2-S05",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-S05-bed-1",
+        "D116-L2-S05-desk-1",
+        "D116-L2-S05-chair-1",
+        "D116-L2-S05-wardrobe-1",
+        "D116-L2-S05-bookshelf",
+        "D116-L2-S05-shelf-books",
+        "D116-L2-S05-drapery",
+        "D116-L2-S05-curtain-rail",
+        "D116-L2-S05-network-and-power",
+        "D116-L2-S05-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          12.951473419676192,
+          16.109591774595238,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185512
+      }
+    },
+    {
+      "id": "D116-L2-S06",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-S06-bed-1",
+        "D116-L2-S06-desk-1",
+        "D116-L2-S06-chair-1",
+        "D116-L2-S06-wardrobe-1",
+        "D116-L2-S06-bookshelf",
+        "D116-L2-S06-shelf-books",
+        "D116-L2-S06-drapery",
+        "D116-L2-S06-curtain-rail",
+        "D116-L2-S06-network-and-power",
+        "D116-L2-S06-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          16.109591774595238,
+          19.26771012951429,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185538
+      }
+    },
+    {
+      "id": "D116-L2-S07",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-S07-bed-1",
+        "D116-L2-S07-desk-1",
+        "D116-L2-S07-chair-1",
+        "D116-L2-S07-wardrobe-1",
+        "D116-L2-S07-bookshelf",
+        "D116-L2-S07-shelf-books",
+        "D116-L2-S07-drapery",
+        "D116-L2-S07-curtain-rail",
+        "D116-L2-S07-network-and-power",
+        "D116-L2-S07-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          19.26771012951429,
+          22.425828484433335,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.616956597718552
+      }
+    },
+    {
+      "id": "D116-L2-S08",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-S08-bed-1",
+        "D116-L2-S08-desk-1",
+        "D116-L2-S08-chair-1",
+        "D116-L2-S08-wardrobe-1",
+        "D116-L2-S08-bookshelf",
+        "D116-L2-S08-shelf-books",
+        "D116-L2-S08-drapery",
+        "D116-L2-S08-curtain-rail",
+        "D116-L2-S08-network-and-power",
+        "D116-L2-S08-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          22.425828484433335,
+          25.583946839352382,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.616956597718552
+      }
+    },
+    {
+      "id": "D116-L2-N01",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-N01-bed-1",
+        "D116-L2-N01-desk-1",
+        "D116-L2-N01-chair-1",
+        "D116-L2-N01-wardrobe-1",
+        "D116-L2-N01-bookshelf",
+        "D116-L2-N01-shelf-books",
+        "D116-L2-N01-drapery",
+        "D116-L2-N01-curtain-rail",
+        "D116-L2-N01-network-and-power",
+        "D116-L2-N01-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          3.62,
+          6.757706691336054,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.6065058259640597
+      }
+    },
+    {
+      "id": "D116-L2-N02",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-N02-bed-1",
+        "D116-L2-N02-desk-1",
+        "D116-L2-N02-chair-1",
+        "D116-L2-N02-wardrobe-1",
+        "D116-L2-N02-bookshelf",
+        "D116-L2-N02-shelf-books",
+        "D116-L2-N02-drapery",
+        "D116-L2-N02-curtain-rail",
+        "D116-L2-N02-network-and-power",
+        "D116-L2-N02-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          6.757706691336054,
+          9.895413382672109,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.60650582596406
+      }
+    },
+    {
+      "id": "D116-L2-N03",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-N03-bed-1",
+        "D116-L2-N03-desk-1",
+        "D116-L2-N03-chair-1",
+        "D116-L2-N03-wardrobe-1",
+        "D116-L2-N03-bookshelf",
+        "D116-L2-N03-shelf-books",
+        "D116-L2-N03-drapery",
+        "D116-L2-N03-curtain-rail",
+        "D116-L2-N03-network-and-power",
+        "D116-L2-N03-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          9.895413382672109,
+          13.033120074008163,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.60650582596406
+      }
+    },
+    {
+      "id": "D116-L2-N04",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-N04-bed-1",
+        "D116-L2-N04-desk-1",
+        "D116-L2-N04-chair-1",
+        "D116-L2-N04-wardrobe-1",
+        "D116-L2-N04-bookshelf",
+        "D116-L2-N04-shelf-books",
+        "D116-L2-N04-drapery",
+        "D116-L2-N04-curtain-rail",
+        "D116-L2-N04-network-and-power",
+        "D116-L2-N04-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          13.033120074008163,
+          16.170826765344216,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.6065058259640592
+      }
+    },
+    {
+      "id": "D116-L2-N05",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-N05-bed-1",
+        "D116-L2-N05-desk-1",
+        "D116-L2-N05-chair-1",
+        "D116-L2-N05-wardrobe-1",
+        "D116-L2-N05-bookshelf",
+        "D116-L2-N05-shelf-books",
+        "D116-L2-N05-drapery",
+        "D116-L2-N05-curtain-rail",
+        "D116-L2-N05-network-and-power",
+        "D116-L2-N05-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          16.170826765344216,
+          19.308533456680273,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.606505825964061
+      }
+    },
+    {
+      "id": "D116-L2-N06",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-N06-bed-1",
+        "D116-L2-N06-desk-1",
+        "D116-L2-N06-chair-1",
+        "D116-L2-N06-wardrobe-1",
+        "D116-L2-N06-bookshelf",
+        "D116-L2-N06-shelf-books",
+        "D116-L2-N06-drapery",
+        "D116-L2-N06-curtain-rail",
+        "D116-L2-N06-network-and-power",
+        "D116-L2-N06-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          19.308533456680273,
+          22.446240148016326,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.6065058259640592
+      }
+    },
+    {
+      "id": "D116-L2-N07",
+      "level": "L2",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L2-N07-bed-1",
+        "D116-L2-N07-desk-1",
+        "D116-L2-N07-chair-1",
+        "D116-L2-N07-wardrobe-1",
+        "D116-L2-N07-bookshelf",
+        "D116-L2-N07-shelf-books",
+        "D116-L2-N07-drapery",
+        "D116-L2-N07-curtain-rail",
+        "D116-L2-N07-network-and-power",
+        "D116-L2-N07-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L2-bath",
+      "room_frame": {
+        "location": [
+          22.446240148016326,
+          25.583946839352382,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.606505825964061
+      }
+    },
+    {
+      "id": "D116-L2-bath",
+      "level": "L2",
+      "use": "public_bath",
+      "name": "共用盥洗、厕位和淋浴",
+      "fixture_ids": [
+        "D116-L2-bath-wash-basins",
+        "D116-L2-bath-toilets",
+        "D116-L2-bath-showers",
+        "D116-L2-bath-water-heater",
+        "D116-L2-bath-bath-partitions"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ]
+    },
+    {
+      "id": "D116-L2-corridor",
+      "level": "L2",
+      "use": "corridor",
+      "name": "公共通廊",
+      "fixture_ids": [
+        "D116-L2-corridor-strip-luminaires"
+      ],
+      "state": "inferred",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-DESIGN"
+      ]
+    },
+    {
+      "id": "D116-L3-west-stair",
+      "level": "L3",
+      "use": "stairwell",
+      "name": "双跑楼梯",
+      "fixture_ids": [],
+      "state": "inferred",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-DESIGN"
+      ]
+    },
+    {
+      "id": "D116-L3-S01",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-S01-bed-1",
+        "D116-L3-S01-desk-1",
+        "D116-L3-S01-chair-1",
+        "D116-L3-S01-wardrobe-1",
+        "D116-L3-S01-bookshelf",
+        "D116-L3-S01-shelf-books",
+        "D116-L3-S01-drapery",
+        "D116-L3-S01-curtain-rail",
+        "D116-L3-S01-network-and-power",
+        "D116-L3-S01-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          0.319,
+          3.477118354919048,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185525
+      }
+    },
+    {
+      "id": "D116-L3-S02",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-S02-bed-1",
+        "D116-L3-S02-desk-1",
+        "D116-L3-S02-chair-1",
+        "D116-L3-S02-wardrobe-1",
+        "D116-L3-S02-bookshelf",
+        "D116-L3-S02-shelf-books",
+        "D116-L3-S02-drapery",
+        "D116-L3-S02-curtain-rail",
+        "D116-L3-S02-network-and-power",
+        "D116-L3-S02-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          3.477118354919048,
+          6.635236709838096,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185525
+      }
+    },
+    {
+      "id": "D116-L3-S03",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-S03-bed-1",
+        "D116-L3-S03-desk-1",
+        "D116-L3-S03-chair-1",
+        "D116-L3-S03-wardrobe-1",
+        "D116-L3-S03-bookshelf",
+        "D116-L3-S03-shelf-books",
+        "D116-L3-S03-drapery",
+        "D116-L3-S03-curtain-rail",
+        "D116-L3-S03-network-and-power",
+        "D116-L3-S03-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          6.635236709838096,
+          9.793355064757145,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185534
+      }
+    },
+    {
+      "id": "D116-L3-S04",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-S04-bed-1",
+        "D116-L3-S04-desk-1",
+        "D116-L3-S04-chair-1",
+        "D116-L3-S04-wardrobe-1",
+        "D116-L3-S04-bookshelf",
+        "D116-L3-S04-shelf-books",
+        "D116-L3-S04-drapery",
+        "D116-L3-S04-curtain-rail",
+        "D116-L3-S04-network-and-power",
+        "D116-L3-S04-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          9.793355064757145,
+          12.951473419676192,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.616956597718552
+      }
+    },
+    {
+      "id": "D116-L3-S05",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-S05-bed-1",
+        "D116-L3-S05-desk-1",
+        "D116-L3-S05-chair-1",
+        "D116-L3-S05-wardrobe-1",
+        "D116-L3-S05-bookshelf",
+        "D116-L3-S05-shelf-books",
+        "D116-L3-S05-drapery",
+        "D116-L3-S05-curtain-rail",
+        "D116-L3-S05-network-and-power",
+        "D116-L3-S05-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          12.951473419676192,
+          16.109591774595238,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185512
+      }
+    },
+    {
+      "id": "D116-L3-S06",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-S06-bed-1",
+        "D116-L3-S06-desk-1",
+        "D116-L3-S06-chair-1",
+        "D116-L3-S06-wardrobe-1",
+        "D116-L3-S06-bookshelf",
+        "D116-L3-S06-shelf-books",
+        "D116-L3-S06-drapery",
+        "D116-L3-S06-curtain-rail",
+        "D116-L3-S06-network-and-power",
+        "D116-L3-S06-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          16.109591774595238,
+          19.26771012951429,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.6169565977185538
+      }
+    },
+    {
+      "id": "D116-L3-S07",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-S07-bed-1",
+        "D116-L3-S07-desk-1",
+        "D116-L3-S07-chair-1",
+        "D116-L3-S07-wardrobe-1",
+        "D116-L3-S07-bookshelf",
+        "D116-L3-S07-shelf-books",
+        "D116-L3-S07-drapery",
+        "D116-L3-S07-curtain-rail",
+        "D116-L3-S07-network-and-power",
+        "D116-L3-S07-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          19.26771012951429,
+          22.425828484433335,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.616956597718552
+      }
+    },
+    {
+      "id": "D116-L3-S08",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-S08-bed-1",
+        "D116-L3-S08-desk-1",
+        "D116-L3-S08-chair-1",
+        "D116-L3-S08-wardrobe-1",
+        "D116-L3-S08-bookshelf",
+        "D116-L3-S08-shelf-books",
+        "D116-L3-S08-drapery",
+        "D116-L3-S08-curtain-rail",
+        "D116-L3-S08-network-and-power",
+        "D116-L3-S08-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          22.425828484433335,
+          25.583946839352382,
+          4.99,
+          -1
+        ],
+        "canonical_depth_m": 4.672000000000001,
+        "door_lateral_m": 1.616956597718552
+      }
+    },
+    {
+      "id": "D116-L3-N01",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-N01-bed-1",
+        "D116-L3-N01-desk-1",
+        "D116-L3-N01-chair-1",
+        "D116-L3-N01-wardrobe-1",
+        "D116-L3-N01-bookshelf",
+        "D116-L3-N01-shelf-books",
+        "D116-L3-N01-drapery",
+        "D116-L3-N01-curtain-rail",
+        "D116-L3-N01-network-and-power",
+        "D116-L3-N01-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          3.62,
+          6.757706691336054,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.6065058259640597
+      }
+    },
+    {
+      "id": "D116-L3-N02",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-N02-bed-1",
+        "D116-L3-N02-desk-1",
+        "D116-L3-N02-chair-1",
+        "D116-L3-N02-wardrobe-1",
+        "D116-L3-N02-bookshelf",
+        "D116-L3-N02-shelf-books",
+        "D116-L3-N02-drapery",
+        "D116-L3-N02-curtain-rail",
+        "D116-L3-N02-network-and-power",
+        "D116-L3-N02-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          6.757706691336054,
+          9.895413382672109,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.60650582596406
+      }
+    },
+    {
+      "id": "D116-L3-N03",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-N03-bed-1",
+        "D116-L3-N03-desk-1",
+        "D116-L3-N03-chair-1",
+        "D116-L3-N03-wardrobe-1",
+        "D116-L3-N03-bookshelf",
+        "D116-L3-N03-shelf-books",
+        "D116-L3-N03-drapery",
+        "D116-L3-N03-curtain-rail",
+        "D116-L3-N03-network-and-power",
+        "D116-L3-N03-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          9.895413382672109,
+          13.033120074008163,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.60650582596406
+      }
+    },
+    {
+      "id": "D116-L3-N04",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-N04-bed-1",
+        "D116-L3-N04-desk-1",
+        "D116-L3-N04-chair-1",
+        "D116-L3-N04-wardrobe-1",
+        "D116-L3-N04-bookshelf",
+        "D116-L3-N04-shelf-books",
+        "D116-L3-N04-drapery",
+        "D116-L3-N04-curtain-rail",
+        "D116-L3-N04-network-and-power",
+        "D116-L3-N04-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          13.033120074008163,
+          16.170826765344216,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.6065058259640592
+      }
+    },
+    {
+      "id": "D116-L3-N05",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-N05-bed-1",
+        "D116-L3-N05-desk-1",
+        "D116-L3-N05-chair-1",
+        "D116-L3-N05-wardrobe-1",
+        "D116-L3-N05-bookshelf",
+        "D116-L3-N05-shelf-books",
+        "D116-L3-N05-drapery",
+        "D116-L3-N05-curtain-rail",
+        "D116-L3-N05-network-and-power",
+        "D116-L3-N05-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          16.170826765344216,
+          19.308533456680273,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.606505825964061
+      }
+    },
+    {
+      "id": "D116-L3-N06",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-N06-bed-1",
+        "D116-L3-N06-desk-1",
+        "D116-L3-N06-chair-1",
+        "D116-L3-N06-wardrobe-1",
+        "D116-L3-N06-bookshelf",
+        "D116-L3-N06-shelf-books",
+        "D116-L3-N06-drapery",
+        "D116-L3-N06-curtain-rail",
+        "D116-L3-N06-network-and-power",
+        "D116-L3-N06-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          19.308533456680273,
+          22.446240148016326,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.6065058259640592
+      }
+    },
+    {
+      "id": "D116-L3-N07",
+      "level": "L3",
+      "use": "dormitory",
+      "name": "单人宿舍",
+      "fixture_ids": [
+        "D116-L3-N07-bed-1",
+        "D116-L3-N07-desk-1",
+        "D116-L3-N07-chair-1",
+        "D116-L3-N07-wardrobe-1",
+        "D116-L3-N07-bookshelf",
+        "D116-L3-N07-shelf-books",
+        "D116-L3-N07-drapery",
+        "D116-L3-N07-curtain-rail",
+        "D116-L3-N07-network-and-power",
+        "D116-L3-N07-lighting-fan-and-ac"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ],
+      "design_beds": 1,
+      "bathroom_id": "D116-L3-bath",
+      "room_frame": {
+        "location": [
+          22.446240148016326,
+          25.583946839352382,
+          6.98,
+          1
+        ],
+        "canonical_depth_m": 4.662301856779438,
+        "door_lateral_m": 1.606505825964061
+      }
+    },
+    {
+      "id": "D116-L3-bath",
+      "level": "L3",
+      "use": "public_bath",
+      "name": "共用盥洗、厕位和淋浴",
+      "fixture_ids": [
+        "D116-L3-bath-wash-basins",
+        "D116-L3-bath-toilets",
+        "D116-L3-bath-showers",
+        "D116-L3-bath-water-heater",
+        "D116-L3-bath-bath-partitions"
+      ],
+      "state": "documented",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-FIT"
+      ]
+    },
+    {
+      "id": "D116-L3-corridor",
+      "level": "L3",
+      "use": "corridor",
+      "name": "公共通廊",
+      "fixture_ids": [
+        "D116-L3-corridor-strip-luminaires"
+      ],
+      "state": "inferred",
+      "placement_state": "inferred",
+      "evidence_ids": [
+        "D116-DESIGN"
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "east-walk-and-two-treads",
+      "level": "L1",
+      "points": [
+        [
+          658.4649070224443,
+          21.293229698143346,
+          14.901326241672782
+        ],
+        [
+          657.4910188361962,
+          21.178439551507175,
+          14.928375063894427
+        ],
+        [
+          656.517130649948,
+          21.063649404871008,
+          14.955649631740972
+        ],
+        [
+          655.5432424636998,
+          20.948859258234837,
+          14.982962152616398
+        ],
+        [
+          654.5693542774518,
+          20.83406911159867,
+          15.010326340237238
+        ],
+        [
+          653.5954660912035,
+          20.7192789649625,
+          15.037570862507938
+        ],
+        [
+          652.6215779049554,
+          20.604488818326328,
+          15.064908896421047
+        ],
+        [
+          651.6476897187073,
+          20.48969867169016,
+          15.0923714173182
+        ],
+        [
+          650.673801532459,
+          20.374908525053993,
+          15.119381184760199
+        ],
+        [
+          649.699913346211,
+          20.260118378417822,
+          15.146961558106764
+        ],
+        [
+          648.7260251599628,
+          20.14532823178165,
+          15.174068402920398
+        ],
+        [
+          647.7521369737146,
+          20.030538085145487,
+          15.20162879810537
+        ],
+        [
+          646.7782487874665,
+          19.91574793850932,
+          15.228881046235873
+        ],
+        [
+          645.8043606012184,
+          19.80095779187315,
+          15.256212797057998
+        ],
+        [
+          644.8304724149702,
+          19.686167645236978,
+          15.283496857279932
+        ],
+        [
+          643.8565842287221,
+          19.57137749860081,
+          15.310810354128707
+        ],
+        [
+          642.8826960424739,
+          19.45658735196464,
+          15.338128360372796
+        ],
+        [
+          641.9088078562257,
+          19.34179720532847,
+          15.365447504681706
+        ],
+        [
+          640.9349196699776,
+          19.2270070586923,
+          15.391467465908852
+        ],
+        [
+          640.6146368164807,
+          19.189255994209635,
+          15.39439211687685
+        ],
+        [
+          640.3315961552507,
+          19.155894588387742,
+          15.506196058438425
+        ],
+        [
+          639.5942007483626,
+          19.06897934690439,
+          15.618
+        ],
+        [
+          638.7003881339525,
+          18.963627539045785,
+          15.618
+        ],
+        [
+          638.1641005653066,
+          18.900416454330617,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.245
+    },
+    {
+      "id": "D116-L1-west-stair-to-L2",
+      "level": "L2",
+      "points": [
+        [
+          609.0417521327489,
+          15.467826662024521,
+          15.618
+        ],
+        [
+          608.9114712092453,
+          16.560129568362854,
+          15.618
+        ],
+        [
+          608.8649105837433,
+          16.950503732048542,
+          15.781333333333334
+        ],
+        [
+          608.8286391902678,
+          17.254610791199557,
+          15.944666666666667
+        ],
+        [
+          608.7923677967924,
+          17.55871785035057,
+          16.108
+        ],
+        [
+          608.7560964033171,
+          17.86282490950158,
+          16.271333333333335
+        ],
+        [
+          608.7198250098417,
+          18.16693196865259,
+          16.43466666666667
+        ],
+        [
+          608.6835536163662,
+          18.471039027803606,
+          16.598
+        ],
+        [
+          608.6472822228909,
+          18.77514608695462,
+          16.761333333333333
+        ],
+        [
+          608.6110108294155,
+          19.079253146105632,
+          16.924666666666667
+        ],
+        [
+          608.5312877870215,
+          19.74766804958653,
+          17.088
+        ],
+        [
+          610.0310853751911,
+          19.92442777839231,
+          17.088
+        ],
+        [
+          610.1107805170668,
+          19.256012436563058,
+          17.251333333333335
+        ],
+        [
+          610.1470392167132,
+          18.951905177977785,
+          17.41466666666667
+        ],
+        [
+          610.1832979163595,
+          18.64779791939252,
+          17.578
+        ],
+        [
+          610.2195566160058,
+          18.343690660807255,
+          17.741333333333333
+        ],
+        [
+          610.2558153156522,
+          18.039583402221982,
+          17.904666666666667
+        ],
+        [
+          610.2920740152985,
+          17.735476143636713,
+          18.068
+        ],
+        [
+          610.3283327149447,
+          17.431368885051445,
+          18.231333333333335
+        ],
+        [
+          610.3645914145911,
+          17.12726162646618,
+          18.394666666666666
+        ],
+        [
+          610.4111357453615,
+          16.736887206772025,
+          18.558
+        ],
+        [
+          610.5413710747035,
+          15.644583584098408,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.21
+    },
+    {
+      "id": "D116-L1-S01-enter",
+      "level": "L1",
+      "points": [
+        [
+          609.8463441308583,
+          15.562662224001164,
+          15.618
+        ],
+        [
+          610.0843582092729,
+          13.566726211041589,
+          15.618
+        ],
+        [
+          610.3853690487407,
+          11.042512606592215,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-S02-enter",
+      "level": "L1",
+      "points": [
+        [
+          612.9827508235543,
+          15.932343866359135,
+          15.618
+        ],
+        [
+          613.22059065547,
+          13.936405115792125,
+          15.618
+        ],
+        [
+          613.521381129465,
+          11.412188049154638,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-S03-enter",
+      "level": "L1",
+      "points": [
+        [
+          616.1191575162503,
+          16.302025508717108,
+          15.618
+        ],
+        [
+          616.356823101667,
+          14.30608402054266,
+          15.618
+        ],
+        [
+          616.6573932101892,
+          11.781863491717063,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-S04-enter",
+      "level": "L1",
+      "points": [
+        [
+          619.2555642089465,
+          16.67170715107508,
+          15.618
+        ],
+        [
+          619.4930555478642,
+          14.675762925293196,
+          15.618
+        ],
+        [
+          619.7934052909135,
+          12.151538934279488,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-S05-enter",
+      "level": "L1",
+      "points": [
+        [
+          622.3919709016425,
+          17.04138879343305,
+          15.618
+        ],
+        [
+          622.6292879940612,
+          15.045441830043732,
+          15.618
+        ],
+        [
+          622.9294173716377,
+          12.521214376841913,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-S06-enter",
+      "level": "L1",
+      "points": [
+        [
+          625.5283775943385,
+          17.411070435791025,
+          15.618
+        ],
+        [
+          625.7655204402582,
+          15.415120734794266,
+          15.618
+        ],
+        [
+          626.065429452362,
+          12.890889819404338,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-S07-enter",
+      "level": "L1",
+      "points": [
+        [
+          628.6647842870345,
+          17.780752078148996,
+          15.618
+        ],
+        [
+          628.9017528864554,
+          15.784799639544802,
+          15.618
+        ],
+        [
+          629.2014415330862,
+          13.26056526196676,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-S08-enter",
+      "level": "L1",
+      "points": [
+        [
+          631.8011909797306,
+          18.150433720506967,
+          15.618
+        ],
+        [
+          632.0214921936429,
+          16.29350029786232,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "D116-L1-N01-enter",
+      "level": "L1",
+      "points": [
+        [
+          613.1895450120863,
+          15.956718261243768,
+          15.618
+        ],
+        [
+          612.9505334432592,
+          17.962587236743918,
+          15.618
+        ],
+        [
+          612.6509050078471,
+          20.477174232345547,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-N02-enter",
+      "level": "L1",
+      "points": [
+        [
+          616.3056803687917,
+          16.324010563979662,
+          15.618
+        ],
+        [
+          616.0668427815625,
+          18.329882272925353,
+          15.618
+        ],
+        [
+          615.767432452053,
+          20.84447269521472,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-N03-enter",
+      "level": "L1",
+      "points": [
+        [
+          619.4218157254971,
+          16.691302866715553,
+          15.618
+        ],
+        [
+          619.1831521198657,
+          18.69717730910679,
+          15.618
+        ],
+        [
+          618.8839598962587,
+          21.211771158083888,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-N04-enter",
+      "level": "L1",
+      "points": [
+        [
+          622.5379510822025,
+          17.05859516945145,
+          15.618
+        ],
+        [
+          622.2994614581689,
+          19.064472345288227,
+          15.618
+        ],
+        [
+          622.0004873404645,
+          21.579069620953064,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-N05-enter",
+      "level": "L1",
+      "points": [
+        [
+          625.6540864389079,
+          17.42588747218734,
+          15.618
+        ],
+        [
+          625.4157707964721,
+          19.431767381469665,
+          15.618
+        ],
+        [
+          625.1170147846702,
+          21.94636808382223,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-N06-enter",
+      "level": "L1",
+      "points": [
+        [
+          628.7702217956133,
+          17.79317977492324,
+          15.618
+        ],
+        [
+          628.5320801347754,
+          19.7990624176511,
+          15.618
+        ],
+        [
+          628.233542228876,
+          22.313666546691405,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-N07-enter",
+      "level": "L1",
+      "points": [
+        [
+          631.8863571523187,
+          18.16047207765913,
+          15.618
+        ],
+        [
+          631.6483894730785,
+          20.16635745383254,
+          15.618
+        ],
+        [
+          631.3500696730819,
+          22.68096500956057,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L1-bath-shower-1",
+      "level": "L1",
+      "points": [
+        [
+          635.7967484747802,
+          18.621381656036306,
+          15.618
+        ],
+        [
+          636.0740442540599,
+          16.281840058154796,
+          15.618
+        ],
+        [
+          637.5151346425228,
+          15.944238434185184,
+          15.618
+        ],
+        [
+          637.6657388079421,
+          14.673179412557888,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L1-bath-shower-2",
+      "level": "L1",
+      "points": [
+        [
+          635.7967484747802,
+          18.621381656036306,
+          15.618
+        ],
+        [
+          636.0740442540599,
+          16.281840058154796,
+          15.618
+        ],
+        [
+          635.1931364305343,
+          15.670530649151988,
+          15.618
+        ],
+        [
+          635.3438227524321,
+          14.39947291829488,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L1-bath-toilet-1",
+      "level": "L1",
+      "points": [
+        [
+          636.2123514779782,
+          18.670367905539273,
+          15.618
+        ],
+        [
+          635.9339059004297,
+          21.01984007303454,
+          15.618
+        ],
+        [
+          634.4926024444476,
+          21.35743834947506,
+          15.618
+        ],
+        [
+          634.3419152035736,
+          22.628496065894023,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L1-bath-toilet-2",
+      "level": "L1",
+      "points": [
+        [
+          636.2123514779782,
+          18.670367905539273,
+          15.618
+        ],
+        [
+          635.9339059004297,
+          21.01984007303454,
+          15.618
+        ],
+        [
+          636.8149684350457,
+          21.631151912721663,
+          15.618
+        ],
+        [
+          636.66436335065,
+          22.90221091991081,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L1-corridor-traverse",
+      "level": "L1",
+      "points": [
+        [
+          608.6742958357137,
+          15.424515363238205,
+          15.618
+        ],
+        [
+          638.2832755805613,
+          18.914463362045097,
+          15.618
+        ]
+      ],
+      "clearance_m": 0.25
+    },
+    {
+      "id": "D116-L2-west-stair-to-L3",
+      "level": "L3",
+      "points": [
+        [
+          609.0417521327489,
+          15.467826662024521,
+          18.558
+        ],
+        [
+          608.9114712092453,
+          16.560129568362854,
+          18.558
+        ],
+        [
+          608.8649105837433,
+          16.950503732048542,
+          18.718
+        ],
+        [
+          608.8286391902678,
+          17.254610791199557,
+          18.878
+        ],
+        [
+          608.7923677967924,
+          17.55871785035057,
+          19.038
+        ],
+        [
+          608.7560964033171,
+          17.86282490950158,
+          19.198
+        ],
+        [
+          608.7198250098417,
+          18.16693196865259,
+          19.358
+        ],
+        [
+          608.6835536163662,
+          18.471039027803606,
+          19.518
+        ],
+        [
+          608.6472822228909,
+          18.77514608695462,
+          19.678
+        ],
+        [
+          608.6110108294155,
+          19.079253146105632,
+          19.838
+        ],
+        [
+          608.5312877870215,
+          19.74766804958653,
+          19.997999999999998
+        ],
+        [
+          610.0310853751911,
+          19.92442777839231,
+          19.997999999999998
+        ],
+        [
+          610.1107805170668,
+          19.256012436563058,
+          20.157999999999998
+        ],
+        [
+          610.1470392167132,
+          18.951905177977785,
+          20.317999999999998
+        ],
+        [
+          610.1832979163595,
+          18.64779791939252,
+          20.477999999999998
+        ],
+        [
+          610.2195566160058,
+          18.343690660807255,
+          20.637999999999998
+        ],
+        [
+          610.2558153156522,
+          18.039583402221982,
+          20.798
+        ],
+        [
+          610.2920740152985,
+          17.735476143636713,
+          20.958
+        ],
+        [
+          610.3283327149447,
+          17.431368885051445,
+          21.118
+        ],
+        [
+          610.3645914145911,
+          17.12726162646618,
+          21.278
+        ],
+        [
+          610.4111357453615,
+          16.736887206772025,
+          21.438
+        ],
+        [
+          610.5413710747035,
+          15.644583584098408,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.21
+    },
+    {
+      "id": "D116-L2-S01-enter",
+      "level": "L2",
+      "points": [
+        [
+          609.8463441308583,
+          15.562662224001164,
+          18.558
+        ],
+        [
+          610.0843582092729,
+          13.566726211041589,
+          18.558
+        ],
+        [
+          610.3853690487407,
+          11.042512606592215,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-S02-enter",
+      "level": "L2",
+      "points": [
+        [
+          612.9827508235543,
+          15.932343866359135,
+          18.558
+        ],
+        [
+          613.22059065547,
+          13.936405115792125,
+          18.558
+        ],
+        [
+          613.521381129465,
+          11.412188049154638,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-S03-enter",
+      "level": "L2",
+      "points": [
+        [
+          616.1191575162503,
+          16.302025508717108,
+          18.558
+        ],
+        [
+          616.356823101667,
+          14.30608402054266,
+          18.558
+        ],
+        [
+          616.6573932101892,
+          11.781863491717063,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-S04-enter",
+      "level": "L2",
+      "points": [
+        [
+          619.2555642089465,
+          16.67170715107508,
+          18.558
+        ],
+        [
+          619.4930555478642,
+          14.675762925293196,
+          18.558
+        ],
+        [
+          619.7934052909135,
+          12.151538934279488,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-S05-enter",
+      "level": "L2",
+      "points": [
+        [
+          622.3919709016425,
+          17.04138879343305,
+          18.558
+        ],
+        [
+          622.6292879940612,
+          15.045441830043732,
+          18.558
+        ],
+        [
+          622.9294173716377,
+          12.521214376841913,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-S06-enter",
+      "level": "L2",
+      "points": [
+        [
+          625.5283775943385,
+          17.411070435791025,
+          18.558
+        ],
+        [
+          625.7655204402582,
+          15.415120734794266,
+          18.558
+        ],
+        [
+          626.065429452362,
+          12.890889819404338,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-S07-enter",
+      "level": "L2",
+      "points": [
+        [
+          628.6647842870345,
+          17.780752078148996,
+          18.558
+        ],
+        [
+          628.9017528864554,
+          15.784799639544802,
+          18.558
+        ],
+        [
+          629.2014415330862,
+          13.26056526196676,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-S08-enter",
+      "level": "L2",
+      "points": [
+        [
+          631.8011909797306,
+          18.150433720506967,
+          18.558
+        ],
+        [
+          632.0379853326524,
+          16.154478544295337,
+          18.558
+        ],
+        [
+          632.3374536138103,
+          13.630240704529186,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-N01-enter",
+      "level": "L2",
+      "points": [
+        [
+          613.1895450120863,
+          15.956718261243768,
+          18.558
+        ],
+        [
+          612.9505334432592,
+          17.962587236743918,
+          18.558
+        ],
+        [
+          612.6509050078471,
+          20.477174232345547,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-N02-enter",
+      "level": "L2",
+      "points": [
+        [
+          616.3056803687917,
+          16.324010563979662,
+          18.558
+        ],
+        [
+          616.0668427815625,
+          18.329882272925353,
+          18.558
+        ],
+        [
+          615.767432452053,
+          20.84447269521472,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-N03-enter",
+      "level": "L2",
+      "points": [
+        [
+          619.4218157254971,
+          16.691302866715553,
+          18.558
+        ],
+        [
+          619.1831521198657,
+          18.69717730910679,
+          18.558
+        ],
+        [
+          618.8839598962587,
+          21.211771158083888,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-N04-enter",
+      "level": "L2",
+      "points": [
+        [
+          622.5379510822025,
+          17.05859516945145,
+          18.558
+        ],
+        [
+          622.2994614581689,
+          19.064472345288227,
+          18.558
+        ],
+        [
+          622.0004873404645,
+          21.579069620953064,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-N05-enter",
+      "level": "L2",
+      "points": [
+        [
+          625.6540864389079,
+          17.42588747218734,
+          18.558
+        ],
+        [
+          625.4157707964721,
+          19.431767381469665,
+          18.558
+        ],
+        [
+          625.1170147846702,
+          21.94636808382223,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-N06-enter",
+      "level": "L2",
+      "points": [
+        [
+          628.7702217956133,
+          17.79317977492324,
+          18.558
+        ],
+        [
+          628.5320801347754,
+          19.7990624176511,
+          18.558
+        ],
+        [
+          628.233542228876,
+          22.313666546691405,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-N07-enter",
+      "level": "L2",
+      "points": [
+        [
+          631.8863571523187,
+          18.16047207765913,
+          18.558
+        ],
+        [
+          631.6483894730785,
+          20.16635745383254,
+          18.558
+        ],
+        [
+          631.3500696730819,
+          22.68096500956057,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L2-bath-shower-1",
+      "level": "L2",
+      "points": [
+        [
+          635.7967484747802,
+          18.621381656036306,
+          18.558
+        ],
+        [
+          636.0740442540599,
+          16.281840058154796,
+          18.558
+        ],
+        [
+          637.5151346425228,
+          15.944238434185184,
+          18.558
+        ],
+        [
+          637.6657388079421,
+          14.673179412557888,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L2-bath-shower-2",
+      "level": "L2",
+      "points": [
+        [
+          635.7967484747802,
+          18.621381656036306,
+          18.558
+        ],
+        [
+          636.0740442540599,
+          16.281840058154796,
+          18.558
+        ],
+        [
+          635.1931364305343,
+          15.670530649151988,
+          18.558
+        ],
+        [
+          635.3438227524321,
+          14.39947291829488,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L2-bath-toilet-1",
+      "level": "L2",
+      "points": [
+        [
+          636.2123514779782,
+          18.670367905539273,
+          18.558
+        ],
+        [
+          635.9339059004297,
+          21.01984007303454,
+          18.558
+        ],
+        [
+          634.4926024444476,
+          21.35743834947506,
+          18.558
+        ],
+        [
+          634.3419152035736,
+          22.628496065894023,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L2-bath-toilet-2",
+      "level": "L2",
+      "points": [
+        [
+          636.2123514779782,
+          18.670367905539273,
+          18.558
+        ],
+        [
+          635.9339059004297,
+          21.01984007303454,
+          18.558
+        ],
+        [
+          636.8149684350457,
+          21.631151912721663,
+          18.558
+        ],
+        [
+          636.66436335065,
+          22.90221091991081,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L2-corridor-traverse",
+      "level": "L2",
+      "points": [
+        [
+          608.6742958357137,
+          15.424515363238205,
+          18.558
+        ],
+        [
+          638.2832755805613,
+          18.914463362045097,
+          18.558
+        ]
+      ],
+      "clearance_m": 0.25
+    },
+    {
+      "id": "D116-L3-S01-enter",
+      "level": "L3",
+      "points": [
+        [
+          609.8463441308583,
+          15.562662224001164,
+          21.438
+        ],
+        [
+          610.0843582092729,
+          13.566726211041589,
+          21.438
+        ],
+        [
+          610.3853690487407,
+          11.042512606592215,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-S02-enter",
+      "level": "L3",
+      "points": [
+        [
+          612.9827508235543,
+          15.932343866359135,
+          21.438
+        ],
+        [
+          613.22059065547,
+          13.936405115792125,
+          21.438
+        ],
+        [
+          613.521381129465,
+          11.412188049154638,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-S03-enter",
+      "level": "L3",
+      "points": [
+        [
+          616.1191575162503,
+          16.302025508717108,
+          21.438
+        ],
+        [
+          616.356823101667,
+          14.30608402054266,
+          21.438
+        ],
+        [
+          616.6573932101892,
+          11.781863491717063,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-S04-enter",
+      "level": "L3",
+      "points": [
+        [
+          619.2555642089465,
+          16.67170715107508,
+          21.438
+        ],
+        [
+          619.4930555478642,
+          14.675762925293196,
+          21.438
+        ],
+        [
+          619.7934052909135,
+          12.151538934279488,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-S05-enter",
+      "level": "L3",
+      "points": [
+        [
+          622.3919709016425,
+          17.04138879343305,
+          21.438
+        ],
+        [
+          622.6292879940612,
+          15.045441830043732,
+          21.438
+        ],
+        [
+          622.9294173716377,
+          12.521214376841913,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-S06-enter",
+      "level": "L3",
+      "points": [
+        [
+          625.5283775943385,
+          17.411070435791025,
+          21.438
+        ],
+        [
+          625.7655204402582,
+          15.415120734794266,
+          21.438
+        ],
+        [
+          626.065429452362,
+          12.890889819404338,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-S07-enter",
+      "level": "L3",
+      "points": [
+        [
+          628.6647842870345,
+          17.780752078148996,
+          21.438
+        ],
+        [
+          628.9017528864554,
+          15.784799639544802,
+          21.438
+        ],
+        [
+          629.2014415330862,
+          13.26056526196676,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-S08-enter",
+      "level": "L3",
+      "points": [
+        [
+          631.8011909797306,
+          18.150433720506967,
+          21.438
+        ],
+        [
+          632.0379853326524,
+          16.154478544295337,
+          21.438
+        ],
+        [
+          632.3374536138103,
+          13.630240704529186,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-N01-enter",
+      "level": "L3",
+      "points": [
+        [
+          613.1895450120863,
+          15.956718261243768,
+          21.438
+        ],
+        [
+          612.9505334432592,
+          17.962587236743918,
+          21.438
+        ],
+        [
+          612.6509050078471,
+          20.477174232345547,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-N02-enter",
+      "level": "L3",
+      "points": [
+        [
+          616.3056803687917,
+          16.324010563979662,
+          21.438
+        ],
+        [
+          616.0668427815625,
+          18.329882272925353,
+          21.438
+        ],
+        [
+          615.767432452053,
+          20.84447269521472,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-N03-enter",
+      "level": "L3",
+      "points": [
+        [
+          619.4218157254971,
+          16.691302866715553,
+          21.438
+        ],
+        [
+          619.1831521198657,
+          18.69717730910679,
+          21.438
+        ],
+        [
+          618.8839598962587,
+          21.211771158083888,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-N04-enter",
+      "level": "L3",
+      "points": [
+        [
+          622.5379510822025,
+          17.05859516945145,
+          21.438
+        ],
+        [
+          622.2994614581689,
+          19.064472345288227,
+          21.438
+        ],
+        [
+          622.0004873404645,
+          21.579069620953064,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-N05-enter",
+      "level": "L3",
+      "points": [
+        [
+          625.6540864389079,
+          17.42588747218734,
+          21.438
+        ],
+        [
+          625.4157707964721,
+          19.431767381469665,
+          21.438
+        ],
+        [
+          625.1170147846702,
+          21.94636808382223,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-N06-enter",
+      "level": "L3",
+      "points": [
+        [
+          628.7702217956133,
+          17.79317977492324,
+          21.438
+        ],
+        [
+          628.5320801347754,
+          19.7990624176511,
+          21.438
+        ],
+        [
+          628.233542228876,
+          22.313666546691405,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-N07-enter",
+      "level": "L3",
+      "points": [
+        [
+          631.8863571523187,
+          18.16047207765913,
+          21.438
+        ],
+        [
+          631.6483894730785,
+          20.16635745383254,
+          21.438
+        ],
+        [
+          631.3500696730819,
+          22.68096500956057,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "D116-L3-bath-shower-1",
+      "level": "L3",
+      "points": [
+        [
+          635.7967484747802,
+          18.621381656036306,
+          21.438
+        ],
+        [
+          636.0740442540599,
+          16.281840058154796,
+          21.438
+        ],
+        [
+          637.5151346425228,
+          15.944238434185184,
+          21.438
+        ],
+        [
+          637.6657388079421,
+          14.673179412557888,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L3-bath-shower-2",
+      "level": "L3",
+      "points": [
+        [
+          635.7967484747802,
+          18.621381656036306,
+          21.438
+        ],
+        [
+          636.0740442540599,
+          16.281840058154796,
+          21.438
+        ],
+        [
+          635.1931364305343,
+          15.670530649151988,
+          21.438
+        ],
+        [
+          635.3438227524321,
+          14.39947291829488,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L3-bath-toilet-1",
+      "level": "L3",
+      "points": [
+        [
+          636.2123514779782,
+          18.670367905539273,
+          21.438
+        ],
+        [
+          635.9339059004297,
+          21.01984007303454,
+          21.438
+        ],
+        [
+          634.4926024444476,
+          21.35743834947506,
+          21.438
+        ],
+        [
+          634.3419152035736,
+          22.628496065894023,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L3-bath-toilet-2",
+      "level": "L3",
+      "points": [
+        [
+          636.2123514779782,
+          18.670367905539273,
+          21.438
+        ],
+        [
+          635.9339059004297,
+          21.01984007303454,
+          21.438
+        ],
+        [
+          636.8149684350457,
+          21.631151912721663,
+          21.438
+        ],
+        [
+          636.66436335065,
+          22.90221091991081,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "D116-L3-corridor-traverse",
+      "level": "L3",
+      "points": [
+        [
+          608.6742958357137,
+          15.424515363238205,
+          21.438
+        ],
+        [
+          638.2832755805613,
+          18.914463362045097,
+          21.438
+        ]
+      ],
+      "clearance_m": 0.25
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "D116-grounded-plinth",
+      "vertex_index": 0,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        15.273565717024105
+      ]
+    },
+    {
+      "component_id": "D116-grounded-plinth",
+      "vertex_index": 4,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        15.448
+      ]
+    },
+    {
+      "component_id": "D116-grounded-plinth",
+      "vertex_index": 6,
+      "expected_xyz": [
+        609.3230282228562,
+        9.721008380310675,
+        15.448
+      ]
+    },
+    {
+      "component_id": "D116-L1-floor",
+      "vertex_index": 0,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        15.385
+      ]
+    },
+    {
+      "component_id": "D116-L1-floor",
+      "vertex_index": 4,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        15.618
+      ]
+    },
+    {
+      "component_id": "D116-L1-floor",
+      "vertex_index": 6,
+      "expected_xyz": [
+        638.2155239637941,
+        24.927913337480277,
+        15.618
+      ]
+    },
+    {
+      "component_id": "D116-L1-south-wall",
+      "vertex_index": 0,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        15.618
+      ]
+    },
+    {
+      "component_id": "D116-L1-south-wall",
+      "vertex_index": 1,
+      "expected_xyz": [
+        609.7580090565206,
+        9.530614229011617,
+        15.618
+      ]
+    },
+    {
+      "component_id": "D116-L1-south-wall",
+      "vertex_index": 4,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        18.325
+      ]
+    },
+    {
+      "component_id": "D116-L1-east-wall",
+      "vertex_index": 0,
+      "expected_xyz": [
+        639.2689094450451,
+        13.330695269933928,
+        15.618
+      ]
+    },
+    {
+      "component_id": "D116-L1-east-wall",
+      "vertex_index": 1,
+      "expected_xyz": [
+        639.5846738203475,
+        13.367918799010445,
+        15.618
+      ]
+    },
+    {
+      "component_id": "D116-L1-east-wall",
+      "vertex_index": 4,
+      "expected_xyz": [
+        639.2689094450451,
+        13.330695269933928,
+        18.325
+      ]
+    },
+    {
+      "component_id": "D116-L2-floor",
+      "vertex_index": 0,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        18.325
+      ]
+    },
+    {
+      "component_id": "D116-L2-floor",
+      "vertex_index": 4,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        18.558
+      ]
+    },
+    {
+      "component_id": "D116-L2-floor",
+      "vertex_index": 6,
+      "expected_xyz": [
+        608.2374910390528,
+        16.722362410052288,
+        18.558
+      ]
+    },
+    {
+      "component_id": "D116-L3-floor",
+      "vertex_index": 0,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        21.205
+      ]
+    },
+    {
+      "component_id": "D116-L3-floor",
+      "vertex_index": 4,
+      "expected_xyz": [
+        608.7073975817766,
+        9.406763127539307,
+        21.438
+      ]
+    },
+    {
+      "component_id": "D116-L3-floor",
+      "vertex_index": 6,
+      "expected_xyz": [
+        608.2374910390528,
+        16.722362410052288,
+        21.438
+      ]
+    },
+    {
+      "component_id": "D116-eave-nose",
+      "vertex_index": 0,
+      "expected_xyz": [
+        608.3033867731115,
+        8.893916804924315,
+        24.281
+      ]
+    },
+    {
+      "component_id": "D116-eave-nose",
+      "vertex_index": 5,
+      "expected_xyz": [
+        640.1352704393718,
+        12.64645291379892,
+        24.328
+      ]
+    },
+    {
+      "component_id": "D116-eave-nose",
+      "vertex_index": 10,
+      "expected_xyz": [
+        638.6087088664111,
+        25.426337440552345,
+        24.342999999999996
+      ]
+    },
+    {
+      "component_id": "D116-eave-lower-edge",
+      "vertex_index": 0,
+      "expected_xyz": [
+        608.3234995881569,
+        8.91944811100302,
+        24.142
+      ]
+    },
+    {
+      "component_id": "D116-eave-lower-edge",
+      "vertex_index": 5,
+      "expected_xyz": [
+        640.1097278434463,
+        12.666600017250133,
+        24.208
+      ]
+    },
+    {
+      "component_id": "D116-eave-lower-edge",
+      "vertex_index": 10,
+      "expected_xyz": [
+        638.5903191253605,
+        25.403025841654923,
+        24.229999999999997
+      ]
+    },
+    {
+      "component_id": "D116-eave-soffit-plate",
+      "vertex_index": 0,
+      "expected_xyz": [
+        608.358478466105,
+        8.963850383531044,
+        24.121999999999996
+      ]
+    },
+    {
+      "component_id": "D116-eave-soffit-plate",
+      "vertex_index": 5,
+      "expected_xyz": [
+        640.0653058683154,
+        12.701638456948055,
+        24.156999999999996
+      ]
+    },
+    {
+      "component_id": "D116-eave-soffit-plate",
+      "vertex_index": 10,
+      "expected_xyz": [
+        638.1839995956423,
+        24.887950610688172,
+        24.156999999999996
+      ]
+    },
+    {
+      "component_id": "D116-L1-bath-south-hw-shell",
+      "vertex_index": 0,
+      "expected_xyz": [
+        634.2369384765625,
+        13.146355628967285,
+        17.718000411987305
+      ]
+    },
+    {
+      "component_id": "D116-L1-bath-south-hw-bearing-west",
+      "vertex_index": 0,
+      "expected_xyz": [
+        634.4323120117188,
+        12.77664852142334,
+        17.524999618530273
+      ]
+    },
+    {
+      "component_id": "D116-L1-bath-south-hw-bearing-east",
+      "vertex_index": 0,
+      "expected_xyz": [
+        634.8453979492188,
+        12.825343132019043,
+        17.524999618530273
+      ]
+    },
+    {
+      "component_id": "D116-L1-bath-south-hw-cold-pipe",
+      "vertex_index": 0,
+      "expected_xyz": [
+        634.5313110351562,
+        12.782278060913086,
+        16.74799919128418
+      ]
+    },
+    {
+      "component_id": "D116-L1-bath-south-hw-relief-discharge",
+      "vertex_index": 0,
+      "expected_xyz": [
+        634.4892578125,
+        13.111608505249023,
+        17.343000411987305
+      ]
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "西端坡脚",
+      "xyz": [
+        607.6215653195034,
+        15.300584217290304,
+        15.41717936906902
+      ]
+    },
+    {
+      "id": "东端坡脚",
+      "xyz": [
+        639.6197503824866,
+        16.302355201453924,
+        15.413803306888955
+      ]
+    },
+    {
+      "id": "南侧墙脚",
+      "xyz": [
+        622.0456365652066,
+        10.596505088263175,
+        15.417344404540735
+      ]
+    },
+    {
+      "id": "北侧墙脚",
+      "xyz": [
+        626.1099488106987,
+        23.88388501200744,
+        15.41508104023293
+      ]
+    },
+    {
+      "id": "入楼坡脚",
+      "xyz": [
+        658.4649070224443,
+        21.293229698143346,
+        14.901326241672782
+      ]
+    }
+  ],
+  "site_surface_component_ids": [
+    "D116-site-ground",
+    "D116-site-paving"
+  ],
+  "site_patch_outline": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          640.9741816607975,
+          28.424656259946907
+        ],
+        [
+          641.8497779180017,
+          21.026380048435925
+        ],
+        [
+          658.3377494694532,
+          22.969704273542252
+        ],
+        [
+          658.7311020932325,
+          19.633143181744668
+        ],
+        [
+          642.2446617067073,
+          17.689843012952316
+        ],
+        [
+          643.1202224882124,
+          10.291866550347295
+        ],
+        [
+          605.9530108549565,
+          5.910087306792379
+        ],
+        [
+          603.7882065568409,
+          24.042582221275755
+        ],
+        [
+          640.9741816607975,
+          28.424656259946907
+        ]
+      ]
+    ]
+  },
+  "design_ground_outline": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          608.7073975817766,
+          9.406763127539307
+        ],
+        [
+          639.6221918582451,
+          13.051146817393601
+        ],
+        [
+          638.2155239637941,
+          24.927913337480277
+        ],
+        [
+          607.2905081569916,
+          21.28336905594915
+        ],
+        [
+          608.7073975817766,
+          9.406763127539307
+        ]
+      ]
+    ]
+  },
+  "design_display_elevations_m": {
+    "first_floor": 15.618,
+    "main_roof": 24.317999999999998,
+    "highest_roof": 26.13
+  },
+  "entry_approach": {
+    "side": "east",
+    "lateral_m": 5.9803018567794375,
+    "wall_coordinate_m": 31.133946839352383,
+    "road": "way/301016423",
+    "road_distance_m": 20.721338057736006,
+    "road_xy_m": [
+      659.4977572423335,
+      21.414969575337068
+    ],
+    "shoulder_edge_distance_m": 19.751338057736007,
+    "wall_to_top_platform_end_m": 1.28,
+    "steps": 2,
+    "stair_end_m": 1.85,
+    "step_rise_m": 0.11180394156157547,
+    "stair_tread_m": 0.285
+  },
+  "window_shell_probes": [
+    [
+      "D116-L1-south-wall",
+      "x",
+      1.898059177459524,
+      0,
+      1,
+      17.286500000000004
+    ],
+    [
+      "D116-L1-south-wall",
+      "x",
+      5.056177532378571,
+      0,
+      1,
+      17.271500000000003
+    ],
+    [
+      "D116-L1-south-wall",
+      "x",
+      8.21429588729762,
+      0,
+      1,
+      17.286500000000004
+    ],
+    [
+      "D116-L1-south-wall",
+      "x",
+      11.372414242216669,
+      0,
+      1,
+      17.271500000000003
+    ],
+    [
+      "D116-L1-south-wall",
+      "x",
+      14.530532597135714,
+      0,
+      1,
+      17.286500000000004
+    ],
+    [
+      "D116-L1-south-wall",
+      "x",
+      17.688650952054765,
+      0,
+      1,
+      17.271500000000003
+    ],
+    [
+      "D116-L1-south-wall",
+      "x",
+      20.846769306973812,
+      0,
+      1,
+      17.286500000000004
+    ],
+    [
+      "D116-L1-south-wall",
+      "x",
+      24.00488766189286,
+      0,
+      1,
+      17.271500000000003
+    ],
+    [
+      "D116-L1-south-wall",
+      "x",
+      27.208946839352382,
+      0,
+      1,
+      17.5435
+    ],
+    [
+      "D116-L1-south-wall",
+      "x",
+      29.368946839352382,
+      0,
+      1,
+      17.5435
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      1.8624999999999998,
+      11.960301856779438,
+      -1,
+      17.344
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      5.1888533456680275,
+      11.960301856779438,
+      -1,
+      17.286500000000004
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      8.326560037004082,
+      11.960301856779438,
+      -1,
+      17.271500000000003
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      11.464266728340135,
+      11.960301856779438,
+      -1,
+      17.286500000000004
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      14.60197341967619,
+      11.960301856779438,
+      -1,
+      17.271500000000003
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      17.739680111012245,
+      11.960301856779438,
+      -1,
+      17.286500000000004
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      20.877386802348298,
+      11.960301856779438,
+      -1,
+      17.271500000000003
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      24.015093493684354,
+      11.960301856779438,
+      -1,
+      17.286500000000004
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      27.208946839352382,
+      11.960301856779438,
+      -1,
+      17.5435
+    ],
+    [
+      "D116-L1-north-wall",
+      "x",
+      29.368946839352382,
+      11.960301856779438,
+      -1,
+      17.5435
+    ],
+    [
+      "D116-L1-east-wall",
+      "y",
+      2.75,
+      31.133946839352383,
+      -1,
+      17.584000000000003
+    ],
+    [
+      "D116-L1-east-wall",
+      "y",
+      9.04,
+      31.133946839352383,
+      -1,
+      17.574
+    ],
+    [
+      "D116-L1-west-wall",
+      "y",
+      2.3365,
+      0,
+      1,
+      17.2895
+    ],
+    [
+      "D116-L1-west-wall",
+      "y",
+      5.859999999999999,
+      0,
+      1,
+      17.369
+    ],
+    [
+      "D116-L1-west-wall",
+      "y",
+      9.26,
+      0,
+      1,
+      17.419
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      1.898059177459524,
+      0,
+      1,
+      20.2265
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      5.056177532378571,
+      0,
+      1,
+      20.2115
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      8.21429588729762,
+      0,
+      1,
+      20.2265
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      11.372414242216669,
+      0,
+      1,
+      20.2115
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      14.530532597135714,
+      0,
+      1,
+      20.2265
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      17.688650952054765,
+      0,
+      1,
+      20.2115
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      20.846769306973812,
+      0,
+      1,
+      20.2265
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      24.00488766189286,
+      0,
+      1,
+      20.2115
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      27.208946839352382,
+      0,
+      1,
+      20.4835
+    ],
+    [
+      "D116-L2-south-wall",
+      "x",
+      29.368946839352382,
+      0,
+      1,
+      20.4835
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      1.8624999999999998,
+      11.960301856779438,
+      -1,
+      20.284
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      5.1888533456680275,
+      11.960301856779438,
+      -1,
+      20.2265
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      8.326560037004082,
+      11.960301856779438,
+      -1,
+      20.2115
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      11.464266728340135,
+      11.960301856779438,
+      -1,
+      20.2265
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      14.60197341967619,
+      11.960301856779438,
+      -1,
+      20.2115
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      17.739680111012245,
+      11.960301856779438,
+      -1,
+      20.2265
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      20.877386802348298,
+      11.960301856779438,
+      -1,
+      20.2115
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      24.015093493684354,
+      11.960301856779438,
+      -1,
+      20.2265
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      27.208946839352382,
+      11.960301856779438,
+      -1,
+      20.4835
+    ],
+    [
+      "D116-L2-north-wall",
+      "x",
+      29.368946839352382,
+      11.960301856779438,
+      -1,
+      20.4835
+    ],
+    [
+      "D116-L2-east-wall",
+      "y",
+      2.75,
+      31.133946839352383,
+      -1,
+      20.524
+    ],
+    [
+      "D116-L2-east-wall",
+      "y",
+      9.04,
+      31.133946839352383,
+      -1,
+      20.514
+    ],
+    [
+      "D116-L2-east-wall",
+      "y",
+      5.98,
+      31.133946839352383,
+      -1,
+      20.2605
+    ],
+    [
+      "D116-L2-west-wall",
+      "y",
+      2.3365,
+      0,
+      1,
+      20.2295
+    ],
+    [
+      "D116-L2-west-wall",
+      "y",
+      5.859999999999999,
+      0,
+      1,
+      20.308999999999997
+    ],
+    [
+      "D116-L2-west-wall",
+      "y",
+      9.26,
+      0,
+      1,
+      20.359
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      1.898059177459524,
+      0,
+      1,
+      23.106499999999997
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      5.056177532378571,
+      0,
+      1,
+      23.091499999999996
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      8.21429588729762,
+      0,
+      1,
+      23.106499999999997
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      11.372414242216669,
+      0,
+      1,
+      23.091499999999996
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      14.530532597135714,
+      0,
+      1,
+      23.106499999999997
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      17.688650952054765,
+      0,
+      1,
+      23.091499999999996
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      20.846769306973812,
+      0,
+      1,
+      23.106499999999997
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      24.00488766189286,
+      0,
+      1,
+      23.091499999999996
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      27.208946839352382,
+      0,
+      1,
+      23.3635
+    ],
+    [
+      "D116-L3-south-wall",
+      "x",
+      29.368946839352382,
+      0,
+      1,
+      23.3635
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      1.8624999999999998,
+      11.960301856779438,
+      -1,
+      23.163999999999998
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      5.1888533456680275,
+      11.960301856779438,
+      -1,
+      23.106499999999997
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      8.326560037004082,
+      11.960301856779438,
+      -1,
+      23.091499999999996
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      11.464266728340135,
+      11.960301856779438,
+      -1,
+      23.106499999999997
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      14.60197341967619,
+      11.960301856779438,
+      -1,
+      23.091499999999996
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      17.739680111012245,
+      11.960301856779438,
+      -1,
+      23.106499999999997
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      20.877386802348298,
+      11.960301856779438,
+      -1,
+      23.091499999999996
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      24.015093493684354,
+      11.960301856779438,
+      -1,
+      23.106499999999997
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      27.208946839352382,
+      11.960301856779438,
+      -1,
+      23.3635
+    ],
+    [
+      "D116-L3-north-wall",
+      "x",
+      29.368946839352382,
+      11.960301856779438,
+      -1,
+      23.3635
+    ],
+    [
+      "D116-L3-east-wall",
+      "y",
+      2.75,
+      31.133946839352383,
+      -1,
+      23.403999999999996
+    ],
+    [
+      "D116-L3-east-wall",
+      "y",
+      9.04,
+      31.133946839352383,
+      -1,
+      23.394
+    ],
+    [
+      "D116-L3-east-wall",
+      "y",
+      5.98,
+      31.133946839352383,
+      -1,
+      23.140499999999996
+    ],
+    [
+      "D116-L3-west-wall",
+      "y",
+      2.3365,
+      0,
+      1,
+      23.109499999999997
+    ],
+    [
+      "D116-L3-west-wall",
+      "y",
+      5.859999999999999,
+      0,
+      1,
+      23.189
+    ],
+    [
+      "D116-L3-west-wall",
+      "y",
+      9.26,
+      0,
+      1,
+      23.238999999999997
+    ]
+  ],
+  "ground_design": {
+    "estimated_cut_m3": 6.0929,
+    "estimated_fill_m3": 2.7484,
+    "largest_cut_m": 0.03063,
+    "largest_fill_m": 0.16125
+  },
+  "dorm_capacity_basis": {
+    "design_room_counts": {
+      "1": 44
+    },
+    "state": "inferred"
+  },
+  "hip_roof_basis": {
+    "source": [
+      "D116-ROOF",
+      "D116-SAT-427146",
+      "D116-SAT-427147"
+    ],
+    "rise_m": 1.71,
+    "eave_m": 0.42
+  },
+  "eave_section_readback": {
+    "source_ids": [
+      "D116-EAVES-2021-2024",
+      "D116-DESIGN"
+    ],
+    "state": "photo_estimated",
+    "eave_plane_z_m": 24.317999999999998,
+    "direction_convention": "正数为从檐口坐标线向内的横向距离",
+    "local_section_inward_dz_m": {
+      "upper_lip": [
+        [
+          -0.042,
+          -0.037
+        ],
+        [
+          -0.042,
+          0.01
+        ],
+        [
+          -0.029,
+          0.025
+        ],
+        [
+          0.041,
+          0.025
+        ],
+        [
+          0.069,
+          0.004
+        ],
+        [
+          0.069,
+          -0.055
+        ],
+        [
+          -0.029,
+          -0.055
+        ]
+      ],
+      "lower_edge": [
+        [
+          -0.019,
+          -0.176
+        ],
+        [
+          -0.019,
+          -0.11
+        ],
+        [
+          -0.008,
+          -0.088
+        ],
+        [
+          0.1,
+          -0.088
+        ],
+        [
+          0.112,
+          -0.101
+        ],
+        [
+          0.112,
+          -0.185
+        ],
+        [
+          0.084,
+          -0.201
+        ],
+        [
+          0.008,
+          -0.201
+        ]
+      ],
+      "soffit_return": [
+        [
+          0.021,
+          -0.196
+        ],
+        [
+          0.021,
+          -0.161
+        ],
+        [
+          0.45599999999999996,
+          -0.161
+        ],
+        [
+          0.45599999999999996,
+          -0.222
+        ],
+        [
+          0.06,
+          -0.222
+        ]
+      ]
+    }
+  },
+  "render_rooms": {
+    "single": "D116-L3-S04",
+    "north": "D116-L3-N04"
+  },
+  "previous_display_design_id": "D116-REBUILD-2026-02-EAVES-01-THREE-FLOOR",
+  "local_study": {
+    "room_id": "D116-L1-bath",
+    "state": "inferred",
+    "original_north_heater": "D116-L1-bath-water-heater",
+    "component_ids": [
+      "D116-L1-bath-south-hw-shell",
+      "D116-L1-bath-south-hw-control-bezel",
+      "D116-L1-bath-south-hw-control-and-indicator",
+      "D116-L1-bath-south-hw-wall-plate-west",
+      "D116-L1-bath-south-hw-bearing-west",
+      "D116-L1-bath-south-hw-wall-plate-east",
+      "D116-L1-bath-south-hw-bearing-east",
+      "D116-L1-bath-south-hw-cold-pipe",
+      "D116-L1-bath-south-hw-hot-pipe",
+      "D116-L1-bath-south-hw-wall-unions",
+      "D116-L1-bath-south-hw-tank-unions",
+      "D116-L1-bath-south-hw-pipe-saddles",
+      "D116-L1-bath-south-hw-cold-isolation-valve",
+      "D116-L1-bath-south-hw-temperature-pressure-relief-valve",
+      "D116-L1-bath-south-hw-relief-discharge",
+      "D116-L1-bath-south-hw-relief-wall-saddles"
+    ],
+    "baseline_model_sha256": "fa9a5e9c3b9c244fcd829eaa1621193ad092b93b1b0ebdb50e93ff0a00c2cbdf"
+  }
+}

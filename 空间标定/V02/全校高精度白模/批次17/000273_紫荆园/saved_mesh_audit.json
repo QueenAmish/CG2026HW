@@ -1,0 +1,412 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000273",
+  "model_sha256": "e287b6967083c4f33d852bee6ace5969250cc691991bd5c16e70ef4ab7653bf7",
+  "blender_version": "5.2.3 LTS",
+  "model_components": 9916,
+  "floor_and_stair_void_probes": [
+    {
+      "id": "west-lodging-entry",
+      "open": true,
+      "expected_open": true,
+      "passed": true,
+      "origin_xyz_m": [
+        87.63271913562765,
+        -454.43314536730895,
+        17.52
+      ]
+    },
+    {
+      "id": "west-restaurant-entry",
+      "open": true,
+      "expected_open": true,
+      "passed": true,
+      "origin_xyz_m": [
+        87.40459720832632,
+        -444.7111928686446,
+        17.5
+      ]
+    },
+    {
+      "id": "level-three-south-guest-window",
+      "open": true,
+      "expected_open": true,
+      "passed": true,
+      "origin_xyz_m": [
+        105.0790268133688,
+        -459.2330983268274,
+        24.33
+      ]
+    },
+    {
+      "id": "level-three-south-wall-pier",
+      "open": false,
+      "expected_open": false,
+      "passed": true,
+      "origin_xyz_m": [
+        103.08197617681734,
+        -459.3416743603221,
+        24.33
+      ]
+    },
+    {
+      "id": "level-four-long-window",
+      "open": true,
+      "expected_open": true,
+      "passed": true,
+      "origin_xyz_m": [
+        109.39265618831993,
+        -458.99857409447895,
+        27.53
+      ]
+    },
+    {
+      "id": "north-kitchen-window-pier",
+      "open": false,
+      "expected_open": false,
+      "passed": true,
+      "origin_xyz_m": [
+        96.19458934686283,
+        -414.07882864052044,
+        17.66
+      ]
+    }
+  ],
+  "room_types": {
+    "bathroom": 64,
+    "lodging": 63,
+    "linen": 3,
+    "lobby": 1,
+    "assembly": 1,
+    "restaurant": 1,
+    "store": 3,
+    "food_prep": 1,
+    "kitchen": 1,
+    "wash": 1,
+    "lounge": 1,
+    "dining": 3,
+    "meeting": 1
+  },
+  "room_reference_errors": [],
+  "site_contacts": [
+    {
+      "id": "south-wall",
+      "offset_m": 2.86102294921875e-06,
+      "passed": true
+    },
+    {
+      "id": "north-wall",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "east-wall",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "west-north-wing",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-east",
+      "offset_m": 9.5367431640625e-07,
+      "passed": true
+    },
+    {
+      "id": "southwest",
+      "offset_m": 9.5367431640625e-07,
+      "passed": true
+    },
+    {
+      "id": "R02-annex-southwall",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "R02-annex-westplinth",
+      "offset_m": 1.9073486328125e-06,
+      "passed": true
+    },
+    {
+      "id": "R02-annex-eastfoundation",
+      "offset_m": 1.9073486328125e-06,
+      "passed": true
+    },
+    {
+      "id": "R02-restaurant-foyer-northwall",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "west-hotel-landing",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "west-dining-landing",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "R02-left-porch-column",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-01",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-02",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-03",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-04",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-05",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-06",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-07",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-08",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-09",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-10",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-11",
+      "offset_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "court-column-12",
+      "offset_m": 0.0,
+      "passed": true
+    }
+  ],
+  "paths": {
+    "checked_paths": 166,
+    "path_lower_max_m": 1.9073486328125e-06,
+    "path_segments": 736,
+    "clearance_rays": 4416,
+    "issues": []
+  },
+  "fixture_mounts": [
+    {
+      "id": "L3-S-GUEST-04-WC-vanity-vanity-case",
+      "mount": "saved slab",
+      "gap_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "L3-S-GUEST-04-WC-toilet-base",
+      "mount": "saved slab",
+      "gap_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "L3-S-GUEST-04-WC-mirror",
+      "mount": "saved wall",
+      "gap_m": 0,
+      "passed": true
+    },
+    {
+      "id": "L3-S-GUEST-04-screen-wall-bracket",
+      "mount": "saved wall",
+      "gap_m": 0,
+      "passed": true
+    }
+  ],
+  "west_entrance_R02_probes": [
+    {
+      "id": "L2-bay-extended-interior-slab",
+      "floor_delta_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "L2-bay-to-parent-room",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L2-bay-west-window-hole",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L2-bay-south-return-window",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L3-bay-extended-interior-slab",
+      "floor_delta_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "L3-bay-to-parent-room",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L3-bay-west-window-hole",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L3-bay-south-return-window",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L4-bay-extended-interior-slab",
+      "floor_delta_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "L4-bay-to-parent-room",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L4-bay-west-window-hole",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L4-bay-south-return-window",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L5-bay-extended-interior-slab",
+      "floor_delta_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "L5-bay-to-parent-room",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L5-bay-west-window-hole",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L5-bay-south-return-window",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L1-annex-interior-slab",
+      "floor_delta_m": 0.0,
+      "passed": true
+    },
+    {
+      "id": "L1-annex-to-hotel",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L1-annex-window",
+      "wall_open": true,
+      "expected_open": true,
+      "passed": true
+    },
+    {
+      "id": "L1-annex-divider",
+      "wall_open": false,
+      "expected_open": false,
+      "passed": true
+    },
+    {
+      "id": "L1-annex-south-wall-return",
+      "wall_open": false,
+      "expected_open": false,
+      "passed": true
+    },
+    {
+      "id": "separate-projecting-room-roof",
+      "roof_z_m": 32.31999969482422,
+      "roof_delta_m": 3.051757815342171e-07,
+      "passed": true
+    },
+    {
+      "id": "single-storey-annex-roof",
+      "roof_z_m": 19.378999710083008,
+      "roof_delta_m": 2.8991699352332034e-07,
+      "passed": true
+    },
+    {
+      "id": "annex-west-footing",
+      "ground_Z_m": 15.554079055786133,
+      "footing_lower_Z_m": 15.355796813964844,
+      "footing_upper_Z_m": 16.246000289916992,
+      "passed": true
+    },
+    {
+      "id": "annex-south-footing",
+      "ground_Z_m": 15.492137908935547,
+      "footing_lower_Z_m": 15.301239013671875,
+      "footing_upper_Z_m": 16.246000289916992,
+      "passed": true
+    },
+    {
+      "id": "annex-east-footing",
+      "ground_Z_m": 15.520549774169922,
+      "footing_lower_Z_m": 15.335857391357422,
+      "footing_upper_Z_m": 16.246000289916992,
+      "passed": true
+    },
+    {
+      "id": "primary-porch-nose-offset",
+      "main_roof_further_west_m": 1.1299984461839963,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

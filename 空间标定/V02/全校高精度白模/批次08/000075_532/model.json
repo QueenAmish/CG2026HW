@@ -1,0 +1,8017 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000075",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000075",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000075-R001",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "scene": "SYSU_West_532",
+  "collection": "Campus_Model",
+  "display_name": "西北区 532 栋",
+  "display_parameters": {
+    "treatment": "inferred_white_model",
+    "floor_count": 9,
+    "frozen_GBA_relative_height_m": 23.735,
+    "display_floor_z_m": 13.023,
+    "display_main_roof_z_m": 39.323
+  },
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 13.023,
+      "state": "inferred",
+      "level_count_source_id": "W532-OSMLEVEL"
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 16.523,
+      "state": "inferred",
+      "level_count_source_id": "W532-OSMLEVEL"
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 19.373,
+      "state": "inferred",
+      "level_count_source_id": "W532-OSMLEVEL"
+    },
+    {
+      "id": "L4",
+      "floor_z_m": 22.223000000000003,
+      "state": "inferred",
+      "level_count_source_id": "W532-OSMLEVEL"
+    },
+    {
+      "id": "L5",
+      "floor_z_m": 25.073000000000004,
+      "state": "inferred",
+      "level_count_source_id": "W532-OSMLEVEL"
+    },
+    {
+      "id": "L6",
+      "floor_z_m": 27.923000000000005,
+      "state": "inferred",
+      "level_count_source_id": "W532-OSMLEVEL"
+    },
+    {
+      "id": "L7",
+      "floor_z_m": 30.773000000000007,
+      "state": "inferred",
+      "level_count_source_id": "W532-OSMLEVEL"
+    },
+    {
+      "id": "L8",
+      "floor_z_m": 33.623000000000005,
+      "state": "inferred",
+      "level_count_source_id": "W532-OSMLEVEL"
+    },
+    {
+      "id": "L9",
+      "floor_z_m": 36.473000000000006,
+      "state": "inferred",
+      "level_count_source_id": "W532-OSMLEVEL"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L1-001-005",
+      "name": "生活超市",
+      "level": "L1",
+      "use": "market",
+      "state": "documented",
+      "fixture_ids": [
+        "L1-001-005-checkout-register",
+        "L1-001-005-merchandise-west",
+        "L1-001-005-merchandise-east",
+        "L1-001-005-cold-cabinets",
+        "L1-001-005-produce-islands",
+        "L1-001-005-ceiling-light"
+      ],
+      "letting_area_m2": 128.14
+    },
+    {
+      "id": "L1-vestibule",
+      "name": "住宿门厅",
+      "level": "L1",
+      "use": "entry",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-vestibule-bench",
+        "L1-vestibule-ceiling-light"
+      ],
+      "letting_area_m2": null
+    },
+    {
+      "id": "L1-006-012",
+      "name": "理发与生活美容",
+      "level": "L1",
+      "use": "salon",
+      "state": "documented",
+      "fixture_ids": [
+        "L1-006-012-waiting-seats",
+        "L1-006-012-mirror-and-styling-chairs",
+        "L1-006-012-wash-station",
+        "L1-006-012-ceiling-light"
+      ],
+      "letting_area_m2": 171.2
+    },
+    {
+      "id": "L1-wing-west-1",
+      "name": "辅助储物",
+      "level": "L1",
+      "use": "store",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-wing-west-1-service-shelves",
+        "L1-wing-west-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L1-wing-west-2",
+      "name": "生活起居",
+      "level": "L1",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-wing-west-2-bed",
+        "L1-wing-west-2-desk",
+        "L1-wing-west-2-wardrobe",
+        "L1-wing-west-2-chair",
+        "L1-wing-west-2-living-room-seat",
+        "L1-wing-west-2-living-storage",
+        "L1-wing-west-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L1-wing-west-3",
+      "name": "公用盥洗",
+      "level": "L1",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-wing-west-3-vanity",
+        "L1-wing-west-3-toilet",
+        "L1-wing-west-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L1-wing-west-corridor",
+      "name": "翼部走道",
+      "level": "L1",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L1-wing-east-1",
+      "name": "辅助储物",
+      "level": "L1",
+      "use": "store",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-wing-east-1-service-shelves",
+        "L1-wing-east-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L1-wing-east-2",
+      "name": "生活起居",
+      "level": "L1",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-wing-east-2-bed",
+        "L1-wing-east-2-desk",
+        "L1-wing-east-2-wardrobe",
+        "L1-wing-east-2-chair",
+        "L1-wing-east-2-living-room-seat",
+        "L1-wing-east-2-living-storage",
+        "L1-wing-east-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L1-wing-east-3",
+      "name": "公用盥洗",
+      "level": "L1",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-wing-east-3-vanity",
+        "L1-wing-east-3-toilet",
+        "L1-wing-east-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L1-wing-east-corridor",
+      "name": "翼部走道",
+      "level": "L1",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L1-main-gallery",
+      "name": "横条共廊",
+      "level": "L1",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-front-room-1",
+      "name": "临街生活单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-front-room-1-bed",
+        "L2-front-room-1-desk",
+        "L2-front-room-1-wardrobe",
+        "L2-front-room-1-chair",
+        "L2-front-room-1-living-room-seat",
+        "L2-front-room-1-living-storage",
+        "L2-front-room-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-front-room-2",
+      "name": "临街生活单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-front-room-2-bed",
+        "L2-front-room-2-desk",
+        "L2-front-room-2-wardrobe",
+        "L2-front-room-2-chair",
+        "L2-front-room-2-living-room-seat",
+        "L2-front-room-2-living-storage",
+        "L2-front-room-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-front-room-3",
+      "name": "临街生活单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-front-room-3-bed",
+        "L2-front-room-3-desk",
+        "L2-front-room-3-wardrobe",
+        "L2-front-room-3-chair",
+        "L2-front-room-3-living-room-seat",
+        "L2-front-room-3-living-storage",
+        "L2-front-room-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-front-room-4",
+      "name": "临街生活单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-front-room-4-bed",
+        "L2-front-room-4-desk",
+        "L2-front-room-4-wardrobe",
+        "L2-front-room-4-chair",
+        "L2-front-room-4-living-room-seat",
+        "L2-front-room-4-living-storage",
+        "L2-front-room-4-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-front-room-5",
+      "name": "临街生活单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-front-room-5-bed",
+        "L2-front-room-5-desk",
+        "L2-front-room-5-wardrobe",
+        "L2-front-room-5-chair",
+        "L2-front-room-5-living-room-seat",
+        "L2-front-room-5-living-storage",
+        "L2-front-room-5-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-front-room-6",
+      "name": "临街生活单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-front-room-6-bed",
+        "L2-front-room-6-desk",
+        "L2-front-room-6-wardrobe",
+        "L2-front-room-6-chair",
+        "L2-front-room-6-living-room-seat",
+        "L2-front-room-6-living-storage",
+        "L2-front-room-6-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-wing-west-1",
+      "name": "南向起居单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-wing-west-1-bed",
+        "L2-wing-west-1-desk",
+        "L2-wing-west-1-wardrobe",
+        "L2-wing-west-1-chair",
+        "L2-wing-west-1-living-room-seat",
+        "L2-wing-west-1-living-storage",
+        "L2-wing-west-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-wing-west-2",
+      "name": "南向休息单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-wing-west-2-bed",
+        "L2-wing-west-2-desk",
+        "L2-wing-west-2-wardrobe",
+        "L2-wing-west-2-chair",
+        "L2-wing-west-2-living-room-seat",
+        "L2-wing-west-2-living-storage",
+        "L2-wing-west-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-wing-west-3",
+      "name": "楼层盥洗",
+      "level": "L2",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-wing-west-3-vanity",
+        "L2-wing-west-3-toilet",
+        "L2-wing-west-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-wing-west-corridor",
+      "name": "翼部走道",
+      "level": "L2",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-wing-east-1",
+      "name": "南向起居单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-wing-east-1-bed",
+        "L2-wing-east-1-desk",
+        "L2-wing-east-1-wardrobe",
+        "L2-wing-east-1-chair",
+        "L2-wing-east-1-living-room-seat",
+        "L2-wing-east-1-living-storage",
+        "L2-wing-east-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-wing-east-2",
+      "name": "南向休息单元",
+      "level": "L2",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-wing-east-2-bed",
+        "L2-wing-east-2-desk",
+        "L2-wing-east-2-wardrobe",
+        "L2-wing-east-2-chair",
+        "L2-wing-east-2-living-room-seat",
+        "L2-wing-east-2-living-storage",
+        "L2-wing-east-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-wing-east-3",
+      "name": "楼层盥洗",
+      "level": "L2",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-wing-east-3-vanity",
+        "L2-wing-east-3-toilet",
+        "L2-wing-east-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L2-wing-east-corridor",
+      "name": "翼部走道",
+      "level": "L2",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-main-gallery",
+      "name": "横条共廊",
+      "level": "L2",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L3-front-room-1",
+      "name": "临街生活单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-front-room-1-bed",
+        "L3-front-room-1-desk",
+        "L3-front-room-1-wardrobe",
+        "L3-front-room-1-chair",
+        "L3-front-room-1-living-room-seat",
+        "L3-front-room-1-living-storage",
+        "L3-front-room-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-front-room-2",
+      "name": "临街生活单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-front-room-2-bed",
+        "L3-front-room-2-desk",
+        "L3-front-room-2-wardrobe",
+        "L3-front-room-2-chair",
+        "L3-front-room-2-living-room-seat",
+        "L3-front-room-2-living-storage",
+        "L3-front-room-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-front-room-3",
+      "name": "临街生活单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-front-room-3-bed",
+        "L3-front-room-3-desk",
+        "L3-front-room-3-wardrobe",
+        "L3-front-room-3-chair",
+        "L3-front-room-3-living-room-seat",
+        "L3-front-room-3-living-storage",
+        "L3-front-room-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-front-room-4",
+      "name": "临街生活单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-front-room-4-bed",
+        "L3-front-room-4-desk",
+        "L3-front-room-4-wardrobe",
+        "L3-front-room-4-chair",
+        "L3-front-room-4-living-room-seat",
+        "L3-front-room-4-living-storage",
+        "L3-front-room-4-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-front-room-5",
+      "name": "临街生活单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-front-room-5-bed",
+        "L3-front-room-5-desk",
+        "L3-front-room-5-wardrobe",
+        "L3-front-room-5-chair",
+        "L3-front-room-5-living-room-seat",
+        "L3-front-room-5-living-storage",
+        "L3-front-room-5-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-front-room-6",
+      "name": "临街生活单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-front-room-6-bed",
+        "L3-front-room-6-desk",
+        "L3-front-room-6-wardrobe",
+        "L3-front-room-6-chair",
+        "L3-front-room-6-living-room-seat",
+        "L3-front-room-6-living-storage",
+        "L3-front-room-6-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-wing-west-1",
+      "name": "南向起居单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-wing-west-1-bed",
+        "L3-wing-west-1-desk",
+        "L3-wing-west-1-wardrobe",
+        "L3-wing-west-1-chair",
+        "L3-wing-west-1-living-room-seat",
+        "L3-wing-west-1-living-storage",
+        "L3-wing-west-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-wing-west-2",
+      "name": "南向休息单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-wing-west-2-bed",
+        "L3-wing-west-2-desk",
+        "L3-wing-west-2-wardrobe",
+        "L3-wing-west-2-chair",
+        "L3-wing-west-2-living-room-seat",
+        "L3-wing-west-2-living-storage",
+        "L3-wing-west-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-wing-west-3",
+      "name": "楼层盥洗",
+      "level": "L3",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-wing-west-3-vanity",
+        "L3-wing-west-3-toilet",
+        "L3-wing-west-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-wing-west-corridor",
+      "name": "翼部走道",
+      "level": "L3",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L3-wing-east-1",
+      "name": "南向起居单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-wing-east-1-bed",
+        "L3-wing-east-1-desk",
+        "L3-wing-east-1-wardrobe",
+        "L3-wing-east-1-chair",
+        "L3-wing-east-1-living-room-seat",
+        "L3-wing-east-1-living-storage",
+        "L3-wing-east-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-wing-east-2",
+      "name": "南向休息单元",
+      "level": "L3",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-wing-east-2-bed",
+        "L3-wing-east-2-desk",
+        "L3-wing-east-2-wardrobe",
+        "L3-wing-east-2-chair",
+        "L3-wing-east-2-living-room-seat",
+        "L3-wing-east-2-living-storage",
+        "L3-wing-east-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-wing-east-3",
+      "name": "楼层盥洗",
+      "level": "L3",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L3-wing-east-3-vanity",
+        "L3-wing-east-3-toilet",
+        "L3-wing-east-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L3-wing-east-corridor",
+      "name": "翼部走道",
+      "level": "L3",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L3-main-gallery",
+      "name": "横条共廊",
+      "level": "L3",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L4-front-room-1",
+      "name": "临街生活单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-front-room-1-bed",
+        "L4-front-room-1-desk",
+        "L4-front-room-1-wardrobe",
+        "L4-front-room-1-chair",
+        "L4-front-room-1-living-room-seat",
+        "L4-front-room-1-living-storage",
+        "L4-front-room-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-front-room-2",
+      "name": "临街生活单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-front-room-2-bed",
+        "L4-front-room-2-desk",
+        "L4-front-room-2-wardrobe",
+        "L4-front-room-2-chair",
+        "L4-front-room-2-living-room-seat",
+        "L4-front-room-2-living-storage",
+        "L4-front-room-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-front-room-3",
+      "name": "临街生活单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-front-room-3-bed",
+        "L4-front-room-3-desk",
+        "L4-front-room-3-wardrobe",
+        "L4-front-room-3-chair",
+        "L4-front-room-3-living-room-seat",
+        "L4-front-room-3-living-storage",
+        "L4-front-room-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-front-room-4",
+      "name": "临街生活单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-front-room-4-bed",
+        "L4-front-room-4-desk",
+        "L4-front-room-4-wardrobe",
+        "L4-front-room-4-chair",
+        "L4-front-room-4-living-room-seat",
+        "L4-front-room-4-living-storage",
+        "L4-front-room-4-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-front-room-5",
+      "name": "临街生活单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-front-room-5-bed",
+        "L4-front-room-5-desk",
+        "L4-front-room-5-wardrobe",
+        "L4-front-room-5-chair",
+        "L4-front-room-5-living-room-seat",
+        "L4-front-room-5-living-storage",
+        "L4-front-room-5-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-front-room-6",
+      "name": "临街生活单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-front-room-6-bed",
+        "L4-front-room-6-desk",
+        "L4-front-room-6-wardrobe",
+        "L4-front-room-6-chair",
+        "L4-front-room-6-living-room-seat",
+        "L4-front-room-6-living-storage",
+        "L4-front-room-6-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-wing-west-1",
+      "name": "南向起居单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-wing-west-1-bed",
+        "L4-wing-west-1-desk",
+        "L4-wing-west-1-wardrobe",
+        "L4-wing-west-1-chair",
+        "L4-wing-west-1-living-room-seat",
+        "L4-wing-west-1-living-storage",
+        "L4-wing-west-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-wing-west-2",
+      "name": "南向休息单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-wing-west-2-bed",
+        "L4-wing-west-2-desk",
+        "L4-wing-west-2-wardrobe",
+        "L4-wing-west-2-chair",
+        "L4-wing-west-2-living-room-seat",
+        "L4-wing-west-2-living-storage",
+        "L4-wing-west-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-wing-west-3",
+      "name": "楼层盥洗",
+      "level": "L4",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-wing-west-3-vanity",
+        "L4-wing-west-3-toilet",
+        "L4-wing-west-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-wing-west-corridor",
+      "name": "翼部走道",
+      "level": "L4",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L4-wing-east-1",
+      "name": "南向起居单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-wing-east-1-bed",
+        "L4-wing-east-1-desk",
+        "L4-wing-east-1-wardrobe",
+        "L4-wing-east-1-chair",
+        "L4-wing-east-1-living-room-seat",
+        "L4-wing-east-1-living-storage",
+        "L4-wing-east-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-wing-east-2",
+      "name": "南向休息单元",
+      "level": "L4",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-wing-east-2-bed",
+        "L4-wing-east-2-desk",
+        "L4-wing-east-2-wardrobe",
+        "L4-wing-east-2-chair",
+        "L4-wing-east-2-living-room-seat",
+        "L4-wing-east-2-living-storage",
+        "L4-wing-east-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-wing-east-3",
+      "name": "楼层盥洗",
+      "level": "L4",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L4-wing-east-3-vanity",
+        "L4-wing-east-3-toilet",
+        "L4-wing-east-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L4-wing-east-corridor",
+      "name": "翼部走道",
+      "level": "L4",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L4-main-gallery",
+      "name": "横条共廊",
+      "level": "L4",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L5-front-room-1",
+      "name": "临街生活单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-front-room-1-bed",
+        "L5-front-room-1-desk",
+        "L5-front-room-1-wardrobe",
+        "L5-front-room-1-chair",
+        "L5-front-room-1-living-room-seat",
+        "L5-front-room-1-living-storage",
+        "L5-front-room-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-front-room-2",
+      "name": "临街生活单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-front-room-2-bed",
+        "L5-front-room-2-desk",
+        "L5-front-room-2-wardrobe",
+        "L5-front-room-2-chair",
+        "L5-front-room-2-living-room-seat",
+        "L5-front-room-2-living-storage",
+        "L5-front-room-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-front-room-3",
+      "name": "临街生活单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-front-room-3-bed",
+        "L5-front-room-3-desk",
+        "L5-front-room-3-wardrobe",
+        "L5-front-room-3-chair",
+        "L5-front-room-3-living-room-seat",
+        "L5-front-room-3-living-storage",
+        "L5-front-room-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-front-room-4",
+      "name": "临街生活单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-front-room-4-bed",
+        "L5-front-room-4-desk",
+        "L5-front-room-4-wardrobe",
+        "L5-front-room-4-chair",
+        "L5-front-room-4-living-room-seat",
+        "L5-front-room-4-living-storage",
+        "L5-front-room-4-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-front-room-5",
+      "name": "临街生活单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-front-room-5-bed",
+        "L5-front-room-5-desk",
+        "L5-front-room-5-wardrobe",
+        "L5-front-room-5-chair",
+        "L5-front-room-5-living-room-seat",
+        "L5-front-room-5-living-storage",
+        "L5-front-room-5-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-front-room-6",
+      "name": "临街生活单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-front-room-6-bed",
+        "L5-front-room-6-desk",
+        "L5-front-room-6-wardrobe",
+        "L5-front-room-6-chair",
+        "L5-front-room-6-living-room-seat",
+        "L5-front-room-6-living-storage",
+        "L5-front-room-6-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-wing-west-1",
+      "name": "南向起居单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-wing-west-1-bed",
+        "L5-wing-west-1-desk",
+        "L5-wing-west-1-wardrobe",
+        "L5-wing-west-1-chair",
+        "L5-wing-west-1-living-room-seat",
+        "L5-wing-west-1-living-storage",
+        "L5-wing-west-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-wing-west-2",
+      "name": "南向休息单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-wing-west-2-bed",
+        "L5-wing-west-2-desk",
+        "L5-wing-west-2-wardrobe",
+        "L5-wing-west-2-chair",
+        "L5-wing-west-2-living-room-seat",
+        "L5-wing-west-2-living-storage",
+        "L5-wing-west-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-wing-west-3",
+      "name": "楼层盥洗",
+      "level": "L5",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-wing-west-3-vanity",
+        "L5-wing-west-3-toilet",
+        "L5-wing-west-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-wing-west-corridor",
+      "name": "翼部走道",
+      "level": "L5",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L5-wing-east-1",
+      "name": "南向起居单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-wing-east-1-bed",
+        "L5-wing-east-1-desk",
+        "L5-wing-east-1-wardrobe",
+        "L5-wing-east-1-chair",
+        "L5-wing-east-1-living-room-seat",
+        "L5-wing-east-1-living-storage",
+        "L5-wing-east-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-wing-east-2",
+      "name": "南向休息单元",
+      "level": "L5",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-wing-east-2-bed",
+        "L5-wing-east-2-desk",
+        "L5-wing-east-2-wardrobe",
+        "L5-wing-east-2-chair",
+        "L5-wing-east-2-living-room-seat",
+        "L5-wing-east-2-living-storage",
+        "L5-wing-east-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-wing-east-3",
+      "name": "楼层盥洗",
+      "level": "L5",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L5-wing-east-3-vanity",
+        "L5-wing-east-3-toilet",
+        "L5-wing-east-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L5-wing-east-corridor",
+      "name": "翼部走道",
+      "level": "L5",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L5-main-gallery",
+      "name": "横条共廊",
+      "level": "L5",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L6-front-room-1",
+      "name": "临街生活单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-front-room-1-bed",
+        "L6-front-room-1-desk",
+        "L6-front-room-1-wardrobe",
+        "L6-front-room-1-chair",
+        "L6-front-room-1-living-room-seat",
+        "L6-front-room-1-living-storage",
+        "L6-front-room-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-front-room-2",
+      "name": "临街生活单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-front-room-2-bed",
+        "L6-front-room-2-desk",
+        "L6-front-room-2-wardrobe",
+        "L6-front-room-2-chair",
+        "L6-front-room-2-living-room-seat",
+        "L6-front-room-2-living-storage",
+        "L6-front-room-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-front-room-3",
+      "name": "临街生活单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-front-room-3-bed",
+        "L6-front-room-3-desk",
+        "L6-front-room-3-wardrobe",
+        "L6-front-room-3-chair",
+        "L6-front-room-3-living-room-seat",
+        "L6-front-room-3-living-storage",
+        "L6-front-room-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-front-room-4",
+      "name": "临街生活单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-front-room-4-bed",
+        "L6-front-room-4-desk",
+        "L6-front-room-4-wardrobe",
+        "L6-front-room-4-chair",
+        "L6-front-room-4-living-room-seat",
+        "L6-front-room-4-living-storage",
+        "L6-front-room-4-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-front-room-5",
+      "name": "临街生活单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-front-room-5-bed",
+        "L6-front-room-5-desk",
+        "L6-front-room-5-wardrobe",
+        "L6-front-room-5-chair",
+        "L6-front-room-5-living-room-seat",
+        "L6-front-room-5-living-storage",
+        "L6-front-room-5-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-front-room-6",
+      "name": "临街生活单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-front-room-6-bed",
+        "L6-front-room-6-desk",
+        "L6-front-room-6-wardrobe",
+        "L6-front-room-6-chair",
+        "L6-front-room-6-living-room-seat",
+        "L6-front-room-6-living-storage",
+        "L6-front-room-6-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-wing-west-1",
+      "name": "南向起居单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-wing-west-1-bed",
+        "L6-wing-west-1-desk",
+        "L6-wing-west-1-wardrobe",
+        "L6-wing-west-1-chair",
+        "L6-wing-west-1-living-room-seat",
+        "L6-wing-west-1-living-storage",
+        "L6-wing-west-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-wing-west-2",
+      "name": "南向休息单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-wing-west-2-bed",
+        "L6-wing-west-2-desk",
+        "L6-wing-west-2-wardrobe",
+        "L6-wing-west-2-chair",
+        "L6-wing-west-2-living-room-seat",
+        "L6-wing-west-2-living-storage",
+        "L6-wing-west-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-wing-west-3",
+      "name": "楼层盥洗",
+      "level": "L6",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-wing-west-3-vanity",
+        "L6-wing-west-3-toilet",
+        "L6-wing-west-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-wing-west-corridor",
+      "name": "翼部走道",
+      "level": "L6",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L6-wing-east-1",
+      "name": "南向起居单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-wing-east-1-bed",
+        "L6-wing-east-1-desk",
+        "L6-wing-east-1-wardrobe",
+        "L6-wing-east-1-chair",
+        "L6-wing-east-1-living-room-seat",
+        "L6-wing-east-1-living-storage",
+        "L6-wing-east-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-wing-east-2",
+      "name": "南向休息单元",
+      "level": "L6",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-wing-east-2-bed",
+        "L6-wing-east-2-desk",
+        "L6-wing-east-2-wardrobe",
+        "L6-wing-east-2-chair",
+        "L6-wing-east-2-living-room-seat",
+        "L6-wing-east-2-living-storage",
+        "L6-wing-east-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-wing-east-3",
+      "name": "楼层盥洗",
+      "level": "L6",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L6-wing-east-3-vanity",
+        "L6-wing-east-3-toilet",
+        "L6-wing-east-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L6-wing-east-corridor",
+      "name": "翼部走道",
+      "level": "L6",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L6-main-gallery",
+      "name": "横条共廊",
+      "level": "L6",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L7-front-room-1",
+      "name": "临街生活单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-front-room-1-bed",
+        "L7-front-room-1-desk",
+        "L7-front-room-1-wardrobe",
+        "L7-front-room-1-chair",
+        "L7-front-room-1-living-room-seat",
+        "L7-front-room-1-living-storage",
+        "L7-front-room-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-front-room-2",
+      "name": "临街生活单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-front-room-2-bed",
+        "L7-front-room-2-desk",
+        "L7-front-room-2-wardrobe",
+        "L7-front-room-2-chair",
+        "L7-front-room-2-living-room-seat",
+        "L7-front-room-2-living-storage",
+        "L7-front-room-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-front-room-3",
+      "name": "临街生活单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-front-room-3-bed",
+        "L7-front-room-3-desk",
+        "L7-front-room-3-wardrobe",
+        "L7-front-room-3-chair",
+        "L7-front-room-3-living-room-seat",
+        "L7-front-room-3-living-storage",
+        "L7-front-room-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-front-room-4",
+      "name": "临街生活单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-front-room-4-bed",
+        "L7-front-room-4-desk",
+        "L7-front-room-4-wardrobe",
+        "L7-front-room-4-chair",
+        "L7-front-room-4-living-room-seat",
+        "L7-front-room-4-living-storage",
+        "L7-front-room-4-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-front-room-5",
+      "name": "临街生活单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-front-room-5-bed",
+        "L7-front-room-5-desk",
+        "L7-front-room-5-wardrobe",
+        "L7-front-room-5-chair",
+        "L7-front-room-5-living-room-seat",
+        "L7-front-room-5-living-storage",
+        "L7-front-room-5-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-front-room-6",
+      "name": "临街生活单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-front-room-6-bed",
+        "L7-front-room-6-desk",
+        "L7-front-room-6-wardrobe",
+        "L7-front-room-6-chair",
+        "L7-front-room-6-living-room-seat",
+        "L7-front-room-6-living-storage",
+        "L7-front-room-6-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-wing-west-1",
+      "name": "南向起居单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-wing-west-1-bed",
+        "L7-wing-west-1-desk",
+        "L7-wing-west-1-wardrobe",
+        "L7-wing-west-1-chair",
+        "L7-wing-west-1-living-room-seat",
+        "L7-wing-west-1-living-storage",
+        "L7-wing-west-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-wing-west-2",
+      "name": "南向休息单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-wing-west-2-bed",
+        "L7-wing-west-2-desk",
+        "L7-wing-west-2-wardrobe",
+        "L7-wing-west-2-chair",
+        "L7-wing-west-2-living-room-seat",
+        "L7-wing-west-2-living-storage",
+        "L7-wing-west-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-wing-west-3",
+      "name": "楼层盥洗",
+      "level": "L7",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-wing-west-3-vanity",
+        "L7-wing-west-3-toilet",
+        "L7-wing-west-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-wing-west-corridor",
+      "name": "翼部走道",
+      "level": "L7",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L7-wing-east-1",
+      "name": "南向起居单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-wing-east-1-bed",
+        "L7-wing-east-1-desk",
+        "L7-wing-east-1-wardrobe",
+        "L7-wing-east-1-chair",
+        "L7-wing-east-1-living-room-seat",
+        "L7-wing-east-1-living-storage",
+        "L7-wing-east-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-wing-east-2",
+      "name": "南向休息单元",
+      "level": "L7",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-wing-east-2-bed",
+        "L7-wing-east-2-desk",
+        "L7-wing-east-2-wardrobe",
+        "L7-wing-east-2-chair",
+        "L7-wing-east-2-living-room-seat",
+        "L7-wing-east-2-living-storage",
+        "L7-wing-east-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-wing-east-3",
+      "name": "楼层盥洗",
+      "level": "L7",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L7-wing-east-3-vanity",
+        "L7-wing-east-3-toilet",
+        "L7-wing-east-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L7-wing-east-corridor",
+      "name": "翼部走道",
+      "level": "L7",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L7-main-gallery",
+      "name": "横条共廊",
+      "level": "L7",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L8-front-room-1",
+      "name": "临街生活单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-front-room-1-bed",
+        "L8-front-room-1-desk",
+        "L8-front-room-1-wardrobe",
+        "L8-front-room-1-chair",
+        "L8-front-room-1-living-room-seat",
+        "L8-front-room-1-living-storage",
+        "L8-front-room-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-front-room-2",
+      "name": "临街生活单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-front-room-2-bed",
+        "L8-front-room-2-desk",
+        "L8-front-room-2-wardrobe",
+        "L8-front-room-2-chair",
+        "L8-front-room-2-living-room-seat",
+        "L8-front-room-2-living-storage",
+        "L8-front-room-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-front-room-3",
+      "name": "临街生活单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-front-room-3-bed",
+        "L8-front-room-3-desk",
+        "L8-front-room-3-wardrobe",
+        "L8-front-room-3-chair",
+        "L8-front-room-3-living-room-seat",
+        "L8-front-room-3-living-storage",
+        "L8-front-room-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-front-room-4",
+      "name": "临街生活单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-front-room-4-bed",
+        "L8-front-room-4-desk",
+        "L8-front-room-4-wardrobe",
+        "L8-front-room-4-chair",
+        "L8-front-room-4-living-room-seat",
+        "L8-front-room-4-living-storage",
+        "L8-front-room-4-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-front-room-5",
+      "name": "临街生活单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-front-room-5-bed",
+        "L8-front-room-5-desk",
+        "L8-front-room-5-wardrobe",
+        "L8-front-room-5-chair",
+        "L8-front-room-5-living-room-seat",
+        "L8-front-room-5-living-storage",
+        "L8-front-room-5-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-front-room-6",
+      "name": "临街生活单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-front-room-6-bed",
+        "L8-front-room-6-desk",
+        "L8-front-room-6-wardrobe",
+        "L8-front-room-6-chair",
+        "L8-front-room-6-living-room-seat",
+        "L8-front-room-6-living-storage",
+        "L8-front-room-6-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-wing-west-1",
+      "name": "南向起居单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-wing-west-1-bed",
+        "L8-wing-west-1-desk",
+        "L8-wing-west-1-wardrobe",
+        "L8-wing-west-1-chair",
+        "L8-wing-west-1-living-room-seat",
+        "L8-wing-west-1-living-storage",
+        "L8-wing-west-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-wing-west-2",
+      "name": "南向休息单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-wing-west-2-bed",
+        "L8-wing-west-2-desk",
+        "L8-wing-west-2-wardrobe",
+        "L8-wing-west-2-chair",
+        "L8-wing-west-2-living-room-seat",
+        "L8-wing-west-2-living-storage",
+        "L8-wing-west-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-wing-west-3",
+      "name": "楼层盥洗",
+      "level": "L8",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-wing-west-3-vanity",
+        "L8-wing-west-3-toilet",
+        "L8-wing-west-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-wing-west-corridor",
+      "name": "翼部走道",
+      "level": "L8",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L8-wing-east-1",
+      "name": "南向起居单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-wing-east-1-bed",
+        "L8-wing-east-1-desk",
+        "L8-wing-east-1-wardrobe",
+        "L8-wing-east-1-chair",
+        "L8-wing-east-1-living-room-seat",
+        "L8-wing-east-1-living-storage",
+        "L8-wing-east-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-wing-east-2",
+      "name": "南向休息单元",
+      "level": "L8",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-wing-east-2-bed",
+        "L8-wing-east-2-desk",
+        "L8-wing-east-2-wardrobe",
+        "L8-wing-east-2-chair",
+        "L8-wing-east-2-living-room-seat",
+        "L8-wing-east-2-living-storage",
+        "L8-wing-east-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-wing-east-3",
+      "name": "楼层盥洗",
+      "level": "L8",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L8-wing-east-3-vanity",
+        "L8-wing-east-3-toilet",
+        "L8-wing-east-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L8-wing-east-corridor",
+      "name": "翼部走道",
+      "level": "L8",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L8-main-gallery",
+      "name": "横条共廊",
+      "level": "L8",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L9-front-room-1",
+      "name": "临街生活单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-front-room-1-bed",
+        "L9-front-room-1-desk",
+        "L9-front-room-1-wardrobe",
+        "L9-front-room-1-chair",
+        "L9-front-room-1-living-room-seat",
+        "L9-front-room-1-living-storage",
+        "L9-front-room-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-front-room-2",
+      "name": "临街生活单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-front-room-2-bed",
+        "L9-front-room-2-desk",
+        "L9-front-room-2-wardrobe",
+        "L9-front-room-2-chair",
+        "L9-front-room-2-living-room-seat",
+        "L9-front-room-2-living-storage",
+        "L9-front-room-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-front-room-3",
+      "name": "临街生活单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-front-room-3-bed",
+        "L9-front-room-3-desk",
+        "L9-front-room-3-wardrobe",
+        "L9-front-room-3-chair",
+        "L9-front-room-3-living-room-seat",
+        "L9-front-room-3-living-storage",
+        "L9-front-room-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-front-room-4",
+      "name": "临街生活单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-front-room-4-bed",
+        "L9-front-room-4-desk",
+        "L9-front-room-4-wardrobe",
+        "L9-front-room-4-chair",
+        "L9-front-room-4-living-room-seat",
+        "L9-front-room-4-living-storage",
+        "L9-front-room-4-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-front-room-5",
+      "name": "临街生活单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-front-room-5-bed",
+        "L9-front-room-5-desk",
+        "L9-front-room-5-wardrobe",
+        "L9-front-room-5-chair",
+        "L9-front-room-5-living-room-seat",
+        "L9-front-room-5-living-storage",
+        "L9-front-room-5-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-front-room-6",
+      "name": "临街生活单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-front-room-6-bed",
+        "L9-front-room-6-desk",
+        "L9-front-room-6-wardrobe",
+        "L9-front-room-6-chair",
+        "L9-front-room-6-living-room-seat",
+        "L9-front-room-6-living-storage",
+        "L9-front-room-6-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-wing-west-1",
+      "name": "南向起居单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-wing-west-1-bed",
+        "L9-wing-west-1-desk",
+        "L9-wing-west-1-wardrobe",
+        "L9-wing-west-1-chair",
+        "L9-wing-west-1-living-room-seat",
+        "L9-wing-west-1-living-storage",
+        "L9-wing-west-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-wing-west-2",
+      "name": "南向休息单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-wing-west-2-bed",
+        "L9-wing-west-2-desk",
+        "L9-wing-west-2-wardrobe",
+        "L9-wing-west-2-chair",
+        "L9-wing-west-2-living-room-seat",
+        "L9-wing-west-2-living-storage",
+        "L9-wing-west-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-wing-west-3",
+      "name": "楼层盥洗",
+      "level": "L9",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-wing-west-3-vanity",
+        "L9-wing-west-3-toilet",
+        "L9-wing-west-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-wing-west-corridor",
+      "name": "翼部走道",
+      "level": "L9",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L9-wing-east-1",
+      "name": "南向起居单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-wing-east-1-bed",
+        "L9-wing-east-1-desk",
+        "L9-wing-east-1-wardrobe",
+        "L9-wing-east-1-chair",
+        "L9-wing-east-1-living-room-seat",
+        "L9-wing-east-1-living-storage",
+        "L9-wing-east-1-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-wing-east-2",
+      "name": "南向休息单元",
+      "level": "L9",
+      "use": "apartment",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-wing-east-2-bed",
+        "L9-wing-east-2-desk",
+        "L9-wing-east-2-wardrobe",
+        "L9-wing-east-2-chair",
+        "L9-wing-east-2-living-room-seat",
+        "L9-wing-east-2-living-storage",
+        "L9-wing-east-2-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-wing-east-3",
+      "name": "楼层盥洗",
+      "level": "L9",
+      "use": "bath",
+      "state": "inferred",
+      "fixture_ids": [
+        "L9-wing-east-3-vanity",
+        "L9-wing-east-3-toilet",
+        "L9-wing-east-3-ceiling-light"
+      ]
+    },
+    {
+      "id": "L9-wing-east-corridor",
+      "name": "翼部走道",
+      "level": "L9",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    },
+    {
+      "id": "L9-main-gallery",
+      "name": "横条共廊",
+      "level": "L9",
+      "use": "circulation",
+      "state": "inferred",
+      "fixture_ids": []
+    }
+  ],
+  "paths": [
+    {
+      "id": "L1-road-to-001-005",
+      "level": "L1",
+      "points": [
+        [
+          -324.1993776094368,
+          75.01388673461801,
+          12.488970548252377
+        ],
+        [
+          -324.2847039815025,
+          74.52502517250262,
+          12.50855794558997
+        ],
+        [
+          -324.37003035356827,
+          74.03616361038723,
+          12.535907091785988
+        ],
+        [
+          -324.45535672563403,
+          73.54730204827186,
+          12.566575477105443
+        ],
+        [
+          -324.5406830976998,
+          73.05844048615646,
+          12.59897234098334
+        ],
+        [
+          -324.62600946976556,
+          72.56957892404108,
+          12.635063978916717
+        ],
+        [
+          -324.7113358418313,
+          72.0807173619257,
+          12.671479647302002
+        ],
+        [
+          -324.7966622138971,
+          71.5918557998103,
+          12.710216720229063
+        ],
+        [
+          -324.8819885859628,
+          71.10299423769492,
+          12.749849319784063
+        ],
+        [
+          -324.96731495802857,
+          70.61413267557953,
+          12.78897994580365
+        ],
+        [
+          -325.05264133009433,
+          70.12527111346415,
+          12.827115445607884
+        ],
+        [
+          -325.1379677021601,
+          69.63640955134876,
+          12.862681493326003
+        ],
+        [
+          -325.22329407422586,
+          69.14754798923337,
+          12.893790347342353
+        ],
+        [
+          -325.3086204462916,
+          68.65868642711798,
+          12.924618770980407
+        ],
+        [
+          -325.3939468183574,
+          68.1698248650026,
+          12.951088399215944
+        ],
+        [
+          -325.4792731904231,
+          67.68096330288722,
+          12.973131114869606
+        ],
+        [
+          -325.56459956248887,
+          67.19210174077183,
+          12.995391057900436
+        ],
+        [
+          -325.64992593455463,
+          66.70324017865644,
+          13.007875283485532
+        ],
+        [
+          -325.7352523066204,
+          66.21437861654105,
+          13.017991873432813
+        ],
+        [
+          -325.82057867868616,
+          65.72551705442567,
+          13.021726698214655
+        ],
+        [
+          -325.9059050507519,
+          65.23665549231029,
+          13.02278696919218
+        ],
+        [
+          -325.9523292718017,
+          64.97067656137793,
+          13.023
+        ],
+        [
+          -326.3890608327885,
+          62.46850439631054,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L1-road-to-vestibule",
+      "level": "L1",
+      "points": [
+        [
+          -315.3091711527269,
+          73.51806431033066,
+          12.516711632908537
+        ],
+        [
+          -315.39497079904385,
+          73.0264912115104,
+          12.536654026894551
+        ],
+        [
+          -315.4807704453608,
+          72.53491811269018,
+          12.56383012841317
+        ],
+        [
+          -315.56657009167776,
+          72.04334501386992,
+          12.591153370604326
+        ],
+        [
+          -315.6523697379947,
+          71.5517719150497,
+          12.624967691986512
+        ],
+        [
+          -315.7381693843117,
+          71.06019881622944,
+          12.661613804286528
+        ],
+        [
+          -315.82396903062863,
+          70.56862571740922,
+          12.699125728037039
+        ],
+        [
+          -315.9097686769456,
+          70.07705261858898,
+          12.73727052004154
+        ],
+        [
+          -315.99556832326255,
+          69.58547951976874,
+          12.771340929571979
+        ],
+        [
+          -316.0813679695795,
+          69.0939064209485,
+          12.805221821747102
+        ],
+        [
+          -316.16716761589646,
+          68.60233332212826,
+          12.83911654502889
+        ],
+        [
+          -316.25296726221336,
+          68.11076022330802,
+          12.871206114342563
+        ],
+        [
+          -316.3387669085303,
+          67.61918712448778,
+          12.901643269147186
+        ],
+        [
+          -316.4245665548473,
+          67.12761402566754,
+          12.930931305869029
+        ],
+        [
+          -316.51036620116423,
+          66.6360409268473,
+          12.954714430050162
+        ],
+        [
+          -316.5961658474812,
+          66.14446782802708,
+          12.977785876356368
+        ],
+        [
+          -316.68196549379815,
+          65.65289472920682,
+          12.995567409843183
+        ],
+        [
+          -316.7677651401151,
+          65.1613216303866,
+          13.010245297532679
+        ],
+        [
+          -316.85356478643206,
+          64.66974853156634,
+          13.018093817043367
+        ],
+        [
+          -316.939364432749,
+          64.17817543274612,
+          13.02036589503825
+        ],
+        [
+          -317.025164079066,
+          63.686602333925876,
+          13.022637973033133
+        ],
+        [
+          -317.07158830011576,
+          63.42062340299351,
+          13.023
+        ],
+        [
+          -317.50831986110256,
+          60.91845123792613,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L1-vestibule-to-hall",
+      "level": "L1",
+      "points": [
+        [
+          -317.50831986110256,
+          60.91845123792613,
+          13.023
+        ],
+        [
+          -318.274417151682,
+          56.52923944867541,
+          13.023
+        ],
+        [
+          -318.47043052944775,
+          55.4062172958499,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L1-road-to-006-012",
+      "level": "L1",
+      "points": [
+        [
+          -303.5399912040677,
+          71.53783996251582,
+          12.610537135494612
+        ],
+        [
+          -303.6264173881208,
+          71.04267723238925,
+          12.627236870270629
+        ],
+        [
+          -303.7128435721739,
+          70.54751450226267,
+          12.647130938664974
+        ],
+        [
+          -303.79926975622703,
+          70.05235177213609,
+          12.66883289571846
+        ],
+        [
+          -303.88569594028013,
+          69.55718904200951,
+          12.68997262765241
+        ],
+        [
+          -303.9721221243332,
+          69.06202631188295,
+          12.715560780011694
+        ],
+        [
+          -304.0585483083864,
+          68.56686358175637,
+          12.741888529517919
+        ],
+        [
+          -304.1449744924395,
+          68.07170085162979,
+          12.770596623588668
+        ],
+        [
+          -304.23140067649257,
+          67.5765381215032,
+          12.800018483486019
+        ],
+        [
+          -304.31782686054567,
+          67.08137539137664,
+          12.829651021434069
+        ],
+        [
+          -304.4042530445988,
+          66.58621266125006,
+          12.859240318378747
+        ],
+        [
+          -304.4906792286519,
+          66.09104993112348,
+          12.88878568063553
+        ],
+        [
+          -304.577105412705,
+          65.59588720099691,
+          12.915050014441046
+        ],
+        [
+          -304.66353159675816,
+          65.10072447087033,
+          12.94032124364088
+        ],
+        [
+          -304.74995778081126,
+          64.60556174074375,
+          12.963039805909082
+        ],
+        [
+          -304.83638396486435,
+          64.11039901061717,
+          12.981429222183207
+        ],
+        [
+          -304.9228101489175,
+          63.615236280490606,
+          12.999665453263141
+        ],
+        [
+          -305.0092363329706,
+          63.120073550364026,
+          13.010100384547739
+        ],
+        [
+          -305.0956625170237,
+          62.624910820237446,
+          13.019541812663652
+        ],
+        [
+          -305.1820887010768,
+          62.129748090110866,
+          13.021942139539771
+        ],
+        [
+          -305.26851488512995,
+          61.6345853599843,
+          13.022846986550817
+        ],
+        [
+          -305.31493910617974,
+          61.36860642905194,
+          13.023
+        ],
+        [
+          -305.75167066716654,
+          58.86643426398455,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L1-to-wing-west-1",
+      "level": "L1",
+      "points": [
+        [
+          -331.47337573592887,
+          48.14755225235291,
+          13.023
+        ],
+        [
+          -331.54215235970634,
+          47.75350939171238,
+          13.023
+        ],
+        [
+          -331.7845899585219,
+          46.364508307954495,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L1-to-wing-west-2",
+      "level": "L1",
+      "points": [
+        [
+          -325.5593297183955,
+          47.11530891392705,
+          13.023
+        ],
+        [
+          -325.62810634217294,
+          46.72126605328652,
+          13.023
+        ],
+        [
+          -325.8705439409885,
+          45.33226496952864,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L1-to-wing-west-3",
+      "level": "L1",
+      "points": [
+        [
+          -321.05076294585666,
+          46.32837928859039,
+          13.023
+        ],
+        [
+          -321.1195395696341,
+          45.93433642794986,
+          13.023
+        ],
+        [
+          -321.3619771684497,
+          44.54533534419198,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L1-bar-to-west-wing",
+      "level": "L1",
+      "points": [
+        [
+          -326.77161792841525,
+          56.8551146105148,
+          13.023
+        ],
+        [
+          -327.63756884139826,
+          51.89381008311856,
+          13.023
+        ],
+        [
+          -328.3855146249781,
+          47.608593973652766,
+          13.023
+        ],
+        [
+          -333.74082373857465,
+          48.54331482995529,
+          13.023
+        ],
+        [
+          -320.18879418820546,
+          46.1779304240772,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L1-to-wing-east-1",
+      "level": "L1",
+      "points": [
+        [
+          -312.88234292969315,
+          44.90265532192673,
+          13.023
+        ],
+        [
+          -312.9511195534706,
+          44.5086124612862,
+          13.023
+        ],
+        [
+          -313.1935571522862,
+          43.119611377528315,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L1-to-wing-east-2",
+      "level": "L1",
+      "points": [
+        [
+          -307.26309582483816,
+          43.92186647216824,
+          13.023
+        ],
+        [
+          -307.3318724486156,
+          43.52782361152771,
+          13.023
+        ],
+        [
+          -307.5743100474312,
+          42.13882252776983,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L1-to-wing-east-3",
+      "level": "L1",
+      "points": [
+        [
+          -302.90192850863855,
+          43.160664091165266,
+          13.023
+        ],
+        [
+          -302.970705132416,
+          42.766621230524734,
+          13.023
+        ],
+        [
+          -303.2131427312316,
+          41.37762014676686,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L1-bar-to-east-wing",
+      "level": "L1",
+      "points": [
+        [
+          -304.63415090984785,
+          52.99121960668984,
+          13.023
+        ],
+        [
+          -305.50010182283086,
+          48.0299150792936,
+          13.023
+        ],
+        [
+          -306.2480476064107,
+          43.74469896982781,
+          13.023
+        ],
+        [
+          -315.00239147599973,
+          45.272690655195426,
+          13.023
+        ],
+        [
+          -302.0399597509874,
+          43.01021522665208,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L1-along-gallery",
+      "level": "L1",
+      "points": [
+        [
+          -334.6508154944996,
+          58.23035740971169,
+          13.023
+        ],
+        [
+          -296.5185269768638,
+          51.574710719684916,
+          13.023
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L1-stairs-to-L2-1",
+      "level": "L1",
+      "points": [
+        [
+          -325.56789603949386,
+          56.64501582239704,
+          13.023
+        ],
+        [
+          -326.28941604254425,
+          52.51120130234592,
+          13.023
+        ],
+        [
+          -326.3624130500535,
+          52.09297853889335,
+          13.182090909090908
+        ],
+        [
+          -326.40868096059467,
+          51.82789515991699,
+          13.341181818181818
+        ],
+        [
+          -326.4549488711359,
+          51.562811780940635,
+          13.500272727272726
+        ],
+        [
+          -326.5012167816771,
+          51.29772840196428,
+          13.659363636363636
+        ],
+        [
+          -326.5474846922183,
+          51.03264502298792,
+          13.818454545454545
+        ],
+        [
+          -326.5937526027595,
+          50.76756164401156,
+          13.977545454545455
+        ],
+        [
+          -326.64002051330067,
+          50.5024782650352,
+          14.136636363636363
+        ],
+        [
+          -326.68628842384186,
+          50.237394886058844,
+          14.295727272727273
+        ],
+        [
+          -326.73255633438305,
+          49.97231150708248,
+          14.454818181818181
+        ],
+        [
+          -326.7788242449243,
+          49.707228128106124,
+          14.61390909090909
+        ],
+        [
+          -326.8250921554655,
+          49.44214474912977,
+          14.773
+        ],
+        [
+          -326.930758059269,
+          48.836751626872946,
+          14.773
+        ],
+        [
+          -325.5870719044848,
+          48.60222333979182,
+          14.773
+        ],
+        [
+          -325.48140600068126,
+          49.20761646204864,
+          14.932090909090908
+        ],
+        [
+          -325.4351380901401,
+          49.472699841025,
+          15.091181818181818
+        ],
+        [
+          -325.3888701795988,
+          49.73778322000136,
+          15.250272727272726
+        ],
+        [
+          -325.34260226905764,
+          50.00286659897772,
+          15.409363636363636
+        ],
+        [
+          -325.29633435851645,
+          50.267949977954075,
+          15.568454545454545
+        ],
+        [
+          -325.25006644797526,
+          50.53303335693043,
+          15.727545454545455
+        ],
+        [
+          -325.20379853743407,
+          50.79811673590679,
+          15.886636363636363
+        ],
+        [
+          -325.1575306268929,
+          51.063200114883145,
+          16.045727272727273
+        ],
+        [
+          -325.1112627163517,
+          51.32828349385951,
+          16.204818181818183
+        ],
+        [
+          -325.06499480581044,
+          51.593366872835865,
+          16.36390909090909
+        ],
+        [
+          -325.01872689526925,
+          51.85845025181222,
+          16.523
+        ],
+        [
+          -324.94572988776,
+          52.27667301526479,
+          16.523
+        ],
+        [
+          -324.22420988470964,
+          56.41048753531591,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L1-stairs-to-L2-2",
+      "level": "L1",
+      "points": [
+        [
+          -307.4313141322253,
+          53.479439193454766,
+          13.023
+        ],
+        [
+          -308.15283413527567,
+          49.34562467340364,
+          13.023
+        ],
+        [
+          -308.2258311427849,
+          48.92740190995107,
+          13.182090909090908
+        ],
+        [
+          -308.2720990533261,
+          48.662318530974716,
+          13.341181818181818
+        ],
+        [
+          -308.31836696386733,
+          48.39723515199836,
+          13.500272727272726
+        ],
+        [
+          -308.3646348744085,
+          48.132151773022,
+          13.659363636363636
+        ],
+        [
+          -308.4109027849497,
+          47.867068394045646,
+          13.818454545454545
+        ],
+        [
+          -308.4571706954909,
+          47.60198501506928,
+          13.977545454545455
+        ],
+        [
+          -308.5034386060321,
+          47.336901636092925,
+          14.136636363636363
+        ],
+        [
+          -308.5497065165733,
+          47.07181825711657,
+          14.295727272727273
+        ],
+        [
+          -308.59597442711447,
+          46.806734878140205,
+          14.454818181818181
+        ],
+        [
+          -308.6422423376557,
+          46.54165149916385,
+          14.61390909090909
+        ],
+        [
+          -308.6885102481969,
+          46.27656812018749,
+          14.773
+        ],
+        [
+          -308.79417615200043,
+          45.67117499793067,
+          14.773
+        ],
+        [
+          -307.4504899972162,
+          45.43664671084955,
+          14.773
+        ],
+        [
+          -307.3448240934127,
+          46.04203983310637,
+          14.932090909090908
+        ],
+        [
+          -307.2985561828715,
+          46.30712321208273,
+          15.091181818181818
+        ],
+        [
+          -307.25228827233025,
+          46.572206591059086,
+          15.250272727272726
+        ],
+        [
+          -307.20602036178906,
+          46.83728997003544,
+          15.409363636363636
+        ],
+        [
+          -307.15975245124787,
+          47.102373349011806,
+          15.568454545454545
+        ],
+        [
+          -307.1134845407067,
+          47.36745672798816,
+          15.727545454545455
+        ],
+        [
+          -307.0672166301655,
+          47.63254010696453,
+          15.886636363636363
+        ],
+        [
+          -307.0209487196243,
+          47.89762348594088,
+          16.045727272727273
+        ],
+        [
+          -306.9746808090831,
+          48.16270686491724,
+          16.204818181818183
+        ],
+        [
+          -306.92841289854186,
+          48.4277902438936,
+          16.36390909090909
+        ],
+        [
+          -306.8821449880007,
+          48.69287362286995,
+          16.523
+        ],
+        [
+          -306.80914798049145,
+          49.11109638632252,
+          16.523
+        ],
+        [
+          -306.08762797744106,
+          53.24491090637365,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L2-hall-to-front-room-1",
+      "level": "L2",
+      "points": [
+        [
+          -331.92627407443325,
+          57.75481330288686,
+          16.523
+        ],
+        [
+          -331.8213897231726,
+          58.35572866536367,
+          16.523
+        ],
+        [
+          -331.4276435520467,
+          60.61162404253072,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-hall-to-front-room-2",
+      "level": "L2",
+      "points": [
+        [
+          -325.39357336753903,
+          56.61458937384921,
+          16.523
+        ],
+        [
+          -325.2886890162784,
+          57.215504736326025,
+          16.523
+        ],
+        [
+          -324.89494284515246,
+          59.47140011349307,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-hall-to-front-room-3",
+      "level": "L2",
+      "points": [
+        [
+          -318.8608726606448,
+          55.47436544481155,
+          16.523
+        ],
+        [
+          -318.7559883093842,
+          56.075280807288365,
+          16.523
+        ],
+        [
+          -318.36224213825824,
+          58.331176184455416,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-hall-to-front-room-4",
+      "level": "L2",
+      "points": [
+        [
+          -312.32817195375065,
+          54.33414151577391,
+          16.523
+        ],
+        [
+          -312.22328760249,
+          54.93505687825072,
+          16.523
+        ],
+        [
+          -311.8295414313641,
+          57.19095225541777,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-hall-to-front-room-5",
+      "level": "L2",
+      "points": [
+        [
+          -305.79547124685644,
+          53.19391758673626,
+          16.523
+        ],
+        [
+          -305.6905868955958,
+          53.794832949213074,
+          16.523
+        ],
+        [
+          -305.29684072446986,
+          56.05072832638012,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-hall-to-front-room-6",
+      "level": "L2",
+      "points": [
+        [
+          -299.2627705399622,
+          52.0536936576986,
+          16.523
+        ],
+        [
+          -299.1578861887016,
+          52.654609020175414,
+          16.523
+        ],
+        [
+          -298.76414001757564,
+          54.910504397342464,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-to-wing-west-1",
+      "level": "L2",
+      "points": [
+        [
+          -331.47337573592887,
+          48.14755225235291,
+          16.523
+        ],
+        [
+          -331.54215235970634,
+          47.75350939171238,
+          16.523
+        ],
+        [
+          -331.7845899585219,
+          46.364508307954495,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-to-wing-west-2",
+      "level": "L2",
+      "points": [
+        [
+          -325.5593297183955,
+          47.11530891392705,
+          16.523
+        ],
+        [
+          -325.62810634217294,
+          46.72126605328652,
+          16.523
+        ],
+        [
+          -325.8705439409885,
+          45.33226496952864,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-to-wing-west-3",
+      "level": "L2",
+      "points": [
+        [
+          -321.05076294585666,
+          46.32837928859039,
+          16.523
+        ],
+        [
+          -321.1195395696341,
+          45.93433642794986,
+          16.523
+        ],
+        [
+          -321.3619771684497,
+          44.54533534419198,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-bar-to-west-wing",
+      "level": "L2",
+      "points": [
+        [
+          -326.77161792841525,
+          56.8551146105148,
+          16.523
+        ],
+        [
+          -327.63756884139826,
+          51.89381008311856,
+          16.523
+        ],
+        [
+          -328.3855146249781,
+          47.608593973652766,
+          16.523
+        ],
+        [
+          -333.74082373857465,
+          48.54331482995529,
+          16.523
+        ],
+        [
+          -320.18879418820546,
+          46.1779304240772,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L2-to-wing-east-1",
+      "level": "L2",
+      "points": [
+        [
+          -312.88234292969315,
+          44.90265532192673,
+          16.523
+        ],
+        [
+          -312.9511195534706,
+          44.5086124612862,
+          16.523
+        ],
+        [
+          -313.1935571522862,
+          43.119611377528315,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-to-wing-east-2",
+      "level": "L2",
+      "points": [
+        [
+          -307.26309582483816,
+          43.92186647216824,
+          16.523
+        ],
+        [
+          -307.3318724486156,
+          43.52782361152771,
+          16.523
+        ],
+        [
+          -307.5743100474312,
+          42.13882252776983,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-to-wing-east-3",
+      "level": "L2",
+      "points": [
+        [
+          -302.90192850863855,
+          43.160664091165266,
+          16.523
+        ],
+        [
+          -302.970705132416,
+          42.766621230524734,
+          16.523
+        ],
+        [
+          -303.2131427312316,
+          41.37762014676686,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L2-bar-to-east-wing",
+      "level": "L2",
+      "points": [
+        [
+          -304.63415090984785,
+          52.99121960668984,
+          16.523
+        ],
+        [
+          -305.50010182283086,
+          48.0299150792936,
+          16.523
+        ],
+        [
+          -306.2480476064107,
+          43.74469896982781,
+          16.523
+        ],
+        [
+          -315.00239147599973,
+          45.272690655195426,
+          16.523
+        ],
+        [
+          -302.0399597509874,
+          43.01021522665208,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L2-along-gallery",
+      "level": "L2",
+      "points": [
+        [
+          -334.6508154944996,
+          58.23035740971169,
+          16.523
+        ],
+        [
+          -296.5185269768638,
+          51.574710719684916,
+          16.523
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L2-stairs-to-L3-1",
+      "level": "L2",
+      "points": [
+        [
+          -325.56789603949386,
+          56.64501582239704,
+          16.523
+        ],
+        [
+          -326.28941604254425,
+          52.51120130234592,
+          16.523
+        ],
+        [
+          -326.3675539290025,
+          52.0635248301182,
+          16.681333333333335
+        ],
+        [
+          -326.42410359744173,
+          51.73953403359154,
+          16.839666666666666
+        ],
+        [
+          -326.480653265881,
+          51.41554323706488,
+          16.998
+        ],
+        [
+          -326.53720293432025,
+          51.09155244053822,
+          17.156333333333333
+        ],
+        [
+          -326.5937526027595,
+          50.76756164401156,
+          17.314666666666668
+        ],
+        [
+          -326.6503022711987,
+          50.4435708474849,
+          17.473
+        ],
+        [
+          -326.70685193963794,
+          50.119580050958234,
+          17.631333333333334
+        ],
+        [
+          -326.76340160807723,
+          49.795589254431576,
+          17.789666666666665
+        ],
+        [
+          -326.81995127651646,
+          49.47159845790492,
+          17.948
+        ],
+        [
+          -326.930758059269,
+          48.836751626872946,
+          17.948
+        ],
+        [
+          -325.5870719044848,
+          48.60222333979182,
+          17.948
+        ],
+        [
+          -325.47626512173224,
+          49.23707017082379,
+          18.106333333333335
+        ],
+        [
+          -325.419715453293,
+          49.56106096735045,
+          18.264666666666667
+        ],
+        [
+          -325.3631657848537,
+          49.885051763877115,
+          18.423000000000002
+        ],
+        [
+          -325.3066161164145,
+          50.20904256040377,
+          18.581333333333333
+        ],
+        [
+          -325.25006644797526,
+          50.53303335693043,
+          18.73966666666667
+        ],
+        [
+          -325.193516779536,
+          50.85702415345709,
+          18.898
+        ],
+        [
+          -325.1369671110968,
+          51.181014949983755,
+          19.056333333333335
+        ],
+        [
+          -325.0804174426575,
+          51.50500574651041,
+          19.214666666666666
+        ],
+        [
+          -325.0238677742183,
+          51.82899654303708,
+          19.373
+        ],
+        [
+          -324.94572988776,
+          52.27667301526479,
+          19.373
+        ],
+        [
+          -324.22420988470964,
+          56.41048753531591,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L2-stairs-to-L3-2",
+      "level": "L2",
+      "points": [
+        [
+          -307.4313141322253,
+          53.479439193454766,
+          16.523
+        ],
+        [
+          -308.15283413527567,
+          49.34562467340364,
+          16.523
+        ],
+        [
+          -308.2309720217339,
+          48.89794820117592,
+          16.681333333333335
+        ],
+        [
+          -308.28752169017315,
+          48.57395740464926,
+          16.839666666666666
+        ],
+        [
+          -308.34407135861244,
+          48.249966608122605,
+          16.998
+        ],
+        [
+          -308.40062102705167,
+          47.92597581159595,
+          17.156333333333333
+        ],
+        [
+          -308.4571706954909,
+          47.60198501506928,
+          17.314666666666668
+        ],
+        [
+          -308.51372036393013,
+          47.277994218542624,
+          17.473
+        ],
+        [
+          -308.57027003236936,
+          46.95400342201596,
+          17.631333333333334
+        ],
+        [
+          -308.62681970080865,
+          46.6300126254893,
+          17.789666666666665
+        ],
+        [
+          -308.6833693692479,
+          46.30602182896264,
+          17.948
+        ],
+        [
+          -308.79417615200043,
+          45.67117499793067,
+          17.948
+        ],
+        [
+          -307.4504899972162,
+          45.43664671084955,
+          17.948
+        ],
+        [
+          -307.33968321446366,
+          46.07149354188152,
+          18.106333333333335
+        ],
+        [
+          -307.28313354602443,
+          46.39548433840818,
+          18.264666666666667
+        ],
+        [
+          -307.22658387758514,
+          46.71947513493484,
+          18.423000000000002
+        ],
+        [
+          -307.1700342091459,
+          47.043465931461505,
+          18.581333333333333
+        ],
+        [
+          -307.1134845407067,
+          47.36745672798816,
+          18.73966666666667
+        ],
+        [
+          -307.05693487226745,
+          47.69144752451483,
+          18.898
+        ],
+        [
+          -307.0003852038282,
+          48.015438321041486,
+          19.056333333333335
+        ],
+        [
+          -306.9438355353889,
+          48.339429117568145,
+          19.214666666666666
+        ],
+        [
+          -306.8872858669497,
+          48.6634199140948,
+          19.373
+        ],
+        [
+          -306.80914798049145,
+          49.11109638632252,
+          19.373
+        ],
+        [
+          -306.08762797744106,
+          53.24491090637365,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L3-hall-to-front-room-1",
+      "level": "L3",
+      "points": [
+        [
+          -331.92627407443325,
+          57.75481330288686,
+          19.373
+        ],
+        [
+          -331.8213897231726,
+          58.35572866536367,
+          19.373
+        ],
+        [
+          -331.4276435520467,
+          60.61162404253072,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-hall-to-front-room-2",
+      "level": "L3",
+      "points": [
+        [
+          -325.39357336753903,
+          56.61458937384921,
+          19.373
+        ],
+        [
+          -325.2886890162784,
+          57.215504736326025,
+          19.373
+        ],
+        [
+          -324.89494284515246,
+          59.47140011349307,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-hall-to-front-room-3",
+      "level": "L3",
+      "points": [
+        [
+          -318.8608726606448,
+          55.47436544481155,
+          19.373
+        ],
+        [
+          -318.7559883093842,
+          56.075280807288365,
+          19.373
+        ],
+        [
+          -318.36224213825824,
+          58.331176184455416,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-hall-to-front-room-4",
+      "level": "L3",
+      "points": [
+        [
+          -312.32817195375065,
+          54.33414151577391,
+          19.373
+        ],
+        [
+          -312.22328760249,
+          54.93505687825072,
+          19.373
+        ],
+        [
+          -311.8295414313641,
+          57.19095225541777,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-hall-to-front-room-5",
+      "level": "L3",
+      "points": [
+        [
+          -305.79547124685644,
+          53.19391758673626,
+          19.373
+        ],
+        [
+          -305.6905868955958,
+          53.794832949213074,
+          19.373
+        ],
+        [
+          -305.29684072446986,
+          56.05072832638012,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-hall-to-front-room-6",
+      "level": "L3",
+      "points": [
+        [
+          -299.2627705399622,
+          52.0536936576986,
+          19.373
+        ],
+        [
+          -299.1578861887016,
+          52.654609020175414,
+          19.373
+        ],
+        [
+          -298.76414001757564,
+          54.910504397342464,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-to-wing-west-1",
+      "level": "L3",
+      "points": [
+        [
+          -331.47337573592887,
+          48.14755225235291,
+          19.373
+        ],
+        [
+          -331.54215235970634,
+          47.75350939171238,
+          19.373
+        ],
+        [
+          -331.7845899585219,
+          46.364508307954495,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-to-wing-west-2",
+      "level": "L3",
+      "points": [
+        [
+          -325.5593297183955,
+          47.11530891392705,
+          19.373
+        ],
+        [
+          -325.62810634217294,
+          46.72126605328652,
+          19.373
+        ],
+        [
+          -325.8705439409885,
+          45.33226496952864,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-to-wing-west-3",
+      "level": "L3",
+      "points": [
+        [
+          -321.05076294585666,
+          46.32837928859039,
+          19.373
+        ],
+        [
+          -321.1195395696341,
+          45.93433642794986,
+          19.373
+        ],
+        [
+          -321.3619771684497,
+          44.54533534419198,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-bar-to-west-wing",
+      "level": "L3",
+      "points": [
+        [
+          -326.77161792841525,
+          56.8551146105148,
+          19.373
+        ],
+        [
+          -327.63756884139826,
+          51.89381008311856,
+          19.373
+        ],
+        [
+          -328.3855146249781,
+          47.608593973652766,
+          19.373
+        ],
+        [
+          -333.74082373857465,
+          48.54331482995529,
+          19.373
+        ],
+        [
+          -320.18879418820546,
+          46.1779304240772,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L3-to-wing-east-1",
+      "level": "L3",
+      "points": [
+        [
+          -312.88234292969315,
+          44.90265532192673,
+          19.373
+        ],
+        [
+          -312.9511195534706,
+          44.5086124612862,
+          19.373
+        ],
+        [
+          -313.1935571522862,
+          43.119611377528315,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-to-wing-east-2",
+      "level": "L3",
+      "points": [
+        [
+          -307.26309582483816,
+          43.92186647216824,
+          19.373
+        ],
+        [
+          -307.3318724486156,
+          43.52782361152771,
+          19.373
+        ],
+        [
+          -307.5743100474312,
+          42.13882252776983,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-to-wing-east-3",
+      "level": "L3",
+      "points": [
+        [
+          -302.90192850863855,
+          43.160664091165266,
+          19.373
+        ],
+        [
+          -302.970705132416,
+          42.766621230524734,
+          19.373
+        ],
+        [
+          -303.2131427312316,
+          41.37762014676686,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L3-bar-to-east-wing",
+      "level": "L3",
+      "points": [
+        [
+          -304.63415090984785,
+          52.99121960668984,
+          19.373
+        ],
+        [
+          -305.50010182283086,
+          48.0299150792936,
+          19.373
+        ],
+        [
+          -306.2480476064107,
+          43.74469896982781,
+          19.373
+        ],
+        [
+          -315.00239147599973,
+          45.272690655195426,
+          19.373
+        ],
+        [
+          -302.0399597509874,
+          43.01021522665208,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L3-along-gallery",
+      "level": "L3",
+      "points": [
+        [
+          -334.6508154944996,
+          58.23035740971169,
+          19.373
+        ],
+        [
+          -296.5185269768638,
+          51.574710719684916,
+          19.373
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L3-stairs-to-L4-1",
+      "level": "L3",
+      "points": [
+        [
+          -325.56789603949386,
+          56.64501582239704,
+          19.373
+        ],
+        [
+          -326.28941604254425,
+          52.51120130234592,
+          19.373
+        ],
+        [
+          -326.3675539290025,
+          52.0635248301182,
+          19.531333333333336
+        ],
+        [
+          -326.42410359744173,
+          51.73953403359154,
+          19.689666666666668
+        ],
+        [
+          -326.480653265881,
+          51.41554323706488,
+          19.848000000000003
+        ],
+        [
+          -326.53720293432025,
+          51.09155244053822,
+          20.006333333333334
+        ],
+        [
+          -326.5937526027595,
+          50.76756164401156,
+          20.16466666666667
+        ],
+        [
+          -326.6503022711987,
+          50.4435708474849,
+          20.323
+        ],
+        [
+          -326.70685193963794,
+          50.119580050958234,
+          20.481333333333335
+        ],
+        [
+          -326.76340160807723,
+          49.795589254431576,
+          20.639666666666667
+        ],
+        [
+          -326.81995127651646,
+          49.47159845790492,
+          20.798000000000002
+        ],
+        [
+          -326.930758059269,
+          48.836751626872946,
+          20.798000000000002
+        ],
+        [
+          -325.5870719044848,
+          48.60222333979182,
+          20.798000000000002
+        ],
+        [
+          -325.47626512173224,
+          49.23707017082379,
+          20.956333333333337
+        ],
+        [
+          -325.419715453293,
+          49.56106096735045,
+          21.11466666666667
+        ],
+        [
+          -325.3631657848537,
+          49.885051763877115,
+          21.273000000000003
+        ],
+        [
+          -325.3066161164145,
+          50.20904256040377,
+          21.431333333333335
+        ],
+        [
+          -325.25006644797526,
+          50.53303335693043,
+          21.58966666666667
+        ],
+        [
+          -325.193516779536,
+          50.85702415345709,
+          21.748
+        ],
+        [
+          -325.1369671110968,
+          51.181014949983755,
+          21.906333333333336
+        ],
+        [
+          -325.0804174426575,
+          51.50500574651041,
+          22.064666666666668
+        ],
+        [
+          -325.0238677742183,
+          51.82899654303708,
+          22.223000000000003
+        ],
+        [
+          -324.94572988776,
+          52.27667301526479,
+          22.223000000000003
+        ],
+        [
+          -324.22420988470964,
+          56.41048753531591,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L3-stairs-to-L4-2",
+      "level": "L3",
+      "points": [
+        [
+          -307.4313141322253,
+          53.479439193454766,
+          19.373
+        ],
+        [
+          -308.15283413527567,
+          49.34562467340364,
+          19.373
+        ],
+        [
+          -308.2309720217339,
+          48.89794820117592,
+          19.531333333333336
+        ],
+        [
+          -308.28752169017315,
+          48.57395740464926,
+          19.689666666666668
+        ],
+        [
+          -308.34407135861244,
+          48.249966608122605,
+          19.848000000000003
+        ],
+        [
+          -308.40062102705167,
+          47.92597581159595,
+          20.006333333333334
+        ],
+        [
+          -308.4571706954909,
+          47.60198501506928,
+          20.16466666666667
+        ],
+        [
+          -308.51372036393013,
+          47.277994218542624,
+          20.323
+        ],
+        [
+          -308.57027003236936,
+          46.95400342201596,
+          20.481333333333335
+        ],
+        [
+          -308.62681970080865,
+          46.6300126254893,
+          20.639666666666667
+        ],
+        [
+          -308.6833693692479,
+          46.30602182896264,
+          20.798000000000002
+        ],
+        [
+          -308.79417615200043,
+          45.67117499793067,
+          20.798000000000002
+        ],
+        [
+          -307.4504899972162,
+          45.43664671084955,
+          20.798000000000002
+        ],
+        [
+          -307.33968321446366,
+          46.07149354188152,
+          20.956333333333337
+        ],
+        [
+          -307.28313354602443,
+          46.39548433840818,
+          21.11466666666667
+        ],
+        [
+          -307.22658387758514,
+          46.71947513493484,
+          21.273000000000003
+        ],
+        [
+          -307.1700342091459,
+          47.043465931461505,
+          21.431333333333335
+        ],
+        [
+          -307.1134845407067,
+          47.36745672798816,
+          21.58966666666667
+        ],
+        [
+          -307.05693487226745,
+          47.69144752451483,
+          21.748
+        ],
+        [
+          -307.0003852038282,
+          48.015438321041486,
+          21.906333333333336
+        ],
+        [
+          -306.9438355353889,
+          48.339429117568145,
+          22.064666666666668
+        ],
+        [
+          -306.8872858669497,
+          48.6634199140948,
+          22.223000000000003
+        ],
+        [
+          -306.80914798049145,
+          49.11109638632252,
+          22.223000000000003
+        ],
+        [
+          -306.08762797744106,
+          53.24491090637365,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L4-hall-to-front-room-1",
+      "level": "L4",
+      "points": [
+        [
+          -331.92627407443325,
+          57.75481330288686,
+          22.223000000000003
+        ],
+        [
+          -331.8213897231726,
+          58.35572866536367,
+          22.223000000000003
+        ],
+        [
+          -331.4276435520467,
+          60.61162404253072,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-hall-to-front-room-2",
+      "level": "L4",
+      "points": [
+        [
+          -325.39357336753903,
+          56.61458937384921,
+          22.223000000000003
+        ],
+        [
+          -325.2886890162784,
+          57.215504736326025,
+          22.223000000000003
+        ],
+        [
+          -324.89494284515246,
+          59.47140011349307,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-hall-to-front-room-3",
+      "level": "L4",
+      "points": [
+        [
+          -318.8608726606448,
+          55.47436544481155,
+          22.223000000000003
+        ],
+        [
+          -318.7559883093842,
+          56.075280807288365,
+          22.223000000000003
+        ],
+        [
+          -318.36224213825824,
+          58.331176184455416,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-hall-to-front-room-4",
+      "level": "L4",
+      "points": [
+        [
+          -312.32817195375065,
+          54.33414151577391,
+          22.223000000000003
+        ],
+        [
+          -312.22328760249,
+          54.93505687825072,
+          22.223000000000003
+        ],
+        [
+          -311.8295414313641,
+          57.19095225541777,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-hall-to-front-room-5",
+      "level": "L4",
+      "points": [
+        [
+          -305.79547124685644,
+          53.19391758673626,
+          22.223000000000003
+        ],
+        [
+          -305.6905868955958,
+          53.794832949213074,
+          22.223000000000003
+        ],
+        [
+          -305.29684072446986,
+          56.05072832638012,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-hall-to-front-room-6",
+      "level": "L4",
+      "points": [
+        [
+          -299.2627705399622,
+          52.0536936576986,
+          22.223000000000003
+        ],
+        [
+          -299.1578861887016,
+          52.654609020175414,
+          22.223000000000003
+        ],
+        [
+          -298.76414001757564,
+          54.910504397342464,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-to-wing-west-1",
+      "level": "L4",
+      "points": [
+        [
+          -331.47337573592887,
+          48.14755225235291,
+          22.223000000000003
+        ],
+        [
+          -331.54215235970634,
+          47.75350939171238,
+          22.223000000000003
+        ],
+        [
+          -331.7845899585219,
+          46.364508307954495,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-to-wing-west-2",
+      "level": "L4",
+      "points": [
+        [
+          -325.5593297183955,
+          47.11530891392705,
+          22.223000000000003
+        ],
+        [
+          -325.62810634217294,
+          46.72126605328652,
+          22.223000000000003
+        ],
+        [
+          -325.8705439409885,
+          45.33226496952864,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-to-wing-west-3",
+      "level": "L4",
+      "points": [
+        [
+          -321.05076294585666,
+          46.32837928859039,
+          22.223000000000003
+        ],
+        [
+          -321.1195395696341,
+          45.93433642794986,
+          22.223000000000003
+        ],
+        [
+          -321.3619771684497,
+          44.54533534419198,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-bar-to-west-wing",
+      "level": "L4",
+      "points": [
+        [
+          -326.77161792841525,
+          56.8551146105148,
+          22.223000000000003
+        ],
+        [
+          -327.63756884139826,
+          51.89381008311856,
+          22.223000000000003
+        ],
+        [
+          -328.3855146249781,
+          47.608593973652766,
+          22.223000000000003
+        ],
+        [
+          -333.74082373857465,
+          48.54331482995529,
+          22.223000000000003
+        ],
+        [
+          -320.18879418820546,
+          46.1779304240772,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L4-to-wing-east-1",
+      "level": "L4",
+      "points": [
+        [
+          -312.88234292969315,
+          44.90265532192673,
+          22.223000000000003
+        ],
+        [
+          -312.9511195534706,
+          44.5086124612862,
+          22.223000000000003
+        ],
+        [
+          -313.1935571522862,
+          43.119611377528315,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-to-wing-east-2",
+      "level": "L4",
+      "points": [
+        [
+          -307.26309582483816,
+          43.92186647216824,
+          22.223000000000003
+        ],
+        [
+          -307.3318724486156,
+          43.52782361152771,
+          22.223000000000003
+        ],
+        [
+          -307.5743100474312,
+          42.13882252776983,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-to-wing-east-3",
+      "level": "L4",
+      "points": [
+        [
+          -302.90192850863855,
+          43.160664091165266,
+          22.223000000000003
+        ],
+        [
+          -302.970705132416,
+          42.766621230524734,
+          22.223000000000003
+        ],
+        [
+          -303.2131427312316,
+          41.37762014676686,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L4-bar-to-east-wing",
+      "level": "L4",
+      "points": [
+        [
+          -304.63415090984785,
+          52.99121960668984,
+          22.223000000000003
+        ],
+        [
+          -305.50010182283086,
+          48.0299150792936,
+          22.223000000000003
+        ],
+        [
+          -306.2480476064107,
+          43.74469896982781,
+          22.223000000000003
+        ],
+        [
+          -315.00239147599973,
+          45.272690655195426,
+          22.223000000000003
+        ],
+        [
+          -302.0399597509874,
+          43.01021522665208,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L4-along-gallery",
+      "level": "L4",
+      "points": [
+        [
+          -334.6508154944996,
+          58.23035740971169,
+          22.223000000000003
+        ],
+        [
+          -296.5185269768638,
+          51.574710719684916,
+          22.223000000000003
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L4-stairs-to-L5-1",
+      "level": "L4",
+      "points": [
+        [
+          -325.56789603949386,
+          56.64501582239704,
+          22.223000000000003
+        ],
+        [
+          -326.28941604254425,
+          52.51120130234592,
+          22.223000000000003
+        ],
+        [
+          -326.3675539290025,
+          52.0635248301182,
+          22.381333333333338
+        ],
+        [
+          -326.42410359744173,
+          51.73953403359154,
+          22.53966666666667
+        ],
+        [
+          -326.480653265881,
+          51.41554323706488,
+          22.698000000000004
+        ],
+        [
+          -326.53720293432025,
+          51.09155244053822,
+          22.856333333333335
+        ],
+        [
+          -326.5937526027595,
+          50.76756164401156,
+          23.01466666666667
+        ],
+        [
+          -326.6503022711987,
+          50.4435708474849,
+          23.173000000000002
+        ],
+        [
+          -326.70685193963794,
+          50.119580050958234,
+          23.331333333333337
+        ],
+        [
+          -326.76340160807723,
+          49.795589254431576,
+          23.48966666666667
+        ],
+        [
+          -326.81995127651646,
+          49.47159845790492,
+          23.648000000000003
+        ],
+        [
+          -326.930758059269,
+          48.836751626872946,
+          23.648000000000003
+        ],
+        [
+          -325.5870719044848,
+          48.60222333979182,
+          23.648000000000003
+        ],
+        [
+          -325.47626512173224,
+          49.23707017082379,
+          23.80633333333334
+        ],
+        [
+          -325.419715453293,
+          49.56106096735045,
+          23.96466666666667
+        ],
+        [
+          -325.3631657848537,
+          49.885051763877115,
+          24.123000000000005
+        ],
+        [
+          -325.3066161164145,
+          50.20904256040377,
+          24.281333333333336
+        ],
+        [
+          -325.25006644797526,
+          50.53303335693043,
+          24.43966666666667
+        ],
+        [
+          -325.193516779536,
+          50.85702415345709,
+          24.598000000000003
+        ],
+        [
+          -325.1369671110968,
+          51.181014949983755,
+          24.756333333333338
+        ],
+        [
+          -325.0804174426575,
+          51.50500574651041,
+          24.91466666666667
+        ],
+        [
+          -325.0238677742183,
+          51.82899654303708,
+          25.073000000000004
+        ],
+        [
+          -324.94572988776,
+          52.27667301526479,
+          25.073000000000004
+        ],
+        [
+          -324.22420988470964,
+          56.41048753531591,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L4-stairs-to-L5-2",
+      "level": "L4",
+      "points": [
+        [
+          -307.4313141322253,
+          53.479439193454766,
+          22.223000000000003
+        ],
+        [
+          -308.15283413527567,
+          49.34562467340364,
+          22.223000000000003
+        ],
+        [
+          -308.2309720217339,
+          48.89794820117592,
+          22.381333333333338
+        ],
+        [
+          -308.28752169017315,
+          48.57395740464926,
+          22.53966666666667
+        ],
+        [
+          -308.34407135861244,
+          48.249966608122605,
+          22.698000000000004
+        ],
+        [
+          -308.40062102705167,
+          47.92597581159595,
+          22.856333333333335
+        ],
+        [
+          -308.4571706954909,
+          47.60198501506928,
+          23.01466666666667
+        ],
+        [
+          -308.51372036393013,
+          47.277994218542624,
+          23.173000000000002
+        ],
+        [
+          -308.57027003236936,
+          46.95400342201596,
+          23.331333333333337
+        ],
+        [
+          -308.62681970080865,
+          46.6300126254893,
+          23.48966666666667
+        ],
+        [
+          -308.6833693692479,
+          46.30602182896264,
+          23.648000000000003
+        ],
+        [
+          -308.79417615200043,
+          45.67117499793067,
+          23.648000000000003
+        ],
+        [
+          -307.4504899972162,
+          45.43664671084955,
+          23.648000000000003
+        ],
+        [
+          -307.33968321446366,
+          46.07149354188152,
+          23.80633333333334
+        ],
+        [
+          -307.28313354602443,
+          46.39548433840818,
+          23.96466666666667
+        ],
+        [
+          -307.22658387758514,
+          46.71947513493484,
+          24.123000000000005
+        ],
+        [
+          -307.1700342091459,
+          47.043465931461505,
+          24.281333333333336
+        ],
+        [
+          -307.1134845407067,
+          47.36745672798816,
+          24.43966666666667
+        ],
+        [
+          -307.05693487226745,
+          47.69144752451483,
+          24.598000000000003
+        ],
+        [
+          -307.0003852038282,
+          48.015438321041486,
+          24.756333333333338
+        ],
+        [
+          -306.9438355353889,
+          48.339429117568145,
+          24.91466666666667
+        ],
+        [
+          -306.8872858669497,
+          48.6634199140948,
+          25.073000000000004
+        ],
+        [
+          -306.80914798049145,
+          49.11109638632252,
+          25.073000000000004
+        ],
+        [
+          -306.08762797744106,
+          53.24491090637365,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L5-hall-to-front-room-1",
+      "level": "L5",
+      "points": [
+        [
+          -331.92627407443325,
+          57.75481330288686,
+          25.073000000000004
+        ],
+        [
+          -331.8213897231726,
+          58.35572866536367,
+          25.073000000000004
+        ],
+        [
+          -331.4276435520467,
+          60.61162404253072,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-hall-to-front-room-2",
+      "level": "L5",
+      "points": [
+        [
+          -325.39357336753903,
+          56.61458937384921,
+          25.073000000000004
+        ],
+        [
+          -325.2886890162784,
+          57.215504736326025,
+          25.073000000000004
+        ],
+        [
+          -324.89494284515246,
+          59.47140011349307,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-hall-to-front-room-3",
+      "level": "L5",
+      "points": [
+        [
+          -318.8608726606448,
+          55.47436544481155,
+          25.073000000000004
+        ],
+        [
+          -318.7559883093842,
+          56.075280807288365,
+          25.073000000000004
+        ],
+        [
+          -318.36224213825824,
+          58.331176184455416,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-hall-to-front-room-4",
+      "level": "L5",
+      "points": [
+        [
+          -312.32817195375065,
+          54.33414151577391,
+          25.073000000000004
+        ],
+        [
+          -312.22328760249,
+          54.93505687825072,
+          25.073000000000004
+        ],
+        [
+          -311.8295414313641,
+          57.19095225541777,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-hall-to-front-room-5",
+      "level": "L5",
+      "points": [
+        [
+          -305.79547124685644,
+          53.19391758673626,
+          25.073000000000004
+        ],
+        [
+          -305.6905868955958,
+          53.794832949213074,
+          25.073000000000004
+        ],
+        [
+          -305.29684072446986,
+          56.05072832638012,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-hall-to-front-room-6",
+      "level": "L5",
+      "points": [
+        [
+          -299.2627705399622,
+          52.0536936576986,
+          25.073000000000004
+        ],
+        [
+          -299.1578861887016,
+          52.654609020175414,
+          25.073000000000004
+        ],
+        [
+          -298.76414001757564,
+          54.910504397342464,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-to-wing-west-1",
+      "level": "L5",
+      "points": [
+        [
+          -331.47337573592887,
+          48.14755225235291,
+          25.073000000000004
+        ],
+        [
+          -331.54215235970634,
+          47.75350939171238,
+          25.073000000000004
+        ],
+        [
+          -331.7845899585219,
+          46.364508307954495,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-to-wing-west-2",
+      "level": "L5",
+      "points": [
+        [
+          -325.5593297183955,
+          47.11530891392705,
+          25.073000000000004
+        ],
+        [
+          -325.62810634217294,
+          46.72126605328652,
+          25.073000000000004
+        ],
+        [
+          -325.8705439409885,
+          45.33226496952864,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-to-wing-west-3",
+      "level": "L5",
+      "points": [
+        [
+          -321.05076294585666,
+          46.32837928859039,
+          25.073000000000004
+        ],
+        [
+          -321.1195395696341,
+          45.93433642794986,
+          25.073000000000004
+        ],
+        [
+          -321.3619771684497,
+          44.54533534419198,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-bar-to-west-wing",
+      "level": "L5",
+      "points": [
+        [
+          -326.77161792841525,
+          56.8551146105148,
+          25.073000000000004
+        ],
+        [
+          -327.63756884139826,
+          51.89381008311856,
+          25.073000000000004
+        ],
+        [
+          -328.3855146249781,
+          47.608593973652766,
+          25.073000000000004
+        ],
+        [
+          -333.74082373857465,
+          48.54331482995529,
+          25.073000000000004
+        ],
+        [
+          -320.18879418820546,
+          46.1779304240772,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L5-to-wing-east-1",
+      "level": "L5",
+      "points": [
+        [
+          -312.88234292969315,
+          44.90265532192673,
+          25.073000000000004
+        ],
+        [
+          -312.9511195534706,
+          44.5086124612862,
+          25.073000000000004
+        ],
+        [
+          -313.1935571522862,
+          43.119611377528315,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-to-wing-east-2",
+      "level": "L5",
+      "points": [
+        [
+          -307.26309582483816,
+          43.92186647216824,
+          25.073000000000004
+        ],
+        [
+          -307.3318724486156,
+          43.52782361152771,
+          25.073000000000004
+        ],
+        [
+          -307.5743100474312,
+          42.13882252776983,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-to-wing-east-3",
+      "level": "L5",
+      "points": [
+        [
+          -302.90192850863855,
+          43.160664091165266,
+          25.073000000000004
+        ],
+        [
+          -302.970705132416,
+          42.766621230524734,
+          25.073000000000004
+        ],
+        [
+          -303.2131427312316,
+          41.37762014676686,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L5-bar-to-east-wing",
+      "level": "L5",
+      "points": [
+        [
+          -304.63415090984785,
+          52.99121960668984,
+          25.073000000000004
+        ],
+        [
+          -305.50010182283086,
+          48.0299150792936,
+          25.073000000000004
+        ],
+        [
+          -306.2480476064107,
+          43.74469896982781,
+          25.073000000000004
+        ],
+        [
+          -315.00239147599973,
+          45.272690655195426,
+          25.073000000000004
+        ],
+        [
+          -302.0399597509874,
+          43.01021522665208,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L5-along-gallery",
+      "level": "L5",
+      "points": [
+        [
+          -334.6508154944996,
+          58.23035740971169,
+          25.073000000000004
+        ],
+        [
+          -296.5185269768638,
+          51.574710719684916,
+          25.073000000000004
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L5-stairs-to-L6-1",
+      "level": "L5",
+      "points": [
+        [
+          -325.56789603949386,
+          56.64501582239704,
+          25.073000000000004
+        ],
+        [
+          -326.28941604254425,
+          52.51120130234592,
+          25.073000000000004
+        ],
+        [
+          -326.3675539290025,
+          52.0635248301182,
+          25.23133333333334
+        ],
+        [
+          -326.42410359744173,
+          51.73953403359154,
+          25.38966666666667
+        ],
+        [
+          -326.480653265881,
+          51.41554323706488,
+          25.548000000000005
+        ],
+        [
+          -326.53720293432025,
+          51.09155244053822,
+          25.706333333333337
+        ],
+        [
+          -326.5937526027595,
+          50.76756164401156,
+          25.864666666666672
+        ],
+        [
+          -326.6503022711987,
+          50.4435708474849,
+          26.023000000000003
+        ],
+        [
+          -326.70685193963794,
+          50.119580050958234,
+          26.18133333333334
+        ],
+        [
+          -326.76340160807723,
+          49.795589254431576,
+          26.33966666666667
+        ],
+        [
+          -326.81995127651646,
+          49.47159845790492,
+          26.498000000000005
+        ],
+        [
+          -326.930758059269,
+          48.836751626872946,
+          26.498000000000005
+        ],
+        [
+          -325.5870719044848,
+          48.60222333979182,
+          26.498000000000005
+        ],
+        [
+          -325.47626512173224,
+          49.23707017082379,
+          26.65633333333334
+        ],
+        [
+          -325.419715453293,
+          49.56106096735045,
+          26.81466666666667
+        ],
+        [
+          -325.3631657848537,
+          49.885051763877115,
+          26.973000000000006
+        ],
+        [
+          -325.3066161164145,
+          50.20904256040377,
+          27.131333333333338
+        ],
+        [
+          -325.25006644797526,
+          50.53303335693043,
+          27.289666666666673
+        ],
+        [
+          -325.193516779536,
+          50.85702415345709,
+          27.448000000000004
+        ],
+        [
+          -325.1369671110968,
+          51.181014949983755,
+          27.60633333333334
+        ],
+        [
+          -325.0804174426575,
+          51.50500574651041,
+          27.76466666666667
+        ],
+        [
+          -325.0238677742183,
+          51.82899654303708,
+          27.923000000000005
+        ],
+        [
+          -324.94572988776,
+          52.27667301526479,
+          27.923000000000005
+        ],
+        [
+          -324.22420988470964,
+          56.41048753531591,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L5-stairs-to-L6-2",
+      "level": "L5",
+      "points": [
+        [
+          -307.4313141322253,
+          53.479439193454766,
+          25.073000000000004
+        ],
+        [
+          -308.15283413527567,
+          49.34562467340364,
+          25.073000000000004
+        ],
+        [
+          -308.2309720217339,
+          48.89794820117592,
+          25.23133333333334
+        ],
+        [
+          -308.28752169017315,
+          48.57395740464926,
+          25.38966666666667
+        ],
+        [
+          -308.34407135861244,
+          48.249966608122605,
+          25.548000000000005
+        ],
+        [
+          -308.40062102705167,
+          47.92597581159595,
+          25.706333333333337
+        ],
+        [
+          -308.4571706954909,
+          47.60198501506928,
+          25.864666666666672
+        ],
+        [
+          -308.51372036393013,
+          47.277994218542624,
+          26.023000000000003
+        ],
+        [
+          -308.57027003236936,
+          46.95400342201596,
+          26.18133333333334
+        ],
+        [
+          -308.62681970080865,
+          46.6300126254893,
+          26.33966666666667
+        ],
+        [
+          -308.6833693692479,
+          46.30602182896264,
+          26.498000000000005
+        ],
+        [
+          -308.79417615200043,
+          45.67117499793067,
+          26.498000000000005
+        ],
+        [
+          -307.4504899972162,
+          45.43664671084955,
+          26.498000000000005
+        ],
+        [
+          -307.33968321446366,
+          46.07149354188152,
+          26.65633333333334
+        ],
+        [
+          -307.28313354602443,
+          46.39548433840818,
+          26.81466666666667
+        ],
+        [
+          -307.22658387758514,
+          46.71947513493484,
+          26.973000000000006
+        ],
+        [
+          -307.1700342091459,
+          47.043465931461505,
+          27.131333333333338
+        ],
+        [
+          -307.1134845407067,
+          47.36745672798816,
+          27.289666666666673
+        ],
+        [
+          -307.05693487226745,
+          47.69144752451483,
+          27.448000000000004
+        ],
+        [
+          -307.0003852038282,
+          48.015438321041486,
+          27.60633333333334
+        ],
+        [
+          -306.9438355353889,
+          48.339429117568145,
+          27.76466666666667
+        ],
+        [
+          -306.8872858669497,
+          48.6634199140948,
+          27.923000000000005
+        ],
+        [
+          -306.80914798049145,
+          49.11109638632252,
+          27.923000000000005
+        ],
+        [
+          -306.08762797744106,
+          53.24491090637365,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L6-hall-to-front-room-1",
+      "level": "L6",
+      "points": [
+        [
+          -331.92627407443325,
+          57.75481330288686,
+          27.923000000000005
+        ],
+        [
+          -331.8213897231726,
+          58.35572866536367,
+          27.923000000000005
+        ],
+        [
+          -331.4276435520467,
+          60.61162404253072,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-hall-to-front-room-2",
+      "level": "L6",
+      "points": [
+        [
+          -325.39357336753903,
+          56.61458937384921,
+          27.923000000000005
+        ],
+        [
+          -325.2886890162784,
+          57.215504736326025,
+          27.923000000000005
+        ],
+        [
+          -324.89494284515246,
+          59.47140011349307,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-hall-to-front-room-3",
+      "level": "L6",
+      "points": [
+        [
+          -318.8608726606448,
+          55.47436544481155,
+          27.923000000000005
+        ],
+        [
+          -318.7559883093842,
+          56.075280807288365,
+          27.923000000000005
+        ],
+        [
+          -318.36224213825824,
+          58.331176184455416,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-hall-to-front-room-4",
+      "level": "L6",
+      "points": [
+        [
+          -312.32817195375065,
+          54.33414151577391,
+          27.923000000000005
+        ],
+        [
+          -312.22328760249,
+          54.93505687825072,
+          27.923000000000005
+        ],
+        [
+          -311.8295414313641,
+          57.19095225541777,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-hall-to-front-room-5",
+      "level": "L6",
+      "points": [
+        [
+          -305.79547124685644,
+          53.19391758673626,
+          27.923000000000005
+        ],
+        [
+          -305.6905868955958,
+          53.794832949213074,
+          27.923000000000005
+        ],
+        [
+          -305.29684072446986,
+          56.05072832638012,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-hall-to-front-room-6",
+      "level": "L6",
+      "points": [
+        [
+          -299.2627705399622,
+          52.0536936576986,
+          27.923000000000005
+        ],
+        [
+          -299.1578861887016,
+          52.654609020175414,
+          27.923000000000005
+        ],
+        [
+          -298.76414001757564,
+          54.910504397342464,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-to-wing-west-1",
+      "level": "L6",
+      "points": [
+        [
+          -331.47337573592887,
+          48.14755225235291,
+          27.923000000000005
+        ],
+        [
+          -331.54215235970634,
+          47.75350939171238,
+          27.923000000000005
+        ],
+        [
+          -331.7845899585219,
+          46.364508307954495,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-to-wing-west-2",
+      "level": "L6",
+      "points": [
+        [
+          -325.5593297183955,
+          47.11530891392705,
+          27.923000000000005
+        ],
+        [
+          -325.62810634217294,
+          46.72126605328652,
+          27.923000000000005
+        ],
+        [
+          -325.8705439409885,
+          45.33226496952864,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-to-wing-west-3",
+      "level": "L6",
+      "points": [
+        [
+          -321.05076294585666,
+          46.32837928859039,
+          27.923000000000005
+        ],
+        [
+          -321.1195395696341,
+          45.93433642794986,
+          27.923000000000005
+        ],
+        [
+          -321.3619771684497,
+          44.54533534419198,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-bar-to-west-wing",
+      "level": "L6",
+      "points": [
+        [
+          -326.77161792841525,
+          56.8551146105148,
+          27.923000000000005
+        ],
+        [
+          -327.63756884139826,
+          51.89381008311856,
+          27.923000000000005
+        ],
+        [
+          -328.3855146249781,
+          47.608593973652766,
+          27.923000000000005
+        ],
+        [
+          -333.74082373857465,
+          48.54331482995529,
+          27.923000000000005
+        ],
+        [
+          -320.18879418820546,
+          46.1779304240772,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L6-to-wing-east-1",
+      "level": "L6",
+      "points": [
+        [
+          -312.88234292969315,
+          44.90265532192673,
+          27.923000000000005
+        ],
+        [
+          -312.9511195534706,
+          44.5086124612862,
+          27.923000000000005
+        ],
+        [
+          -313.1935571522862,
+          43.119611377528315,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-to-wing-east-2",
+      "level": "L6",
+      "points": [
+        [
+          -307.26309582483816,
+          43.92186647216824,
+          27.923000000000005
+        ],
+        [
+          -307.3318724486156,
+          43.52782361152771,
+          27.923000000000005
+        ],
+        [
+          -307.5743100474312,
+          42.13882252776983,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-to-wing-east-3",
+      "level": "L6",
+      "points": [
+        [
+          -302.90192850863855,
+          43.160664091165266,
+          27.923000000000005
+        ],
+        [
+          -302.970705132416,
+          42.766621230524734,
+          27.923000000000005
+        ],
+        [
+          -303.2131427312316,
+          41.37762014676686,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L6-bar-to-east-wing",
+      "level": "L6",
+      "points": [
+        [
+          -304.63415090984785,
+          52.99121960668984,
+          27.923000000000005
+        ],
+        [
+          -305.50010182283086,
+          48.0299150792936,
+          27.923000000000005
+        ],
+        [
+          -306.2480476064107,
+          43.74469896982781,
+          27.923000000000005
+        ],
+        [
+          -315.00239147599973,
+          45.272690655195426,
+          27.923000000000005
+        ],
+        [
+          -302.0399597509874,
+          43.01021522665208,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L6-along-gallery",
+      "level": "L6",
+      "points": [
+        [
+          -334.6508154944996,
+          58.23035740971169,
+          27.923000000000005
+        ],
+        [
+          -296.5185269768638,
+          51.574710719684916,
+          27.923000000000005
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L6-stairs-to-L7-1",
+      "level": "L6",
+      "points": [
+        [
+          -325.56789603949386,
+          56.64501582239704,
+          27.923000000000005
+        ],
+        [
+          -326.28941604254425,
+          52.51120130234592,
+          27.923000000000005
+        ],
+        [
+          -326.3675539290025,
+          52.0635248301182,
+          28.08133333333334
+        ],
+        [
+          -326.42410359744173,
+          51.73953403359154,
+          28.239666666666672
+        ],
+        [
+          -326.480653265881,
+          51.41554323706488,
+          28.398000000000007
+        ],
+        [
+          -326.53720293432025,
+          51.09155244053822,
+          28.55633333333334
+        ],
+        [
+          -326.5937526027595,
+          50.76756164401156,
+          28.714666666666673
+        ],
+        [
+          -326.6503022711987,
+          50.4435708474849,
+          28.873000000000005
+        ],
+        [
+          -326.70685193963794,
+          50.119580050958234,
+          29.03133333333334
+        ],
+        [
+          -326.76340160807723,
+          49.795589254431576,
+          29.18966666666667
+        ],
+        [
+          -326.81995127651646,
+          49.47159845790492,
+          29.348000000000006
+        ],
+        [
+          -326.930758059269,
+          48.836751626872946,
+          29.348000000000006
+        ],
+        [
+          -325.5870719044848,
+          48.60222333979182,
+          29.348000000000006
+        ],
+        [
+          -325.47626512173224,
+          49.23707017082379,
+          29.50633333333334
+        ],
+        [
+          -325.419715453293,
+          49.56106096735045,
+          29.664666666666673
+        ],
+        [
+          -325.3631657848537,
+          49.885051763877115,
+          29.823000000000008
+        ],
+        [
+          -325.3066161164145,
+          50.20904256040377,
+          29.98133333333334
+        ],
+        [
+          -325.25006644797526,
+          50.53303335693043,
+          30.139666666666674
+        ],
+        [
+          -325.193516779536,
+          50.85702415345709,
+          30.298000000000005
+        ],
+        [
+          -325.1369671110968,
+          51.181014949983755,
+          30.45633333333334
+        ],
+        [
+          -325.0804174426575,
+          51.50500574651041,
+          30.614666666666672
+        ],
+        [
+          -325.0238677742183,
+          51.82899654303708,
+          30.773000000000007
+        ],
+        [
+          -324.94572988776,
+          52.27667301526479,
+          30.773000000000007
+        ],
+        [
+          -324.22420988470964,
+          56.41048753531591,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L6-stairs-to-L7-2",
+      "level": "L6",
+      "points": [
+        [
+          -307.4313141322253,
+          53.479439193454766,
+          27.923000000000005
+        ],
+        [
+          -308.15283413527567,
+          49.34562467340364,
+          27.923000000000005
+        ],
+        [
+          -308.2309720217339,
+          48.89794820117592,
+          28.08133333333334
+        ],
+        [
+          -308.28752169017315,
+          48.57395740464926,
+          28.239666666666672
+        ],
+        [
+          -308.34407135861244,
+          48.249966608122605,
+          28.398000000000007
+        ],
+        [
+          -308.40062102705167,
+          47.92597581159595,
+          28.55633333333334
+        ],
+        [
+          -308.4571706954909,
+          47.60198501506928,
+          28.714666666666673
+        ],
+        [
+          -308.51372036393013,
+          47.277994218542624,
+          28.873000000000005
+        ],
+        [
+          -308.57027003236936,
+          46.95400342201596,
+          29.03133333333334
+        ],
+        [
+          -308.62681970080865,
+          46.6300126254893,
+          29.18966666666667
+        ],
+        [
+          -308.6833693692479,
+          46.30602182896264,
+          29.348000000000006
+        ],
+        [
+          -308.79417615200043,
+          45.67117499793067,
+          29.348000000000006
+        ],
+        [
+          -307.4504899972162,
+          45.43664671084955,
+          29.348000000000006
+        ],
+        [
+          -307.33968321446366,
+          46.07149354188152,
+          29.50633333333334
+        ],
+        [
+          -307.28313354602443,
+          46.39548433840818,
+          29.664666666666673
+        ],
+        [
+          -307.22658387758514,
+          46.71947513493484,
+          29.823000000000008
+        ],
+        [
+          -307.1700342091459,
+          47.043465931461505,
+          29.98133333333334
+        ],
+        [
+          -307.1134845407067,
+          47.36745672798816,
+          30.139666666666674
+        ],
+        [
+          -307.05693487226745,
+          47.69144752451483,
+          30.298000000000005
+        ],
+        [
+          -307.0003852038282,
+          48.015438321041486,
+          30.45633333333334
+        ],
+        [
+          -306.9438355353889,
+          48.339429117568145,
+          30.614666666666672
+        ],
+        [
+          -306.8872858669497,
+          48.6634199140948,
+          30.773000000000007
+        ],
+        [
+          -306.80914798049145,
+          49.11109638632252,
+          30.773000000000007
+        ],
+        [
+          -306.08762797744106,
+          53.24491090637365,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L7-hall-to-front-room-1",
+      "level": "L7",
+      "points": [
+        [
+          -331.92627407443325,
+          57.75481330288686,
+          30.773000000000007
+        ],
+        [
+          -331.8213897231726,
+          58.35572866536367,
+          30.773000000000007
+        ],
+        [
+          -331.4276435520467,
+          60.61162404253072,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-hall-to-front-room-2",
+      "level": "L7",
+      "points": [
+        [
+          -325.39357336753903,
+          56.61458937384921,
+          30.773000000000007
+        ],
+        [
+          -325.2886890162784,
+          57.215504736326025,
+          30.773000000000007
+        ],
+        [
+          -324.89494284515246,
+          59.47140011349307,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-hall-to-front-room-3",
+      "level": "L7",
+      "points": [
+        [
+          -318.8608726606448,
+          55.47436544481155,
+          30.773000000000007
+        ],
+        [
+          -318.7559883093842,
+          56.075280807288365,
+          30.773000000000007
+        ],
+        [
+          -318.36224213825824,
+          58.331176184455416,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-hall-to-front-room-4",
+      "level": "L7",
+      "points": [
+        [
+          -312.32817195375065,
+          54.33414151577391,
+          30.773000000000007
+        ],
+        [
+          -312.22328760249,
+          54.93505687825072,
+          30.773000000000007
+        ],
+        [
+          -311.8295414313641,
+          57.19095225541777,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-hall-to-front-room-5",
+      "level": "L7",
+      "points": [
+        [
+          -305.79547124685644,
+          53.19391758673626,
+          30.773000000000007
+        ],
+        [
+          -305.6905868955958,
+          53.794832949213074,
+          30.773000000000007
+        ],
+        [
+          -305.29684072446986,
+          56.05072832638012,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-hall-to-front-room-6",
+      "level": "L7",
+      "points": [
+        [
+          -299.2627705399622,
+          52.0536936576986,
+          30.773000000000007
+        ],
+        [
+          -299.1578861887016,
+          52.654609020175414,
+          30.773000000000007
+        ],
+        [
+          -298.76414001757564,
+          54.910504397342464,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-to-wing-west-1",
+      "level": "L7",
+      "points": [
+        [
+          -331.47337573592887,
+          48.14755225235291,
+          30.773000000000007
+        ],
+        [
+          -331.54215235970634,
+          47.75350939171238,
+          30.773000000000007
+        ],
+        [
+          -331.7845899585219,
+          46.364508307954495,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-to-wing-west-2",
+      "level": "L7",
+      "points": [
+        [
+          -325.5593297183955,
+          47.11530891392705,
+          30.773000000000007
+        ],
+        [
+          -325.62810634217294,
+          46.72126605328652,
+          30.773000000000007
+        ],
+        [
+          -325.8705439409885,
+          45.33226496952864,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-to-wing-west-3",
+      "level": "L7",
+      "points": [
+        [
+          -321.05076294585666,
+          46.32837928859039,
+          30.773000000000007
+        ],
+        [
+          -321.1195395696341,
+          45.93433642794986,
+          30.773000000000007
+        ],
+        [
+          -321.3619771684497,
+          44.54533534419198,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-bar-to-west-wing",
+      "level": "L7",
+      "points": [
+        [
+          -326.77161792841525,
+          56.8551146105148,
+          30.773000000000007
+        ],
+        [
+          -327.63756884139826,
+          51.89381008311856,
+          30.773000000000007
+        ],
+        [
+          -328.3855146249781,
+          47.608593973652766,
+          30.773000000000007
+        ],
+        [
+          -333.74082373857465,
+          48.54331482995529,
+          30.773000000000007
+        ],
+        [
+          -320.18879418820546,
+          46.1779304240772,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L7-to-wing-east-1",
+      "level": "L7",
+      "points": [
+        [
+          -312.88234292969315,
+          44.90265532192673,
+          30.773000000000007
+        ],
+        [
+          -312.9511195534706,
+          44.5086124612862,
+          30.773000000000007
+        ],
+        [
+          -313.1935571522862,
+          43.119611377528315,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-to-wing-east-2",
+      "level": "L7",
+      "points": [
+        [
+          -307.26309582483816,
+          43.92186647216824,
+          30.773000000000007
+        ],
+        [
+          -307.3318724486156,
+          43.52782361152771,
+          30.773000000000007
+        ],
+        [
+          -307.5743100474312,
+          42.13882252776983,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-to-wing-east-3",
+      "level": "L7",
+      "points": [
+        [
+          -302.90192850863855,
+          43.160664091165266,
+          30.773000000000007
+        ],
+        [
+          -302.970705132416,
+          42.766621230524734,
+          30.773000000000007
+        ],
+        [
+          -303.2131427312316,
+          41.37762014676686,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L7-bar-to-east-wing",
+      "level": "L7",
+      "points": [
+        [
+          -304.63415090984785,
+          52.99121960668984,
+          30.773000000000007
+        ],
+        [
+          -305.50010182283086,
+          48.0299150792936,
+          30.773000000000007
+        ],
+        [
+          -306.2480476064107,
+          43.74469896982781,
+          30.773000000000007
+        ],
+        [
+          -315.00239147599973,
+          45.272690655195426,
+          30.773000000000007
+        ],
+        [
+          -302.0399597509874,
+          43.01021522665208,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L7-along-gallery",
+      "level": "L7",
+      "points": [
+        [
+          -334.6508154944996,
+          58.23035740971169,
+          30.773000000000007
+        ],
+        [
+          -296.5185269768638,
+          51.574710719684916,
+          30.773000000000007
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L7-stairs-to-L8-1",
+      "level": "L7",
+      "points": [
+        [
+          -325.56789603949386,
+          56.64501582239704,
+          30.773000000000007
+        ],
+        [
+          -326.28941604254425,
+          52.51120130234592,
+          30.773000000000007
+        ],
+        [
+          -326.3675539290025,
+          52.0635248301182,
+          30.931333333333342
+        ],
+        [
+          -326.42410359744173,
+          51.73953403359154,
+          31.089666666666673
+        ],
+        [
+          -326.480653265881,
+          51.41554323706488,
+          31.248000000000008
+        ],
+        [
+          -326.53720293432025,
+          51.09155244053822,
+          31.40633333333334
+        ],
+        [
+          -326.5937526027595,
+          50.76756164401156,
+          31.564666666666675
+        ],
+        [
+          -326.6503022711987,
+          50.4435708474849,
+          31.723000000000006
+        ],
+        [
+          -326.70685193963794,
+          50.119580050958234,
+          31.88133333333334
+        ],
+        [
+          -326.76340160807723,
+          49.795589254431576,
+          32.039666666666676
+        ],
+        [
+          -326.81995127651646,
+          49.47159845790492,
+          32.19800000000001
+        ],
+        [
+          -326.930758059269,
+          48.836751626872946,
+          32.19800000000001
+        ],
+        [
+          -325.5870719044848,
+          48.60222333979182,
+          32.19800000000001
+        ],
+        [
+          -325.47626512173224,
+          49.23707017082379,
+          32.35633333333334
+        ],
+        [
+          -325.419715453293,
+          49.56106096735045,
+          32.51466666666668
+        ],
+        [
+          -325.3631657848537,
+          49.885051763877115,
+          32.67300000000001
+        ],
+        [
+          -325.3066161164145,
+          50.20904256040377,
+          32.83133333333334
+        ],
+        [
+          -325.25006644797526,
+          50.53303335693043,
+          32.98966666666667
+        ],
+        [
+          -325.193516779536,
+          50.85702415345709,
+          33.14800000000001
+        ],
+        [
+          -325.1369671110968,
+          51.181014949983755,
+          33.30633333333334
+        ],
+        [
+          -325.0804174426575,
+          51.50500574651041,
+          33.46466666666667
+        ],
+        [
+          -325.0238677742183,
+          51.82899654303708,
+          33.623000000000005
+        ],
+        [
+          -324.94572988776,
+          52.27667301526479,
+          33.623000000000005
+        ],
+        [
+          -324.22420988470964,
+          56.41048753531591,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L7-stairs-to-L8-2",
+      "level": "L7",
+      "points": [
+        [
+          -307.4313141322253,
+          53.479439193454766,
+          30.773000000000007
+        ],
+        [
+          -308.15283413527567,
+          49.34562467340364,
+          30.773000000000007
+        ],
+        [
+          -308.2309720217339,
+          48.89794820117592,
+          30.931333333333342
+        ],
+        [
+          -308.28752169017315,
+          48.57395740464926,
+          31.089666666666673
+        ],
+        [
+          -308.34407135861244,
+          48.249966608122605,
+          31.248000000000008
+        ],
+        [
+          -308.40062102705167,
+          47.92597581159595,
+          31.40633333333334
+        ],
+        [
+          -308.4571706954909,
+          47.60198501506928,
+          31.564666666666675
+        ],
+        [
+          -308.51372036393013,
+          47.277994218542624,
+          31.723000000000006
+        ],
+        [
+          -308.57027003236936,
+          46.95400342201596,
+          31.88133333333334
+        ],
+        [
+          -308.62681970080865,
+          46.6300126254893,
+          32.039666666666676
+        ],
+        [
+          -308.6833693692479,
+          46.30602182896264,
+          32.19800000000001
+        ],
+        [
+          -308.79417615200043,
+          45.67117499793067,
+          32.19800000000001
+        ],
+        [
+          -307.4504899972162,
+          45.43664671084955,
+          32.19800000000001
+        ],
+        [
+          -307.33968321446366,
+          46.07149354188152,
+          32.35633333333334
+        ],
+        [
+          -307.28313354602443,
+          46.39548433840818,
+          32.51466666666668
+        ],
+        [
+          -307.22658387758514,
+          46.71947513493484,
+          32.67300000000001
+        ],
+        [
+          -307.1700342091459,
+          47.043465931461505,
+          32.83133333333334
+        ],
+        [
+          -307.1134845407067,
+          47.36745672798816,
+          32.98966666666667
+        ],
+        [
+          -307.05693487226745,
+          47.69144752451483,
+          33.14800000000001
+        ],
+        [
+          -307.0003852038282,
+          48.015438321041486,
+          33.30633333333334
+        ],
+        [
+          -306.9438355353889,
+          48.339429117568145,
+          33.46466666666667
+        ],
+        [
+          -306.8872858669497,
+          48.6634199140948,
+          33.623000000000005
+        ],
+        [
+          -306.80914798049145,
+          49.11109638632252,
+          33.623000000000005
+        ],
+        [
+          -306.08762797744106,
+          53.24491090637365,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L8-hall-to-front-room-1",
+      "level": "L8",
+      "points": [
+        [
+          -331.92627407443325,
+          57.75481330288686,
+          33.623000000000005
+        ],
+        [
+          -331.8213897231726,
+          58.35572866536367,
+          33.623000000000005
+        ],
+        [
+          -331.4276435520467,
+          60.61162404253072,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-hall-to-front-room-2",
+      "level": "L8",
+      "points": [
+        [
+          -325.39357336753903,
+          56.61458937384921,
+          33.623000000000005
+        ],
+        [
+          -325.2886890162784,
+          57.215504736326025,
+          33.623000000000005
+        ],
+        [
+          -324.89494284515246,
+          59.47140011349307,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-hall-to-front-room-3",
+      "level": "L8",
+      "points": [
+        [
+          -318.8608726606448,
+          55.47436544481155,
+          33.623000000000005
+        ],
+        [
+          -318.7559883093842,
+          56.075280807288365,
+          33.623000000000005
+        ],
+        [
+          -318.36224213825824,
+          58.331176184455416,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-hall-to-front-room-4",
+      "level": "L8",
+      "points": [
+        [
+          -312.32817195375065,
+          54.33414151577391,
+          33.623000000000005
+        ],
+        [
+          -312.22328760249,
+          54.93505687825072,
+          33.623000000000005
+        ],
+        [
+          -311.8295414313641,
+          57.19095225541777,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-hall-to-front-room-5",
+      "level": "L8",
+      "points": [
+        [
+          -305.79547124685644,
+          53.19391758673626,
+          33.623000000000005
+        ],
+        [
+          -305.6905868955958,
+          53.794832949213074,
+          33.623000000000005
+        ],
+        [
+          -305.29684072446986,
+          56.05072832638012,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-hall-to-front-room-6",
+      "level": "L8",
+      "points": [
+        [
+          -299.2627705399622,
+          52.0536936576986,
+          33.623000000000005
+        ],
+        [
+          -299.1578861887016,
+          52.654609020175414,
+          33.623000000000005
+        ],
+        [
+          -298.76414001757564,
+          54.910504397342464,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-to-wing-west-1",
+      "level": "L8",
+      "points": [
+        [
+          -331.47337573592887,
+          48.14755225235291,
+          33.623000000000005
+        ],
+        [
+          -331.54215235970634,
+          47.75350939171238,
+          33.623000000000005
+        ],
+        [
+          -331.7845899585219,
+          46.364508307954495,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-to-wing-west-2",
+      "level": "L8",
+      "points": [
+        [
+          -325.5593297183955,
+          47.11530891392705,
+          33.623000000000005
+        ],
+        [
+          -325.62810634217294,
+          46.72126605328652,
+          33.623000000000005
+        ],
+        [
+          -325.8705439409885,
+          45.33226496952864,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-to-wing-west-3",
+      "level": "L8",
+      "points": [
+        [
+          -321.05076294585666,
+          46.32837928859039,
+          33.623000000000005
+        ],
+        [
+          -321.1195395696341,
+          45.93433642794986,
+          33.623000000000005
+        ],
+        [
+          -321.3619771684497,
+          44.54533534419198,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-bar-to-west-wing",
+      "level": "L8",
+      "points": [
+        [
+          -326.77161792841525,
+          56.8551146105148,
+          33.623000000000005
+        ],
+        [
+          -327.63756884139826,
+          51.89381008311856,
+          33.623000000000005
+        ],
+        [
+          -328.3855146249781,
+          47.608593973652766,
+          33.623000000000005
+        ],
+        [
+          -333.74082373857465,
+          48.54331482995529,
+          33.623000000000005
+        ],
+        [
+          -320.18879418820546,
+          46.1779304240772,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L8-to-wing-east-1",
+      "level": "L8",
+      "points": [
+        [
+          -312.88234292969315,
+          44.90265532192673,
+          33.623000000000005
+        ],
+        [
+          -312.9511195534706,
+          44.5086124612862,
+          33.623000000000005
+        ],
+        [
+          -313.1935571522862,
+          43.119611377528315,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-to-wing-east-2",
+      "level": "L8",
+      "points": [
+        [
+          -307.26309582483816,
+          43.92186647216824,
+          33.623000000000005
+        ],
+        [
+          -307.3318724486156,
+          43.52782361152771,
+          33.623000000000005
+        ],
+        [
+          -307.5743100474312,
+          42.13882252776983,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-to-wing-east-3",
+      "level": "L8",
+      "points": [
+        [
+          -302.90192850863855,
+          43.160664091165266,
+          33.623000000000005
+        ],
+        [
+          -302.970705132416,
+          42.766621230524734,
+          33.623000000000005
+        ],
+        [
+          -303.2131427312316,
+          41.37762014676686,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L8-bar-to-east-wing",
+      "level": "L8",
+      "points": [
+        [
+          -304.63415090984785,
+          52.99121960668984,
+          33.623000000000005
+        ],
+        [
+          -305.50010182283086,
+          48.0299150792936,
+          33.623000000000005
+        ],
+        [
+          -306.2480476064107,
+          43.74469896982781,
+          33.623000000000005
+        ],
+        [
+          -315.00239147599973,
+          45.272690655195426,
+          33.623000000000005
+        ],
+        [
+          -302.0399597509874,
+          43.01021522665208,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L8-along-gallery",
+      "level": "L8",
+      "points": [
+        [
+          -334.6508154944996,
+          58.23035740971169,
+          33.623000000000005
+        ],
+        [
+          -296.5185269768638,
+          51.574710719684916,
+          33.623000000000005
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L8-stairs-to-L9-1",
+      "level": "L8",
+      "points": [
+        [
+          -325.56789603949386,
+          56.64501582239704,
+          33.623000000000005
+        ],
+        [
+          -326.28941604254425,
+          52.51120130234592,
+          33.623000000000005
+        ],
+        [
+          -326.3675539290025,
+          52.0635248301182,
+          33.781333333333336
+        ],
+        [
+          -326.42410359744173,
+          51.73953403359154,
+          33.939666666666675
+        ],
+        [
+          -326.480653265881,
+          51.41554323706488,
+          34.098000000000006
+        ],
+        [
+          -326.53720293432025,
+          51.09155244053822,
+          34.25633333333334
+        ],
+        [
+          -326.5937526027595,
+          50.76756164401156,
+          34.41466666666667
+        ],
+        [
+          -326.6503022711987,
+          50.4435708474849,
+          34.57300000000001
+        ],
+        [
+          -326.70685193963794,
+          50.119580050958234,
+          34.73133333333334
+        ],
+        [
+          -326.76340160807723,
+          49.795589254431576,
+          34.88966666666667
+        ],
+        [
+          -326.81995127651646,
+          49.47159845790492,
+          35.048
+        ],
+        [
+          -326.930758059269,
+          48.836751626872946,
+          35.048
+        ],
+        [
+          -325.5870719044848,
+          48.60222333979182,
+          35.048
+        ],
+        [
+          -325.47626512173224,
+          49.23707017082379,
+          35.20633333333333
+        ],
+        [
+          -325.419715453293,
+          49.56106096735045,
+          35.36466666666667
+        ],
+        [
+          -325.3631657848537,
+          49.885051763877115,
+          35.523
+        ],
+        [
+          -325.3066161164145,
+          50.20904256040377,
+          35.681333333333335
+        ],
+        [
+          -325.25006644797526,
+          50.53303335693043,
+          35.839666666666666
+        ],
+        [
+          -325.193516779536,
+          50.85702415345709,
+          35.998000000000005
+        ],
+        [
+          -325.1369671110968,
+          51.181014949983755,
+          36.156333333333336
+        ],
+        [
+          -325.0804174426575,
+          51.50500574651041,
+          36.31466666666667
+        ],
+        [
+          -325.0238677742183,
+          51.82899654303708,
+          36.473
+        ],
+        [
+          -324.94572988776,
+          52.27667301526479,
+          36.473000000000006
+        ],
+        [
+          -324.22420988470964,
+          56.41048753531591,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L8-stairs-to-L9-2",
+      "level": "L8",
+      "points": [
+        [
+          -307.4313141322253,
+          53.479439193454766,
+          33.623000000000005
+        ],
+        [
+          -308.15283413527567,
+          49.34562467340364,
+          33.623000000000005
+        ],
+        [
+          -308.2309720217339,
+          48.89794820117592,
+          33.781333333333336
+        ],
+        [
+          -308.28752169017315,
+          48.57395740464926,
+          33.939666666666675
+        ],
+        [
+          -308.34407135861244,
+          48.249966608122605,
+          34.098000000000006
+        ],
+        [
+          -308.40062102705167,
+          47.92597581159595,
+          34.25633333333334
+        ],
+        [
+          -308.4571706954909,
+          47.60198501506928,
+          34.41466666666667
+        ],
+        [
+          -308.51372036393013,
+          47.277994218542624,
+          34.57300000000001
+        ],
+        [
+          -308.57027003236936,
+          46.95400342201596,
+          34.73133333333334
+        ],
+        [
+          -308.62681970080865,
+          46.6300126254893,
+          34.88966666666667
+        ],
+        [
+          -308.6833693692479,
+          46.30602182896264,
+          35.048
+        ],
+        [
+          -308.79417615200043,
+          45.67117499793067,
+          35.048
+        ],
+        [
+          -307.4504899972162,
+          45.43664671084955,
+          35.048
+        ],
+        [
+          -307.33968321446366,
+          46.07149354188152,
+          35.20633333333333
+        ],
+        [
+          -307.28313354602443,
+          46.39548433840818,
+          35.36466666666667
+        ],
+        [
+          -307.22658387758514,
+          46.71947513493484,
+          35.523
+        ],
+        [
+          -307.1700342091459,
+          47.043465931461505,
+          35.681333333333335
+        ],
+        [
+          -307.1134845407067,
+          47.36745672798816,
+          35.839666666666666
+        ],
+        [
+          -307.05693487226745,
+          47.69144752451483,
+          35.998000000000005
+        ],
+        [
+          -307.0003852038282,
+          48.015438321041486,
+          36.156333333333336
+        ],
+        [
+          -306.9438355353889,
+          48.339429117568145,
+          36.31466666666667
+        ],
+        [
+          -306.8872858669497,
+          48.6634199140948,
+          36.473
+        ],
+        [
+          -306.80914798049145,
+          49.11109638632252,
+          36.473000000000006
+        ],
+        [
+          -306.08762797744106,
+          53.24491090637365,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L9-hall-to-front-room-1",
+      "level": "L9",
+      "points": [
+        [
+          -331.92627407443325,
+          57.75481330288686,
+          36.473000000000006
+        ],
+        [
+          -331.8213897231726,
+          58.35572866536367,
+          36.473000000000006
+        ],
+        [
+          -331.4276435520467,
+          60.61162404253072,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-hall-to-front-room-2",
+      "level": "L9",
+      "points": [
+        [
+          -325.39357336753903,
+          56.61458937384921,
+          36.473000000000006
+        ],
+        [
+          -325.2886890162784,
+          57.215504736326025,
+          36.473000000000006
+        ],
+        [
+          -324.89494284515246,
+          59.47140011349307,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-hall-to-front-room-3",
+      "level": "L9",
+      "points": [
+        [
+          -318.8608726606448,
+          55.47436544481155,
+          36.473000000000006
+        ],
+        [
+          -318.7559883093842,
+          56.075280807288365,
+          36.473000000000006
+        ],
+        [
+          -318.36224213825824,
+          58.331176184455416,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-hall-to-front-room-4",
+      "level": "L9",
+      "points": [
+        [
+          -312.32817195375065,
+          54.33414151577391,
+          36.473000000000006
+        ],
+        [
+          -312.22328760249,
+          54.93505687825072,
+          36.473000000000006
+        ],
+        [
+          -311.8295414313641,
+          57.19095225541777,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-hall-to-front-room-5",
+      "level": "L9",
+      "points": [
+        [
+          -305.79547124685644,
+          53.19391758673626,
+          36.473000000000006
+        ],
+        [
+          -305.6905868955958,
+          53.794832949213074,
+          36.473000000000006
+        ],
+        [
+          -305.29684072446986,
+          56.05072832638012,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-hall-to-front-room-6",
+      "level": "L9",
+      "points": [
+        [
+          -299.2627705399622,
+          52.0536936576986,
+          36.473000000000006
+        ],
+        [
+          -299.1578861887016,
+          52.654609020175414,
+          36.473000000000006
+        ],
+        [
+          -298.76414001757564,
+          54.910504397342464,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-to-wing-west-1",
+      "level": "L9",
+      "points": [
+        [
+          -331.47337573592887,
+          48.14755225235291,
+          36.473000000000006
+        ],
+        [
+          -331.54215235970634,
+          47.75350939171238,
+          36.473000000000006
+        ],
+        [
+          -331.7845899585219,
+          46.364508307954495,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-to-wing-west-2",
+      "level": "L9",
+      "points": [
+        [
+          -325.5593297183955,
+          47.11530891392705,
+          36.473000000000006
+        ],
+        [
+          -325.62810634217294,
+          46.72126605328652,
+          36.473000000000006
+        ],
+        [
+          -325.8705439409885,
+          45.33226496952864,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-to-wing-west-3",
+      "level": "L9",
+      "points": [
+        [
+          -321.05076294585666,
+          46.32837928859039,
+          36.473000000000006
+        ],
+        [
+          -321.1195395696341,
+          45.93433642794986,
+          36.473000000000006
+        ],
+        [
+          -321.3619771684497,
+          44.54533534419198,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-bar-to-west-wing",
+      "level": "L9",
+      "points": [
+        [
+          -326.77161792841525,
+          56.8551146105148,
+          36.473000000000006
+        ],
+        [
+          -327.63756884139826,
+          51.89381008311856,
+          36.473000000000006
+        ],
+        [
+          -328.3855146249781,
+          47.608593973652766,
+          36.473000000000006
+        ],
+        [
+          -333.74082373857465,
+          48.54331482995529,
+          36.473000000000006
+        ],
+        [
+          -320.18879418820546,
+          46.1779304240772,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L9-to-wing-east-1",
+      "level": "L9",
+      "points": [
+        [
+          -312.88234292969315,
+          44.90265532192673,
+          36.473000000000006
+        ],
+        [
+          -312.9511195534706,
+          44.5086124612862,
+          36.473000000000006
+        ],
+        [
+          -313.1935571522862,
+          43.119611377528315,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-to-wing-east-2",
+      "level": "L9",
+      "points": [
+        [
+          -307.26309582483816,
+          43.92186647216824,
+          36.473000000000006
+        ],
+        [
+          -307.3318724486156,
+          43.52782361152771,
+          36.473000000000006
+        ],
+        [
+          -307.5743100474312,
+          42.13882252776983,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-to-wing-east-3",
+      "level": "L9",
+      "points": [
+        [
+          -302.90192850863855,
+          43.160664091165266,
+          36.473000000000006
+        ],
+        [
+          -302.970705132416,
+          42.766621230524734,
+          36.473000000000006
+        ],
+        [
+          -303.2131427312316,
+          41.37762014676686,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.14
+    },
+    {
+      "id": "L9-bar-to-east-wing",
+      "level": "L9",
+      "points": [
+        [
+          -304.63415090984785,
+          52.99121960668984,
+          36.473000000000006
+        ],
+        [
+          -305.50010182283086,
+          48.0299150792936,
+          36.473000000000006
+        ],
+        [
+          -306.2480476064107,
+          43.74469896982781,
+          36.473000000000006
+        ],
+        [
+          -315.00239147599973,
+          45.272690655195426,
+          36.473000000000006
+        ],
+        [
+          -302.0399597509874,
+          43.01021522665208,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L9-along-gallery",
+      "level": "L9",
+      "points": [
+        [
+          -334.6508154944996,
+          58.23035740971169,
+          36.473000000000006
+        ],
+        [
+          -296.5185269768638,
+          51.574710719684916,
+          36.473000000000006
+        ]
+      ],
+      "clearance_m": 0.2
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "wall-foot-1",
+      "xyz": [
+        -316.0626418478344,
+        63.79268462801237,
+        13.022908408649338
+      ]
+    },
+    {
+      "id": "wall-foot-2",
+      "xyz": [
+        -309.822773218482,
+        36.68419180330167,
+        12.856024048537765
+      ]
+    },
+    {
+      "id": "wall-foot-3",
+      "xyz": [
+        -334.4693051903992,
+        64.21382703734345,
+        12.68997108426176
+      ]
+    },
+    {
+      "id": "wall-foot-4",
+      "xyz": [
+        -294.5776177288632,
+        57.80940804523766,
+        12.765008289230463
+      ]
+    },
+    {
+      "id": "street-approach",
+      "xyz": [
+        -315.3091711527269,
+        73.51806431033066,
+        12.516711632908537
+      ]
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "skirt-and-retaining-foot",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -333.96689434380755,
+        52.685979537214514,
+        12.763
+      ]
+    },
+    {
+      "component_id": "skirt-and-retaining-foot",
+      "vertex_index": 1364,
+      "expected_xyz": [
+        -302.05889546692015,
+        37.46383241919248,
+        12.798
+      ]
+    },
+    {
+      "component_id": "skirt-and-retaining-foot",
+      "vertex_index": 2727,
+      "expected_xyz": [
+        -333.44849428150013,
+        52.35186916699357,
+        12.798
+      ]
+    },
+    {
+      "component_id": "L1-slab",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -327.62672225365264,
+        55.96894499189756,
+        12.796999999999999
+      ]
+    },
+    {
+      "component_id": "L1-slab",
+      "vertex_index": 3,
+      "expected_xyz": [
+        -327.62672225365264,
+        55.96894499189756,
+        13.023
+      ]
+    },
+    {
+      "component_id": "L1-slab",
+      "vertex_index": 5,
+      "expected_xyz": [
+        -335.3680048185128,
+        57.32011597277233,
+        13.023
+      ]
+    }
+  ],
+  "site_surface_component_ids": [
+    "display-ground"
+  ],
+  "site_replacement_outline": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -338.14492172502077,
+          55.368518551593866
+        ],
+        [
+          -335.7041136454603,
+          69.35267399744156
+        ],
+        [
+          -333.14283505129686,
+          68.9056259428881
+        ],
+        [
+          -331.83992096861397,
+          76.37042959435044
+        ],
+        [
+          -292.99640253461916,
+          69.8348101804801
+        ],
+        [
+          -294.3406736705722,
+          62.13305899243964
+        ],
+        [
+          -291.7793950764087,
+          61.68601093788618
+        ],
+        [
+          -294.22020315596916,
+          47.70185549203848
+        ],
+        [
+          -297.7287708371313,
+          48.31424430429302
+        ],
+        [
+          -300.4138634490281,
+          32.93050611295469
+        ],
+        [
+          -319.94695987522135,
+          36.33983174298711
+        ],
+        [
+          -319.94695987522135,
+          36.33983174298712
+        ],
+        [
+          -338.68539213779627,
+          39.610455917746975
+        ],
+        [
+          -336.0002995258995,
+          54.99419410908531
+        ],
+        [
+          -338.14492172502077,
+          55.368518551593866
+        ]
+      ]
+    ]
+  },
+  "design_ground_outline": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -333.96689434380755,
+          52.685979537214514
+        ],
+        [
+          -335.9084752312883,
+          41.56205333892544
+        ],
+        [
+          -320.5142953074246,
+          38.87513821688775
+        ],
+        [
+          -318.57271441994385,
+          49.999064415176825
+        ],
+        [
+          -324.23877363458814,
+          50.988023896064036
+        ],
+        [
+          -323.49526191017213,
+          55.24783588911329
+        ],
+        [
+          -308.5110228880278,
+          52.63247225039066
+        ],
+        [
+          -309.2545346124438,
+          48.372660257341416
+        ],
+        [
+          -315.22846208123264,
+          49.41535536245465
+        ],
+        [
+          -317.1700429687134,
+          38.29142916416557
+        ],
+        [
+          -302.36546087020656,
+          35.707423019462624
+        ],
+        [
+          -300.4238799827258,
+          46.8313492177517
+        ],
+        [
+          -304.7945105181633,
+          47.59420331823563
+        ],
+        [
+          -304.0509987937473,
+          51.85401531128488
+        ],
+        [
+          -296.1718005771476,
+          50.478772398546425
+        ],
+        [
+          -294.55631198291667,
+          59.73441351670772
+        ],
+        [
+          -333.75251622428186,
+          66.57575709093362
+        ],
+        [
+          -335.3680048185128,
+          57.32011597277233
+        ],
+        [
+          -327.62672225365264,
+          55.96894499189756
+        ],
+        [
+          -328.37023397806865,
+          51.709132998848304
+        ],
+        [
+          -333.96689434380755,
+          52.685979537214514
+        ]
+      ]
+    ]
+  },
+  "entry_approach": {
+    "road_osm_id": "way/301016481",
+    "side": "north",
+    "outer_xy_m": [
+      -315.3091711527269,
+      73.51806431033066
+    ],
+    "road_center_xy_m": [
+      -315.01687050167277,
+      75.19274646805292
+    ],
+    "wall_to_road_m": 11.710094003401903,
+    "route": "vestibule",
+    "section": [
+      [
+        -0.5,
+        12.689680357871955,
+        12.903794930051049
+      ],
+      [
+        -0.3677488249574772,
+        12.688006385141412,
+        12.939480425894256
+      ],
+      [
+        -0.2354976499149508,
+        12.686332412410865,
+        12.975165921737464
+      ],
+      [
+        -0.103246474872428,
+        12.684658439680321,
+        13.01085141758067
+      ],
+      [
+        0.02900470017009482,
+        12.682984466949776,
+        13.022642504851852
+      ],
+      [
+        0.16125587521261764,
+        12.68131049421923,
+        13.022040336205928
+      ],
+      [
+        0.293507050255144,
+        12.679636521488685,
+        13.021438167560003
+      ],
+      [
+        0.4257582252976668,
+        12.677962548758142,
+        13.020835998914079
+      ],
+      [
+        0.5580094003401896,
+        12.676288576027595,
+        13.020233830268154
+      ],
+      [
+        0.690260575382716,
+        12.67461460329705,
+        13.01963166162223
+      ],
+      [
+        0.8225117504252388,
+        12.672940630566504,
+        13.019029492976303
+      ],
+      [
+        0.9547629254677616,
+        12.67126665783596,
+        13.018427324330379
+      ],
+      [
+        1.0870141005102845,
+        12.669592685105416,
+        13.017825155684454
+      ],
+      [
+        1.2192652755528108,
+        12.66791871237487,
+        13.01632791129182
+      ],
+      [
+        1.3515164505953337,
+        12.666244739644325,
+        13.013719606513872
+      ],
+      [
+        1.4837676256378565,
+        12.664570766913778,
+        13.011101443561568
+      ],
+      [
+        1.6160188006803793,
+        12.662961490550199,
+        13.008204365995155
+      ],
+      [
+        1.7482699757229057,
+        12.661510314462731,
+        13.004239231991965
+      ],
+      [
+        1.8805211507654285,
+        12.660059138375267,
+        13.000110110404819
+      ],
+      [
+        2.0127723258079513,
+        12.658607962287801,
+        12.995980988817672
+      ],
+      [
+        2.1450235008504777,
+        12.657156786200337,
+        12.991851867230526
+      ],
+      [
+        2.2772746758930005,
+        12.655705610112872,
+        12.98772274564338
+      ],
+      [
+        2.4095258509355233,
+        12.654254434025408,
+        12.983125901866345
+      ],
+      [
+        2.541777025978046,
+        12.652803257937942,
+        12.977011278330965
+      ],
+      [
+        2.6740282010205725,
+        12.651352081850476,
+        12.97089665479558
+      ],
+      [
+        2.8062793760630953,
+        12.649900905763012,
+        12.964782031260198
+      ],
+      [
+        2.938530551105618,
+        12.648449729675546,
+        12.958667407724816
+      ],
+      [
+        3.070781726148141,
+        12.64699855358808,
+        12.952552784189434
+      ],
+      [
+        3.2030329011906673,
+        12.645547377500614,
+        12.946438160654052
+      ],
+      [
+        3.33528407623319,
+        12.64409620141315,
+        12.940122013684114
+      ],
+      [
+        3.467535251275713,
+        12.642645025325685,
+        12.933648034907987
+      ],
+      [
+        3.5997864263182393,
+        12.64119384923822,
+        12.927136666751734
+      ],
+      [
+        3.732037601360762,
+        12.639742673150755,
+        12.91915200741079
+      ],
+      [
+        3.864288776403285,
+        12.63829149706329,
+        12.911167348069847
+      ],
+      [
+        3.9965399514458113,
+        12.636840320975825,
+        12.9031826887289
+      ],
+      [
+        4.128791126488331,
+        12.635389144888359,
+        12.89519802938796
+      ],
+      [
+        4.261042301530857,
+        12.633937968800893,
+        12.887213370047014
+      ],
+      [
+        4.39329347657338,
+        12.632486792713427,
+        12.87909655617793
+      ],
+      [
+        4.525544651615903,
+        12.631035616625963,
+        12.8709280254327
+      ],
+      [
+        4.657795826658429,
+        12.629584440538498,
+        12.862759494687472
+      ],
+      [
+        4.790047001700952,
+        12.628133264451034,
+        12.854590963942243
+      ],
+      [
+        4.922298176743475,
+        12.626682088363568,
+        12.845757678830463
+      ],
+      [
+        5.054549351786001,
+        12.625230912276102,
+        12.836772427608725
+      ],
+      [
+        5.186800526828524,
+        12.623779736188638,
+        12.82778717638699
+      ],
+      [
+        5.319051701871047,
+        12.622328560101172,
+        12.81880192516525
+      ],
+      [
+        5.451302876913573,
+        12.620877384013706,
+        12.809821759648674
+      ],
+      [
+        5.583554051956092,
+        12.61942620792624,
+        12.800842309555076
+      ],
+      [
+        5.715805226998619,
+        12.617975031838776,
+        12.791862859461476
+      ],
+      [
+        5.848056402041141,
+        12.61652385575131,
+        12.782883409367876
+      ],
+      [
+        5.980307577083664,
+        12.615072679663847,
+        12.773903959274277
+      ],
+      [
+        6.112558752126191,
+        12.61362150357638,
+        12.764836361106648
+      ],
+      [
+        6.244809927168713,
+        12.612170327488917,
+        12.755765910643891
+      ],
+      [
+        6.377061102211236,
+        12.610719151401451,
+        12.746781423654443
+      ],
+      [
+        6.509312277253763,
+        12.609267975313985,
+        12.737796936664994
+      ],
+      [
+        6.641563452296285,
+        12.606806163848045,
+        12.728097730932433
+      ],
+      [
+        6.773814627338808,
+        12.60338995853601,
+        12.717784040903775
+      ],
+      [
+        6.906065802381331,
+        12.599973753223974,
+        12.707597985870176
+      ],
+      [
+        7.038316977423854,
+        12.596557547911937,
+        12.69741193083658
+      ],
+      [
+        7.17056815246638,
+        12.593141342599905,
+        12.687225875802984
+      ],
+      [
+        7.302819327508907,
+        12.589725137287868,
+        12.677220858742492
+      ],
+      [
+        7.435070502551426,
+        12.586308931975832,
+        12.667496289300932
+      ],
+      [
+        7.567321677593952,
+        12.582892726663797,
+        12.657771719859372
+      ],
+      [
+        7.699572852636479,
+        12.579476521351761,
+        12.64804715041781
+      ],
+      [
+        7.831824027678998,
+        12.576060316039726,
+        12.63832258097625
+      ],
+      [
+        7.964075202721524,
+        12.57264411072769,
+        12.62859801153469
+      ],
+      [
+        8.096326377764044,
+        12.569184761675173,
+        12.619146941452506
+      ],
+      [
+        8.22857755280657,
+        12.565549164306042,
+        12.610065542138614
+      ],
+      [
+        8.360828727849096,
+        12.561913566936912,
+        12.600987461404426
+      ],
+      [
+        8.493079902891623,
+        12.558277969567783,
+        12.592248480216792
+      ],
+      [
+        8.625331077934142,
+        12.554642372198654,
+        12.585007003564328
+      ],
+      [
+        8.757582252976661,
+        12.551006774829524,
+        12.577765526911865
+      ],
+      [
+        8.889833428019188,
+        12.547371177460395,
+        12.570524050259401
+      ],
+      [
+        9.022084603061714,
+        12.543735580091266,
+        12.563282573606935
+      ],
+      [
+        9.15433577810424,
+        12.540099982722134,
+        12.556041096954472
+      ],
+      [
+        9.28658695314676,
+        12.536464385353005,
+        12.54879962030201
+      ],
+      [
+        9.418838128189286,
+        12.532828787983876,
+        12.541558143649544
+      ],
+      [
+        9.551089303231805,
+        12.529193190614746,
+        12.534679856778334
+      ],
+      [
+        9.683340478274332,
+        12.525557593245617,
+        12.52815269883825
+      ],
+      [
+        9.815591653316858,
+        12.521921995876488,
+        12.523396575475271
+      ],
+      [
+        9.947842828359384,
+        12.518286398507358,
+        12.518624805621958
+      ],
+      [
+        10.080094003401904,
+        12.51465080113823,
+        12.51465080113823
+      ]
+    ],
+    "road_id": "way/301016481",
+    "outer_foot_xyz_m": [
+      -315.3091711527269,
+      73.51806431033066,
+      12.516711632908537
+    ]
+  }
+}

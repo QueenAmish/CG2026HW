@@ -1,0 +1,161 @@
+{
+  "method": "Independent check of exported effective site plans and source-aligned terrain mesh nodes. Both stages use the frozen world mesh and display road widths.",
+  "buildings": {
+    "138": {
+      "part_id": "SYSU-SC-DRAFT-PART-000015",
+      "native_boundary_vertex_count": 202,
+      "max_patch_edge_height_error_m": 1.7763568394002505e-15,
+      "roads": {
+        "way/301016423": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 1.8754058303464898
+        },
+        "way/301016483": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 0.9278698467669309
+        },
+        "way/301016495": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 8.48275189461617
+        },
+        "way/301016542": {
+          "frozen_display_width_m": 5.0,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 2.5685287790173934
+        }
+      },
+      "plan_symdiff_with_frozen_m2": 0.3432555941590682,
+      "plan_hausdorff_with_frozen_m": 0.016672704123713973,
+      "first_floor_display_m": 11.971,
+      "main_roof_display_m": 31.281
+    },
+    "137": {
+      "part_id": "SYSU-SC-DRAFT-PART-000017",
+      "native_boundary_vertex_count": 204,
+      "max_patch_edge_height_error_m": 1.7763568394002505e-15,
+      "roads": {
+        "way/301016423": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 1.523148898141536
+        },
+        "way/301016483": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 1.5644686647713644
+        },
+        "way/301016495": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 7.9429930138703595
+        }
+      },
+      "plan_symdiff_with_frozen_m2": 0.3432557533672174,
+      "plan_hausdorff_with_frozen_m": 0.016672710204416744,
+      "first_floor_display_m": 11.254,
+      "main_roof_display_m": 29.743999999999993
+    },
+    "136": {
+      "part_id": "SYSU-SC-DRAFT-PART-000016",
+      "native_boundary_vertex_count": 210,
+      "max_patch_edge_height_error_m": 1.7763568394002505e-15,
+      "roads": {
+        "way/301016423": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 1.9126688872711797
+        },
+        "way/301016495": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 4.486073874888517
+        },
+        "way/301016542": {
+          "frozen_display_width_m": 5.0,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 3.129693484820932
+        }
+      },
+      "plan_symdiff_with_frozen_m2": 0.34325640506706434,
+      "plan_hausdorff_with_frozen_m": 0.01667270425201193,
+      "first_floor_display_m": 13.6,
+      "main_roof_display_m": 32.370000000000005
+    },
+    "135": {
+      "part_id": "SYSU-SC-DRAFT-PART-000018",
+      "native_boundary_vertex_count": 207,
+      "max_patch_edge_height_error_m": 1.7763568394002505e-15,
+      "roads": {
+        "way/301016423": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 1.7539111407836874
+        },
+        "way/301016449": {
+          "frozen_display_width_m": 3.5,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 8.13218939091677
+        },
+        "way/301016495": {
+          "frozen_display_width_m": 1.8,
+          "area_overlap_m2": 0.0,
+          "distance_to_centerline_m": 1.5459024241681258
+        }
+      },
+      "plan_symdiff_with_frozen_m2": 0.34325653815481494,
+      "plan_hausdorff_with_frozen_m": 0.016672709692113166,
+      "first_floor_display_m": 11.376,
+      "main_roof_display_m": 29.775999999999996
+    }
+  },
+  "pairs": [
+    {
+      "building_a": 136,
+      "building_b": 135,
+      "part_site_overlap_m2": 0.0,
+      "site_gap_m": 4.332563558223125,
+      "footprint_gap_m": 10.634294018748902,
+      "b_minus_a_first_floor_display_m": -2.224,
+      "b_minus_a_roof_display_m": -2.5940000000000083
+    },
+    {
+      "building_a": 138,
+      "building_b": 136,
+      "part_site_overlap_m2": 0.0,
+      "site_gap_m": 13.123485712519232,
+      "footprint_gap_m": 19.439683434083804,
+      "b_minus_a_first_floor_display_m": 1.6289999999999996,
+      "b_minus_a_roof_display_m": 1.0890000000000057
+    },
+    {
+      "building_a": 137,
+      "building_b": 135,
+      "part_site_overlap_m2": 0.0,
+      "site_gap_m": 9.576679153483445,
+      "footprint_gap_m": 18.598425731037942,
+      "b_minus_a_first_floor_display_m": 0.12199999999999989,
+      "b_minus_a_roof_display_m": 0.03200000000000358
+    },
+    {
+      "building_a": 138,
+      "building_b": 135,
+      "part_site_overlap_m2": 0.0,
+      "site_gap_m": 14.024234326028255,
+      "footprint_gap_m": 22.47166216496893,
+      "b_minus_a_first_floor_display_m": -0.5950000000000006,
+      "b_minus_a_roof_display_m": -1.5050000000000026
+    },
+    {
+      "building_a": 137,
+      "building_b": 136,
+      "part_site_overlap_m2": 0.0,
+      "site_gap_m": 12.803348733532918,
+      "footprint_gap_m": 20.948642533325234,
+      "b_minus_a_first_floor_display_m": 2.346,
+      "b_minus_a_roof_display_m": 2.626000000000012
+    }
+  ]
+}

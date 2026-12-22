@@ -1,0 +1,7952 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000296",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000296",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000296-R001",
+  "display_geometry_revision": "000296-white-R03",
+  "name": "494 栋逸夫文化艺术中心",
+  "scene": "494 Yifu Arts and Culture Centre",
+  "collection": "Campus_Model",
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 15.0,
+      "state": "inferred",
+      "supporting_sources": [
+        "S-EXAM101",
+        "S-STUDY26",
+        "S-BASE"
+      ]
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 18.64,
+      "state": "inferred",
+      "supporting_sources": [
+        "S-EXAM",
+        "S-ENTRY23",
+        "S-MAP24"
+      ]
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 22.11,
+      "state": "inferred",
+      "supporting_sources": [
+        "S-EXAM",
+        "S-TEACH"
+      ]
+    },
+    {
+      "id": "L4",
+      "floor_z_m": 25.55,
+      "state": "inferred",
+      "supporting_sources": [
+        "S-EXAM",
+        "S-ROOMS17",
+        "S-STUDY26"
+      ]
+    },
+    {
+      "id": "L5",
+      "floor_z_m": 29.01,
+      "state": "inferred",
+      "supporting_sources": [
+        "S-EXAM",
+        "S-ROOMS17",
+        "S-STUDY26"
+      ]
+    },
+    {
+      "id": "L6",
+      "floor_z_m": 32.2,
+      "state": "inferred",
+      "supporting_sources": [
+        "S-AIR24",
+        "S-DONOR14"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L1-101",
+      "level": "L1",
+      "name": "逸101",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM101",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 76,
+        "state": "inferred",
+        "note": "2025考试76人为单场人数，只作排布约束"
+      },
+      "fixture_ids": [
+        "494.Int.L1-101.Lighting",
+        "494.Int.L1-101.DeskRow01",
+        "494.Int.L1-101.ChairRow01",
+        "494.Int.L1-101.DeskRow02",
+        "494.Int.L1-101.ChairRow02",
+        "494.Int.L1-101.DeskRow03",
+        "494.Int.L1-101.ChairRow03",
+        "494.Int.L1-101.DeskRow04",
+        "494.Int.L1-101.ChairRow04",
+        "494.Int.L1-101.DeskRow05",
+        "494.Int.L1-101.ChairRow05",
+        "494.Int.L1-101.DeskRow06",
+        "494.Int.L1-101.ChairRow06",
+        "494.Int.L1-101.DeskRow07",
+        "494.Int.L1-101.ChairRow07",
+        "494.Int.L1-101.TeacherStation",
+        "494.Int.L1-101.TeachingAV",
+        "494.Int.L1-101.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -161.30905151367188,
+          -157.2528533935547
+        ],
+        [
+          -140.7349090576172,
+          -161.20346069335938
+        ],
+        [
+          -138.85012817382812,
+          -151.38778686523438
+        ],
+        [
+          -159.4242706298828,
+          -147.4371795654297
+        ]
+      ]
+    },
+    {
+      "id": "L1-102",
+      "level": "L1",
+      "name": "逸102",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM101",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred",
+        "note": "2025考试72人为单场人数"
+      },
+      "fixture_ids": [
+        "494.Int.L1-102.Lighting",
+        "494.Int.L1-102.DeskRow01",
+        "494.Int.L1-102.ChairRow01",
+        "494.Int.L1-102.DeskRow02",
+        "494.Int.L1-102.ChairRow02",
+        "494.Int.L1-102.DeskRow03",
+        "494.Int.L1-102.ChairRow03",
+        "494.Int.L1-102.DeskRow04",
+        "494.Int.L1-102.ChairRow04",
+        "494.Int.L1-102.DeskRow05",
+        "494.Int.L1-102.ChairRow05",
+        "494.Int.L1-102.DeskRow06",
+        "494.Int.L1-102.ChairRow06",
+        "494.Int.L1-102.TeacherStation",
+        "494.Int.L1-102.TeachingAV",
+        "494.Int.L1-102.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -170.65675354003906,
+          -127.71520233154297
+        ],
+        [
+          -154.47732543945312,
+          -130.8219451904297
+        ],
+        [
+          -152.1022491455078,
+          -118.45291137695312
+        ],
+        [
+          -168.28167724609375,
+          -115.3461685180664
+        ]
+      ]
+    },
+    {
+      "id": "L1-CLS-N2",
+      "level": "L1",
+      "name": "普通教室候选",
+      "use": "classroom",
+      "state": "inferred",
+      "source_ids": [
+        "S-STUDY26",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 56,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L1-CLS-N2.Lighting",
+        "494.Int.L1-CLS-N2.DeskRow01",
+        "494.Int.L1-CLS-N2.ChairRow01",
+        "494.Int.L1-CLS-N2.DeskRow02",
+        "494.Int.L1-CLS-N2.ChairRow02",
+        "494.Int.L1-CLS-N2.DeskRow03",
+        "494.Int.L1-CLS-N2.ChairRow03",
+        "494.Int.L1-CLS-N2.DeskRow04",
+        "494.Int.L1-CLS-N2.ChairRow04",
+        "494.Int.L1-CLS-N2.DeskRow05",
+        "494.Int.L1-CLS-N2.ChairRow05",
+        "494.Int.L1-CLS-N2.TeacherStation",
+        "494.Int.L1-CLS-N2.TeachingAV",
+        "494.Int.L1-CLS-N2.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -154.47732543945312,
+          -130.8219451904297
+        ],
+        [
+          -135.69544982910156,
+          -134.42840576171875
+        ],
+        [
+          -133.32037353515625,
+          -122.05937194824219
+        ],
+        [
+          -152.1022491455078,
+          -118.45291137695312
+        ]
+      ]
+    },
+    {
+      "id": "L1-EAST",
+      "level": "L1",
+      "name": "东厅、候用展示区",
+      "use": "lobby",
+      "state": "inferred",
+      "source_ids": [
+        "S-MAP24",
+        "S-BANK18"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L1-EAST.Lighting",
+        "494.Int.L1-EAST.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -132.08175659179688,
+          -151.66915893554688
+        ],
+        [
+          -119.51140594482422,
+          -154.08290100097656
+        ],
+        [
+          -116.75823211669922,
+          -139.74484252929688
+        ],
+        [
+          -129.32858276367188,
+          -137.3311004638672
+        ]
+      ]
+    },
+    {
+      "id": "L1-ARC",
+      "level": "L1",
+      "name": "弧厅历史服务点",
+      "use": "service",
+      "state": "inferred",
+      "source_ids": [
+        "S-ENTRY23",
+        "S-BANK18"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L1-ARC.Lighting",
+        "494.Int.L1-ARC.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -117.4206771850586,
+          -147.96743774414062
+        ],
+        [
+          -108.68035125732422,
+          -149.64573669433594
+        ],
+        [
+          -107.2471923828125,
+          -142.1820831298828
+        ],
+        [
+          -115.98751831054688,
+          -140.5037841796875
+        ]
+      ]
+    },
+    {
+      "id": "L1-SVC",
+      "level": "L1",
+      "name": "西北服务室",
+      "use": "service",
+      "state": "inferred",
+      "source_ids": [
+        "S-TEACH"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L1-SVC.Lighting",
+        "494.Int.L1-SVC.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -179.12307739257812,
+          -125.32581329345703
+        ],
+        [
+          -171.05545043945312,
+          -126.87494659423828
+        ],
+        [
+          -168.82180786132812,
+          -115.2424545288086
+        ],
+        [
+          -176.88941955566406,
+          -113.69332885742188
+        ]
+      ]
+    },
+    {
+      "id": "L1-MEP",
+      "level": "L1",
+      "name": "建筑设备间",
+      "use": "utility",
+      "state": "inferred",
+      "source_ids": [
+        "S-BASE"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L1-MEP.Lighting",
+        "494.Int.L1-MEP.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -180.4525146484375,
+          -132.24932861328125
+        ],
+        [
+          -172.3848876953125,
+          -133.7984619140625
+        ],
+        [
+          -171.34019470214844,
+          -128.35784912109375
+        ],
+        [
+          -179.40782165527344,
+          -126.80872344970703
+        ]
+      ]
+    },
+    {
+      "id": "L1-WC",
+      "level": "L1",
+      "name": "首层卫生间",
+      "use": "wc",
+      "state": "inferred",
+      "source_ids": [
+        "S-EXAM"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L1-WC.Lighting",
+        "494.Int.L1-WC.PlumbingAndMirrors",
+        "494.Int.L1-WC.CubiclePanelsAndDoors"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -184.4021759033203,
+          -152.8185577392578
+        ],
+        [
+          -176.13815307617188,
+          -154.40541076660156
+        ],
+        [
+          -174.25335693359375,
+          -144.5897216796875
+        ],
+        [
+          -182.5173797607422,
+          -143.0028839111328
+        ]
+      ]
+    },
+    {
+      "id": "L1-STUDY",
+      "level": "L1",
+      "name": "西南小候用教室",
+      "use": "classroom",
+      "state": "inferred",
+      "source_ids": [
+        "S-STUDY26",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 48,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L1-STUDY.Lighting",
+        "494.Int.L1-STUDY.DeskRow01",
+        "494.Int.L1-STUDY.ChairRow01",
+        "494.Int.L1-STUDY.DeskRow02",
+        "494.Int.L1-STUDY.ChairRow02",
+        "494.Int.L1-STUDY.DeskRow03",
+        "494.Int.L1-STUDY.ChairRow03",
+        "494.Int.L1-STUDY.DeskRow04",
+        "494.Int.L1-STUDY.ChairRow04",
+        "494.Int.L1-STUDY.TeacherStation",
+        "494.Int.L1-STUDY.TeachingAV",
+        "494.Int.L1-STUDY.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -176.13815307617188,
+          -154.40541076660156
+        ],
+        [
+          -161.30905151367188,
+          -157.2528533935547
+        ],
+        [
+          -159.4242706298828,
+          -147.4371795654297
+        ],
+        [
+          -174.25335693359375,
+          -144.5897216796875
+        ]
+      ]
+    },
+    {
+      "id": "L2-204",
+      "level": "L2",
+      "name": "逸204",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L2-204.Lighting",
+        "494.Int.L2-204.DeskRow01",
+        "494.Int.L2-204.ChairRow01",
+        "494.Int.L2-204.DeskRow02",
+        "494.Int.L2-204.ChairRow02",
+        "494.Int.L2-204.DeskRow03",
+        "494.Int.L2-204.ChairRow03",
+        "494.Int.L2-204.DeskRow04",
+        "494.Int.L2-204.ChairRow04",
+        "494.Int.L2-204.DeskRow05",
+        "494.Int.L2-204.ChairRow05",
+        "494.Int.L2-204.DeskRow06",
+        "494.Int.L2-204.ChairRow06",
+        "494.Int.L2-204.TeacherStation",
+        "494.Int.L2-204.CurtainsAndTrack",
+        "494.Int.L2-204.TeachingAV",
+        "494.Int.L2-204.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -171.1313018798828,
+          -128.48960876464844
+        ],
+        [
+          -161.19285583496094,
+          -130.39796447753906
+        ],
+        [
+          -158.65750122070312,
+          -117.19418334960938
+        ],
+        [
+          -168.59593200683594,
+          -115.28582763671875
+        ]
+      ]
+    },
+    {
+      "id": "L2-205",
+      "level": "L2",
+      "name": "逸205",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L2-205.Lighting",
+        "494.Int.L2-205.DeskRow01",
+        "494.Int.L2-205.ChairRow01",
+        "494.Int.L2-205.DeskRow02",
+        "494.Int.L2-205.ChairRow02",
+        "494.Int.L2-205.DeskRow03",
+        "494.Int.L2-205.ChairRow03",
+        "494.Int.L2-205.DeskRow04",
+        "494.Int.L2-205.ChairRow04",
+        "494.Int.L2-205.DeskRow05",
+        "494.Int.L2-205.ChairRow05",
+        "494.Int.L2-205.DeskRow06",
+        "494.Int.L2-205.ChairRow06",
+        "494.Int.L2-205.TeacherStation",
+        "494.Int.L2-205.TeachingAV",
+        "494.Int.L2-205.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -161.20228576660156,
+          -130.4470672607422
+        ],
+        [
+          -150.79246520996094,
+          -132.44595336914062
+        ],
+        [
+          -148.24766540527344,
+          -119.19306182861328
+        ],
+        [
+          -158.65750122070312,
+          -117.19418334960938
+        ]
+      ]
+    },
+    {
+      "id": "L2-206",
+      "level": "L2",
+      "name": "逸206",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L2-206.Lighting",
+        "494.Int.L2-206.DeskRow01",
+        "494.Int.L2-206.ChairRow01",
+        "494.Int.L2-206.DeskRow02",
+        "494.Int.L2-206.ChairRow02",
+        "494.Int.L2-206.DeskRow03",
+        "494.Int.L2-206.ChairRow03",
+        "494.Int.L2-206.DeskRow04",
+        "494.Int.L2-206.ChairRow04",
+        "494.Int.L2-206.DeskRow05",
+        "494.Int.L2-206.ChairRow05",
+        "494.Int.L2-206.DeskRow06",
+        "494.Int.L2-206.ChairRow06",
+        "494.Int.L2-206.TeacherStation",
+        "494.Int.L2-206.TeachingAV",
+        "494.Int.L2-206.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -150.79246520996094,
+          -132.44595336914062
+        ],
+        [
+          -141.95391845703125,
+          -134.1431121826172
+        ],
+        [
+          -139.4091339111328,
+          -120.89022064208984
+        ],
+        [
+          -148.24766540527344,
+          -119.19306182861328
+        ]
+      ]
+    },
+    {
+      "id": "L2-207",
+      "level": "L2",
+      "name": "逸207",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 56,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L2-207.Lighting",
+        "494.Int.L2-207.DeskRow01",
+        "494.Int.L2-207.ChairRow01",
+        "494.Int.L2-207.DeskRow02",
+        "494.Int.L2-207.ChairRow02",
+        "494.Int.L2-207.DeskRow03",
+        "494.Int.L2-207.ChairRow03",
+        "494.Int.L2-207.DeskRow04",
+        "494.Int.L2-207.ChairRow04",
+        "494.Int.L2-207.DeskRow05",
+        "494.Int.L2-207.ChairRow05",
+        "494.Int.L2-207.TeacherStation",
+        "494.Int.L2-207.TeachingAV",
+        "494.Int.L2-207.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -141.95391845703125,
+          -134.1431121826172
+        ],
+        [
+          -134.25457763671875,
+          -135.62152099609375
+        ],
+        [
+          -131.7097930908203,
+          -122.36863708496094
+        ],
+        [
+          -139.4091339111328,
+          -120.89022064208984
+        ]
+      ]
+    },
+    {
+      "id": "L2-203",
+      "level": "L2",
+      "name": "逸203",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 56,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L2-203.Lighting",
+        "494.Int.L2-203.DeskRow01",
+        "494.Int.L2-203.ChairRow01",
+        "494.Int.L2-203.DeskRow02",
+        "494.Int.L2-203.ChairRow02",
+        "494.Int.L2-203.DeskRow03",
+        "494.Int.L2-203.ChairRow03",
+        "494.Int.L2-203.DeskRow04",
+        "494.Int.L2-203.ChairRow04",
+        "494.Int.L2-203.DeskRow05",
+        "494.Int.L2-203.ChairRow05",
+        "494.Int.L2-203.TeacherStation",
+        "494.Int.L2-203.TeachingAV",
+        "494.Int.L2-203.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -174.76817321777344,
+          -154.66847229003906
+        ],
+        [
+          -163.4204864501953,
+          -156.84742736816406
+        ],
+        [
+          -161.45083618164062,
+          -146.58981323242188
+        ],
+        [
+          -172.79852294921875,
+          -144.41085815429688
+        ]
+      ]
+    },
+    {
+      "id": "L2-202",
+      "level": "L2",
+      "name": "逸202",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L2-202.Lighting",
+        "494.Int.L2-202.DeskRow01",
+        "494.Int.L2-202.ChairRow01",
+        "494.Int.L2-202.DeskRow02",
+        "494.Int.L2-202.ChairRow02",
+        "494.Int.L2-202.DeskRow03",
+        "494.Int.L2-202.ChairRow03",
+        "494.Int.L2-202.DeskRow04",
+        "494.Int.L2-202.ChairRow04",
+        "494.Int.L2-202.DeskRow05",
+        "494.Int.L2-202.ChairRow05",
+        "494.Int.L2-202.DeskRow06",
+        "494.Int.L2-202.ChairRow06",
+        "494.Int.L2-202.TeacherStation",
+        "494.Int.L2-202.TeachingAV",
+        "494.Int.L2-202.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -163.4204864501953,
+          -156.84742736816406
+        ],
+        [
+          -151.73397827148438,
+          -159.09144592285156
+        ],
+        [
+          -149.7643280029297,
+          -148.83383178710938
+        ],
+        [
+          -161.45083618164062,
+          -146.58981323242188
+        ]
+      ]
+    },
+    {
+      "id": "L2-201",
+      "level": "L2",
+      "name": "逸201",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L2-201.Lighting",
+        "494.Int.L2-201.DeskRow01",
+        "494.Int.L2-201.ChairRow01",
+        "494.Int.L2-201.DeskRow02",
+        "494.Int.L2-201.ChairRow02",
+        "494.Int.L2-201.DeskRow03",
+        "494.Int.L2-201.ChairRow03",
+        "494.Int.L2-201.DeskRow04",
+        "494.Int.L2-201.ChairRow04",
+        "494.Int.L2-201.DeskRow05",
+        "494.Int.L2-201.ChairRow05",
+        "494.Int.L2-201.DeskRow06",
+        "494.Int.L2-201.ChairRow06",
+        "494.Int.L2-201.TeacherStation",
+        "494.Int.L2-201.TeachingAV",
+        "494.Int.L2-201.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -151.73397827148438,
+          -159.09144592285156
+        ],
+        [
+          -138.92791748046875,
+          -161.55044555664062
+        ],
+        [
+          -136.95828247070312,
+          -151.29283142089844
+        ],
+        [
+          -149.7643280029297,
+          -148.83383178710938
+        ]
+      ]
+    },
+    {
+      "id": "L2-STAFF",
+      "level": "L2",
+      "name": "教师室、值班",
+      "use": "office",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-TEACH"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L2-STAFF.Lighting",
+        "494.Int.L2-STAFF.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -179.42478942871094,
+          -126.89710998535156
+        ],
+        [
+          -171.1313018798828,
+          -128.48960876464844
+        ],
+        [
+          -168.59593200683594,
+          -115.28582763671875
+        ],
+        [
+          -176.88941955566406,
+          -113.69332885742188
+        ]
+      ]
+    },
+    {
+      "id": "L2-WC",
+      "level": "L2",
+      "name": "西南卫生间",
+      "use": "wc",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L2-WC.Lighting",
+        "494.Int.L2-WC.PlumbingAndMirrors",
+        "494.Int.L2-WC.CubiclePanelsAndDoors"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -184.4021759033203,
+          -152.8185577392578
+        ],
+        [
+          -174.76817321777344,
+          -154.66847229003906
+        ],
+        [
+          -172.79852294921875,
+          -144.41085815429688
+        ],
+        [
+          -182.43252563476562,
+          -142.5609588623047
+        ]
+      ]
+    },
+    {
+      "id": "L2-EAST",
+      "level": "L2",
+      "name": "二层前厅",
+      "use": "lobby",
+      "state": "inferred",
+      "source_ids": [
+        "S-EXAM",
+        "S-ENTRY23",
+        "S-EXHIB05"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L2-EAST.Lighting",
+        "494.Int.L2-EAST.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -131.15589904785156,
+          -153.47618103027344
+        ],
+        [
+          -120.10773468017578,
+          -155.59762573242188
+        ],
+        [
+          -117.05284881591797,
+          -139.68826293945312
+        ],
+        [
+          -128.10101318359375,
+          -137.5668182373047
+        ]
+      ]
+    },
+    {
+      "id": "L2-ARC",
+      "level": "L2",
+      "name": "弧玻璃厅候选",
+      "use": "service",
+      "state": "inferred",
+      "source_ids": [
+        "S-ENTRY23",
+        "S-MAP24"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L2-ARC.Lighting",
+        "494.Int.L2-ARC.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -117.4206771850586,
+          -147.96743774414062
+        ],
+        [
+          -108.87676239013672,
+          -149.60801696777344
+        ],
+        [
+          -107.4813232421875,
+          -142.34078979492188
+        ],
+        [
+          -116.02523803710938,
+          -140.7001953125
+        ]
+      ]
+    },
+    {
+      "id": "L3-304",
+      "level": "L3",
+      "name": "逸304",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L3-304.Lighting",
+        "494.Int.L3-304.DeskRow01",
+        "494.Int.L3-304.ChairRow01",
+        "494.Int.L3-304.DeskRow02",
+        "494.Int.L3-304.ChairRow02",
+        "494.Int.L3-304.DeskRow03",
+        "494.Int.L3-304.ChairRow03",
+        "494.Int.L3-304.DeskRow04",
+        "494.Int.L3-304.ChairRow04",
+        "494.Int.L3-304.DeskRow05",
+        "494.Int.L3-304.ChairRow05",
+        "494.Int.L3-304.DeskRow06",
+        "494.Int.L3-304.ChairRow06",
+        "494.Int.L3-304.TeacherStation",
+        "494.Int.L3-304.TeachingAV",
+        "494.Int.L3-304.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -171.0821990966797,
+          -128.49903869628906
+        ],
+        [
+          -161.2910614013672,
+          -130.37911987304688
+        ],
+        [
+          -158.75570678710938,
+          -117.17533111572266
+        ],
+        [
+          -168.5468292236328,
+          -115.29525756835938
+        ]
+      ]
+    },
+    {
+      "id": "L3-305",
+      "level": "L3",
+      "name": "逸305",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L3-305.Lighting",
+        "494.Int.L3-305.DeskRow01",
+        "494.Int.L3-305.ChairRow01",
+        "494.Int.L3-305.DeskRow02",
+        "494.Int.L3-305.ChairRow02",
+        "494.Int.L3-305.DeskRow03",
+        "494.Int.L3-305.ChairRow03",
+        "494.Int.L3-305.DeskRow04",
+        "494.Int.L3-305.ChairRow04",
+        "494.Int.L3-305.DeskRow05",
+        "494.Int.L3-305.ChairRow05",
+        "494.Int.L3-305.DeskRow06",
+        "494.Int.L3-305.ChairRow06",
+        "494.Int.L3-305.TeacherStation",
+        "494.Int.L3-305.TeachingAV",
+        "494.Int.L3-305.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -161.3004913330078,
+          -130.42822265625
+        ],
+        [
+          -150.4978485107422,
+          -132.5025177001953
+        ],
+        [
+          -147.9530487060547,
+          -119.2496337890625
+        ],
+        [
+          -158.75570678710938,
+          -117.17533111572266
+        ]
+      ]
+    },
+    {
+      "id": "L3-306",
+      "level": "L3",
+      "name": "逸306",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L3-306.Lighting",
+        "494.Int.L3-306.DeskRow01",
+        "494.Int.L3-306.ChairRow01",
+        "494.Int.L3-306.DeskRow02",
+        "494.Int.L3-306.ChairRow02",
+        "494.Int.L3-306.DeskRow03",
+        "494.Int.L3-306.ChairRow03",
+        "494.Int.L3-306.DeskRow04",
+        "494.Int.L3-306.ChairRow04",
+        "494.Int.L3-306.DeskRow05",
+        "494.Int.L3-306.ChairRow05",
+        "494.Int.L3-306.DeskRow06",
+        "494.Int.L3-306.ChairRow06",
+        "494.Int.L3-306.TeacherStation",
+        "494.Int.L3-306.TeachingAV",
+        "494.Int.L3-306.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -150.4978485107422,
+          -132.5025177001953
+        ],
+        [
+          -141.90481567382812,
+          -134.15252685546875
+        ],
+        [
+          -139.3600311279297,
+          -120.89965057373047
+        ],
+        [
+          -147.9530487060547,
+          -119.2496337890625
+        ]
+      ]
+    },
+    {
+      "id": "L3-307",
+      "level": "L3",
+      "name": "逸307",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 56,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L3-307.Lighting",
+        "494.Int.L3-307.DeskRow01",
+        "494.Int.L3-307.ChairRow01",
+        "494.Int.L3-307.DeskRow02",
+        "494.Int.L3-307.ChairRow02",
+        "494.Int.L3-307.DeskRow03",
+        "494.Int.L3-307.ChairRow03",
+        "494.Int.L3-307.DeskRow04",
+        "494.Int.L3-307.ChairRow04",
+        "494.Int.L3-307.DeskRow05",
+        "494.Int.L3-307.ChairRow05",
+        "494.Int.L3-307.TeacherStation",
+        "494.Int.L3-307.TeachingAV",
+        "494.Int.L3-307.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -141.90481567382812,
+          -134.15252685546875
+        ],
+        [
+          -133.86175537109375,
+          -135.6969451904297
+        ],
+        [
+          -131.3169708251953,
+          -122.44406127929688
+        ],
+        [
+          -139.3600311279297,
+          -120.89965057373047
+        ]
+      ]
+    },
+    {
+      "id": "L3-303",
+      "level": "L3",
+      "name": "逸303",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 56,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L3-303.Lighting",
+        "494.Int.L3-303.DeskRow01",
+        "494.Int.L3-303.ChairRow01",
+        "494.Int.L3-303.DeskRow02",
+        "494.Int.L3-303.ChairRow02",
+        "494.Int.L3-303.DeskRow03",
+        "494.Int.L3-303.ChairRow03",
+        "494.Int.L3-303.DeskRow04",
+        "494.Int.L3-303.ChairRow04",
+        "494.Int.L3-303.DeskRow05",
+        "494.Int.L3-303.ChairRow05",
+        "494.Int.L3-303.TeacherStation",
+        "494.Int.L3-303.TeachingAV",
+        "494.Int.L3-303.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -174.31150817871094,
+          -154.7561492919922
+        ],
+        [
+          -163.02764892578125,
+          -156.9228515625
+        ],
+        [
+          -161.05801391601562,
+          -146.66525268554688
+        ],
+        [
+          -172.3418731689453,
+          -144.49855041503906
+        ]
+      ]
+    },
+    {
+      "id": "L3-302",
+      "level": "L3",
+      "name": "逸302",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L3-302.Lighting",
+        "494.Int.L3-302.DeskRow01",
+        "494.Int.L3-302.ChairRow01",
+        "494.Int.L3-302.DeskRow02",
+        "494.Int.L3-302.ChairRow02",
+        "494.Int.L3-302.DeskRow03",
+        "494.Int.L3-302.ChairRow03",
+        "494.Int.L3-302.DeskRow04",
+        "494.Int.L3-302.ChairRow04",
+        "494.Int.L3-302.DeskRow05",
+        "494.Int.L3-302.ChairRow05",
+        "494.Int.L3-302.DeskRow06",
+        "494.Int.L3-302.ChairRow06",
+        "494.Int.L3-302.TeacherStation",
+        "494.Int.L3-302.TeachingAV",
+        "494.Int.L3-302.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -163.02764892578125,
+          -156.9228515625
+        ],
+        [
+          -151.09564208984375,
+          -159.21401977539062
+        ],
+        [
+          -149.12599182128906,
+          -148.95640563964844
+        ],
+        [
+          -161.05801391601562,
+          -146.66525268554688
+        ]
+      ]
+    },
+    {
+      "id": "L3-301",
+      "level": "L3",
+      "name": "逸301",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L3-301.Lighting",
+        "494.Int.L3-301.DeskRow01",
+        "494.Int.L3-301.ChairRow01",
+        "494.Int.L3-301.DeskRow02",
+        "494.Int.L3-301.ChairRow02",
+        "494.Int.L3-301.DeskRow03",
+        "494.Int.L3-301.ChairRow03",
+        "494.Int.L3-301.DeskRow04",
+        "494.Int.L3-301.ChairRow04",
+        "494.Int.L3-301.DeskRow05",
+        "494.Int.L3-301.ChairRow05",
+        "494.Int.L3-301.DeskRow06",
+        "494.Int.L3-301.ChairRow06",
+        "494.Int.L3-301.TeacherStation",
+        "494.Int.L3-301.TeachingAV",
+        "494.Int.L3-301.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -151.09564208984375,
+          -159.21401977539062
+        ],
+        [
+          -139.0752410888672,
+          -161.52215576171875
+        ],
+        [
+          -137.1055908203125,
+          -151.26454162597656
+        ],
+        [
+          -149.12599182128906,
+          -148.95640563964844
+        ]
+      ]
+    },
+    {
+      "id": "L3-STAFF",
+      "level": "L3",
+      "name": "教师室、值班",
+      "use": "office",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-TEACH"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L3-STAFF.Lighting",
+        "494.Int.L3-STAFF.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -179.42478942871094,
+          -126.89710998535156
+        ],
+        [
+          -171.0821990966797,
+          -128.49903869628906
+        ],
+        [
+          -168.5468292236328,
+          -115.29525756835938
+        ],
+        [
+          -176.88941955566406,
+          -113.69332885742188
+        ]
+      ]
+    },
+    {
+      "id": "L3-WC",
+      "level": "L3",
+      "name": "西南卫生间",
+      "use": "wc",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L3-WC.Lighting",
+        "494.Int.L3-WC.PlumbingAndMirrors",
+        "494.Int.L3-WC.CubiclePanelsAndDoors"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -184.4021759033203,
+          -152.8185577392578
+        ],
+        [
+          -175.02841186523438,
+          -154.61849975585938
+        ],
+        [
+          -173.05877685546875,
+          -144.3608856201172
+        ],
+        [
+          -182.43252563476562,
+          -142.5609588623047
+        ]
+      ]
+    },
+    {
+      "id": "L3-308",
+      "level": "L3",
+      "name": "逸308",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-308"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 88,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L3-308.Lighting",
+        "494.Int.L3-308.DeskRow01",
+        "494.Int.L3-308.ChairRow01",
+        "494.Int.L3-308.DeskRow02",
+        "494.Int.L3-308.ChairRow02",
+        "494.Int.L3-308.DeskRow03",
+        "494.Int.L3-308.ChairRow03",
+        "494.Int.L3-308.DeskRow04",
+        "494.Int.L3-308.ChairRow04",
+        "494.Int.L3-308.DeskRow05",
+        "494.Int.L3-308.ChairRow05",
+        "494.Int.L3-308.DeskRow06",
+        "494.Int.L3-308.ChairRow06",
+        "494.Int.L3-308.DeskRow07",
+        "494.Int.L3-308.ChairRow07",
+        "494.Int.L3-308.DeskRow08",
+        "494.Int.L3-308.ChairRow08",
+        "494.Int.L3-308.TeacherStation",
+        "494.Int.L3-308.TeachingAV",
+        "494.Int.L3-308.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -130.01039123535156,
+          -154.6696014404297
+        ],
+        [
+          -117.10613250732422,
+          -157.14744567871094
+        ],
+        [
+          -113.66731262207031,
+          -139.23861694335938
+        ],
+        [
+          -126.57157135009766,
+          -136.76077270507812
+        ]
+      ]
+    },
+    {
+      "id": "L4-404",
+      "level": "L4",
+      "name": "逸404",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L4-404.Lighting",
+        "494.Int.L4-404.DeskRow01",
+        "494.Int.L4-404.ChairRow01",
+        "494.Int.L4-404.DeskRow02",
+        "494.Int.L4-404.ChairRow02",
+        "494.Int.L4-404.DeskRow03",
+        "494.Int.L4-404.ChairRow03",
+        "494.Int.L4-404.DeskRow04",
+        "494.Int.L4-404.ChairRow04",
+        "494.Int.L4-404.DeskRow05",
+        "494.Int.L4-404.ChairRow05",
+        "494.Int.L4-404.DeskRow06",
+        "494.Int.L4-404.ChairRow06",
+        "494.Int.L4-404.TeacherStation",
+        "494.Int.L4-404.TeachingAV",
+        "494.Int.L4-404.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -171.0821990966797,
+          -128.49903869628906
+        ],
+        [
+          -160.5054168701172,
+          -130.52996826171875
+        ],
+        [
+          -157.9700469970703,
+          -117.32618713378906
+        ],
+        [
+          -168.5468292236328,
+          -115.29525756835938
+        ]
+      ]
+    },
+    {
+      "id": "L4-405",
+      "level": "L4",
+      "name": "逸405",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204",
+        "S-CAPACITY"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "documented",
+        "note": "校方2024-2课表"
+      },
+      "fixture_ids": [
+        "494.Int.L4-405.Lighting",
+        "494.Int.L4-405.DeskRow01",
+        "494.Int.L4-405.ChairRow01",
+        "494.Int.L4-405.DeskRow02",
+        "494.Int.L4-405.ChairRow02",
+        "494.Int.L4-405.DeskRow03",
+        "494.Int.L4-405.ChairRow03",
+        "494.Int.L4-405.DeskRow04",
+        "494.Int.L4-405.ChairRow04",
+        "494.Int.L4-405.DeskRow05",
+        "494.Int.L4-405.ChairRow05",
+        "494.Int.L4-405.DeskRow06",
+        "494.Int.L4-405.ChairRow06",
+        "494.Int.L4-405.TeacherStation",
+        "494.Int.L4-405.TeachingAV",
+        "494.Int.L4-405.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -160.5148468017578,
+          -130.57907104492188
+        ],
+        [
+          -150.10501098632812,
+          -132.57794189453125
+        ],
+        [
+          -147.5602264404297,
+          -119.32506561279297
+        ],
+        [
+          -157.9700469970703,
+          -117.32618713378906
+        ]
+      ]
+    },
+    {
+      "id": "L4-406",
+      "level": "L4",
+      "name": "逸406",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204",
+        "S-CAPACITY"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "documented",
+        "note": "校方2024-2课表"
+      },
+      "fixture_ids": [
+        "494.Int.L4-406.Lighting",
+        "494.Int.L4-406.DeskRow01",
+        "494.Int.L4-406.ChairRow01",
+        "494.Int.L4-406.DeskRow02",
+        "494.Int.L4-406.ChairRow02",
+        "494.Int.L4-406.DeskRow03",
+        "494.Int.L4-406.ChairRow03",
+        "494.Int.L4-406.DeskRow04",
+        "494.Int.L4-406.ChairRow04",
+        "494.Int.L4-406.DeskRow05",
+        "494.Int.L4-406.ChairRow05",
+        "494.Int.L4-406.DeskRow06",
+        "494.Int.L4-406.ChairRow06",
+        "494.Int.L4-406.TeacherStation",
+        "494.Int.L4-406.TeachingAV",
+        "494.Int.L4-406.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -150.10501098632812,
+          -132.57794189453125
+        ],
+        [
+          -140.52993774414062,
+          -134.41653442382812
+        ],
+        [
+          -137.9851531982422,
+          -121.16365051269531
+        ],
+        [
+          -147.5602264404297,
+          -119.32506561279297
+        ]
+      ]
+    },
+    {
+      "id": "L4-407",
+      "level": "L4",
+      "name": "逸407",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 56,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L4-407.Lighting",
+        "494.Int.L4-407.DeskRow01",
+        "494.Int.L4-407.ChairRow01",
+        "494.Int.L4-407.DeskRow02",
+        "494.Int.L4-407.ChairRow02",
+        "494.Int.L4-407.DeskRow03",
+        "494.Int.L4-407.ChairRow03",
+        "494.Int.L4-407.DeskRow04",
+        "494.Int.L4-407.ChairRow04",
+        "494.Int.L4-407.DeskRow05",
+        "494.Int.L4-407.ChairRow05",
+        "494.Int.L4-407.TeacherStation",
+        "494.Int.L4-407.TeachingAV",
+        "494.Int.L4-407.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -140.52993774414062,
+          -134.41653442382812
+        ],
+        [
+          -133.9599609375,
+          -135.67808532714844
+        ],
+        [
+          -131.41517639160156,
+          -122.42520141601562
+        ],
+        [
+          -137.9851531982422,
+          -121.16365051269531
+        ]
+      ]
+    },
+    {
+      "id": "L4-403",
+      "level": "L4",
+      "name": "逸403",
+      "use": "seminar",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204",
+        "S-ROOMS17",
+        "S-STUDY26"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 40,
+        "state": "documented"
+      },
+      "fixture_ids": [
+        "494.Int.L4-403.Lighting",
+        "494.Int.L4-403.VentilationGrilles",
+        "494.Int.L4-403.DeskRow01",
+        "494.Int.L4-403.ChairRow01",
+        "494.Int.L4-403.DeskRow02",
+        "494.Int.L4-403.ChairRow02",
+        "494.Int.L4-403.DeskRow03",
+        "494.Int.L4-403.ChairRow03",
+        "494.Int.L4-403.DeskRow04",
+        "494.Int.L4-403.ChairRow04",
+        "494.Int.L4-403.DeskRow05",
+        "494.Int.L4-403.ChairRow05",
+        "494.Int.L4-403.TeacherStation",
+        "494.Int.L4-403.SideTerminalCabinet",
+        "494.Int.L4-403.SideTouch55.1",
+        "494.Int.L4-403.SideTouch55.2",
+        "494.Int.L4-403.SideTouch55.3",
+        "494.Int.L4-403.SideProjection80.1",
+        "494.Int.L4-403.SideProjection80.2",
+        "494.Int.L4-403.SideProjection80.3",
+        "494.Int.L4-403.TeachingAV",
+        "494.Int.L4-403.CaptureAndResponseCabinet"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -174.792724609375,
+          -154.66375732421875
+        ],
+        [
+          -163.71510314941406,
+          -156.7908477783203
+        ],
+        [
+          -161.74545288085938,
+          -146.5332489013672
+        ],
+        [
+          -172.8230743408203,
+          -144.40614318847656
+        ]
+      ]
+    },
+    {
+      "id": "L4-402",
+      "level": "L4",
+      "name": "逸402",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L4-402.Lighting",
+        "494.Int.L4-402.DeskRow01",
+        "494.Int.L4-402.ChairRow01",
+        "494.Int.L4-402.DeskRow02",
+        "494.Int.L4-402.ChairRow02",
+        "494.Int.L4-402.DeskRow03",
+        "494.Int.L4-402.ChairRow03",
+        "494.Int.L4-402.DeskRow04",
+        "494.Int.L4-402.ChairRow04",
+        "494.Int.L4-402.DeskRow05",
+        "494.Int.L4-402.ChairRow05",
+        "494.Int.L4-402.DeskRow06",
+        "494.Int.L4-402.ChairRow06",
+        "494.Int.L4-402.TeacherStation",
+        "494.Int.L4-402.TeachingAV",
+        "494.Int.L4-402.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -163.71510314941406,
+          -156.7908477783203
+        ],
+        [
+          -151.24295043945312,
+          -159.18572998046875
+        ],
+        [
+          -149.27330017089844,
+          -148.92813110351562
+        ],
+        [
+          -161.74545288085938,
+          -146.5332489013672
+        ]
+      ]
+    },
+    {
+      "id": "L4-401",
+      "level": "L4",
+      "name": "逸401",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L4-401.Lighting",
+        "494.Int.L4-401.DeskRow01",
+        "494.Int.L4-401.ChairRow01",
+        "494.Int.L4-401.DeskRow02",
+        "494.Int.L4-401.ChairRow02",
+        "494.Int.L4-401.DeskRow03",
+        "494.Int.L4-401.ChairRow03",
+        "494.Int.L4-401.DeskRow04",
+        "494.Int.L4-401.ChairRow04",
+        "494.Int.L4-401.DeskRow05",
+        "494.Int.L4-401.ChairRow05",
+        "494.Int.L4-401.DeskRow06",
+        "494.Int.L4-401.ChairRow06",
+        "494.Int.L4-401.TeacherStation",
+        "494.Int.L4-401.TeachingAV",
+        "494.Int.L4-401.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -151.24295043945312,
+          -159.18572998046875
+        ],
+        [
+          -139.02613830566406,
+          -161.53158569335938
+        ],
+        [
+          -137.05648803710938,
+          -151.2739715576172
+        ],
+        [
+          -149.27330017089844,
+          -148.92813110351562
+        ]
+      ]
+    },
+    {
+      "id": "L4-STAFF",
+      "level": "L4",
+      "name": "教师室、值班",
+      "use": "office",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-TEACH"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L4-STAFF.Lighting",
+        "494.Int.L4-STAFF.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -179.42478942871094,
+          -126.89710998535156
+        ],
+        [
+          -171.0821990966797,
+          -128.49903869628906
+        ],
+        [
+          -168.5468292236328,
+          -115.29525756835938
+        ],
+        [
+          -176.88941955566406,
+          -113.69332885742188
+        ]
+      ]
+    },
+    {
+      "id": "L4-WC",
+      "level": "L4",
+      "name": "西南卫生间",
+      "use": "wc",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L4-WC.Lighting",
+        "494.Int.L4-WC.PlumbingAndMirrors",
+        "494.Int.L4-WC.CubiclePanelsAndDoors"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -184.4021759033203,
+          -152.8185577392578
+        ],
+        [
+          -174.792724609375,
+          -154.66375732421875
+        ],
+        [
+          -172.8230743408203,
+          -144.40614318847656
+        ],
+        [
+          -182.43252563476562,
+          -142.5609588623047
+        ]
+      ]
+    },
+    {
+      "id": "L4-408",
+      "level": "L4",
+      "name": "逸408",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-308"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 88,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L4-408.Lighting",
+        "494.Int.L4-408.DeskRow01",
+        "494.Int.L4-408.ChairRow01",
+        "494.Int.L4-408.DeskRow02",
+        "494.Int.L4-408.ChairRow02",
+        "494.Int.L4-408.DeskRow03",
+        "494.Int.L4-408.ChairRow03",
+        "494.Int.L4-408.DeskRow04",
+        "494.Int.L4-408.ChairRow04",
+        "494.Int.L4-408.DeskRow05",
+        "494.Int.L4-408.ChairRow05",
+        "494.Int.L4-408.DeskRow06",
+        "494.Int.L4-408.ChairRow06",
+        "494.Int.L4-408.DeskRow07",
+        "494.Int.L4-408.ChairRow07",
+        "494.Int.L4-408.DeskRow08",
+        "494.Int.L4-408.ChairRow08",
+        "494.Int.L4-408.TeacherStation",
+        "494.Int.L4-408.TeachingAV",
+        "494.Int.L4-408.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -130.01039123535156,
+          -154.6696014404297
+        ],
+        [
+          -117.10613250732422,
+          -157.14744567871094
+        ],
+        [
+          -113.66731262207031,
+          -139.23861694335938
+        ],
+        [
+          -126.57157135009766,
+          -136.76077270507812
+        ]
+      ]
+    },
+    {
+      "id": "L5-504",
+      "level": "L5",
+      "name": "逸504",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L5-504.Lighting",
+        "494.Int.L5-504.DeskRow01",
+        "494.Int.L5-504.ChairRow01",
+        "494.Int.L5-504.DeskRow02",
+        "494.Int.L5-504.ChairRow02",
+        "494.Int.L5-504.DeskRow03",
+        "494.Int.L5-504.ChairRow03",
+        "494.Int.L5-504.DeskRow04",
+        "494.Int.L5-504.ChairRow04",
+        "494.Int.L5-504.DeskRow05",
+        "494.Int.L5-504.ChairRow05",
+        "494.Int.L5-504.DeskRow06",
+        "494.Int.L5-504.ChairRow06",
+        "494.Int.L5-504.TeacherStation",
+        "494.Int.L5-504.TeachingAV",
+        "494.Int.L5-504.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -170.52203369140625,
+          -128.6575164794922
+        ],
+        [
+          -160.36753845214844,
+          -130.60736083984375
+        ],
+        [
+          -157.82273864746094,
+          -117.35447692871094
+        ],
+        [
+          -167.97723388671875,
+          -115.40463256835938
+        ]
+      ]
+    },
+    {
+      "id": "L5-505",
+      "level": "L5",
+      "name": "逸505",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L5-505.Lighting",
+        "494.Int.L5-505.DeskRow01",
+        "494.Int.L5-505.ChairRow01",
+        "494.Int.L5-505.DeskRow02",
+        "494.Int.L5-505.ChairRow02",
+        "494.Int.L5-505.DeskRow03",
+        "494.Int.L5-505.ChairRow03",
+        "494.Int.L5-505.DeskRow04",
+        "494.Int.L5-505.ChairRow04",
+        "494.Int.L5-505.DeskRow05",
+        "494.Int.L5-505.ChairRow05",
+        "494.Int.L5-505.DeskRow06",
+        "494.Int.L5-505.ChairRow06",
+        "494.Int.L5-505.TeacherStation",
+        "494.Int.L5-505.TeachingAV",
+        "494.Int.L5-505.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -160.36753845214844,
+          -130.60736083984375
+        ],
+        [
+          -150.00680541992188,
+          -132.5968017578125
+        ],
+        [
+          -147.46202087402344,
+          -119.34391784667969
+        ],
+        [
+          -157.82273864746094,
+          -117.35447692871094
+        ]
+      ]
+    },
+    {
+      "id": "L5-506",
+      "level": "L5",
+      "name": "逸506",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L5-506.Lighting",
+        "494.Int.L5-506.DeskRow01",
+        "494.Int.L5-506.ChairRow01",
+        "494.Int.L5-506.DeskRow02",
+        "494.Int.L5-506.ChairRow02",
+        "494.Int.L5-506.DeskRow03",
+        "494.Int.L5-506.ChairRow03",
+        "494.Int.L5-506.DeskRow04",
+        "494.Int.L5-506.ChairRow04",
+        "494.Int.L5-506.DeskRow05",
+        "494.Int.L5-506.ChairRow05",
+        "494.Int.L5-506.DeskRow06",
+        "494.Int.L5-506.ChairRow06",
+        "494.Int.L5-506.TeacherStation",
+        "494.Int.L5-506.TeachingAV",
+        "494.Int.L5-506.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -150.00680541992188,
+          -132.5968017578125
+        ],
+        [
+          -140.4808349609375,
+          -134.42596435546875
+        ],
+        [
+          -137.93605041503906,
+          -121.17308044433594
+        ],
+        [
+          -147.46202087402344,
+          -119.34391784667969
+        ]
+      ]
+    },
+    {
+      "id": "L5-507",
+      "level": "L5",
+      "name": "逸507",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 56,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L5-507.Lighting",
+        "494.Int.L5-507.DeskRow01",
+        "494.Int.L5-507.ChairRow01",
+        "494.Int.L5-507.DeskRow02",
+        "494.Int.L5-507.ChairRow02",
+        "494.Int.L5-507.DeskRow03",
+        "494.Int.L5-507.ChairRow03",
+        "494.Int.L5-507.DeskRow04",
+        "494.Int.L5-507.ChairRow04",
+        "494.Int.L5-507.DeskRow05",
+        "494.Int.L5-507.ChairRow05",
+        "494.Int.L5-507.TeacherStation",
+        "494.Int.L5-507.TeachingAV",
+        "494.Int.L5-507.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -140.4808349609375,
+          -134.42596435546875
+        ],
+        [
+          -133.81265258789062,
+          -135.7063751220703
+        ],
+        [
+          -131.2678680419922,
+          -122.4534912109375
+        ],
+        [
+          -137.93605041503906,
+          -121.17308044433594
+        ]
+      ]
+    },
+    {
+      "id": "L5-503",
+      "level": "L5",
+      "name": "逸503",
+      "use": "seminar",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204",
+        "S-ROOMS17",
+        "S-STUDY26"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 40,
+        "state": "documented"
+      },
+      "fixture_ids": [
+        "494.Int.L5-503.Lighting",
+        "494.Int.L5-503.VentilationGrilles",
+        "494.Int.L5-503.DeskRow01",
+        "494.Int.L5-503.ChairRow01",
+        "494.Int.L5-503.DeskRow02",
+        "494.Int.L5-503.ChairRow02",
+        "494.Int.L5-503.DeskRow03",
+        "494.Int.L5-503.ChairRow03",
+        "494.Int.L5-503.DeskRow04",
+        "494.Int.L5-503.ChairRow04",
+        "494.Int.L5-503.DeskRow05",
+        "494.Int.L5-503.ChairRow05",
+        "494.Int.L5-503.TeacherStation",
+        "494.Int.L5-503.SideTerminalCabinet",
+        "494.Int.L5-503.SideTouch55.1",
+        "494.Int.L5-503.SideTouch55.2",
+        "494.Int.L5-503.SideTouch55.3",
+        "494.Int.L5-503.RearTouch80.1",
+        "494.Int.L5-503.RearTouch80.2",
+        "494.Int.L5-503.TeachingAV",
+        "494.Int.L5-503.CaptureAndResponseCabinet"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -174.31150817871094,
+          -154.7561492919922
+        ],
+        [
+          -163.6168975830078,
+          -156.80970764160156
+        ],
+        [
+          -161.64724731445312,
+          -146.55210876464844
+        ],
+        [
+          -172.3418731689453,
+          -144.49855041503906
+        ]
+      ]
+    },
+    {
+      "id": "L5-502",
+      "level": "L5",
+      "name": "逸502",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L5-502.Lighting",
+        "494.Int.L5-502.DeskRow01",
+        "494.Int.L5-502.ChairRow01",
+        "494.Int.L5-502.DeskRow02",
+        "494.Int.L5-502.ChairRow02",
+        "494.Int.L5-502.DeskRow03",
+        "494.Int.L5-502.ChairRow03",
+        "494.Int.L5-502.DeskRow04",
+        "494.Int.L5-502.ChairRow04",
+        "494.Int.L5-502.DeskRow05",
+        "494.Int.L5-502.ChairRow05",
+        "494.Int.L5-502.DeskRow06",
+        "494.Int.L5-502.ChairRow06",
+        "494.Int.L5-502.TeacherStation",
+        "494.Int.L5-502.TeachingAV",
+        "494.Int.L5-502.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -163.6168975830078,
+          -156.80970764160156
+        ],
+        [
+          -151.04653930664062,
+          -159.22344970703125
+        ],
+        [
+          -149.07688903808594,
+          -148.96583557128906
+        ],
+        [
+          -161.64724731445312,
+          -146.55210876464844
+        ]
+      ]
+    },
+    {
+      "id": "L5-501",
+      "level": "L5",
+      "name": "逸501",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-204"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 72,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L5-501.Lighting",
+        "494.Int.L5-501.DeskRow01",
+        "494.Int.L5-501.ChairRow01",
+        "494.Int.L5-501.DeskRow02",
+        "494.Int.L5-501.ChairRow02",
+        "494.Int.L5-501.DeskRow03",
+        "494.Int.L5-501.ChairRow03",
+        "494.Int.L5-501.DeskRow04",
+        "494.Int.L5-501.ChairRow04",
+        "494.Int.L5-501.DeskRow05",
+        "494.Int.L5-501.ChairRow05",
+        "494.Int.L5-501.DeskRow06",
+        "494.Int.L5-501.ChairRow06",
+        "494.Int.L5-501.TeacherStation",
+        "494.Int.L5-501.TeachingAV",
+        "494.Int.L5-501.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -151.04653930664062,
+          -159.22344970703125
+        ],
+        [
+          -139.2225341796875,
+          -161.49386596679688
+        ],
+        [
+          -137.25289916992188,
+          -151.23626708984375
+        ],
+        [
+          -149.07688903808594,
+          -148.96583557128906
+        ]
+      ]
+    },
+    {
+      "id": "L5-STAFF",
+      "level": "L5",
+      "name": "教师室、值班",
+      "use": "office",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-TEACH"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L5-STAFF.Lighting",
+        "494.Int.L5-STAFF.RoomFixtures"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -179.42478942871094,
+          -126.89710998535156
+        ],
+        [
+          -171.40628051757812,
+          -128.4368133544922
+        ],
+        [
+          -168.87091064453125,
+          -115.23302459716797
+        ],
+        [
+          -176.88941955566406,
+          -113.69332885742188
+        ]
+      ]
+    },
+    {
+      "id": "L5-WC",
+      "level": "L5",
+      "name": "西南卫生间",
+      "use": "wc",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": null,
+      "fixture_ids": [
+        "494.Int.L5-WC.Lighting",
+        "494.Int.L5-WC.PlumbingAndMirrors",
+        "494.Int.L5-WC.CubiclePanelsAndDoors"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -184.4021759033203,
+          -152.8185577392578
+        ],
+        [
+          -175.02841186523438,
+          -154.61849975585938
+        ],
+        [
+          -173.05877685546875,
+          -144.3608856201172
+        ],
+        [
+          -182.43252563476562,
+          -142.5609588623047
+        ]
+      ]
+    },
+    {
+      "id": "L5-508",
+      "level": "L5",
+      "name": "逸508",
+      "use": "classroom",
+      "state": "documented",
+      "source_ids": [
+        "S-EXAM",
+        "S-308"
+      ],
+      "dimensions_state": "inferred",
+      "seat_model": {
+        "count": 88,
+        "state": "inferred"
+      },
+      "fixture_ids": [
+        "494.Int.L5-508.Lighting",
+        "494.Int.L5-508.DeskRow01",
+        "494.Int.L5-508.ChairRow01",
+        "494.Int.L5-508.DeskRow02",
+        "494.Int.L5-508.ChairRow02",
+        "494.Int.L5-508.DeskRow03",
+        "494.Int.L5-508.ChairRow03",
+        "494.Int.L5-508.DeskRow04",
+        "494.Int.L5-508.ChairRow04",
+        "494.Int.L5-508.DeskRow05",
+        "494.Int.L5-508.ChairRow05",
+        "494.Int.L5-508.DeskRow06",
+        "494.Int.L5-508.ChairRow06",
+        "494.Int.L5-508.DeskRow07",
+        "494.Int.L5-508.ChairRow07",
+        "494.Int.L5-508.DeskRow08",
+        "494.Int.L5-508.ChairRow08",
+        "494.Int.L5-508.TeacherStation",
+        "494.Int.L5-508.TeachingAV",
+        "494.Int.L5-508.VentilationGrilles"
+      ],
+      "room_boundary_v01_xy_m": [
+        [
+          -130.01039123535156,
+          -154.6696014404297
+        ],
+        [
+          -117.10613250732422,
+          -157.14744567871094
+        ],
+        [
+          -113.66731262207031,
+          -139.23861694335938
+        ],
+        [
+          -126.57157135009766,
+          -136.76077270507812
+        ]
+      ]
+    },
+    {
+      "id": "L6-WEST-PAVILION",
+      "level": "L6",
+      "name": "西中梯顶开敞小阁候选",
+      "use": "roof_pavilion",
+      "state": "inferred",
+      "source_ids": [
+        "S-AIR24",
+        "S-ORTHO23",
+        "S-DONOR14",
+        "S-BASE"
+      ],
+      "fixture_ids": [
+        "494.Int.L6.AccessiblePavilionFacilities",
+        "494.Int.L6.Lighting"
+      ]
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "494.Roof.NorthLongHip",
+      "vertex_index": 4,
+      "expected_xyz": [
+        -172.1842041015625,
+        -122.78369140625,
+        33.880001068115234
+      ]
+    },
+    {
+      "component_id": "494.Roof.WestRaisedStairPavilion",
+      "vertex_index": 5,
+      "expected_xyz": [
+        -173.19400024414062,
+        -136.20913696289062,
+        36.15999984741211
+      ]
+    },
+    {
+      "component_id": "494.L1.SouthBayWall",
+      "vertex_index": 0,
+      "expected_xyz": [
+        -184.68309020996094,
+        -153.14138793945312,
+        15.0
+      ]
+    },
+    {
+      "component_id": "494.Entry.01.RealSteps",
+      "vertex_index": 6,
+      "expected_xyz": [
+        -98.25943756103516,
+        -133.18553161621094,
+        15.183571815490723
+      ]
+    },
+    {
+      "component_id": "494.L2.FloorRingAndEastWing",
+      "vertex_index": 7,
+      "expected_xyz": [
+        -183.83657836914062,
+        -148.73292541503906,
+        18.639999389648438
+      ]
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "wall_W_low",
+      "xyz": [
+        -184.2315673828125,
+        -147.7141571044922,
+        13.647392272949219
+      ]
+    },
+    {
+      "id": "wall_W_north",
+      "xyz": [
+        -178.72561645507812,
+        -118.98704528808594,
+        14.052799224853516
+      ]
+    },
+    {
+      "id": "wall_N",
+      "xyz": [
+        -148.50942993164062,
+        -118.43509674072266,
+        14.761199951171875
+      ]
+    },
+    {
+      "id": "wall_S",
+      "xyz": [
+        -154.33526611328125,
+        -159.381103515625,
+        14.239620208740234
+      ]
+    },
+    {
+      "id": "wall_E",
+      "xyz": [
+        -123.551025390625,
+        -125.0604476928711,
+        14.758514404296875
+      ]
+    },
+    {
+      "id": "arc_east",
+      "xyz": [
+        -103.84536743164062,
+        -144.6172637939453,
+        14.575294494628906
+      ]
+    },
+    {
+      "id": "entry_foot",
+      "xyz": [
+        -99.3288803100586,
+        -129.79299926757812,
+        14.995750427246094
+      ]
+    },
+    {
+      "id": "entry_bridge",
+      "xyz": [
+        -121.59276580810547,
+        -132.8392791748047,
+        18.639999389648438
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "EntryToL1",
+      "level": "L1",
+      "points": [
+        [
+          -86.26692199707031,
+          -126.25261688232422,
+          15.188529968261719
+        ],
+        [
+          -92.50263214111328,
+          -126.37899780273438,
+          15.098926544189453
+        ],
+        [
+          -99.3288803100586,
+          -129.79299926757812,
+          14.995750427246094
+        ],
+        [
+          -99.56364440917969,
+          -129.92877197265625,
+          15.183571815490723
+        ],
+        [
+          -100.02590942382812,
+          -130.21163940429688,
+          15.356392860412598
+        ],
+        [
+          -100.49018096923828,
+          -130.4933624267578,
+          15.529214859008789
+        ],
+        [
+          -100.95773315429688,
+          -130.77322387695312,
+          15.702035903930664
+        ],
+        [
+          -101.4297866821289,
+          -131.05050659179688,
+          15.874857902526855
+        ],
+        [
+          -101.90744018554688,
+          -131.3245849609375,
+          16.047677993774414
+        ],
+        [
+          -102.39169311523438,
+          -131.5949249267578,
+          16.220500946044922
+        ],
+        [
+          -102.88337707519531,
+          -131.8610076904297,
+          16.393321990966797
+        ],
+        [
+          -103.38317108154297,
+          -132.1224822998047,
+          16.566143035888672
+        ],
+        [
+          -103.89155578613281,
+          -132.37904357910156,
+          16.738964080810547
+        ],
+        [
+          -104.4088363647461,
+          -132.6305389404297,
+          16.911785125732422
+        ],
+        [
+          -104.93511199951172,
+          -132.8769073486328,
+          17.08460807800293
+        ],
+        [
+          -105.47028350830078,
+          -133.11819458007812,
+          17.257429122924805
+        ],
+        [
+          -106.01405334472656,
+          -133.35458374023438,
+          17.43025016784668
+        ],
+        [
+          -106.56592559814453,
+          -133.58636474609375,
+          17.603071212768555
+        ],
+        [
+          -107.12522888183594,
+          -133.8138885498047,
+          17.77589225769043
+        ],
+        [
+          -107.69112396240234,
+          -134.03765869140625,
+          17.948715209960938
+        ],
+        [
+          -108.26263427734375,
+          -134.2582244873047,
+          18.121536254882812
+        ],
+        [
+          -108.83863830566406,
+          -134.4762420654297,
+          18.294357299804688
+        ],
+        [
+          -109.41793823242188,
+          -134.69236755371094,
+          18.467178344726562
+        ],
+        [
+          -109.99922180175781,
+          -134.90736389160156,
+          18.639999389648438
+        ],
+        [
+          -110.29114532470703,
+          -135.0195770263672,
+          18.639999389648438
+        ],
+        [
+          -112.44490051269531,
+          -133.1906280517578,
+          18.639999389648438
+        ],
+        [
+          -113.90667724609375,
+          -132.84884643554688,
+          18.639999389648438
+        ],
+        [
+          -116.62220001220703,
+          -133.203125,
+          18.639999389648438
+        ],
+        [
+          -122.23487854003906,
+          -132.73634338378906,
+          18.639999389648438
+        ],
+        [
+          -125.33975219726562,
+          -131.93650817871094,
+          18.639999389648438
+        ],
+        [
+          -128.42498779296875,
+          -131.1404266357422,
+          18.639999389648438
+        ],
+        [
+          -130.85665893554688,
+          -136.27398681640625,
+          18.639999389648438
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          18.639999389648438
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          18.639999389648438
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          18.639999389648438
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          18.639999389648438
+        ],
+        [
+          -129.63926696777344,
+          -128.34307861328125,
+          18.639999389648438
+        ],
+        [
+          -129.57583618164062,
+          -128.01275634765625,
+          18.474544525146484
+        ],
+        [
+          -129.5124053955078,
+          -127.68242645263672,
+          18.309091567993164
+        ],
+        [
+          -129.448974609375,
+          -127.35209655761719,
+          18.14363670349121
+        ],
+        [
+          -129.3855438232422,
+          -127.02176666259766,
+          17.978181838989258
+        ],
+        [
+          -129.32211303710938,
+          -126.69143676757812,
+          17.812726974487305
+        ],
+        [
+          -129.25868225097656,
+          -126.3611068725586,
+          17.64727210998535
+        ],
+        [
+          -129.19525146484375,
+          -126.03077697753906,
+          17.4818172454834
+        ],
+        [
+          -129.1318359375,
+          -125.70044708251953,
+          17.316364288330078
+        ],
+        [
+          -129.0684051513672,
+          -125.3701171875,
+          17.150909423828125
+        ],
+        [
+          -129.00497436523438,
+          -125.03978729248047,
+          16.985454559326172
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          16.81999969482422
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          16.81999969482422
+        ],
+        [
+          -127.47296142578125,
+          -125.3339614868164,
+          16.81999969482422
+        ],
+        [
+          -127.53639221191406,
+          -125.66429138183594,
+          16.654544830322266
+        ],
+        [
+          -127.59982299804688,
+          -125.99462127685547,
+          16.489089965820312
+        ],
+        [
+          -127.66324615478516,
+          -126.324951171875,
+          16.323637008666992
+        ],
+        [
+          -127.72667694091797,
+          -126.65528106689453,
+          16.15818214416504
+        ],
+        [
+          -127.79010772705078,
+          -126.98561096191406,
+          15.992727279663086
+        ],
+        [
+          -127.8535385131836,
+          -127.3159408569336,
+          15.827272415161133
+        ],
+        [
+          -127.91696166992188,
+          -127.64627075195312,
+          15.661818504333496
+        ],
+        [
+          -127.98039245605469,
+          -127.97659301757812,
+          15.496363639831543
+        ],
+        [
+          -128.0438232421875,
+          -128.3069305419922,
+          15.33090877532959
+        ],
+        [
+          -128.1072540283203,
+          -128.6372528076172,
+          15.165454864501953
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          15.0
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          15.0
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          15.0
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          15.0
+        ],
+        [
+          -133.52488708496094,
+          -150.43487548828125,
+          15.0
+        ],
+        [
+          -144.91677856445312,
+          -148.2474365234375,
+          15.0
+        ],
+        [
+          -145.20718383789062,
+          -149.7598114013672,
+          15.0
+        ],
+        [
+          -145.27317810058594,
+          -150.10353088378906,
+          15.0
+        ],
+        [
+          -145.34483337402344,
+          -150.47671508789062,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "EntryToL2",
+      "level": "L2",
+      "points": [
+        [
+          -86.26692199707031,
+          -126.25261688232422,
+          15.188529968261719
+        ],
+        [
+          -92.50263214111328,
+          -126.37899780273438,
+          15.098926544189453
+        ],
+        [
+          -99.3288803100586,
+          -129.79299926757812,
+          14.995750427246094
+        ],
+        [
+          -99.56364440917969,
+          -129.92877197265625,
+          15.183571815490723
+        ],
+        [
+          -100.02590942382812,
+          -130.21163940429688,
+          15.356392860412598
+        ],
+        [
+          -100.49018096923828,
+          -130.4933624267578,
+          15.529214859008789
+        ],
+        [
+          -100.95773315429688,
+          -130.77322387695312,
+          15.702035903930664
+        ],
+        [
+          -101.4297866821289,
+          -131.05050659179688,
+          15.874857902526855
+        ],
+        [
+          -101.90744018554688,
+          -131.3245849609375,
+          16.047677993774414
+        ],
+        [
+          -102.39169311523438,
+          -131.5949249267578,
+          16.220500946044922
+        ],
+        [
+          -102.88337707519531,
+          -131.8610076904297,
+          16.393321990966797
+        ],
+        [
+          -103.38317108154297,
+          -132.1224822998047,
+          16.566143035888672
+        ],
+        [
+          -103.89155578613281,
+          -132.37904357910156,
+          16.738964080810547
+        ],
+        [
+          -104.4088363647461,
+          -132.6305389404297,
+          16.911785125732422
+        ],
+        [
+          -104.93511199951172,
+          -132.8769073486328,
+          17.08460807800293
+        ],
+        [
+          -105.47028350830078,
+          -133.11819458007812,
+          17.257429122924805
+        ],
+        [
+          -106.01405334472656,
+          -133.35458374023438,
+          17.43025016784668
+        ],
+        [
+          -106.56592559814453,
+          -133.58636474609375,
+          17.603071212768555
+        ],
+        [
+          -107.12522888183594,
+          -133.8138885498047,
+          17.77589225769043
+        ],
+        [
+          -107.69112396240234,
+          -134.03765869140625,
+          17.948715209960938
+        ],
+        [
+          -108.26263427734375,
+          -134.2582244873047,
+          18.121536254882812
+        ],
+        [
+          -108.83863830566406,
+          -134.4762420654297,
+          18.294357299804688
+        ],
+        [
+          -109.41793823242188,
+          -134.69236755371094,
+          18.467178344726562
+        ],
+        [
+          -109.99922180175781,
+          -134.90736389160156,
+          18.639999389648438
+        ],
+        [
+          -110.29114532470703,
+          -135.0195770263672,
+          18.639999389648438
+        ],
+        [
+          -112.44490051269531,
+          -133.1906280517578,
+          18.639999389648438
+        ],
+        [
+          -113.90667724609375,
+          -132.84884643554688,
+          18.639999389648438
+        ],
+        [
+          -116.62220001220703,
+          -133.203125,
+          18.639999389648438
+        ],
+        [
+          -122.23487854003906,
+          -132.73634338378906,
+          18.639999389648438
+        ],
+        [
+          -125.33975219726562,
+          -131.93650817871094,
+          18.639999389648438
+        ],
+        [
+          -128.42498779296875,
+          -131.1404266357422,
+          18.639999389648438
+        ],
+        [
+          -130.85665893554688,
+          -136.27398681640625,
+          18.639999389648438
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          18.639999389648438
+        ],
+        [
+          -164.8448944091797,
+          -131.3870391845703,
+          18.639999389648438
+        ],
+        [
+          -164.60728454589844,
+          -130.14964294433594,
+          18.639999389648438
+        ],
+        [
+          -164.54129028320312,
+          -129.80592346191406,
+          18.639999389648438
+        ],
+        [
+          -164.46963500976562,
+          -129.4327392578125,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "EntryToL3",
+      "level": "L3",
+      "points": [
+        [
+          -86.26692199707031,
+          -126.25261688232422,
+          15.188529968261719
+        ],
+        [
+          -92.50263214111328,
+          -126.37899780273438,
+          15.098926544189453
+        ],
+        [
+          -99.3288803100586,
+          -129.79299926757812,
+          14.995750427246094
+        ],
+        [
+          -99.56364440917969,
+          -129.92877197265625,
+          15.183571815490723
+        ],
+        [
+          -100.02590942382812,
+          -130.21163940429688,
+          15.356392860412598
+        ],
+        [
+          -100.49018096923828,
+          -130.4933624267578,
+          15.529214859008789
+        ],
+        [
+          -100.95773315429688,
+          -130.77322387695312,
+          15.702035903930664
+        ],
+        [
+          -101.4297866821289,
+          -131.05050659179688,
+          15.874857902526855
+        ],
+        [
+          -101.90744018554688,
+          -131.3245849609375,
+          16.047677993774414
+        ],
+        [
+          -102.39169311523438,
+          -131.5949249267578,
+          16.220500946044922
+        ],
+        [
+          -102.88337707519531,
+          -131.8610076904297,
+          16.393321990966797
+        ],
+        [
+          -103.38317108154297,
+          -132.1224822998047,
+          16.566143035888672
+        ],
+        [
+          -103.89155578613281,
+          -132.37904357910156,
+          16.738964080810547
+        ],
+        [
+          -104.4088363647461,
+          -132.6305389404297,
+          16.911785125732422
+        ],
+        [
+          -104.93511199951172,
+          -132.8769073486328,
+          17.08460807800293
+        ],
+        [
+          -105.47028350830078,
+          -133.11819458007812,
+          17.257429122924805
+        ],
+        [
+          -106.01405334472656,
+          -133.35458374023438,
+          17.43025016784668
+        ],
+        [
+          -106.56592559814453,
+          -133.58636474609375,
+          17.603071212768555
+        ],
+        [
+          -107.12522888183594,
+          -133.8138885498047,
+          17.77589225769043
+        ],
+        [
+          -107.69112396240234,
+          -134.03765869140625,
+          17.948715209960938
+        ],
+        [
+          -108.26263427734375,
+          -134.2582244873047,
+          18.121536254882812
+        ],
+        [
+          -108.83863830566406,
+          -134.4762420654297,
+          18.294357299804688
+        ],
+        [
+          -109.41793823242188,
+          -134.69236755371094,
+          18.467178344726562
+        ],
+        [
+          -109.99922180175781,
+          -134.90736389160156,
+          18.639999389648438
+        ],
+        [
+          -110.29114532470703,
+          -135.0195770263672,
+          18.639999389648438
+        ],
+        [
+          -112.44490051269531,
+          -133.1906280517578,
+          18.639999389648438
+        ],
+        [
+          -113.90667724609375,
+          -132.84884643554688,
+          18.639999389648438
+        ],
+        [
+          -116.62220001220703,
+          -133.203125,
+          18.639999389648438
+        ],
+        [
+          -122.23487854003906,
+          -132.73634338378906,
+          18.639999389648438
+        ],
+        [
+          -125.33975219726562,
+          -131.93650817871094,
+          18.639999389648438
+        ],
+        [
+          -128.42498779296875,
+          -131.1404266357422,
+          18.639999389648438
+        ],
+        [
+          -130.85665893554688,
+          -136.27398681640625,
+          18.639999389648438
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          18.639999389648438
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          18.639999389648438
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          18.639999389648438
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          18.639999389648438
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          18.813499450683594
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          18.98699951171875
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          19.160499572753906
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          19.333999633789062
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          19.50749969482422
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          19.680999755859375
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          19.85449981689453
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          20.027999877929688
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          20.201499938964844
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          20.375
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          20.375
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          20.375
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          20.548500061035156
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          20.722000122070312
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          20.89550018310547
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          21.069000244140625
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          21.24250030517578
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          21.416000366210938
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          21.589500427246094
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          21.76300048828125
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          21.936500549316406
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          22.110000610351562
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          22.110000610351562
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          22.110000610351562
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          22.110000610351562
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          22.110000610351562
+        ],
+        [
+          -131.72213745117188,
+          -141.04640197753906,
+          22.110000610351562
+        ],
+        [
+          -127.89210510253906,
+          -141.78182983398438,
+          22.110000610351562
+        ],
+        [
+          -127.54838562011719,
+          -141.84783935546875,
+          22.110000610351562
+        ],
+        [
+          -127.17520141601562,
+          -141.91949462890625,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "EntryToL4",
+      "level": "L4",
+      "points": [
+        [
+          -86.26692199707031,
+          -126.25261688232422,
+          15.188529968261719
+        ],
+        [
+          -92.50263214111328,
+          -126.37899780273438,
+          15.098926544189453
+        ],
+        [
+          -99.3288803100586,
+          -129.79299926757812,
+          14.995750427246094
+        ],
+        [
+          -99.56364440917969,
+          -129.92877197265625,
+          15.183571815490723
+        ],
+        [
+          -100.02590942382812,
+          -130.21163940429688,
+          15.356392860412598
+        ],
+        [
+          -100.49018096923828,
+          -130.4933624267578,
+          15.529214859008789
+        ],
+        [
+          -100.95773315429688,
+          -130.77322387695312,
+          15.702035903930664
+        ],
+        [
+          -101.4297866821289,
+          -131.05050659179688,
+          15.874857902526855
+        ],
+        [
+          -101.90744018554688,
+          -131.3245849609375,
+          16.047677993774414
+        ],
+        [
+          -102.39169311523438,
+          -131.5949249267578,
+          16.220500946044922
+        ],
+        [
+          -102.88337707519531,
+          -131.8610076904297,
+          16.393321990966797
+        ],
+        [
+          -103.38317108154297,
+          -132.1224822998047,
+          16.566143035888672
+        ],
+        [
+          -103.89155578613281,
+          -132.37904357910156,
+          16.738964080810547
+        ],
+        [
+          -104.4088363647461,
+          -132.6305389404297,
+          16.911785125732422
+        ],
+        [
+          -104.93511199951172,
+          -132.8769073486328,
+          17.08460807800293
+        ],
+        [
+          -105.47028350830078,
+          -133.11819458007812,
+          17.257429122924805
+        ],
+        [
+          -106.01405334472656,
+          -133.35458374023438,
+          17.43025016784668
+        ],
+        [
+          -106.56592559814453,
+          -133.58636474609375,
+          17.603071212768555
+        ],
+        [
+          -107.12522888183594,
+          -133.8138885498047,
+          17.77589225769043
+        ],
+        [
+          -107.69112396240234,
+          -134.03765869140625,
+          17.948715209960938
+        ],
+        [
+          -108.26263427734375,
+          -134.2582244873047,
+          18.121536254882812
+        ],
+        [
+          -108.83863830566406,
+          -134.4762420654297,
+          18.294357299804688
+        ],
+        [
+          -109.41793823242188,
+          -134.69236755371094,
+          18.467178344726562
+        ],
+        [
+          -109.99922180175781,
+          -134.90736389160156,
+          18.639999389648438
+        ],
+        [
+          -110.29114532470703,
+          -135.0195770263672,
+          18.639999389648438
+        ],
+        [
+          -112.44490051269531,
+          -133.1906280517578,
+          18.639999389648438
+        ],
+        [
+          -113.90667724609375,
+          -132.84884643554688,
+          18.639999389648438
+        ],
+        [
+          -116.62220001220703,
+          -133.203125,
+          18.639999389648438
+        ],
+        [
+          -122.23487854003906,
+          -132.73634338378906,
+          18.639999389648438
+        ],
+        [
+          -125.33975219726562,
+          -131.93650817871094,
+          18.639999389648438
+        ],
+        [
+          -128.42498779296875,
+          -131.1404266357422,
+          18.639999389648438
+        ],
+        [
+          -130.85665893554688,
+          -136.27398681640625,
+          18.639999389648438
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          18.639999389648438
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          18.639999389648438
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          18.639999389648438
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          18.639999389648438
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          18.813499450683594
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          18.98699951171875
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          19.160499572753906
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          19.333999633789062
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          19.50749969482422
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          19.680999755859375
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          19.85449981689453
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          20.027999877929688
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          20.201499938964844
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          20.375
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          20.375
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          20.375
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          20.548500061035156
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          20.722000122070312
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          20.89550018310547
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          21.069000244140625
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          21.24250030517578
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          21.416000366210938
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          21.589500427246094
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          21.76300048828125
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          21.936500549316406
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          22.110000610351562
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          22.110000610351562
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          22.110000610351562
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          22.281999588012695
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          22.45400047302246
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          22.625999450683594
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          22.79800033569336
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          22.969999313354492
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          23.142000198364258
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          23.31399917602539
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          23.486000061035156
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          23.658000946044922
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          23.829999923706055
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          23.829999923706055
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          23.829999923706055
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          24.00200080871582
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          24.173999786376953
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          24.34600067138672
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          24.51799964904785
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          24.690000534057617
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          24.86199951171875
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          25.034000396728516
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          25.20599937438965
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          25.378000259399414
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          25.549999237060547
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          25.549999237060547
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          25.549999237060547
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          25.549999237060547
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          25.549999237060547
+        ],
+        [
+          -133.52488708496094,
+          -150.43487548828125,
+          25.549999237060547
+        ],
+        [
+          -165.2061309814453,
+          -144.3515167236328,
+          25.549999237060547
+        ],
+        [
+          -165.4210968017578,
+          -145.4710693359375,
+          25.549999237060547
+        ],
+        [
+          -165.48709106445312,
+          -145.81478881835938,
+          25.549999237060547
+        ],
+        [
+          -165.5587615966797,
+          -146.18795776367188,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "EntryToL5",
+      "level": "L5",
+      "points": [
+        [
+          -86.26692199707031,
+          -126.25261688232422,
+          15.188529968261719
+        ],
+        [
+          -92.50263214111328,
+          -126.37899780273438,
+          15.098926544189453
+        ],
+        [
+          -99.3288803100586,
+          -129.79299926757812,
+          14.995750427246094
+        ],
+        [
+          -99.56364440917969,
+          -129.92877197265625,
+          15.183571815490723
+        ],
+        [
+          -100.02590942382812,
+          -130.21163940429688,
+          15.356392860412598
+        ],
+        [
+          -100.49018096923828,
+          -130.4933624267578,
+          15.529214859008789
+        ],
+        [
+          -100.95773315429688,
+          -130.77322387695312,
+          15.702035903930664
+        ],
+        [
+          -101.4297866821289,
+          -131.05050659179688,
+          15.874857902526855
+        ],
+        [
+          -101.90744018554688,
+          -131.3245849609375,
+          16.047677993774414
+        ],
+        [
+          -102.39169311523438,
+          -131.5949249267578,
+          16.220500946044922
+        ],
+        [
+          -102.88337707519531,
+          -131.8610076904297,
+          16.393321990966797
+        ],
+        [
+          -103.38317108154297,
+          -132.1224822998047,
+          16.566143035888672
+        ],
+        [
+          -103.89155578613281,
+          -132.37904357910156,
+          16.738964080810547
+        ],
+        [
+          -104.4088363647461,
+          -132.6305389404297,
+          16.911785125732422
+        ],
+        [
+          -104.93511199951172,
+          -132.8769073486328,
+          17.08460807800293
+        ],
+        [
+          -105.47028350830078,
+          -133.11819458007812,
+          17.257429122924805
+        ],
+        [
+          -106.01405334472656,
+          -133.35458374023438,
+          17.43025016784668
+        ],
+        [
+          -106.56592559814453,
+          -133.58636474609375,
+          17.603071212768555
+        ],
+        [
+          -107.12522888183594,
+          -133.8138885498047,
+          17.77589225769043
+        ],
+        [
+          -107.69112396240234,
+          -134.03765869140625,
+          17.948715209960938
+        ],
+        [
+          -108.26263427734375,
+          -134.2582244873047,
+          18.121536254882812
+        ],
+        [
+          -108.83863830566406,
+          -134.4762420654297,
+          18.294357299804688
+        ],
+        [
+          -109.41793823242188,
+          -134.69236755371094,
+          18.467178344726562
+        ],
+        [
+          -109.99922180175781,
+          -134.90736389160156,
+          18.639999389648438
+        ],
+        [
+          -110.29114532470703,
+          -135.0195770263672,
+          18.639999389648438
+        ],
+        [
+          -112.44490051269531,
+          -133.1906280517578,
+          18.639999389648438
+        ],
+        [
+          -113.90667724609375,
+          -132.84884643554688,
+          18.639999389648438
+        ],
+        [
+          -116.62220001220703,
+          -133.203125,
+          18.639999389648438
+        ],
+        [
+          -122.23487854003906,
+          -132.73634338378906,
+          18.639999389648438
+        ],
+        [
+          -125.33975219726562,
+          -131.93650817871094,
+          18.639999389648438
+        ],
+        [
+          -128.42498779296875,
+          -131.1404266357422,
+          18.639999389648438
+        ],
+        [
+          -130.85665893554688,
+          -136.27398681640625,
+          18.639999389648438
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          18.639999389648438
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          18.639999389648438
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          18.639999389648438
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          18.639999389648438
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          18.813499450683594
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          18.98699951171875
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          19.160499572753906
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          19.333999633789062
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          19.50749969482422
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          19.680999755859375
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          19.85449981689453
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          20.027999877929688
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          20.201499938964844
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          20.375
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          20.375
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          20.375
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          20.548500061035156
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          20.722000122070312
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          20.89550018310547
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          21.069000244140625
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          21.24250030517578
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          21.416000366210938
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          21.589500427246094
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          21.76300048828125
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          21.936500549316406
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          22.110000610351562
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          22.110000610351562
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          22.110000610351562
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          22.281999588012695
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          22.45400047302246
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          22.625999450683594
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          22.79800033569336
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          22.969999313354492
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          23.142000198364258
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          23.31399917602539
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          23.486000061035156
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          23.658000946044922
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          23.829999923706055
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          23.829999923706055
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          23.829999923706055
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          24.00200080871582
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          24.173999786376953
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          24.34600067138672
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          24.51799964904785
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          24.690000534057617
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          24.86199951171875
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          25.034000396728516
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          25.20599937438965
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          25.378000259399414
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          25.549999237060547
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          25.549999237060547
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          25.549999237060547
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          25.722999572753906
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          25.895999908447266
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          26.069000244140625
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          26.242000579833984
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          26.415000915527344
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          26.58799934387207
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          26.76099967956543
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          26.93400001525879
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          27.10700035095215
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          27.280000686645508
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          27.280000686645508
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          27.280000686645508
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          27.452999114990234
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          27.625999450683594
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          27.798999786376953
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          27.972000122070312
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          28.145000457763672
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          28.31800079345703
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          28.490999221801758
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          28.663999557495117
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          28.836999893188477
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          29.010000228881836
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          29.010000228881836
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          29.010000228881836
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          29.010000228881836
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          29.010000228881836
+        ],
+        [
+          -133.52488708496094,
+          -150.43487548828125,
+          29.010000228881836
+        ],
+        [
+          -165.05882263183594,
+          -144.3798065185547,
+          29.010000228881836
+        ],
+        [
+          -165.27378845214844,
+          -145.4993438720703,
+          29.010000228881836
+        ],
+        [
+          -165.33978271484375,
+          -145.8430633544922,
+          29.010000228881836
+        ],
+        [
+          -165.4114532470703,
+          -146.21624755859375,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "EntryToRaisedWestPavilion",
+      "level": "L6",
+      "points": [
+        [
+          -86.26692199707031,
+          -126.25261688232422,
+          15.188529968261719
+        ],
+        [
+          -92.50263214111328,
+          -126.37899780273438,
+          15.098926544189453
+        ],
+        [
+          -99.3288803100586,
+          -129.79299926757812,
+          14.995750427246094
+        ],
+        [
+          -99.56364440917969,
+          -129.92877197265625,
+          15.183571815490723
+        ],
+        [
+          -100.02590942382812,
+          -130.21163940429688,
+          15.356392860412598
+        ],
+        [
+          -100.49018096923828,
+          -130.4933624267578,
+          15.529214859008789
+        ],
+        [
+          -100.95773315429688,
+          -130.77322387695312,
+          15.702035903930664
+        ],
+        [
+          -101.4297866821289,
+          -131.05050659179688,
+          15.874857902526855
+        ],
+        [
+          -101.90744018554688,
+          -131.3245849609375,
+          16.047677993774414
+        ],
+        [
+          -102.39169311523438,
+          -131.5949249267578,
+          16.220500946044922
+        ],
+        [
+          -102.88337707519531,
+          -131.8610076904297,
+          16.393321990966797
+        ],
+        [
+          -103.38317108154297,
+          -132.1224822998047,
+          16.566143035888672
+        ],
+        [
+          -103.89155578613281,
+          -132.37904357910156,
+          16.738964080810547
+        ],
+        [
+          -104.4088363647461,
+          -132.6305389404297,
+          16.911785125732422
+        ],
+        [
+          -104.93511199951172,
+          -132.8769073486328,
+          17.08460807800293
+        ],
+        [
+          -105.47028350830078,
+          -133.11819458007812,
+          17.257429122924805
+        ],
+        [
+          -106.01405334472656,
+          -133.35458374023438,
+          17.43025016784668
+        ],
+        [
+          -106.56592559814453,
+          -133.58636474609375,
+          17.603071212768555
+        ],
+        [
+          -107.12522888183594,
+          -133.8138885498047,
+          17.77589225769043
+        ],
+        [
+          -107.69112396240234,
+          -134.03765869140625,
+          17.948715209960938
+        ],
+        [
+          -108.26263427734375,
+          -134.2582244873047,
+          18.121536254882812
+        ],
+        [
+          -108.83863830566406,
+          -134.4762420654297,
+          18.294357299804688
+        ],
+        [
+          -109.41793823242188,
+          -134.69236755371094,
+          18.467178344726562
+        ],
+        [
+          -109.99922180175781,
+          -134.90736389160156,
+          18.639999389648438
+        ],
+        [
+          -110.29114532470703,
+          -135.0195770263672,
+          18.639999389648438
+        ],
+        [
+          -112.44490051269531,
+          -133.1906280517578,
+          18.639999389648438
+        ],
+        [
+          -113.90667724609375,
+          -132.84884643554688,
+          18.639999389648438
+        ],
+        [
+          -116.62220001220703,
+          -133.203125,
+          18.639999389648438
+        ],
+        [
+          -122.23487854003906,
+          -132.73634338378906,
+          18.639999389648438
+        ],
+        [
+          -125.33975219726562,
+          -131.93650817871094,
+          18.639999389648438
+        ],
+        [
+          -128.42498779296875,
+          -131.1404266357422,
+          18.639999389648438
+        ],
+        [
+          -130.85665893554688,
+          -136.27398681640625,
+          18.639999389648438
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          18.639999389648438
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          18.639999389648438
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          18.639999389648438
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          18.639999389648438
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          18.813499450683594
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          18.98699951171875
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          19.160499572753906
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          19.333999633789062
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          19.50749969482422
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          19.680999755859375
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          19.85449981689453
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          20.027999877929688
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          20.201499938964844
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          20.375
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          20.375
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          20.375
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          20.548500061035156
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          20.722000122070312
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          20.89550018310547
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          21.069000244140625
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          21.24250030517578
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          21.416000366210938
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          21.589500427246094
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          21.76300048828125
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          21.936500549316406
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          22.110000610351562
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          22.110000610351562
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          22.110000610351562
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          22.281999588012695
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          22.45400047302246
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          22.625999450683594
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          22.79800033569336
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          22.969999313354492
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          23.142000198364258
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          23.31399917602539
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          23.486000061035156
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          23.658000946044922
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          23.829999923706055
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          23.829999923706055
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          23.829999923706055
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          24.00200080871582
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          24.173999786376953
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          24.34600067138672
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          24.51799964904785
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          24.690000534057617
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          24.86199951171875
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          25.034000396728516
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          25.20599937438965
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          25.378000259399414
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          25.549999237060547
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          25.549999237060547
+        ],
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          25.549999237060547
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          25.722999572753906
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          25.895999908447266
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          26.069000244140625
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          26.242000579833984
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          26.415000915527344
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          26.58799934387207
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          26.76099967956543
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          26.93400001525879
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          27.10700035095215
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          27.280000686645508
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          27.280000686645508
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          27.280000686645508
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          27.452999114990234
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          27.625999450683594
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          27.798999786376953
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          27.972000122070312
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          28.145000457763672
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          28.31800079345703
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          28.490999221801758
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          28.663999557495117
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          28.836999893188477
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          29.010000228881836
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          29.010000228881836
+        ],
+        [
+          -129.40013122558594,
+          -131.34011840820312,
+          29.010000228881836
+        ],
+        [
+          -130.10650634765625,
+          -135.12481689453125,
+          29.010000228881836
+        ],
+        [
+          -131.1111602783203,
+          -137.86453247070312,
+          29.010000228881836
+        ],
+        [
+          -167.95802307128906,
+          -130.7892608642578,
+          29.010000228881836
+        ],
+        [
+          -168.9385986328125,
+          -135.89596557617188,
+          29.010000228881836
+        ],
+        [
+          -172.14010620117188,
+          -135.28121948242188,
+          29.010000228881836
+        ],
+        [
+          -173.2738494873047,
+          -135.0635223388672,
+          29.18722152709961
+        ],
+        [
+          -173.9307403564453,
+          -134.93739318847656,
+          29.364444732666016
+        ],
+        [
+          -174.58761596679688,
+          -134.81126403808594,
+          29.54166603088379
+        ],
+        [
+          -175.2445068359375,
+          -134.68511962890625,
+          29.718889236450195
+        ],
+        [
+          -175.90139770507812,
+          -134.55899047851562,
+          29.89611053466797
+        ],
+        [
+          -176.55828857421875,
+          -134.432861328125,
+          30.073333740234375
+        ],
+        [
+          -177.21517944335938,
+          -134.3067169189453,
+          30.25055503845215
+        ],
+        [
+          -177.8720703125,
+          -134.1805877685547,
+          30.427778244018555
+        ],
+        [
+          -178.52894592285156,
+          -134.05445861816406,
+          30.604999542236328
+        ],
+        [
+          -179.2404022216797,
+          -133.9178466796875,
+          30.604999542236328
+        ],
+        [
+          -179.60623168945312,
+          -135.82302856445312,
+          30.604999542236328
+        ],
+        [
+          -178.89479064941406,
+          -135.9596405029297,
+          30.782222747802734
+        ],
+        [
+          -178.23789978027344,
+          -136.08578491210938,
+          30.959444046020508
+        ],
+        [
+          -177.5810089111328,
+          -136.2119140625,
+          31.136667251586914
+        ],
+        [
+          -176.9241180419922,
+          -136.33804321289062,
+          31.313888549804688
+        ],
+        [
+          -176.26722717285156,
+          -136.4641876220703,
+          31.491111755371094
+        ],
+        [
+          -175.61033630371094,
+          -136.59031677246094,
+          31.668333053588867
+        ],
+        [
+          -174.95346069335938,
+          -136.71644592285156,
+          31.845556259155273
+        ],
+        [
+          -174.29656982421875,
+          -136.84259033203125,
+          32.02277755737305
+        ],
+        [
+          -173.63967895507812,
+          -136.96871948242188,
+          32.20000076293945
+        ],
+        [
+          -172.50595092773438,
+          -137.18641662597656,
+          32.20000076293945
+        ],
+        [
+          -171.4944305419922,
+          -137.38064575195312,
+          32.20000076293945
+        ],
+        [
+          -170.8462677001953,
+          -137.50511169433594,
+          32.20000076293945
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "Verify_E-N_L1_L2",
+      "level": "L2",
+      "points": [
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          15.0
+        ],
+        [
+          -128.1072540283203,
+          -128.6372528076172,
+          15.165454864501953
+        ],
+        [
+          -128.0438232421875,
+          -128.3069305419922,
+          15.33090877532959
+        ],
+        [
+          -127.98039245605469,
+          -127.97659301757812,
+          15.496363639831543
+        ],
+        [
+          -127.91696166992188,
+          -127.64627075195312,
+          15.661818504333496
+        ],
+        [
+          -127.8535385131836,
+          -127.3159408569336,
+          15.827272415161133
+        ],
+        [
+          -127.79010772705078,
+          -126.98561096191406,
+          15.992727279663086
+        ],
+        [
+          -127.72667694091797,
+          -126.65528106689453,
+          16.15818214416504
+        ],
+        [
+          -127.66324615478516,
+          -126.324951171875,
+          16.323637008666992
+        ],
+        [
+          -127.59982299804688,
+          -125.99462127685547,
+          16.489089965820312
+        ],
+        [
+          -127.53639221191406,
+          -125.66429138183594,
+          16.654544830322266
+        ],
+        [
+          -127.47296142578125,
+          -125.3339614868164,
+          16.81999969482422
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          16.81999969482422
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          16.81999969482422
+        ],
+        [
+          -129.00497436523438,
+          -125.03978729248047,
+          16.985454559326172
+        ],
+        [
+          -129.0684051513672,
+          -125.3701171875,
+          17.150909423828125
+        ],
+        [
+          -129.1318359375,
+          -125.70044708251953,
+          17.316364288330078
+        ],
+        [
+          -129.19525146484375,
+          -126.03077697753906,
+          17.4818172454834
+        ],
+        [
+          -129.25868225097656,
+          -126.3611068725586,
+          17.64727210998535
+        ],
+        [
+          -129.32211303710938,
+          -126.69143676757812,
+          17.812726974487305
+        ],
+        [
+          -129.3855438232422,
+          -127.02176666259766,
+          17.978181838989258
+        ],
+        [
+          -129.448974609375,
+          -127.35209655761719,
+          18.14363670349121
+        ],
+        [
+          -129.5124053955078,
+          -127.68242645263672,
+          18.309091567993164
+        ],
+        [
+          -129.57583618164062,
+          -128.01275634765625,
+          18.474544525146484
+        ],
+        [
+          -129.63926696777344,
+          -128.34307861328125,
+          18.639999389648438
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_E-N_L2_L3",
+      "level": "L3",
+      "points": [
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          18.639999389648438
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          18.813499450683594
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          18.98699951171875
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          19.160499572753906
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          19.333999633789062
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          19.50749969482422
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          19.680999755859375
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          19.85449981689453
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          20.027999877929688
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          20.201499938964844
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          20.375
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          20.375
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          20.375
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          20.548500061035156
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          20.722000122070312
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          20.89550018310547
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          21.069000244140625
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          21.24250030517578
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          21.416000366210938
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          21.589500427246094
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          21.76300048828125
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          21.936500549316406
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          22.110000610351562
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_E-N_L3_L4",
+      "level": "L4",
+      "points": [
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          22.110000610351562
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          22.281999588012695
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          22.45400047302246
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          22.625999450683594
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          22.79800033569336
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          22.969999313354492
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          23.142000198364258
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          23.31399917602539
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          23.486000061035156
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          23.658000946044922
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          23.829999923706055
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          23.829999923706055
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          23.829999923706055
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          24.00200080871582
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          24.173999786376953
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          24.34600067138672
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          24.51799964904785
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          24.690000534057617
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          24.86199951171875
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          25.034000396728516
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          25.20599937438965
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          25.378000259399414
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          25.549999237060547
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_E-N_L4_L5",
+      "level": "L5",
+      "points": [
+        [
+          -128.29359436035156,
+          -129.60769653320312,
+          25.549999237060547
+        ],
+        [
+          -128.1040802001953,
+          -128.62074279785156,
+          25.722999572753906
+        ],
+        [
+          -128.0343017578125,
+          -128.2573699951172,
+          25.895999908447266
+        ],
+        [
+          -127.96453857421875,
+          -127.89401245117188,
+          26.069000244140625
+        ],
+        [
+          -127.89476776123047,
+          -127.53065490722656,
+          26.242000579833984
+        ],
+        [
+          -127.82499694824219,
+          -127.16729736328125,
+          26.415000915527344
+        ],
+        [
+          -127.75521850585938,
+          -126.80392456054688,
+          26.58799934387207
+        ],
+        [
+          -127.6854476928711,
+          -126.44056701660156,
+          26.76099967956543
+        ],
+        [
+          -127.61567687988281,
+          -126.07720947265625,
+          26.93400001525879
+        ],
+        [
+          -127.54590606689453,
+          -125.7138442993164,
+          27.10700035095215
+        ],
+        [
+          -127.47613525390625,
+          -125.35047912597656,
+          27.280000686645508
+        ],
+        [
+          -127.36770629882812,
+          -124.78579711914062,
+          27.280000686645508
+        ],
+        [
+          -128.89971923828125,
+          -124.49162292480469,
+          27.280000686645508
+        ],
+        [
+          -129.00814819335938,
+          -125.05630493164062,
+          27.452999114990234
+        ],
+        [
+          -129.07791137695312,
+          -125.41967010498047,
+          27.625999450683594
+        ],
+        [
+          -129.14768981933594,
+          -125.78303527832031,
+          27.798999786376953
+        ],
+        [
+          -129.2174530029297,
+          -126.14639282226562,
+          27.972000122070312
+        ],
+        [
+          -129.2872314453125,
+          -126.50975799560547,
+          28.145000457763672
+        ],
+        [
+          -129.3570098876953,
+          -126.87312316894531,
+          28.31800079345703
+        ],
+        [
+          -129.42677307128906,
+          -127.23648071289062,
+          28.490999221801758
+        ],
+        [
+          -129.49655151367188,
+          -127.59983825683594,
+          28.663999557495117
+        ],
+        [
+          -129.56631469726562,
+          -127.96320343017578,
+          28.836999893188477
+        ],
+        [
+          -129.63609313964844,
+          -128.32656860351562,
+          29.010000228881836
+        ],
+        [
+          -129.8256072998047,
+          -129.31353759765625,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_E-S_L1_L2",
+      "level": "L2",
+      "points": [
+        [
+          -134.19921875,
+          -152.6474151611328,
+          15.0
+        ],
+        [
+          -134.38641357421875,
+          -153.62232971191406,
+          15.165454864501953
+        ],
+        [
+          -134.45156860351562,
+          -153.9615936279297,
+          15.33090877532959
+        ],
+        [
+          -134.51670837402344,
+          -154.30084228515625,
+          15.496363639831543
+        ],
+        [
+          -134.58184814453125,
+          -154.64010620117188,
+          15.661818504333496
+        ],
+        [
+          -134.64698791503906,
+          -154.9793701171875,
+          15.827272415161133
+        ],
+        [
+          -134.71212768554688,
+          -155.31861877441406,
+          15.992727279663086
+        ],
+        [
+          -134.77728271484375,
+          -155.6578826904297,
+          16.15818214416504
+        ],
+        [
+          -134.84242248535156,
+          -155.99713134765625,
+          16.323637008666992
+        ],
+        [
+          -134.90756225585938,
+          -156.33639526367188,
+          16.489089965820312
+        ],
+        [
+          -134.9727020263672,
+          -156.67564392089844,
+          16.654544830322266
+        ],
+        [
+          -135.03785705566406,
+          -157.01490783691406,
+          16.81999969482422
+        ],
+        [
+          -135.1439666748047,
+          -157.56753540039062,
+          16.81999969482422
+        ],
+        [
+          -133.58248901367188,
+          -157.86737060546875,
+          16.81999969482422
+        ],
+        [
+          -133.47637939453125,
+          -157.31472778320312,
+          16.985454559326172
+        ],
+        [
+          -133.41123962402344,
+          -156.97547912597656,
+          17.150909423828125
+        ],
+        [
+          -133.34608459472656,
+          -156.63621520996094,
+          17.316364288330078
+        ],
+        [
+          -133.28094482421875,
+          -156.29696655273438,
+          17.4818172454834
+        ],
+        [
+          -133.21580505371094,
+          -155.95770263671875,
+          17.64727210998535
+        ],
+        [
+          -133.15066528320312,
+          -155.6184539794922,
+          17.812726974487305
+        ],
+        [
+          -133.08551025390625,
+          -155.27919006347656,
+          17.978181838989258
+        ],
+        [
+          -133.02037048339844,
+          -154.93994140625,
+          18.14363670349121
+        ],
+        [
+          -132.95523071289062,
+          -154.60067749023438,
+          18.309091567993164
+        ],
+        [
+          -132.8900909423828,
+          -154.2614288330078,
+          18.474544525146484
+        ],
+        [
+          -132.824951171875,
+          -153.9221649169922,
+          18.639999389648438
+        ],
+        [
+          -132.6377410888672,
+          -152.94725036621094,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_E-S_L2_L3",
+      "level": "L3",
+      "points": [
+        [
+          -134.19921875,
+          -152.6474151611328,
+          18.639999389648438
+        ],
+        [
+          -134.38967895507812,
+          -153.63929748535156,
+          18.813499450683594
+        ],
+        [
+          -134.46133422851562,
+          -154.01248168945312,
+          18.98699951171875
+        ],
+        [
+          -134.53298950195312,
+          -154.3856658935547,
+          19.160499572753906
+        ],
+        [
+          -134.60464477539062,
+          -154.75885009765625,
+          19.333999633789062
+        ],
+        [
+          -134.67630004882812,
+          -155.1320343017578,
+          19.50749969482422
+        ],
+        [
+          -134.7479705810547,
+          -155.50521850585938,
+          19.680999755859375
+        ],
+        [
+          -134.8196258544922,
+          -155.87838745117188,
+          19.85449981689453
+        ],
+        [
+          -134.8912811279297,
+          -156.25157165527344,
+          20.027999877929688
+        ],
+        [
+          -134.9629364013672,
+          -156.624755859375,
+          20.201499938964844
+        ],
+        [
+          -135.0345916748047,
+          -156.99794006347656,
+          20.375
+        ],
+        [
+          -135.1439666748047,
+          -157.56753540039062,
+          20.375
+        ],
+        [
+          -133.58248901367188,
+          -157.86737060546875,
+          20.375
+        ],
+        [
+          -133.47311401367188,
+          -157.2977752685547,
+          20.548500061035156
+        ],
+        [
+          -133.40145874023438,
+          -156.92459106445312,
+          20.722000122070312
+        ],
+        [
+          -133.32980346679688,
+          -156.55140686035156,
+          20.89550018310547
+        ],
+        [
+          -133.25814819335938,
+          -156.17822265625,
+          21.069000244140625
+        ],
+        [
+          -133.18649291992188,
+          -155.80503845214844,
+          21.24250030517578
+        ],
+        [
+          -133.11483764648438,
+          -155.43185424804688,
+          21.416000366210938
+        ],
+        [
+          -133.0431671142578,
+          -155.0586700439453,
+          21.589500427246094
+        ],
+        [
+          -132.9715118408203,
+          -154.6855010986328,
+          21.76300048828125
+        ],
+        [
+          -132.8998565673828,
+          -154.31231689453125,
+          21.936500549316406
+        ],
+        [
+          -132.8282012939453,
+          -153.9391326904297,
+          22.110000610351562
+        ],
+        [
+          -132.6377410888672,
+          -152.94725036621094,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_E-S_L3_L4",
+      "level": "L4",
+      "points": [
+        [
+          -134.19921875,
+          -152.6474151611328,
+          22.110000610351562
+        ],
+        [
+          -134.38967895507812,
+          -153.63929748535156,
+          22.281999588012695
+        ],
+        [
+          -134.46133422851562,
+          -154.01248168945312,
+          22.45400047302246
+        ],
+        [
+          -134.53298950195312,
+          -154.3856658935547,
+          22.625999450683594
+        ],
+        [
+          -134.60464477539062,
+          -154.75885009765625,
+          22.79800033569336
+        ],
+        [
+          -134.67630004882812,
+          -155.1320343017578,
+          22.969999313354492
+        ],
+        [
+          -134.7479705810547,
+          -155.50521850585938,
+          23.142000198364258
+        ],
+        [
+          -134.8196258544922,
+          -155.87838745117188,
+          23.31399917602539
+        ],
+        [
+          -134.8912811279297,
+          -156.25157165527344,
+          23.486000061035156
+        ],
+        [
+          -134.9629364013672,
+          -156.624755859375,
+          23.658000946044922
+        ],
+        [
+          -135.0345916748047,
+          -156.99794006347656,
+          23.829999923706055
+        ],
+        [
+          -135.1439666748047,
+          -157.56753540039062,
+          23.829999923706055
+        ],
+        [
+          -133.58248901367188,
+          -157.86737060546875,
+          23.829999923706055
+        ],
+        [
+          -133.47311401367188,
+          -157.2977752685547,
+          24.00200080871582
+        ],
+        [
+          -133.40145874023438,
+          -156.92459106445312,
+          24.173999786376953
+        ],
+        [
+          -133.32980346679688,
+          -156.55140686035156,
+          24.34600067138672
+        ],
+        [
+          -133.25814819335938,
+          -156.17822265625,
+          24.51799964904785
+        ],
+        [
+          -133.18649291992188,
+          -155.80503845214844,
+          24.690000534057617
+        ],
+        [
+          -133.11483764648438,
+          -155.43185424804688,
+          24.86199951171875
+        ],
+        [
+          -133.0431671142578,
+          -155.0586700439453,
+          25.034000396728516
+        ],
+        [
+          -132.9715118408203,
+          -154.6855010986328,
+          25.20599937438965
+        ],
+        [
+          -132.8998565673828,
+          -154.31231689453125,
+          25.378000259399414
+        ],
+        [
+          -132.8282012939453,
+          -153.9391326904297,
+          25.549999237060547
+        ],
+        [
+          -132.6377410888672,
+          -152.94725036621094,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_E-S_L4_L5",
+      "level": "L5",
+      "points": [
+        [
+          -134.19921875,
+          -152.6474151611328,
+          25.549999237060547
+        ],
+        [
+          -134.38967895507812,
+          -153.63929748535156,
+          25.722999572753906
+        ],
+        [
+          -134.46133422851562,
+          -154.01248168945312,
+          25.895999908447266
+        ],
+        [
+          -134.53298950195312,
+          -154.3856658935547,
+          26.069000244140625
+        ],
+        [
+          -134.60464477539062,
+          -154.75885009765625,
+          26.242000579833984
+        ],
+        [
+          -134.67630004882812,
+          -155.1320343017578,
+          26.415000915527344
+        ],
+        [
+          -134.7479705810547,
+          -155.50521850585938,
+          26.58799934387207
+        ],
+        [
+          -134.8196258544922,
+          -155.87838745117188,
+          26.76099967956543
+        ],
+        [
+          -134.8912811279297,
+          -156.25157165527344,
+          26.93400001525879
+        ],
+        [
+          -134.9629364013672,
+          -156.624755859375,
+          27.10700035095215
+        ],
+        [
+          -135.0345916748047,
+          -156.99794006347656,
+          27.280000686645508
+        ],
+        [
+          -135.1439666748047,
+          -157.56753540039062,
+          27.280000686645508
+        ],
+        [
+          -133.58248901367188,
+          -157.86737060546875,
+          27.280000686645508
+        ],
+        [
+          -133.47311401367188,
+          -157.2977752685547,
+          27.452999114990234
+        ],
+        [
+          -133.40145874023438,
+          -156.92459106445312,
+          27.625999450683594
+        ],
+        [
+          -133.32980346679688,
+          -156.55140686035156,
+          27.798999786376953
+        ],
+        [
+          -133.25814819335938,
+          -156.17822265625,
+          27.972000122070312
+        ],
+        [
+          -133.18649291992188,
+          -155.80503845214844,
+          28.145000457763672
+        ],
+        [
+          -133.11483764648438,
+          -155.43185424804688,
+          28.31800079345703
+        ],
+        [
+          -133.0431671142578,
+          -155.0586700439453,
+          28.490999221801758
+        ],
+        [
+          -132.9715118408203,
+          -154.6855010986328,
+          28.663999557495117
+        ],
+        [
+          -132.8998565673828,
+          -154.31231689453125,
+          28.836999893188477
+        ],
+        [
+          -132.8282012939453,
+          -153.9391326904297,
+          29.010000228881836
+        ],
+        [
+          -132.6377410888672,
+          -152.94725036621094,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_W-C_L1_L2",
+      "level": "L2",
+      "points": [
+        [
+          -172.14010620117188,
+          -135.28121948242188,
+          15.0
+        ],
+        [
+          -173.21412658691406,
+          -135.0749969482422,
+          15.165454864501953
+        ],
+        [
+          -173.7515869140625,
+          -134.97178649902344,
+          15.33090877532959
+        ],
+        [
+          -174.28903198242188,
+          -134.86859130859375,
+          15.496363639831543
+        ],
+        [
+          -174.8264923095703,
+          -134.76539611816406,
+          15.661818504333496
+        ],
+        [
+          -175.3639373779297,
+          -134.6621856689453,
+          15.827272415161133
+        ],
+        [
+          -175.90139770507812,
+          -134.55899047851562,
+          15.992727279663086
+        ],
+        [
+          -176.43885803222656,
+          -134.45579528808594,
+          16.15818214416504
+        ],
+        [
+          -176.97630310058594,
+          -134.3525848388672,
+          16.323637008666992
+        ],
+        [
+          -177.51376342773438,
+          -134.2493896484375,
+          16.489089965820312
+        ],
+        [
+          -178.05120849609375,
+          -134.14617919921875,
+          16.654544830322266
+        ],
+        [
+          -178.5886688232422,
+          -134.04298400878906,
+          16.81999969482422
+        ],
+        [
+          -179.2404022216797,
+          -133.9178466796875,
+          16.81999969482422
+        ],
+        [
+          -179.60623168945312,
+          -135.82302856445312,
+          16.81999969482422
+        ],
+        [
+          -178.95449829101562,
+          -135.94818115234375,
+          16.985454559326172
+        ],
+        [
+          -178.41705322265625,
+          -136.05137634277344,
+          17.150909423828125
+        ],
+        [
+          -177.8795928955078,
+          -136.1545867919922,
+          17.316364288330078
+        ],
+        [
+          -177.34213256835938,
+          -136.25778198242188,
+          17.4818172454834
+        ],
+        [
+          -176.8046875,
+          -136.36097717285156,
+          17.64727210998535
+        ],
+        [
+          -176.26722717285156,
+          -136.4641876220703,
+          17.812726974487305
+        ],
+        [
+          -175.7297821044922,
+          -136.5673828125,
+          17.978181838989258
+        ],
+        [
+          -175.19232177734375,
+          -136.67059326171875,
+          18.14363670349121
+        ],
+        [
+          -174.6548614501953,
+          -136.77378845214844,
+          18.309091567993164
+        ],
+        [
+          -174.11741638183594,
+          -136.87698364257812,
+          18.474544525146484
+        ],
+        [
+          -173.5799560546875,
+          -136.98019409179688,
+          18.639999389648438
+        ],
+        [
+          -172.50595092773438,
+          -137.18641662597656,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_W-C_L2_L3",
+      "level": "L3",
+      "points": [
+        [
+          -172.14010620117188,
+          -135.28121948242188,
+          18.639999389648438
+        ],
+        [
+          -173.24099731445312,
+          -135.06983947753906,
+          18.813499450683594
+        ],
+        [
+          -173.8321990966797,
+          -134.95631408691406,
+          18.98699951171875
+        ],
+        [
+          -174.42340087890625,
+          -134.84278869628906,
+          19.160499572753906
+        ],
+        [
+          -175.0146026611328,
+          -134.72926330566406,
+          19.333999633789062
+        ],
+        [
+          -175.60580444335938,
+          -134.61575317382812,
+          19.50749969482422
+        ],
+        [
+          -176.19699096679688,
+          -134.50222778320312,
+          19.680999755859375
+        ],
+        [
+          -176.78819274902344,
+          -134.38870239257812,
+          19.85449981689453
+        ],
+        [
+          -177.37939453125,
+          -134.2751922607422,
+          20.027999877929688
+        ],
+        [
+          -177.97059631347656,
+          -134.1616668701172,
+          20.201499938964844
+        ],
+        [
+          -178.56179809570312,
+          -134.0481414794922,
+          20.375
+        ],
+        [
+          -179.2404022216797,
+          -133.9178466796875,
+          20.375
+        ],
+        [
+          -179.60623168945312,
+          -135.82302856445312,
+          20.375
+        ],
+        [
+          -178.92762756347656,
+          -135.95333862304688,
+          20.548500061035156
+        ],
+        [
+          -178.33642578125,
+          -136.06686401367188,
+          20.722000122070312
+        ],
+        [
+          -177.74522399902344,
+          -136.18038940429688,
+          20.89550018310547
+        ],
+        [
+          -177.15403747558594,
+          -136.2938995361328,
+          21.069000244140625
+        ],
+        [
+          -176.56283569335938,
+          -136.4074249267578,
+          21.24250030517578
+        ],
+        [
+          -175.9716339111328,
+          -136.5209503173828,
+          21.416000366210938
+        ],
+        [
+          -175.38043212890625,
+          -136.63446044921875,
+          21.589500427246094
+        ],
+        [
+          -174.7892303466797,
+          -136.74798583984375,
+          21.76300048828125
+        ],
+        [
+          -174.19802856445312,
+          -136.86151123046875,
+          21.936500549316406
+        ],
+        [
+          -173.60682678222656,
+          -136.9750213623047,
+          22.110000610351562
+        ],
+        [
+          -172.50595092773438,
+          -137.18641662597656,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_W-C_L3_L4",
+      "level": "L4",
+      "points": [
+        [
+          -172.14010620117188,
+          -135.28121948242188,
+          22.110000610351562
+        ],
+        [
+          -173.24099731445312,
+          -135.06983947753906,
+          22.281999588012695
+        ],
+        [
+          -173.8321990966797,
+          -134.95631408691406,
+          22.45400047302246
+        ],
+        [
+          -174.42340087890625,
+          -134.84278869628906,
+          22.625999450683594
+        ],
+        [
+          -175.0146026611328,
+          -134.72926330566406,
+          22.79800033569336
+        ],
+        [
+          -175.60580444335938,
+          -134.61575317382812,
+          22.969999313354492
+        ],
+        [
+          -176.19699096679688,
+          -134.50222778320312,
+          23.142000198364258
+        ],
+        [
+          -176.78819274902344,
+          -134.38870239257812,
+          23.31399917602539
+        ],
+        [
+          -177.37939453125,
+          -134.2751922607422,
+          23.486000061035156
+        ],
+        [
+          -177.97059631347656,
+          -134.1616668701172,
+          23.658000946044922
+        ],
+        [
+          -178.56179809570312,
+          -134.0481414794922,
+          23.829999923706055
+        ],
+        [
+          -179.2404022216797,
+          -133.9178466796875,
+          23.829999923706055
+        ],
+        [
+          -179.60623168945312,
+          -135.82302856445312,
+          23.829999923706055
+        ],
+        [
+          -178.92762756347656,
+          -135.95333862304688,
+          24.00200080871582
+        ],
+        [
+          -178.33642578125,
+          -136.06686401367188,
+          24.173999786376953
+        ],
+        [
+          -177.74522399902344,
+          -136.18038940429688,
+          24.34600067138672
+        ],
+        [
+          -177.15403747558594,
+          -136.2938995361328,
+          24.51799964904785
+        ],
+        [
+          -176.56283569335938,
+          -136.4074249267578,
+          24.690000534057617
+        ],
+        [
+          -175.9716339111328,
+          -136.5209503173828,
+          24.86199951171875
+        ],
+        [
+          -175.38043212890625,
+          -136.63446044921875,
+          25.034000396728516
+        ],
+        [
+          -174.7892303466797,
+          -136.74798583984375,
+          25.20599937438965
+        ],
+        [
+          -174.19802856445312,
+          -136.86151123046875,
+          25.378000259399414
+        ],
+        [
+          -173.60682678222656,
+          -136.9750213623047,
+          25.549999237060547
+        ],
+        [
+          -172.50595092773438,
+          -137.18641662597656,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_W-C_L4_L5",
+      "level": "L5",
+      "points": [
+        [
+          -172.14010620117188,
+          -135.28121948242188,
+          25.549999237060547
+        ],
+        [
+          -173.24099731445312,
+          -135.06983947753906,
+          25.722999572753906
+        ],
+        [
+          -173.8321990966797,
+          -134.95631408691406,
+          25.895999908447266
+        ],
+        [
+          -174.42340087890625,
+          -134.84278869628906,
+          26.069000244140625
+        ],
+        [
+          -175.0146026611328,
+          -134.72926330566406,
+          26.242000579833984
+        ],
+        [
+          -175.60580444335938,
+          -134.61575317382812,
+          26.415000915527344
+        ],
+        [
+          -176.19699096679688,
+          -134.50222778320312,
+          26.58799934387207
+        ],
+        [
+          -176.78819274902344,
+          -134.38870239257812,
+          26.76099967956543
+        ],
+        [
+          -177.37939453125,
+          -134.2751922607422,
+          26.93400001525879
+        ],
+        [
+          -177.97059631347656,
+          -134.1616668701172,
+          27.10700035095215
+        ],
+        [
+          -178.56179809570312,
+          -134.0481414794922,
+          27.280000686645508
+        ],
+        [
+          -179.2404022216797,
+          -133.9178466796875,
+          27.280000686645508
+        ],
+        [
+          -179.60623168945312,
+          -135.82302856445312,
+          27.280000686645508
+        ],
+        [
+          -178.92762756347656,
+          -135.95333862304688,
+          27.452999114990234
+        ],
+        [
+          -178.33642578125,
+          -136.06686401367188,
+          27.625999450683594
+        ],
+        [
+          -177.74522399902344,
+          -136.18038940429688,
+          27.798999786376953
+        ],
+        [
+          -177.15403747558594,
+          -136.2938995361328,
+          27.972000122070312
+        ],
+        [
+          -176.56283569335938,
+          -136.4074249267578,
+          28.145000457763672
+        ],
+        [
+          -175.9716339111328,
+          -136.5209503173828,
+          28.31800079345703
+        ],
+        [
+          -175.38043212890625,
+          -136.63446044921875,
+          28.490999221801758
+        ],
+        [
+          -174.7892303466797,
+          -136.74798583984375,
+          28.663999557495117
+        ],
+        [
+          -174.19802856445312,
+          -136.86151123046875,
+          28.836999893188477
+        ],
+        [
+          -173.60682678222656,
+          -136.9750213623047,
+          29.010000228881836
+        ],
+        [
+          -172.50595092773438,
+          -137.18641662597656,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Verify_W-C_L5_L6",
+      "level": "L6",
+      "points": [
+        [
+          -172.14010620117188,
+          -135.28121948242188,
+          29.010000228881836
+        ],
+        [
+          -173.2738494873047,
+          -135.0635223388672,
+          29.18722152709961
+        ],
+        [
+          -173.9307403564453,
+          -134.93739318847656,
+          29.364444732666016
+        ],
+        [
+          -174.58761596679688,
+          -134.81126403808594,
+          29.54166603088379
+        ],
+        [
+          -175.2445068359375,
+          -134.68511962890625,
+          29.718889236450195
+        ],
+        [
+          -175.90139770507812,
+          -134.55899047851562,
+          29.89611053466797
+        ],
+        [
+          -176.55828857421875,
+          -134.432861328125,
+          30.073333740234375
+        ],
+        [
+          -177.21517944335938,
+          -134.3067169189453,
+          30.25055503845215
+        ],
+        [
+          -177.8720703125,
+          -134.1805877685547,
+          30.427778244018555
+        ],
+        [
+          -178.52894592285156,
+          -134.05445861816406,
+          30.604999542236328
+        ],
+        [
+          -179.2404022216797,
+          -133.9178466796875,
+          30.604999542236328
+        ],
+        [
+          -179.60623168945312,
+          -135.82302856445312,
+          30.604999542236328
+        ],
+        [
+          -178.89479064941406,
+          -135.9596405029297,
+          30.782222747802734
+        ],
+        [
+          -178.23789978027344,
+          -136.08578491210938,
+          30.959444046020508
+        ],
+        [
+          -177.5810089111328,
+          -136.2119140625,
+          31.136667251586914
+        ],
+        [
+          -176.9241180419922,
+          -136.33804321289062,
+          31.313888549804688
+        ],
+        [
+          -176.26722717285156,
+          -136.4641876220703,
+          31.491111755371094
+        ],
+        [
+          -175.61033630371094,
+          -136.59031677246094,
+          31.668333053588867
+        ],
+        [
+          -174.95346069335938,
+          -136.71644592285156,
+          31.845556259155273
+        ],
+        [
+          -174.29656982421875,
+          -136.84259033203125,
+          32.02277755737305
+        ],
+        [
+          -173.63967895507812,
+          -136.96871948242188,
+          32.20000076293945
+        ],
+        [
+          -172.50595092773438,
+          -137.18641662597656,
+          32.20000076293945
+        ]
+      ],
+      "clearance_m": 0.235
+    },
+    {
+      "id": "Door_L1-101",
+      "level": "L1",
+      "points": [
+        [
+          -145.20718383789062,
+          -149.7598114013672,
+          15.0
+        ],
+        [
+          -145.27317810058594,
+          -150.10353088378906,
+          15.0
+        ],
+        [
+          -145.34483337402344,
+          -150.47671508789062,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L1-102",
+      "level": "L1",
+      "points": [
+        [
+          -160.55844116210938,
+          -130.01065063476562,
+          15.0
+        ],
+        [
+          -160.492431640625,
+          -129.66693115234375,
+          15.0
+        ],
+        [
+          -160.4207763671875,
+          -129.2937469482422,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L1-ARC",
+      "level": "L1",
+      "points": [
+        [
+          -116.87810516357422,
+          -143.28575134277344,
+          15.0
+        ],
+        [
+          -116.53438568115234,
+          -143.3517608642578,
+          15.0
+        ],
+        [
+          -116.16120147705078,
+          -143.4234161376953,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L1-CLS-N2",
+      "level": "L1",
+      "points": [
+        [
+          -145.8275604248047,
+          -132.83924865722656,
+          15.0
+        ],
+        [
+          -145.7615509033203,
+          -132.4955291748047,
+          15.0
+        ],
+        [
+          -145.6898956298828,
+          -132.12234497070312,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L1-EAST",
+      "level": "L1",
+      "points": [
+        [
+          -130.42660522460938,
+          -141.19332885742188,
+          15.0
+        ],
+        [
+          -130.0828857421875,
+          -141.25933837890625,
+          15.0
+        ],
+        [
+          -129.70970153808594,
+          -141.33099365234375,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L1-MEP",
+      "level": "L1",
+      "points": [
+        [
+          -171.5037384033203,
+          -131.0655975341797,
+          15.0
+        ],
+        [
+          -171.8474578857422,
+          -130.9995880126953,
+          15.0
+        ],
+        [
+          -172.22064208984375,
+          -130.9279327392578,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L1-STUDY",
+      "level": "L1",
+      "points": [
+        [
+          -165.98716735839844,
+          -145.82058715820312,
+          15.0
+        ],
+        [
+          -166.05316162109375,
+          -146.164306640625,
+          15.0
+        ],
+        [
+          -166.12481689453125,
+          -146.53749084472656,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L1-SVC",
+      "level": "L1",
+      "points": [
+        [
+          -172.05441284179688,
+          -127.03952026367188,
+          15.0
+        ],
+        [
+          -171.9884033203125,
+          -126.69580078125,
+          15.0
+        ],
+        [
+          -171.916748046875,
+          -126.32261657714844,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L1-WC",
+      "level": "L1",
+      "points": [
+        [
+          -175.1203155517578,
+          -144.06686401367188,
+          15.0
+        ],
+        [
+          -175.18630981445312,
+          -144.41058349609375,
+          15.0
+        ],
+        [
+          -175.25796508789062,
+          -144.7837677001953,
+          15.0
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-201",
+      "level": "L2",
+      "points": [
+        [
+          -141.14459228515625,
+          -150.13258361816406,
+          18.639999389648438
+        ],
+        [
+          -141.21060180664062,
+          -150.47630310058594,
+          18.639999389648438
+        ],
+        [
+          -141.28225708007812,
+          -150.8494873046875,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-202",
+      "level": "L2",
+      "points": [
+        [
+          -153.67567443847656,
+          -147.7263946533203,
+          18.639999389648438
+        ],
+        [
+          -153.74166870117188,
+          -148.0701141357422,
+          18.639999389648438
+        ],
+        [
+          -153.81332397460938,
+          -148.44329833984375,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-203",
+      "level": "L2",
+      "points": [
+        [
+          -165.20504760742188,
+          -145.51254272460938,
+          18.639999389648438
+        ],
+        [
+          -165.2710418701172,
+          -145.85626220703125,
+          18.639999389648438
+        ],
+        [
+          -165.3426971435547,
+          -146.2294464111328,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-204",
+      "level": "L2",
+      "points": [
+        [
+          -164.60728454589844,
+          -130.14964294433594,
+          18.639999389648438
+        ],
+        [
+          -164.54129028320312,
+          -129.80592346191406,
+          18.639999389648438
+        ],
+        [
+          -164.46963500976562,
+          -129.4327392578125,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-205",
+      "level": "L2",
+      "points": [
+        [
+          -154.3938751220703,
+          -132.11080932617188,
+          18.639999389648438
+        ],
+        [
+          -154.327880859375,
+          -131.76708984375,
+          18.639999389648438
+        ],
+        [
+          -154.25621032714844,
+          -131.39390563964844,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-206",
+      "level": "L2",
+      "points": [
+        [
+          -145.0250244140625,
+          -133.9097900390625,
+          18.639999389648438
+        ],
+        [
+          -144.9590301513672,
+          -133.56607055664062,
+          18.639999389648438
+        ],
+        [
+          -144.8873748779297,
+          -133.19288635253906,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-207",
+      "level": "L2",
+      "points": [
+        [
+          -136.83465576171875,
+          -135.48248291015625,
+          18.639999389648438
+        ],
+        [
+          -136.76864624023438,
+          -135.13876342773438,
+          18.639999389648438
+        ],
+        [
+          -136.69699096679688,
+          -134.76559448242188,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-ARC",
+      "level": "L2",
+      "points": [
+        [
+          -116.87810516357422,
+          -143.28575134277344,
+          18.639999389648438
+        ],
+        [
+          -116.53438568115234,
+          -143.3517608642578,
+          18.639999389648438
+        ],
+        [
+          -116.16120147705078,
+          -143.4234161376953,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-EAST",
+      "level": "L2",
+      "points": [
+        [
+          -129.2084503173828,
+          -141.4781494140625,
+          18.639999389648438
+        ],
+        [
+          -128.86473083496094,
+          -141.54415893554688,
+          18.639999389648438
+        ],
+        [
+          -128.49154663085938,
+          -141.61581420898438,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-STAFF",
+      "level": "L2",
+      "points": [
+        [
+          -172.7489471435547,
+          -128.53538513183594,
+          18.639999389648438
+        ],
+        [
+          -172.68295288085938,
+          -128.19166564941406,
+          18.639999389648438
+        ],
+        [
+          -172.61129760742188,
+          -127.8184814453125,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L2-WC",
+      "level": "L2",
+      "points": [
+        [
+          -174.78994750976562,
+          -143.6720733642578,
+          18.639999389648438
+        ],
+        [
+          -174.85594177246094,
+          -144.0157928466797,
+          18.639999389648438
+        ],
+        [
+          -174.92759704589844,
+          -144.38897705078125,
+          18.639999389648438
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-301",
+      "level": "L3",
+      "points": [
+        [
+          -141.02674865722656,
+          -150.15521240234375,
+          22.110000610351562
+        ],
+        [
+          -141.09274291992188,
+          -150.49893188476562,
+          22.110000610351562
+        ],
+        [
+          -141.16439819335938,
+          -150.8721160888672,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-302",
+      "level": "L3",
+      "points": [
+        [
+          -153.1158905029297,
+          -147.83387756347656,
+          22.110000610351562
+        ],
+        [
+          -153.18190002441406,
+          -148.1776123046875,
+          22.110000610351562
+        ],
+        [
+          -153.25355529785156,
+          -148.55078125,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-303",
+      "level": "L3",
+      "points": [
+        [
+          -164.88096618652344,
+          -145.5747833251953,
+          22.110000610351562
+        ],
+        [
+          -164.94696044921875,
+          -145.9185028076172,
+          22.110000610351562
+        ],
+        [
+          -165.01861572265625,
+          -146.29168701171875,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-304",
+      "level": "L3",
+      "points": [
+        [
+          -164.63674926757812,
+          -130.14398193359375,
+          22.110000610351562
+        ],
+        [
+          -164.5707550048828,
+          -129.80026245117188,
+          22.110000610351562
+        ],
+        [
+          -164.4990997314453,
+          -129.4270782470703,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-305",
+      "level": "L3",
+      "points": [
+        [
+          -154.2367401123047,
+          -132.14097595214844,
+          22.110000610351562
+        ],
+        [
+          -154.17074584960938,
+          -131.79725646972656,
+          22.110000610351562
+        ],
+        [
+          -154.09909057617188,
+          -131.424072265625,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-306",
+      "level": "L3",
+      "points": [
+        [
+          -144.88754272460938,
+          -133.93618774414062,
+          22.110000610351562
+        ],
+        [
+          -144.821533203125,
+          -133.59246826171875,
+          22.110000610351562
+        ],
+        [
+          -144.7498779296875,
+          -133.2192840576172,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-307",
+      "level": "L3",
+      "points": [
+        [
+          -136.55967712402344,
+          -135.53529357910156,
+          22.110000610351562
+        ],
+        [
+          -136.49368286132812,
+          -135.1915740966797,
+          22.110000610351562
+        ],
+        [
+          -136.42202758789062,
+          -134.81838989257812,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-308",
+      "level": "L3",
+      "points": [
+        [
+          -127.89210510253906,
+          -141.78182983398438,
+          22.110000610351562
+        ],
+        [
+          -127.54838562011719,
+          -141.84783935546875,
+          22.110000610351562
+        ],
+        [
+          -127.17520141601562,
+          -141.91949462890625,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-STAFF",
+      "level": "L3",
+      "points": [
+        [
+          -172.7489471435547,
+          -128.53538513183594,
+          22.110000610351562
+        ],
+        [
+          -172.68295288085938,
+          -128.19166564941406,
+          22.110000610351562
+        ],
+        [
+          -172.61129760742188,
+          -127.8184814453125,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L3-WC",
+      "level": "L3",
+      "points": [
+        [
+          -174.78994750976562,
+          -143.6720733642578,
+          22.110000610351562
+        ],
+        [
+          -174.85594177246094,
+          -144.0157928466797,
+          22.110000610351562
+        ],
+        [
+          -174.92759704589844,
+          -144.38897705078125,
+          22.110000610351562
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-401",
+      "level": "L4",
+      "points": [
+        [
+          -141.03656005859375,
+          -150.15333557128906,
+          25.549999237060547
+        ],
+        [
+          -141.10256958007812,
+          -150.49705505371094,
+          25.549999237060547
+        ],
+        [
+          -141.17422485351562,
+          -150.8702392578125,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-402",
+      "level": "L4",
+      "points": [
+        [
+          -153.44979858398438,
+          -147.769775390625,
+          25.549999237060547
+        ],
+        [
+          -153.5157928466797,
+          -148.11349487304688,
+          25.549999237060547
+        ],
+        [
+          -153.5874481201172,
+          -148.48666381835938,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-403",
+      "level": "L4",
+      "points": [
+        [
+          -165.4210968017578,
+          -145.4710693359375,
+          25.549999237060547
+        ],
+        [
+          -165.48709106445312,
+          -145.81478881835938,
+          25.549999237060547
+        ],
+        [
+          -165.5587615966797,
+          -146.18795776367188,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-404",
+      "level": "L4",
+      "points": [
+        [
+          -164.1162567138672,
+          -130.24392700195312,
+          25.549999237060547
+        ],
+        [
+          -164.05026245117188,
+          -129.90020751953125,
+          25.549999237060547
+        ],
+        [
+          -163.97860717773438,
+          -129.5270233154297,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-405",
+      "level": "L4",
+      "points": [
+        [
+          -153.70643615722656,
+          -132.2427978515625,
+          25.549999237060547
+        ],
+        [
+          -153.6404266357422,
+          -131.89907836914062,
+          25.549999237060547
+        ],
+        [
+          -153.5687713623047,
+          -131.52590942382812,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-406",
+      "level": "L4",
+      "points": [
+        [
+          -143.8465576171875,
+          -134.13607788085938,
+          25.549999237060547
+        ],
+        [
+          -143.78054809570312,
+          -133.7923583984375,
+          25.549999237060547
+        ],
+        [
+          -143.70889282226562,
+          -133.41917419433594,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-407",
+      "level": "L4",
+      "points": [
+        [
+          -136.15704345703125,
+          -135.61260986328125,
+          25.549999237060547
+        ],
+        [
+          -136.09103393554688,
+          -135.26889038085938,
+          25.549999237060547
+        ],
+        [
+          -136.01937866210938,
+          -134.8957061767578,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-408",
+      "level": "L4",
+      "points": [
+        [
+          -127.89210510253906,
+          -141.78182983398438,
+          25.549999237060547
+        ],
+        [
+          -127.54838562011719,
+          -141.84783935546875,
+          25.549999237060547
+        ],
+        [
+          -127.17520141601562,
+          -141.91949462890625,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-STAFF",
+      "level": "L4",
+      "points": [
+        [
+          -172.7489471435547,
+          -128.53538513183594,
+          25.549999237060547
+        ],
+        [
+          -172.68295288085938,
+          -128.19166564941406,
+          25.549999237060547
+        ],
+        [
+          -172.61129760742188,
+          -127.8184814453125,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L4-WC",
+      "level": "L4",
+      "points": [
+        [
+          -174.78994750976562,
+          -143.6720733642578,
+          25.549999237060547
+        ],
+        [
+          -174.85594177246094,
+          -144.0157928466797,
+          25.549999237060547
+        ],
+        [
+          -174.92759704589844,
+          -144.38897705078125,
+          25.549999237060547
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-501",
+      "level": "L5",
+      "points": [
+        [
+          -141.10531616210938,
+          -150.14013671875,
+          29.010000228881836
+        ],
+        [
+          -141.1713104248047,
+          -150.48385620117188,
+          29.010000228881836
+        ],
+        [
+          -141.2429656982422,
+          -150.85704040527344,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-502",
+      "level": "L5",
+      "points": [
+        [
+          -153.28285217285156,
+          -147.80181884765625,
+          29.010000228881836
+        ],
+        [
+          -153.34884643554688,
+          -148.1455535888672,
+          29.010000228881836
+        ],
+        [
+          -153.42050170898438,
+          -148.5187225341797,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-503",
+      "level": "L5",
+      "points": [
+        [
+          -165.27378845214844,
+          -145.4993438720703,
+          29.010000228881836
+        ],
+        [
+          -165.33978271484375,
+          -145.8430633544922,
+          29.010000228881836
+        ],
+        [
+          -165.4114532470703,
+          -146.21624755859375,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-504",
+      "level": "L5",
+      "points": [
+        [
+          -163.93948364257812,
+          -130.2778778076172,
+          29.010000228881836
+        ],
+        [
+          -163.8734893798828,
+          -129.9341583251953,
+          29.010000228881836
+        ],
+        [
+          -163.8018341064453,
+          -129.56097412109375,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-505",
+      "level": "L5",
+      "points": [
+        [
+          -153.59840393066406,
+          -132.2635498046875,
+          29.010000228881836
+        ],
+        [
+          -153.53240966796875,
+          -131.91983032226562,
+          29.010000228881836
+        ],
+        [
+          -153.46075439453125,
+          -131.54664611816406,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-506",
+      "level": "L5",
+      "points": [
+        [
+          -143.7876434326172,
+          -134.14739990234375,
+          29.010000228881836
+        ],
+        [
+          -143.7216339111328,
+          -133.80368041992188,
+          29.010000228881836
+        ],
+        [
+          -143.6499786376953,
+          -133.4304962158203,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-507",
+      "level": "L5",
+      "points": [
+        [
+          -136.0391845703125,
+          -135.63523864746094,
+          29.010000228881836
+        ],
+        [
+          -135.9731903076172,
+          -135.29151916503906,
+          29.010000228881836
+        ],
+        [
+          -135.9015350341797,
+          -134.9183349609375,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-508",
+      "level": "L5",
+      "points": [
+        [
+          -127.89210510253906,
+          -141.78182983398438,
+          29.010000228881836
+        ],
+        [
+          -127.54838562011719,
+          -141.84783935546875,
+          29.010000228881836
+        ],
+        [
+          -127.17520141601562,
+          -141.91949462890625,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-STAFF",
+      "level": "L5",
+      "points": [
+        [
+          -172.7489471435547,
+          -128.53538513183594,
+          29.010000228881836
+        ],
+        [
+          -172.68295288085938,
+          -128.19166564941406,
+          29.010000228881836
+        ],
+        [
+          -172.61129760742188,
+          -127.8184814453125,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "Door_L5-WC",
+      "level": "L5",
+      "points": [
+        [
+          -174.78994750976562,
+          -143.6720733642578,
+          29.010000228881836
+        ],
+        [
+          -174.85594177246094,
+          -144.0157928466797,
+          29.010000228881836
+        ],
+        [
+          -174.92759704589844,
+          -144.38897705078125,
+          29.010000228881836
+        ]
+      ],
+      "clearance_m": 0.2
+    }
+  ],
+  "assumptions": {
+    "main_use": "2026 current teaching and bounded historical auxiliary uses",
+    "L6": "raised west roof pavilion, no sixth-floor teaching inferred"
+  }
+}

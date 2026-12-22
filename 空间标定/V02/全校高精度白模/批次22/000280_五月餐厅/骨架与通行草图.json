@@ -1,0 +1,457 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000280",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000280",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000280-R001",
+  "review_state": "approved_for_generation",
+  "design_revision": "D01-2026-scheme",
+  "anchor_v01_xy": [
+    672.8902949267067,
+    -25.99931507697329
+  ],
+  "axis_local_x_from_east_deg": 8.921276649857836,
+  "unit": "m",
+  "basis": "2026 亲新餐厅用途和可辨 107 外壳。2017 保存性构造与未证的 2026 内改细部分开记录。",
+  "freeze_height": {
+    "roof_z": 18.24682856706328,
+    "relative_height": 3.579896,
+    "status": "frozen_preview"
+  },
+  "outline_local": [
+    [
+      "A",
+      0,
+      0
+    ],
+    [
+      "B",
+      0,
+      -9.646
+    ],
+    [
+      "C",
+      25.81,
+      -9.646
+    ],
+    [
+      "D",
+      25.81,
+      -25.561
+    ],
+    [
+      "E",
+      34.52,
+      -25.561
+    ],
+    [
+      "F",
+      34.52,
+      -7.119
+    ],
+    [
+      "G",
+      43.047,
+      -7.119
+    ],
+    [
+      "H",
+      43.047,
+      0
+    ]
+  ],
+  "shape_note": "冻结导出的 8 点定出轴线、原轮廓和建模范围。建议以同坐标直交墙脚和原折点叠合，局部内外偏约 0.03 m。入口棚、踏步和外梯为独立几何。",
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 15.56,
+      "source": [
+        "SYSU-107-HISTORY",
+        "SYSU-2026-KFC",
+        "INFER-280"
+      ],
+      "status": "inferred"
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 19.4,
+      "source": [
+        "SOHU-2017-FRONT",
+        "SYSU-NEWSPAPER-L2",
+        "INFER-280"
+      ],
+      "status": "inferred"
+    }
+  ],
+  "roofs": [
+    {
+      "id": "R-W1",
+      "range_local": [
+        0,
+        15.9,
+        -9.646,
+        0
+      ],
+      "top_z_m": 22.38,
+      "status": "photo_estimated_xy_inferred_z",
+      "note": "西侧宽跨浅坡，接历史屋檐和招牌承座"
+    },
+    {
+      "id": "R-W2",
+      "range_local": [
+        15.9,
+        22.3,
+        -9.646,
+        0
+      ],
+      "top_z_m": 22.34,
+      "status": "photo_estimated_xy_inferred_z",
+      "note": "蓝灰影像中的第一窄段，设金属收边和分缝"
+    },
+    {
+      "id": "R-W3",
+      "range_local": [
+        22.3,
+        28.45,
+        -9.646,
+        0
+      ],
+      "top_z_m": 22.3,
+      "status": "photo_estimated_xy_inferred_z",
+      "note": "蓝灰影像中的第二窄段，南转角上膜"
+    },
+    {
+      "id": "R-E",
+      "range_local": [
+        28.45,
+        43.047,
+        -7.119,
+        0
+      ],
+      "top_z_m": 22.14,
+      "status": "photo_estimated_xy_inferred_z",
+      "note": "浅色东回头，连接南伸翼"
+    },
+    {
+      "id": "R-S",
+      "range_local": [
+        25.81,
+        34.52,
+        -25.561,
+        -9.646
+      ],
+      "top_z_m": 22.12,
+      "status": "photo_estimated_xy_inferred_z",
+      "note": "狭长南翼，服务排气位置推定"
+    }
+  ],
+  "elevations": [
+    {
+      "face": "west",
+      "edges": [
+        "AB",
+        "CD"
+      ],
+      "verified": [
+        "AB 107 主入口",
+        "次层宽横窗带",
+        "左门右梯",
+        "双跨弧棚",
+        "弧形入口前阶",
+        "裙脚和浅檐"
+      ],
+      "sequence": "AB 北→南为门旁窄壁、带尖拱门套的实体通行洞、双跨顶棚中柱、折梯与上行棚，L2 横窗嵌浅墙框。CD 是向东退进的南翼西墙，按后勤采光分三段。",
+      "states": [
+        "photo_estimated",
+        "inferred"
+      ]
+    },
+    {
+      "face": "south",
+      "edges": [
+        "BC",
+        "DE",
+        "FG"
+      ],
+      "verified": [
+        "BC 长壁、DE 翼端和 FG 对应屋面投影"
+      ],
+      "sequence": "BC 西端开上层梯接门，较深处两段上层方窗。L1 历史大厅原片见墙面和装饰，留较整的厅墙及局部通风采光。DE 南翼端设服务墙和高窗。FG 为短尾背墙与厨房排气。",
+      "states": [
+        "photo_estimated",
+        "inferred"
+      ]
+    },
+    {
+      "face": "east",
+      "edges": [
+        "EF",
+        "GH"
+      ],
+      "verified": [
+        "EF 后场长墙、GH 短尾尽端"
+      ],
+      "sequence": "EF 较长后勤立面配高窗、排风百叶与服务门，GH 对应独立的窄东端和低位机电洞。东侧相邻结构作为外部环境。",
+      "states": [
+        "photo_estimated",
+        "inferred"
+      ]
+    },
+    {
+      "face": "north",
+      "edges": [
+        "HA"
+      ],
+      "verified": [
+        "109 与 107 之间连续窄缝及北侧低檐"
+      ],
+      "sequence": "HA 沿邻栋间隙布置竖落水、少量高窗与独立屋面翻边，减少朝近邻的大窗。",
+      "states": [
+        "photo_estimated",
+        "inferred"
+      ]
+    }
+  ],
+  "site": {
+    "ground_outline_range_m": [
+      14.367877802167992,
+      15.160964656935864
+    ],
+    "western_approach_examples": [
+      [
+        -9,
+        -5,
+        15.265
+      ],
+      [
+        -6,
+        -5,
+        15.239
+      ],
+      [
+        -6,
+        -12,
+        15.304
+      ]
+    ],
+    "west_landing_z": 15.56,
+    "outer_step_height": 0.15,
+    "west_apron_x_extent": [
+      -4.66,
+      0
+    ],
+    "west_apron_y_extent": [
+      -10.6,
+      -0.32
+    ],
+    "west_entrance_local": [
+      0,
+      -2.42
+    ],
+    "routes_start_local": [
+      -9.2,
+      -3.4
+    ],
+    "stair": {
+      "location": "西南弧台及回到南长壁西端",
+      "width_m": 1.45,
+      "rises": [
+        6,
+        18
+      ],
+      "rise_m": 0.16,
+      "tread_m": 0.278,
+      "cover": "前段在双弧棚内。外梯斜段折向南，末端平台回接西南 L2 门。"
+    },
+    "east_service_footnote": "东端高差采用连续勒脚和短服务踏步，面层局部调整西入口附近，与原地形外缘连续。北邻短间距处只在 107 一侧限幅。",
+    "status": "inferred"
+  },
+  "room_program": [
+    {
+      "level": "L1",
+      "id": "L1-CUSTOMER",
+      "name": "快餐门厅与就餐区",
+      "state": "inferred",
+      "basis": [
+        "SYSU-2026-KFC",
+        "SOHU-2017-ROOM"
+      ],
+      "local": "西横条 x0.24–17.2",
+      "fixtures": "前厅取餐导向，独立桌椅、贴墙卡座、托盘回收和饮料台"
+    },
+    {
+      "level": "L1",
+      "id": "L1-SERVICE",
+      "name": "点取餐与前置备餐",
+      "state": "inferred",
+      "basis": [
+        "SYSU-2026-KFC",
+        "SYSU-2019-107"
+      ],
+      "local": "横条 x17.2–20.0，北留工作人员通道",
+      "fixtures": "点单台、出餐台、保温格、可编辑收银台"
+    },
+    {
+      "level": "L1",
+      "id": "L1-HOT",
+      "name": "热厨与备餐",
+      "state": "inferred",
+      "basis": [
+        "SYSU-2026-KFC"
+      ],
+      "local": "横条 x20.0–31.0，位于服务柜后",
+      "fixtures": "排烟罩、烹饪台、备料桌、地沟、冷藏柜"
+    },
+    {
+      "level": "L1",
+      "id": "L1-WASH",
+      "name": "南翼洗消",
+      "state": "inferred",
+      "basis": [
+        "INFER-280"
+      ],
+      "local": "南翼 x28.0–34.2，v −9.65 至 −14.8",
+      "fixtures": "洗盆、架子、洗碗机"
+    },
+    {
+      "level": "L1",
+      "id": "L1-COLD",
+      "name": "南翼冷备",
+      "state": "inferred",
+      "basis": [
+        "INFER-280"
+      ],
+      "local": "南翼 x28.0–34.2，v −14.8 至 −19.6",
+      "fixtures": "冰柜、备餐台、保温车"
+    },
+    {
+      "level": "L1",
+      "id": "L1-SAN",
+      "name": "清洁及卫生间",
+      "state": "inferred",
+      "basis": [
+        "INFER-280"
+      ],
+      "local": "南翼 x28.0–34.2，v −19.6 至 −25.3",
+      "fixtures": "盥洗池、卫生洁具、清洁柜和工作盆"
+    },
+    {
+      "level": "L1",
+      "id": "L1-EAST",
+      "name": "东后勤储物与设备",
+      "state": "inferred",
+      "basis": [
+        "INFER-280"
+      ],
+      "local": "短东尾，接员工横走廊",
+      "fixtures": "货架、冷柜、配电柜及搬运车"
+    },
+    {
+      "level": "L2",
+      "id": "L2-HALL",
+      "name": "历史五月餐厅主厅复原",
+      "state": "inferred",
+      "basis": [
+        "SYSU-NEWSPAPER-L2",
+        "SOHU-2017-FRONT"
+      ],
+      "local": "西横条及中段，西南上层门进厅",
+      "fixtures": "方桌、组合圆桌、靠窗椅、自助茶水台、活动服务台"
+    },
+    {
+      "level": "L2",
+      "id": "L2-VIP-1",
+      "name": "包厢 1",
+      "state": "inferred",
+      "basis": [
+        "SYSU-NEWSPAPER-L2"
+      ],
+      "local": "南翼第一段，从侧走廊入",
+      "fixtures": "圆桌、转盘、围椅、备餐边柜"
+    },
+    {
+      "level": "L2",
+      "id": "L2-VIP-2",
+      "name": "包厢 2",
+      "state": "inferred",
+      "basis": [
+        "SYSU-NEWSPAPER-L2"
+      ],
+      "local": "南翼第二段，从侧走廊入",
+      "fixtures": "圆桌、转盘、围椅、备餐边柜"
+    },
+    {
+      "level": "L2",
+      "id": "L2-VIP-3",
+      "name": "包厢 3",
+      "state": "inferred",
+      "basis": [
+        "SYSU-NEWSPAPER-L2"
+      ],
+      "local": "南翼末段，从侧走廊入",
+      "fixtures": "圆桌、转盘、围椅、备餐边柜"
+    },
+    {
+      "level": "L2",
+      "id": "L2-SERVICE",
+      "name": "备餐与库房",
+      "state": "inferred",
+      "basis": [
+        "INFER-280"
+      ],
+      "local": "东短尾，沿侧走廊可达",
+      "fixtures": "台、手盆、餐车和货架"
+    }
+  ],
+  "routes": [
+    {
+      "level": "L1",
+      "nodes": [
+        "园东路侧校道",
+        "入口前两级弧阶",
+        "西面首层门槛",
+        "快餐门厅",
+        "餐桌前公共通道"
+      ],
+      "state": "inferred",
+      "sources": [
+        "SOHU-2017-FRONT",
+        "FROZEN-280",
+        "SYSU-2026-KFC"
+      ]
+    },
+    {
+      "level": "L2",
+      "nodes": [
+        "园东路侧校道",
+        "入口前两级弧阶",
+        "第一段外阶",
+        "转角平台",
+        "第二段折向南",
+        "上层回桥",
+        "南面西端 L2 门槛",
+        "主餐厅",
+        "侧廊",
+        "南翼包厢"
+      ],
+      "state": "inferred",
+      "sources": [
+        "SOHU-2017-FRONT",
+        "SYSU-NEWSPAPER-L2",
+        "INFER-280"
+      ]
+    }
+  ],
+  "outline_check": {
+    "frozen_area_m2": 532.1727028198766,
+    "display_candidate_area_m2": 532.303283,
+    "intersection_over_union": 0.9992034291122293,
+    "hausdorff_m": 0.01753876647074206,
+    "closest_109_outline_m": 1.0858207692263315,
+    "method": "V01 投影内的 Shapely 面叠合与线距离。采样为候选墙脚和冻结轮廓。"
+  },
+  "production_delta": {
+    "west_platform_depth_m": 4.9,
+    "lower_rounded_step_depth_m": 5.28,
+    "main_wall_footprint_changed": false,
+    "reason": "给西棚中心柱前的绕行和横跨第一折梯的侧肩留出可回读净宽。上层净空从保存版核查。"
+  }
+}

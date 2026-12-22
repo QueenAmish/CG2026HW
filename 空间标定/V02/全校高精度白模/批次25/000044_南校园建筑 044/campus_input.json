@@ -1,0 +1,205 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000044",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000044",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000044-R001",
+  "osm_id": "way/301102114",
+  "role": "preview_massing_unapproved_source_height",
+  "nominal_relative_display_height_m": 11.788,
+  "height_display_method": "gba_candidate",
+  "height_evidence_ids": [
+    "SYSU-SC-DRAFT-HEIGHT-000045"
+  ],
+  "source_record_ids": [
+    "SRC/gba_v01/osm/301102114",
+    "SRC/osm_v01/way/301102114"
+  ],
+  "true_base_H_m": null,
+  "true_height_m": null,
+  "profile_approved": false,
+  "base_mode": "conforming_bottom_flat_roof",
+  "original_outline_shown_in_main": true,
+  "alternate_reference": false,
+  "display_ground_contact_range_m": [
+    13.799444086541783,
+    16.312993496096933
+  ],
+  "display_roof_z_m": 26.811244445082423,
+  "display_outline_area_m2": 154.86492435285666,
+  "contact_plan_area_error_m2": 1.7053025658242404e-13,
+  "analytical_contact_max_error_m": 0.0,
+  "name": "南校园建筑 044",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "frozen_plan": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          226.20811185031198,
+          270.83643680997193
+        ],
+        [
+          242.61044859909452,
+          267.9478963552974
+        ],
+        [
+          240.9813752634218,
+          258.7931493539363
+        ],
+        [
+          224.57902918942273,
+          261.68169240793213
+        ],
+        [
+          226.20811185031198,
+          270.83643680997193
+        ]
+      ]
+    ]
+  },
+  "frozen_plan_area_m2": 154.86492435285666,
+  "frozen_source_ids": [
+    "SRC/gba_v01/osm/301102114",
+    "SRC/osm_v01/way/301102114",
+    "SYSU-SC-DRAFT-GEOM-000044-R001",
+    "V01/校园显示地形"
+  ],
+  "context_terrain": "terrain_input.json.gz",
+  "nearby_buildings": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000040",
+      "name": "中山大学出版社",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              206.7557496331865,
+              240.87200509151444
+            ],
+            [
+              223.84025306173135,
+              238.27114212093875
+            ],
+            [
+              225.00225367804524,
+              245.84531809063628
+            ],
+            [
+              207.91775840101764,
+              248.4461790258065
+            ],
+            [
+              206.7557496331865,
+              240.87200509151444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000041",
+      "name": "南校园建筑 041",
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              240.99902765080333,
+              283.0897671706043
+            ],
+            [
+              260.30139690311626,
+              279.57102680858225
+            ],
+            [
+              262.0294327023439,
+              288.94891473976895
+            ],
+            [
+              242.73714662157,
+              292.4788893163204
+            ],
+            [
+              240.99902765080333,
+              283.0897671706043
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "nearby_roads": [
+    {
+      "osm_id": "way/301016442",
+      "name": null,
+      "geometry_local": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            224.6059958456317,
+            276.262134693563
+          ],
+          [
+            132.90798116964288,
+            292.10392220225185
+          ]
+        ]
+      }
+    },
+    {
+      "osm_id": "way/301016537",
+      "name": null,
+      "geometry_local": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.5056429450633,
+            162.99313437752426
+          ],
+          [
+            154.95923993492033,
+            155.4250132329762
+          ],
+          [
+            159.60359579126816,
+            154.66708509530872
+          ],
+          [
+            171.4708800718654,
+            166.45337064517662
+          ],
+          [
+            185.50488865934312,
+            213.82635890506208
+          ],
+          [
+            216.15471022110432,
+            266.8893357887864
+          ],
+          [
+            224.6059958456317,
+            276.262134693563
+          ],
+          [
+            256.2943529493641,
+            311.49321415740997
+          ]
+        ]
+      }
+    }
+  ]
+}

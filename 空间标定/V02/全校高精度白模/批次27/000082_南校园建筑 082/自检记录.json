@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "part_id": "SYSU-SC-DRAFT-PART-000082",
+  "blender_version": "5.2.3 LTS",
+  "components": 297,
+  "geometry_roles": {
+    "site": 5,
+    "stair": 6,
+    "floor": 4,
+    "wall": 37,
+    "masonry": 19,
+    "plinth": 12,
+    "window": 56,
+    "door": 28,
+    "roof": 14,
+    "roof_tile": 14,
+    "roof_ridge": 3,
+    "trim": 8,
+    "chimney": 3,
+    "flashing": 3,
+    "eave": 3,
+    "rail": 7,
+    "equipment": 27,
+    "finish": 2,
+    "ceiling": 1,
+    "truss": 7,
+    "furniture": 38
+  },
+  "levels": 2,
+  "rooms": 14,
+  "physical_room_fixtures": 65,
+  "control_point_count": 89,
+  "maximum_world_roundtrip_m": 3.4172960028016885e-05,
+  "site_contact_checks": 14,
+  "path_stations": 96,
+  "path_segments": 81,
+  "path_clearance_rays": 486,
+  "max_support_difference_m": 0.00080108642578125,
+  "required_views_verified": 10,
+  "display_revision": "B27-Bradley-1927-R2.1",
+  "white_sha256": "ccfa955c59ab2ededdef6e1a5c8d7cb9008ea9e66913f65322d4e9d514ac9ecf",
+  "scene_sha256": "2784a512ff43e27a4b14b407f47de139fedd743cf3c17d6db3ce07b8db842d0f",
+  "image_register_sha256": "0a1fe41e9b17be8d186d4cdfe72dc79ef11608d4bc48816edbb4adaab711d40f",
+  "images_verified": 46,
+  "actual_images": [
+    "before_exterior",
+    "before_floor_L1",
+    "before_interior",
+    "before_joint_faucet",
+    "before_joint_half",
+    "before_joint_lamp",
+    "before_joint_turn",
+    "before_joint_turn_back",
+    "before_joint_west",
+    "corner_NE",
+    "corner_SW",
+    "east",
+    "entry",
+    "entry_steps",
+    "exterior",
+    "floor_L1",
+    "floor_L2",
+    "interior",
+    "joint_faucet",
+    "joint_faucet_back",
+    "joint_gallery",
+    "joint_gallery_socket",
+    "joint_half",
+    "joint_half_back",
+    "joint_lamp",
+    "joint_lamp_side",
+    "joint_pendant",
+    "joint_turn",
+    "joint_turn_back",
+    "joint_upper",
+    "joint_west",
+    "joint_west_back",
+    "kitchen",
+    "link",
+    "match_1927",
+    "north",
+    "roof",
+    "room_upstairs",
+    "section",
+    "service_entry",
+    "south",
+    "stair",
+    "top",
+    "wall_site",
+    "wall_site_east",
+    "west"
+  ],
+  "camera_readback": {
+    "features": 19,
+    "mean_px": 15.977254880955133,
+    "max_px": 28.16922529015914,
+    "max_reprojection_method_px": 0.001196866464208541
+  },
+  "neighbour_extrema": {
+    "000056": {
+      "projected_axis": "y",
+      "our_extreme_m": 5.600004414505218,
+      "facing_extreme_m": 17.497166523534936,
+      "lower_bound_m": 11.897162109029718,
+      "input_mesh_sha256": "434b1d415430a41ecfe04d037edbcf69abfb5775b2a87e3ad436a81928c470d0"
+    },
+    "000058": {
+      "projected_axis": "x",
+      "our_extreme_m": 7.587624598817476,
+      "facing_extreme_m": 25.526363416443502,
+      "lower_bound_m": 17.938738817626025,
+      "input_mesh_sha256": "79a66fb36cdc6a67cf0a8145bde1d770f7c9e999f483a279f2dd6896e39ce7a0"
+    }
+  },
+  "original_site_approach": {
+    "S": {
+      "curves": {
+        "left": {
+          "samples": 130,
+          "minmax_world_m": [
+            16.31270468711853,
+            17.165915851593017
+          ],
+          "max_station_step_m": 0.02913522720336914,
+          "max_delta_from_centre_m": 0.04926225789259675
+        },
+        "centre": {
+          "samples": 130,
+          "minmax_world_m": [
+            16.28180993080139,
+            17.191208963394164
+          ],
+          "max_station_step_m": 0.014545440673828125,
+          "max_delta_from_centre_m": 3.9501961879295777e-07
+        },
+        "right": {
+          "samples": 130,
+          "minmax_world_m": [
+            16.2096217918396,
+            17.21650267124176
+          ],
+          "max_station_step_m": 0.06856751441955566,
+          "max_delta_from_centre_m": 0.07385819629876167
+        }
+      },
+      "threshold_error_m": 1.0579824447631836e-06,
+      "threshold_world": [
+        394.41849303926705,
+        203.209833947245,
+        16.630001057982444
+      ]
+    },
+    "N": {
+      "curves": {
+        "left": {
+          "samples": 13,
+          "minmax_world_m": [
+            16.95658553123474,
+            16.980909948348998
+          ],
+          "max_station_step_m": 0.004091858863830566,
+          "max_delta_from_centre_m": 0.030677363477302322
+        },
+        "centre": {
+          "samples": 13,
+          "minmax_world_m": [
+            16.98726284980774,
+            17.00610065937042
+          ],
+          "max_station_step_m": 0.0017951726913452148,
+          "max_delta_from_centre_m": 1.7470638979943942e-07
+        },
+        "right": {
+          "samples": 13,
+          "minmax_world_m": [
+            17.01334786891937,
+            17.031291489601134
+          ],
+          "max_station_step_m": 0.0017426013946533203,
+          "max_delta_from_centre_m": 0.026084974207329026
+        }
+      },
+      "threshold_error_m": 3.156661989578424e-07,
+      "threshold_world": [
+        381.017560539393,
+        206.7933732778259,
+        17.2609996843338
+      ]
+    }
+  },
+  "append_single": {
+    "passed": true,
+    "append_test_in_blender": "5.2.3 LTS",
+    "part_count": 1,
+    "parts": [
+      {
+        "part_id": "SYSU-SC-DRAFT-PART-000082",
+        "mesh_count": 297,
+        "control_points": 89,
+        "max_error_m": 3.4172960028016885e-05,
+        "source_blend": "000082_南校园建筑 082/model.blend"
+      }
+    ],
+    "scope": "collection_link_and_coordinate_repeatability"
+  },
+  "rod_ends": 292,
+  "joint_pairs_checked": 6,
+  "peak_rod_mismatch_mm": 0.03398,
+  "sill_bearings": {
+    "checked": 84,
+    "file": "内窗台复查.json",
+    "corresponding_old": "窗台修订前后.json"
+  },
+  "checked_by": "000082 制作自检。正式主审、R17.2 总装邻接和台账登记由主审另做。",
+  "time_s": 2304.65
+}

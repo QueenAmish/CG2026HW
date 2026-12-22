@@ -1,0 +1,501 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000288",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000288",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000288-R001",
+  "review_scope": "335 栋南校园图书馆本轮外证。西向中央草坪读者门、东向宿舍读者门、首层应急口、四向和屋面。",
+  "coordinate_system": "V01 world XYZ east/north/up, metre. EPSG:32649 and EGM2008 display datum.",
+  "analysis_files": {
+    "coordinates": "门位坐标.json",
+    "reproduce_coordinates": "门位复算.py",
+    "frozen_ground_cross_sections": "冻结地形门轴剖样.json",
+    "design_basis": "资料与建模依据.md"
+  },
+  "records": [
+    {
+      "id": "LIB335_EXT_ID",
+      "state": "documented",
+      "publisher": "中山大学总务部",
+      "url": "https://zwc.sysu.edu.cn/node/660",
+      "published": "2024-08",
+      "locator": "停电通知第四项，图书馆专变所辖楼栋",
+      "finding": "335 图书馆与 333、334、341、348 等邻栋明确分别编号。",
+      "related": [
+        "W",
+        "E",
+        "X01",
+        "X02",
+        "X03",
+        "X04"
+      ],
+      "sha256": "5acea30b9a3f7f05e210e15f02de36da1536ac3eb7d95b17cfe8874ea1b72621"
+    },
+    {
+      "id": "LIB335_EXT_MAP23",
+      "state": "documented",
+      "publisher": "中山大学校园地图册，中山大学计算机学院转发",
+      "url": "https://cse.sysu.edu.cn/node/1343",
+      "published": "2023-04-23",
+      "locator": "南校园平面地图与‘图书馆’‘陈寅恪故居’‘惺亭’三节",
+      "finding": "图书馆在校园中轴东、马丁堂东北、陈寅恪故居北。惺亭可作为西门草坪侧定向参照。",
+      "related": [
+        "W",
+        "E",
+        "SOUTH",
+        "WEST"
+      ]
+    },
+    {
+      "id": "LIB335_EXT_AXIS",
+      "state": "documented",
+      "publisher": "中山大学校报，档案馆姚明基",
+      "url": "https://xiaobao.sysu.edu.cn/digidata/2016-5-18/3424284113.PDF#page=1",
+      "locator": "上载于 2016 的校报页，《中大‘红楼’中的紫色点缀》横轴线段",
+      "finding": "提及西门、惺亭、乙丑进士牌坊、八角亭的东西向位置关系。纵横历史轴线的规划意图仍存疑。",
+      "related": [
+        "W"
+      ]
+    },
+    {
+      "id": "LIB335_EXT_HISTORY",
+      "state": "documented",
+      "publisher": "中山大学图书馆，东吴大学图书馆 2007 参访佐证",
+      "url": "https://library-443.webvpn.sysu.edu.cn/sites/default/files/2024-08/20240824%E6%96%B0%E7%94%9F%E6%89%8B%E5%86%8C%E6%8E%92%E7%89%88%20%EF%BC%88%E5%AF%B9%E9%A1%B5%E7%89%88%EF%BC%89.pdf#page=3",
+      "corroboration_urls": [
+        "https://www.lib.scu.edu.tw/pub/s25/8.pdf#page=8",
+        "https://www.sysu.edu.cn/news/info/2171/588171.htm"
+      ],
+      "locator": "馆方手册南校园篇，东吴大学馆讯第 25 期 PDF 8 页，2014 校方转载学人文库开放",
+      "finding": "康乐园现馆舍于 1982 年启用，2004 年 10 月扩建工程完成，2014 年西南侧首层增设学人文库。"
+    },
+    {
+      "id": "LIB335_EXT_P1_2020",
+      "state": "documented",
+      "publisher": "中山大学图书馆",
+      "url": "https://library.sysu.edu.cn/node/99",
+      "asset_url": "https://library.sysu.edu.cn/sites/default/files/inline-images/1F-2020.jpg",
+      "corroboration_urls": [
+        "https://library.sysu.edu.cn/sites/default/files/inline-images/1F-2021.jpg"
+      ],
+      "locator": "首层导览 780×502，上东、左北、下西、右南",
+      "finding": "双读者门分别标朝学生宿舍和中央草坪。四个红三角对应应急出口图例，与 W/E 分列。图面记录了连接区、北翼、上部小凸折、圆塔侧凹地和南绿庭。2020/2021 服务台图标有所变化。",
+      "related": [
+        "W",
+        "E",
+        "X01",
+        "X02",
+        "X03",
+        "X04",
+        "COURT"
+      ],
+      "sha256": "a9e807a8883b9a72941370b44af27962d6369aca11ff847c0cb99e17042b2b79"
+    },
+    {
+      "id": "LIB335_EXT_ACCESS_W",
+      "state": "documented",
+      "publisher": "中山大学图书馆",
+      "url": "https://library.sysu.edu.cn/campus-reservation",
+      "corroboration_urls": [
+        "https://library.sysu.edu.cn/event/4669",
+        "https://library.sysu.edu.cn/article/1974"
+      ],
+      "locator": "南校园一楼西门大厅预约书柜、2026 阅读周活动、2019 捐赠点",
+      "finding": "西门大厅为读者服务，离入口可接向学人文库等首层空间。",
+      "related": [
+        "W"
+      ]
+    },
+    {
+      "id": "LIB335_EXT_ACCESS_E",
+      "state": "documented",
+      "publisher": "中山大学图书馆",
+      "url": "https://library.sysu.edu.cn/collection-distribution",
+      "corroboration_urls": [
+        "https://library.sysu.edu.cn/faq",
+        "https://library.sysu.edu.cn/graduationformalities",
+        "https://library.sysu.edu.cn/article/449"
+      ],
+      "locator": "南校园一楼东门入口总服务台，常见问题的总馆自助复印具体方向",
+      "finding": "东门可进总服务台和首层服务区。正常入口的读者身份和访客权限依据馆方入馆须知。",
+      "related": [
+        "E"
+      ]
+    },
+    {
+      "id": "LIB335_EXT_W19",
+      "state": "photo_estimated",
+      "publisher": "中山大学农业与生物技术学院",
+      "url": "https://ab.sysu.edu.cn/zh-hans/node/339",
+      "asset_url": "https://ab.sysu.edu.cn/sites/default/files/inline-images/1_0.jpeg",
+      "published": "2019-11",
+      "locator": "11 月 2 日参访报道，正对西门较低位首图",
+      "finding": "西面折面玻璃及上部百叶、浅檐多条口、前方砖墩与后圆柱、靠左 335 小牌、上跑台阶在照片中可读。",
+      "local_review_only": "私有取证/school-2019-field-west.jpg",
+      "related": [
+        "W",
+        "WEST"
+      ],
+      "local_sha256": "9a7858063029a44b1206622e9620113f11ed4dbbf64ea482eace069161bb166f",
+      "local_image_size_px": [
+        1000,
+        741
+      ],
+      "sha256": "9a7858063029a44b1206622e9620113f11ed4dbbf64ea482eace069161bb166f"
+    },
+    {
+      "id": "LIB335_EXT_W21",
+      "state": "photo_estimated",
+      "publisher": "Wikimedia Commons，沈澄心",
+      "url": "https://commons.wikimedia.org/wiki/File:SYSU_Guangzhou_South_Campus_202109-202110_011.jpg",
+      "capture_local": "2021-09-24T14:12:34+08:00",
+      "camera_wgs84_lon_lat": [
+        113.294219,
+        23.100308
+      ],
+      "license": "CC0-1.0",
+      "locator": "原页照片 011，西正面宽石阶与深檐",
+      "finding": "正门入口识别辅证，前台阶／折面玻璃可与 2026 对看。",
+      "related": [
+        "W",
+        "WEST"
+      ]
+    },
+    {
+      "id": "LIB335_EXT_W22",
+      "state": "photo_estimated",
+      "publisher": "中山大学图说中大栏目",
+      "url": "https://www.sysu.edu.cn/info/4802/8972.htm",
+      "asset_url": "https://www.sysu.edu.cn/__local/6/BC/1B/81FF68A72E80CDCC0E39C793E37_B1C96C3F_83097.jpg",
+      "published": "2022",
+      "locator": "校园春季摄影页面，竖幅西门、台阶与其中骑行者",
+      "finding": "沿草坪行道至石阶，阶边有植地、石沿和灯。门后玻璃视廊与 2019、2026 核形一致。",
+      "local_review_only": "私有取证/school-spring-west.jpg",
+      "related": [
+        "W",
+        "WEST"
+      ],
+      "local_sha256": "54521f8f44ae6da2e94f48cc9f9a335ab4f644fc72bac88e21138292cce53d7b",
+      "local_image_size_px": [
+        1080,
+        1619
+      ],
+      "sha256": "54521f8f44ae6da2e94f48cc9f9a335ab4f644fc72bac88e21138292cce53d7b"
+    },
+    {
+      "id": "LIB335_EXT_W23",
+      "state": "photo_estimated",
+      "publisher": "中国教育在线，稿源中山大学",
+      "url": "https://guangdong.eol.cn/gdgd/202308/t20230802_2455408.shtml",
+      "asset_url": "https://guangdong.eol.cn/gdgd/202308/W020230802509823881121.jpg",
+      "published": "2023-08-02",
+      "locator": "迎新校园实拍‘图书馆’，西侧从上下跑之间的前方低位",
+      "finding": "正门双跑阶、近连续的方砖柱组和玻璃，整幅建筑面均在同一视野。",
+      "local_review_only": "私有取证/school-2023-reception-library.jpg",
+      "related": [
+        "W",
+        "WEST"
+      ],
+      "local_sha256": "1744158ada6632043d924b402bcc988d94e9e169e83d64699f70e1320117d73a",
+      "local_image_size_px": [
+        1000,
+        563
+      ],
+      "sha256": "1744158ada6632043d924b402bcc988d94e9e169e83d64699f70e1320117d73a"
+    },
+    {
+      "id": "LIB335_EXT_W26A",
+      "state": "photo_estimated",
+      "publisher": "Wikimedia Commons，瑞丽江的河水",
+      "url": "https://commons.wikimedia.org/wiki/File:中山大学南校园_-_图书馆_-_2026-05-12_01.jpg",
+      "capture_local": "2026-05-12T13:33:55+08:00",
+      "camera_wgs84_lon_lat": [
+        113.293717,
+        23.100247
+      ],
+      "heading_deg": 97.423080468246,
+      "license": "CC-BY-SA-4.0",
+      "locator": "西远，红色铺砖轴线至前厅，两段可数整阶",
+      "finding": "下跑 15 级、上跑 16 级，短台和两侧外展石沿。图像范围两边见植坡与灯。",
+      "local_review_only": "私有取证/commons-2026-01-1280-local.jpg",
+      "related": [
+        "W",
+        "WEST"
+      ],
+      "local_sha256": "73937e59571aa156d074b9db49a14a58808b4e71cf72df7b01e7cf30a61946be",
+      "local_image_size_px": [
+        1280,
+        960
+      ]
+    },
+    {
+      "id": "LIB335_EXT_W26B",
+      "state": "photo_estimated",
+      "publisher": "Wikimedia Commons，瑞丽江的河水",
+      "url": "https://commons.wikimedia.org/wiki/File:中山大学南校园_-_图书馆_-_2026-05-12_02.jpg",
+      "capture_local": "2026-05-12T13:34:14+08:00",
+      "camera_wgs84_lon_lat": [
+        113.293861,
+        23.100211
+      ],
+      "heading_deg": 97.897377938517,
+      "license": "CC-BY-SA-4.0",
+      "locator": "5712×4284 西近原图，柱头、蓝牌、阶和两排柱，近景复核上跑 16 级",
+      "finding": "近图可定门面三格上亮与独立侧片，中央净通口约为前砖柱中心距 0.26，前廊为不同层次的柱、玻璃和顶板。",
+      "local_review_only": "私有取证/commons-2026-02-local.jpg",
+      "related": [
+        "W",
+        "WEST"
+      ],
+      "local_sha256": "9cce69b76f574207385d2025a7010aeaf6cc4b60b3fbb07c1a9ec1da90f2dd25",
+      "local_image_size_px": [
+        5712,
+        4284
+      ],
+      "sha256": "9cce69b76f574207385d2025a7010aeaf6cc4b60b3fbb07c1a9ec1da90f2dd25"
+    },
+    {
+      "id": "LIB335_EXT_E21",
+      "state": "photo_estimated",
+      "publisher": "Wikimedia Commons，沈澄心",
+      "url": "https://commons.wikimedia.org/wiki/File:SYSU_Guangzhou_South_Campus_202109-202110_046.jpg",
+      "capture_local": "2021-09-26T09:16:50+08:00",
+      "camera_wgs84_lon_lat": [
+        113.29496,
+        23.100458
+      ],
+      "license": "CC0-1.0",
+      "locator": "3904×2928 东门，径向砖券与玻璃门，图左侧坡",
+      "finding": "全宽砖墩外拱、帘墙八跨和下部两相邻通行段。四级短阶和左坡汇入同一台面。GPS 仅作东侧区域定位，原图可见相机在室外。",
+      "local_review_only": "私有取证/commons-2021-046-local.jpg",
+      "related": [
+        "E",
+        "EAST"
+      ],
+      "local_sha256": "d95447b565276fa3396a647899beeb8fe3880b0f30e47e986bd47b0b4c73b83d",
+      "local_image_size_px": [
+        3904,
+        2928
+      ],
+      "sha256": "d95447b565276fa3396a647899beeb8fe3880b0f30e47e986bd47b0b4c73b83d"
+    },
+    {
+      "id": "LIB335_EXT_C21A",
+      "state": "photo_estimated",
+      "publisher": "Wikimedia Commons，沈澄心",
+      "url": "https://commons.wikimedia.org/wiki/File:SYSU_Guangzhou_South_Campus_202109-202110_047.jpg",
+      "capture_local": "2021-09-26T09:18:43+08:00",
+      "camera_wgs84_lon_lat": [
+        113.294979,
+        23.100568
+      ],
+      "license": "CC0-1.0",
+      "locator": "砖柱透空花架，铺地，高玻璃拱扇候选和侧拱窗",
+      "finding": "可辨灰主梁、砖柱与漆色格杆的联接。距 046 东门照片近两分钟，需以构图及屋面关系判断具体院中机位。",
+      "local_review_only": "私有取证/geo_047.jpg",
+      "related": [
+        "COURT"
+      ],
+      "local_sha256": "40cc640d873af8a6bcbf358aced6663dace6f5b854fbb44943d13589699cb83f",
+      "local_image_size_px": [
+        960,
+        720
+      ]
+    },
+    {
+      "id": "LIB335_EXT_C21B",
+      "state": "photo_estimated",
+      "publisher": "Wikimedia Commons，沈澄心",
+      "url": "https://commons.wikimedia.org/wiki/File:SYSU_Guangzhou_South_Campus_202109-202110_048.jpg",
+      "capture_local": "2021-09-26T09:18:58+08:00",
+      "camera_wgs84_lon_lat": [
+        113.294979,
+        23.100568
+      ],
+      "license": "CC0-1.0",
+      "locator": "透空庭院，园内外墙、柱窗、玻璃砖、檐底、墙脚",
+      "finding": "三面可读重复砖列、浅色线脚、层窗和部分玻璃砖。树木及遮挡限制背面开间数。",
+      "local_review_only": "私有取证/geo_048.jpg",
+      "related": [
+        "COURT"
+      ],
+      "local_sha256": "045acdce66ecbdf3bbf71d30b0bd5ef89f0b998ac58f8f6578c1749187baf6d1",
+      "local_image_size_px": [
+        1280,
+        960
+      ]
+    },
+    {
+      "id": "LIB335_EXT_T21",
+      "state": "photo_estimated",
+      "publisher": "Wikimedia Commons，沈澄心",
+      "url": "https://commons.wikimedia.org/wiki/File:SYSU_Guangzhou_South_Campus_202109-202110_040.jpg",
+      "corroboration_urls": [
+        "https://commons.wikimedia.org/wiki/File:SYSU_Guangzhou_South_Campus_202109-202110_041.jpg"
+      ],
+      "camera_wgs84_lon_lat": [
+        113.294862,
+        23.100572
+      ],
+      "license": "CC0-1.0",
+      "locator": "040 铺砖露台、女儿墙、服务砖墙及外梯。041 波形瓦近图。",
+      "finding": "支持实厚女儿墙、独立平屋压边、设备砖墙和坡瓦细节，用航片判断相对高差。",
+      "local_review_only": "私有取证/commons-2021-040.jpg",
+      "related": [
+        "ROOF"
+      ],
+      "local_sha256": "dc6d97ab35d8fdb4897248d0246cf3324c32827aa07e4a08546660715444a243",
+      "local_image_size_px": [
+        960,
+        720
+      ]
+    },
+    {
+      "id": "LIB335_EXT_AIR21",
+      "state": "photo_estimated",
+      "publisher": "666花下客666，哔哩哔哩",
+      "url": "https://www.bilibili.com/video/BV1Y3411i7wY/",
+      "published": "2021-08-28",
+      "locator": "04:36 近俯定向，04:48–05:04 斜看西侧和整馆，05:10–05:16 近俯西北外凹地，05:18–05:26 补看西向屋面",
+      "observation_seconds": [
+        276,
+        288,
+        292,
+        296,
+        300,
+        304,
+        310,
+        314,
+        316,
+        318,
+        321,
+        324
+      ],
+      "finding": "见馆西凹口、北端错檐、南绿庭、几处屋面高度差、砖圆塔及浅铺面。高位片显示西北凹地的硬面、林下小径、贴翼矩形草带，以及东侧停车硬地。以336数学楼、池和草坪交叉定向。",
+      "local_review_only": "私有取证/candidate-air-21-overview.jpg",
+      "related": [
+        "WEST",
+        "NORTH",
+        "SOUTH",
+        "ROOF",
+        "X02",
+        "X03"
+      ],
+      "local_sha256": "16649a848de9314cbe9ab4485abf263b60c401a0ed90ce2292038ee9c0ca466e",
+      "local_image_size_px": [
+        1320,
+        1266
+      ]
+    },
+    {
+      "id": "LIB335_EXT_AIR24",
+      "state": "photo_estimated",
+      "publisher": "飞翔xmfly，哔哩哔哩",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/",
+      "published": "2024-10-23",
+      "locator": "03:49 地标过渡，03:53–03:59 南围檐与天窗，03:59–04:03 东向设备台与塔，04:13–04:18 东北与北端错檐",
+      "observation_seconds": [
+        229,
+        233,
+        237,
+        239,
+        241,
+        243,
+        253,
+        255,
+        257,
+        259
+      ],
+      "finding": "南主瓦坡与低外檐、庭院敞开、塔独立多坡瓦盖、深浅平台、北侧复叠坡面和约9–10分格。树冠限制墙脚与侧门。",
+      "local_review_only": "私有取证/air-2024-overview.jpg",
+      "related": [
+        "EAST",
+        "SOUTH",
+        "NORTH",
+        "ROOF",
+        "COURT",
+        "X01",
+        "X04"
+      ],
+      "local_sha256": "8e4d84ec20996893e54c21e063820812a65a304d27e95d08730f9fc5cf9fce49",
+      "local_image_size_px": [
+        1320,
+        1055
+      ]
+    },
+    {
+      "id": "LIB335_EXT_ORTHO",
+      "state": "photo_estimated",
+      "publisher": "Esri World Imagery",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "asset_url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227551/427141",
+      "locator": "L19 路廓拼图，瓦片列 427140–427142 行 227550–227552",
+      "finding": "按经纬网重投影，现有影像支持冻结墙线族、邻接和院区、屋面边界的一致性。原始摄取日期与遮挡区域暂无补充可靠信息。",
+      "local_review_only": "私有取证/02_正射与门位.jpg",
+      "related": [
+        "W",
+        "E",
+        "NORTH",
+        "SOUTH",
+        "ROOF"
+      ],
+      "local_sha256": "b812e4ece2592bfd92dd25f74e4712ddc9f4578fe9eb6618f86c82947abbe459",
+      "local_image_size_px": [
+        1095,
+        1049
+      ],
+      "sha256": "2b0609a1d54aa815a20e5203010a587d9c59d32f318caef46e4b87674348c865"
+    },
+    {
+      "id": "LIB335_EXT_WALK21",
+      "state": "photo_estimated",
+      "publisher": "YouTube，Hunting Archer",
+      "url": "https://www.youtube.com/watch?v=8oMk3G7-4xo",
+      "published": "2021-09-04",
+      "locator": "00:12:40–00:29:00 校园校道，00:39:40–00:47:00 草坪及铜像和亭坊附近",
+      "finding": "读取 10 秒原播放器分镜；作为校道、铜像与草坪位置的辅助。可访问画面欠清晰，335 门洞未用此源判定。",
+      "local_review_only": "私有取证/walk-overview-2160.jpg",
+      "related": [
+        "WEST_SITE_CONTEXT"
+      ],
+      "local_sha256": "375377806fe2c33db6f7ad64327437f68edba139493d81fb766773a218b21599",
+      "local_image_size_px": [
+        1080,
+        762
+      ]
+    }
+  ],
+  "photo_observations": {
+    "western_risers": {
+      "state": "photo_estimated",
+      "upper": 16,
+      "lower": 15,
+      "base_source_ids": [
+        "LIB335_EXT_W22",
+        "LIB335_EXT_W26A",
+        "LIB335_EXT_W26B"
+      ]
+    },
+    "eastern_risers": {
+      "state": "photo_estimated",
+      "total": 4,
+      "ramp_local_side": "south",
+      "base_source_ids": [
+        "LIB335_EXT_E21"
+      ]
+    },
+    "emergency_exits": {
+      "guide_symbol_state": "documented",
+      "position_state": "photo_estimated",
+      "current_access": null,
+      "physical_door_details": null,
+      "base_source_ids": [
+        "LIB335_EXT_P1_2020"
+      ]
+    },
+    "threshold_elevation": {
+      "state": "inferred",
+      "measured_egm2008_z_m": null,
+      "ground_profile_file": "冻结地形门轴剖样.json"
+    }
+  },
+  "distribution": "工作站内图版和副本留私有取证。公开交付用可核来源、可读日期与时间、文字依据以及指纹。"
+}

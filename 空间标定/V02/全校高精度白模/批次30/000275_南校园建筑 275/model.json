@@ -1,0 +1,7700 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000275",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000275",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000275-R001",
+  "proposal_geometry_revision": "B30-275-R01",
+  "name": "园东路对街商业（工程部件 000275）",
+  "possible_campus_number": {
+    "label": "园东区142栋",
+    "state": "inferred",
+    "status": "pending_confirmation"
+  },
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "scene": "园东路对街商业 · 000275",
+  "collection": "Campus_Model",
+  "scene_library": {
+    "file": "scene.blend",
+    "exterior": "R172_Out_000275",
+    "interior": "R172_In_000275"
+  },
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 13.72,
+      "state": "inferred",
+      "per_unit_floor_z_m": {
+        "L1-01": 14.04,
+        "L1-02": 13.98,
+        "L1-03": 13.89,
+        "L1-04": 13.8,
+        "L1-05": 13.65,
+        "L1-06": 13.62,
+        "L1-07": 13.7,
+        "L1-08": 13.84,
+        "L1-09": 14.04,
+        "L1-10": 14.24
+      }
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 17.25,
+      "state": "inferred"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L1-01",
+      "level": "L1",
+      "name": "水果店",
+      "use": "produce",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-01.produce",
+        "L1-01.scale_and_till",
+        "L1-01.ceiling_lights"
+      ],
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-01.door",
+      "floor_placement_m": 14.04
+    },
+    {
+      "id": "L1-02",
+      "level": "L1",
+      "name": "眼镜店",
+      "use": "optical",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-02.eyewear_display",
+        "L1-02.optometry",
+        "L1-02.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-02.door",
+      "floor_placement_m": 13.98
+    },
+    {
+      "id": "L1-03",
+      "level": "L1",
+      "name": "文具店",
+      "use": "stationery",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-03.stationery_racks",
+        "L1-03.register",
+        "L1-03.ceiling_lights"
+      ],
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-03.door",
+      "floor_placement_m": 13.89
+    },
+    {
+      "id": "L1-04",
+      "level": "L1",
+      "name": "电子维修候选铺",
+      "use": "repair",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-04.diagnostic_bench",
+        "L1-04.parts_shelves",
+        "L1-04.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-04.door",
+      "floor_placement_m": 13.8
+    },
+    {
+      "id": "L1-05",
+      "level": "L1",
+      "name": "照相馆",
+      "use": "photo",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-05.camera_studio",
+        "L1-05.photo_counter",
+        "L1-05.ceiling_lights"
+      ],
+      "source_ids": [
+        "GUIDE-2023",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-05.door",
+      "floor_placement_m": 13.65
+    },
+    {
+      "id": "L1-06",
+      "level": "L1",
+      "name": "校园生活服务候选铺",
+      "use": "supplies",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-06.supplies_shelves",
+        "L1-06.service_counter",
+        "L1-06.ceiling_lights"
+      ],
+      "source_ids": [
+        "GUIDE-2015",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-06.door",
+      "floor_placement_m": 13.62
+    },
+    {
+      "id": "L1-07",
+      "level": "L1",
+      "name": "校园礼品候选铺",
+      "use": "gifts",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-07.gifts_display",
+        "L1-07.gift_island",
+        "L1-07.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2019",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-07.door",
+      "floor_placement_m": 13.7
+    },
+    {
+      "id": "L1-08",
+      "level": "L1",
+      "name": "瑞幸咖啡候选铺",
+      "use": "coffee",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-08.bar_equipment",
+        "L1-08.coffee_wait",
+        "L1-08.ceiling_lights"
+      ],
+      "source_ids": [
+        "GUIDE-2024",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-08.door",
+      "floor_placement_m": 13.84
+    },
+    {
+      "id": "L1-09",
+      "level": "L1",
+      "name": "烘焙售卖间",
+      "use": "bakery",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-09.bread_display",
+        "L1-09.bakery_checkout",
+        "L1-09.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-09.door",
+      "floor_placement_m": 14.04
+    },
+    {
+      "id": "L1-10",
+      "level": "L1",
+      "name": "烘焙后场",
+      "use": "bakery_prep",
+      "state": "inferred",
+      "fixture_ids": [
+        "L1-10.oven_and_worktops",
+        "L1-10.cooling_trays",
+        "L1-10.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L1-10.door",
+      "floor_placement_m": 14.24
+    },
+    {
+      "id": "L2-01",
+      "level": "L2",
+      "name": "快剪接待间",
+      "use": "salon_reception",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-01.waiting",
+        "L2-01.salon_register",
+        "L2-01.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L2-01.door",
+      "floor_placement_m": 17.25
+    },
+    {
+      "id": "L2-02",
+      "level": "L2",
+      "name": "快剪理发区",
+      "use": "salon",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-02.salon_station_1",
+        "L2-02.salon_station_2",
+        "L2-02.salon_station_3",
+        "L2-02.salon_station_4",
+        "L2-02.wash_stations",
+        "L2-02.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L2-02.door",
+      "floor_placement_m": 17.25
+    },
+    {
+      "id": "L2-03",
+      "level": "L2",
+      "name": "缝补间",
+      "use": "tailor",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-03.sewing_machine",
+        "L2-03.cloth_stock",
+        "L2-03.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L2-03.door",
+      "floor_placement_m": 17.25
+    },
+    {
+      "id": "L2-04",
+      "level": "L2",
+      "name": "店务接待候选间",
+      "use": "office_reception",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-04.reception_desk",
+        "L2-04.reception_seats",
+        "L2-04.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L2-04.door",
+      "floor_placement_m": 17.25
+    },
+    {
+      "id": "L2-05",
+      "level": "L2",
+      "name": "店务办公候选间",
+      "use": "office",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-05.office_workstations",
+        "L2-05.office_files",
+        "L2-05.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L2-05.door",
+      "floor_placement_m": 17.25
+    },
+    {
+      "id": "L2-06",
+      "level": "L2",
+      "name": "工作与资料候选间",
+      "use": "records",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-06.archive_racks",
+        "L2-06.archive_desk",
+        "L2-06.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L2-06.door",
+      "floor_placement_m": 17.25
+    },
+    {
+      "id": "L2-07",
+      "level": "L2",
+      "name": "会商候选间",
+      "use": "meeting",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-07.meeting_table",
+        "L2-07.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L2-07.door",
+      "floor_placement_m": 17.25
+    },
+    {
+      "id": "L2-08",
+      "level": "L2",
+      "name": "店务备品候选间",
+      "use": "staff",
+      "state": "inferred",
+      "fixture_ids": [
+        "L2-08.stock_rack",
+        "L2-08.staff_table",
+        "L2-08.ceiling_lights"
+      ],
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ],
+      "door_component_id": "L2-08.door",
+      "floor_placement_m": 17.25
+    },
+    {
+      "id": "L1-STAIR",
+      "level": "L1",
+      "name": "沿街双跑楼梯下口",
+      "use": "stairwell",
+      "state": "inferred",
+      "fixture_ids": [],
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "id": "L2-GALLERY",
+      "level": "L2",
+      "name": "沿街二层外廊",
+      "use": "circulation",
+      "state": "photo_estimated",
+      "fixture_ids": [],
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "street_to_L1-01",
+      "level": "L1",
+      "points": [
+        [
+          570.4806278566101,
+          230.90715411675234,
+          13.961325598289992
+        ],
+        [
+          570.889341091577,
+          230.96034581876435,
+          13.987123110867
+        ],
+        [
+          571.3082086926299,
+          231.0148590537456,
+          14.013561555433501
+        ],
+        [
+          571.7029596742283,
+          231.0662336479249,
+          14.03847778652496
+        ],
+        [
+          571.8540058697596,
+          231.08589145084238,
+          14.04
+        ],
+        [
+          572.9497651007339,
+          231.22849828004286,
+          14.04
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L1-02",
+      "level": "L1",
+      "points": [
+        [
+          570.9507896152289,
+          227.2875617735827,
+          13.890668433194554
+        ],
+        [
+          571.3435374894549,
+          227.33867567473487,
+          13.919960454081878
+        ],
+        [
+          571.7460430748417,
+          227.39105948647466,
+          13.949980227040939
+        ],
+        [
+          572.1253740962215,
+          227.44042726056884,
+          13.97827158882963
+        ],
+        [
+          572.2754782363053,
+          227.45996246033,
+          13.98
+        ],
+        [
+          573.4208193329346,
+          227.60902208723184,
+          13.98
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L1-03",
+      "level": "L1",
+      "points": [
+        [
+          571.4673980233415,
+          223.33618907181594,
+          13.80477240345328
+        ],
+        [
+          571.9016558354938,
+          223.39270525520368,
+          13.832718723298537
+        ],
+        [
+          572.3467026616125,
+          223.45062556737128,
+          13.861359361649269
+        ],
+        [
+          572.7661255795609,
+          223.50521107368678,
+          13.888350993549503
+        ],
+        [
+          572.918679063808,
+          223.5250650416544,
+          13.89
+        ],
+        [
+          573.9351073097345,
+          223.65734739453265,
+          13.89
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L1-04",
+      "level": "L1",
+      "points": [
+        [
+          572.0618104872597,
+          218.76467136821478,
+          13.705820510851952
+        ],
+        [
+          572.4864890829674,
+          218.81994087108663,
+          13.736702176336342
+        ],
+        [
+          572.9217186996865,
+          218.87658352930933,
+          13.76835108816817
+        ],
+        [
+          573.3318896415036,
+          218.92996494357376,
+          13.798177789924836
+        ],
+        [
+          573.4838778924823,
+          218.94974534964757,
+          13.8
+        ],
+        [
+          574.5300552578017,
+          219.08589938114667,
+          13.8
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L1-05",
+      "level": "L1",
+      "points": [
+        [
+          573.0519033545065,
+          211.18909658778875,
+          13.584270559473493
+        ],
+        [
+          573.5500226096224,
+          211.2539239746159,
+          13.6058233902775
+        ],
+        [
+          574.0605174984057,
+          211.3203619797493,
+          13.62791169513875
+        ],
+        [
+          574.5416202572288,
+          211.3829747664053,
+          13.64872824911405
+        ],
+        [
+          574.6979419632656,
+          211.40331914699823,
+          13.65
+        ],
+        [
+          575.5160427465723,
+          211.50979030907098,
+          13.65
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L1-06",
+      "level": "L1",
+      "points": [
+        [
+          573.6066513534955,
+          206.88469374678775,
+          13.549624782870861
+        ],
+        [
+          574.008978444166,
+          206.93705432845582,
+          13.572700974230923
+        ],
+        [
+          574.4213012389527,
+          206.99071579414047,
+          13.596350487115462
+        ],
+        [
+          574.8098842364635,
+          207.04128766028572,
+          13.618638361379375
+        ],
+        [
+          574.9605536098157,
+          207.06089642194067,
+          13.62
+        ],
+        [
+          576.0761455870521,
+          207.2060843702217,
+          13.62
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L1-07",
+      "level": "L1",
+      "points": [
+        [
+          574.102253819531,
+          203.0919365549734,
+          13.615256069031105
+        ],
+        [
+          574.5397047038315,
+          203.14886829853313,
+          13.643043793849824
+        ],
+        [
+          574.9880239330835,
+          203.20721449534898,
+          13.671521896924911
+        ],
+        [
+          575.4105308430755,
+          203.26220136568153,
+          13.69836035164113
+        ],
+        [
+          575.5632727384121,
+          203.2820798542804,
+          13.7
+        ],
+        [
+          576.5697846112076,
+          203.41307164761838,
+          13.7
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L1-08",
+      "level": "L1",
+      "points": [
+        [
+          574.7605900772186,
+          198.0194793977552,
+          13.730146017165135
+        ],
+        [
+          575.1661102400371,
+          198.07225553959523,
+          13.766167384245406
+        ],
+        [
+          575.581705437957,
+          198.1263428899282,
+          13.803083692122703
+        ],
+        [
+          575.9733724275117,
+          198.17731612009047,
+          13.837874515607066
+        ],
+        [
+          576.1242302119533,
+          198.19694940237667,
+          13.84
+        ],
+        [
+          577.2299058160587,
+          198.34084679111743,
+          13.84
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L1-09",
+      "level": "L1",
+      "points": [
+        [
+          575.2606671758051,
+          194.07099740617042,
+          13.888321054277748
+        ],
+        [
+          575.4235138553622,
+          194.09219097494082,
+          13.900879054277748
+        ],
+        [
+          575.5904064151568,
+          194.11391109200366,
+          13.913749054277748
+        ],
+        [
+          575.7476900093874,
+          194.134380656872,
+          13.92587805427775
+        ],
+        [
+          575.7724710258418,
+          194.13760576516313,
+          14.04
+        ],
+        [
+          576.0438821584369,
+          194.1729283797805,
+          14.04
+        ],
+        [
+          576.3220364247612,
+          194.20912857488523,
+          14.04
+        ],
+        [
+          576.5841757484789,
+          194.24324451633242,
+          14.04
+        ],
+        [
+          576.727120267162,
+          194.2618479321055,
+          14.04
+        ],
+        [
+          577.7435485130885,
+          194.39413028498376,
+          14.04
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L1-10",
+      "level": "L1",
+      "points": [
+        [
+          576.0345081954672,
+          188.25189641883463,
+          14.12965771498059
+        ],
+        [
+          576.4879244405086,
+          188.3109059632542,
+          14.16583919744113
+        ],
+        [
+          576.9526056854268,
+          188.37138158331155,
+          14.202919598720566
+        ],
+        [
+          577.3905325556375,
+          188.4283752737292,
+          14.237865067805124
+        ],
+        [
+          577.5442165064215,
+          188.4483763654844,
+          14.24
+        ],
+        [
+          578.501146513562,
+          188.572915361121,
+          14.24
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "street_to_L2_gallery",
+      "level": "L2",
+      "points": [
+        [
+          572.4368149500316,
+          215.9696944097228,
+          13.644929273583193
+        ],
+        [
+          573.0594640189264,
+          216.05072864325672,
+          13.669545132958152
+        ],
+        [
+          573.6975826299056,
+          216.13377614967345,
+          13.694772566479077
+        ],
+        [
+          574.2989610784344,
+          216.21204213299347,
+          13.71854751140334
+        ],
+        [
+          574.3158684946228,
+          216.21424253700965,
+          13.72
+        ],
+        [
+          574.4853988096702,
+          216.2363059429102,
+          13.8965
+        ],
+        [
+          574.7789234543475,
+          216.27450650530238,
+          14.073
+        ],
+        [
+          575.0724480990247,
+          216.31270706769453,
+          14.249500000000001
+        ],
+        [
+          575.365972743702,
+          216.3509076300867,
+          14.426
+        ],
+        [
+          575.6594973883792,
+          216.38910819247886,
+          14.6025
+        ],
+        [
+          575.9530220330565,
+          216.42730875487104,
+          14.779
+        ],
+        [
+          576.2465466777338,
+          216.4655093172632,
+          14.9555
+        ],
+        [
+          576.5400713224111,
+          216.50370987965536,
+          15.132
+        ],
+        [
+          576.8335959670884,
+          216.54191044204754,
+          15.308499999999999
+        ],
+        [
+          577.1271206117657,
+          216.5801110044397,
+          15.485
+        ],
+        [
+          577.9403028739993,
+          216.68594204898048,
+          15.485
+        ],
+        [
+          578.2145467763078,
+          214.5787127586453,
+          15.485
+        ],
+        [
+          577.4187578325459,
+          214.47514535553816,
+          15.6615
+        ],
+        [
+          577.1708485042711,
+          214.44288136703128,
+          15.838
+        ],
+        [
+          576.9229391759965,
+          214.41061737852436,
+          16.014499999999998
+        ],
+        [
+          576.6750298477217,
+          214.37835339001748,
+          16.191
+        ],
+        [
+          576.427120519447,
+          214.3460894015106,
+          16.3675
+        ],
+        [
+          576.1792111911723,
+          214.31382541300368,
+          16.544
+        ],
+        [
+          575.9313018628975,
+          214.2815614244968,
+          16.7205
+        ],
+        [
+          575.6833925346228,
+          214.2492974359899,
+          16.897
+        ],
+        [
+          575.4354832063481,
+          214.217033447483,
+          17.0735
+        ],
+        [
+          575.1875738780734,
+          214.18476945897612,
+          17.25
+        ],
+        [
+          574.8528962849025,
+          214.1412130744918,
+          17.25
+        ],
+        [
+          574.2995626641933,
+          214.0691998521444,
+          17.25
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "gallery_to_L2-01",
+      "level": "L2",
+      "points": [
+        [
+          574.2995626641933,
+          214.0691998521444,
+          17.25
+        ],
+        [
+          572.0694757785967,
+          231.2046926224936,
+          17.25
+        ],
+        [
+          573.0323556096157,
+          231.3300059538544,
+          17.25
+        ],
+        [
+          573.6293212721013,
+          231.407697638179,
+          17.25
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "gallery_to_L2-02",
+      "level": "L2",
+      "points": [
+        [
+          574.2995626641933,
+          214.0691998521444,
+          17.25
+        ],
+        [
+          572.7896080020706,
+          225.67135641540168,
+          17.25
+        ],
+        [
+          573.8219024450066,
+          225.8057036635444,
+          17.25
+        ],
+        [
+          574.4188681074921,
+          225.883395347869,
+          17.25
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "gallery_to_L2-03",
+      "level": "L2",
+      "points": [
+        [
+          574.2995626641933,
+          214.0691998521444,
+          17.25
+        ],
+        [
+          573.5774946014091,
+          219.6174106189328,
+          17.25
+        ],
+        [
+          574.5106253130351,
+          219.73885227167276,
+          17.25
+        ],
+        [
+          575.1075909755207,
+          219.81654395599736,
+          17.25
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "gallery_to_L2-04",
+      "level": "L2",
+      "points": [
+        [
+          574.2995626641933,
+          214.0691998521444,
+          17.25
+        ],
+        [
+          574.8254656768557,
+          210.02827780126634,
+          17.25
+        ],
+        [
+          575.8180946272677,
+          210.15746281124794,
+          17.25
+        ],
+        [
+          576.4150602897532,
+          210.23515449557254,
+          17.25
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "gallery_to_L2-05",
+      "level": "L2",
+      "points": [
+        [
+          574.2995626641933,
+          214.0691998521444,
+          17.25
+        ],
+        [
+          575.401700511589,
+          205.60061719827968,
+          17.25
+        ],
+        [
+          576.344747596346,
+          205.7233494105599,
+          17.25
+        ],
+        [
+          576.9417132588316,
+          205.8010410948845,
+          17.25
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "gallery_to_L2-06",
+      "level": "L2",
+      "points": [
+        [
+          574.2995626641933,
+          214.0691998521444,
+          17.25
+        ],
+        [
+          576.2670206833438,
+          198.9516890139515,
+          17.25
+        ],
+        [
+          577.3191478725417,
+          199.08861738117477,
+          17.25
+        ],
+        [
+          577.9161135350273,
+          199.16630906549938,
+          17.25
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "gallery_to_L2-07",
+      "level": "L2",
+      "points": [
+        [
+          574.2995626641933,
+          214.0691998521444,
+          17.25
+        ],
+        [
+          576.8671308695722,
+          194.34057550804155,
+          17.25
+        ],
+        [
+          577.7308469692813,
+          194.45298324399957,
+          17.25
+        ],
+        [
+          578.3278126317668,
+          194.53067492832417,
+          17.25
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    },
+    {
+      "id": "gallery_to_L2-08",
+      "level": "L2",
+      "points": [
+        [
+          574.2995626641933,
+          214.0691998521444,
+          17.25
+        ],
+        [
+          577.6144043937235,
+          188.59869156922667,
+          17.25
+        ],
+        [
+          578.5078696128255,
+          188.71497098380553,
+          17.25
+        ],
+        [
+          579.1048352753111,
+          188.79266266813013,
+          17.25
+        ]
+      ],
+      "clearance_m": 0.2,
+      "state": "inferred"
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "L1-01.floor",
+      "vertex_index": 6,
+      "expected_xyz": [
+        578.0517099300392,
+        230.28101109874498,
+        14.04
+      ]
+    },
+    {
+      "component_id": "L1-10.floor",
+      "vertex_index": 6,
+      "expected_xyz": [
+        583.6166817683719,
+        187.5210023659756,
+        14.24
+      ]
+    },
+    {
+      "component_id": "L2.gallery.floor",
+      "vertex_index": 4,
+      "expected_xyz": [
+        570.7260804304735,
+        233.64674154473923,
+        17.25
+      ]
+    },
+    {
+      "component_id": "Roof.slab",
+      "vertex_index": 5,
+      "expected_xyz": [
+        570.2572588476241,
+        233.7622028952191,
+        20.441
+      ]
+    },
+    {
+      "component_id": "Stair.lower.body",
+      "vertex_index": 4,
+      "expected_xyz": [
+        576.8832121965401,
+        217.2845239561819,
+        15.308499999999999
+      ]
+    },
+    {
+      "component_id": "Stair.upper.body",
+      "vertex_index": 4,
+      "expected_xyz": [
+        576.9545168072063,
+        215.1559254377906,
+        15.838
+      ]
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "front_L1-01",
+      "xyz": [
+        570.4806278566101,
+        230.90715411675234,
+        13.961325598289992
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-02",
+      "xyz": [
+        570.9507896152289,
+        227.2875617735827,
+        13.890668433194554
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-03",
+      "xyz": [
+        571.4673980233415,
+        223.33618907181594,
+        13.80477240345328
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-04",
+      "xyz": [
+        572.0618104872597,
+        218.76467136821478,
+        13.705820510851952
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-STAIR",
+      "xyz": [
+        572.4368149500316,
+        215.9696944097228,
+        13.644929273583193
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-05",
+      "xyz": [
+        573.0519033545065,
+        211.18909658778875,
+        13.584270559473493
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-06",
+      "xyz": [
+        573.6066513534955,
+        206.88469374678775,
+        13.549624782870861
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-07",
+      "xyz": [
+        574.102253819531,
+        203.0919365549734,
+        13.615256069031105
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-08",
+      "xyz": [
+        574.7605900772186,
+        198.0194793977552,
+        13.730146017165135
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-09",
+      "xyz": [
+        575.2606671758051,
+        194.07099740617042,
+        13.888321054277748
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "front_L1-10",
+      "xyz": [
+        576.0345081954672,
+        188.25189641883463,
+        14.12965771498059
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "east_drip_24",
+      "xyz": [
+        579.6515687215417,
+        219.07285193830816,
+        13.67516037686337
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "east_drip_49",
+      "xyz": [
+        581.7452192841959,
+        202.98570559808908,
+        13.583658007070998
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "north_return_4",
+      "xyz": [
+        573.3468117166553,
+        234.0785737990641,
+        13.97774912168046
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "north_return_8",
+      "xyz": [
+        575.741165083556,
+        234.3901852662434,
+        13.960759261830272
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "south_return_4",
+      "xyz": [
+        579.491244788572,
+        186.86611353048056,
+        14.138173474459286
+      ],
+      "state": "inferred"
+    },
+    {
+      "id": "south_return_8",
+      "xyz": [
+        581.8855981554726,
+        187.17772499765988,
+        14.078579190515214
+      ],
+      "state": "inferred"
+    }
+  ],
+  "roof": {
+    "design_high_point_m": 20.793,
+    "frozen_display_roof_z_m": 23.615009364695787,
+    "state": "inferred",
+    "main_sloping_top_center_m": 20.53
+  },
+  "geometry": {
+    "frozen_polygon": [
+      [
+        570.9244078930933,
+        233.67255273554474
+      ],
+      [
+        577.0456108932849,
+        186.63858718331903
+      ],
+      [
+        583.6835601179628,
+        187.4964874307625
+      ],
+      [
+        577.5418435991742,
+        234.53012940846384
+      ],
+      [
+        570.9244078930933,
+        233.67255273554474
+      ]
+    ],
+    "west_front_length_m": 47.43061291758214,
+    "nominal_wall_depth_m": 6.68,
+    "south_end_world_y_m": 186.63858718331903,
+    "south_extension_state": "pending_confirmation",
+    "dimension_state": "photo_estimated"
+  },
+  "stairs": [
+    {
+      "id": "Stair.lower.body",
+      "treads": 10,
+      "rise_m": 0.17649999999999988,
+      "run_m": 0.296,
+      "clear_between_rail_axes_m": 1.3480000000000008,
+      "state": "inferred"
+    },
+    {
+      "id": "Stair.upper.body",
+      "treads": 10,
+      "rise_m": 0.17650000000000005,
+      "run_m": 0.25,
+      "clear_between_rail_axes_m": 1.3579999999999988,
+      "state": "inferred"
+    }
+  ],
+  "site_display": {
+    "contact_handoff": "site_handoff.geojson",
+    "source_sampling": "site_grade.json",
+    "outward_world_xy": [
+      -0.9916373130989122,
+      -0.1290559540275837
+    ],
+    "public_tie_offset_m": -0.82,
+    "road_min_clear_m": 1.7398876953125,
+    "show_area_inside_building_existing_ground": "保留至楼板下。逐面净空按保存场地复验。"
+  },
+  "components": [
+    {
+      "component_id": "L1-01.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 52,
+      "mesh_faces": 50,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.001",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 52,
+      "mesh_faces": 50,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.002",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 52,
+      "mesh_faces": 50,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.003",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 48,
+      "mesh_faces": 46,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-STAIR.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.004",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 52,
+      "mesh_faces": 50,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.005",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 44,
+      "mesh_faces": 42,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.006",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 48,
+      "mesh_faces": 46,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.007",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 56,
+      "mesh_faces": 54,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.008",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 56,
+      "mesh_faces": 54,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.009",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 112,
+      "mesh_faces": 110,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.apron",
+      "collection": "R172_Out_000275",
+      "name": "铺前短接坡及门槛.010",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 56,
+      "mesh_faces": 54,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "SITE.east_drip",
+      "collection": "R172_Out_000275",
+      "name": "墙脚滴水窄带",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 296,
+      "mesh_faces": 294,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "SITE.north_return",
+      "collection": "R172_Out_000275",
+      "name": "墙脚滴水窄带.001",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 48,
+      "mesh_faces": 46,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "SITE.south_return",
+      "collection": "R172_Out_000275",
+      "name": "墙脚滴水窄带.002",
+      "role": "site",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 48,
+      "mesh_faces": 46,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.floor",
+      "collection": "R172_In_000275",
+      "name": "水果店一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.floor",
+      "collection": "R172_In_000275",
+      "name": "眼镜店一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.floor",
+      "collection": "R172_In_000275",
+      "name": "文具店一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.floor",
+      "collection": "R172_In_000275",
+      "name": "电子维修候选铺一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.floor",
+      "collection": "R172_In_000275",
+      "name": "照相馆一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.floor",
+      "collection": "R172_In_000275",
+      "name": "校园生活服务候选铺一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.floor",
+      "collection": "R172_In_000275",
+      "name": "校园礼品候选铺一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.floor",
+      "collection": "R172_In_000275",
+      "name": "瑞幸咖啡候选铺一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.floor",
+      "collection": "R172_In_000275",
+      "name": "烘焙售卖间一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.floor",
+      "collection": "R172_In_000275",
+      "name": "烘焙后场一层地面",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.gallery.floor",
+      "collection": "R172_Out_000275",
+      "name": "二层连续外廊楼板",
+      "role": "floor",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "L2.floor.north",
+      "collection": "R172_In_000275",
+      "name": "二层室内楼板 · north",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.floor.south",
+      "collection": "R172_In_000275",
+      "name": "二层室内楼板 · south",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.stair.back_beam",
+      "collection": "R172_Out_000275",
+      "name": "梯间后墙楼层圈梁",
+      "role": "beam",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 水果店",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 眼镜店",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 文具店",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 电子维修候选铺",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 照相馆",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 校园生活服务候选铺",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 校园礼品候选铺",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 瑞幸咖啡候选铺",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 烘焙售卖间",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "后墙条基 · 烘焙后场",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "STAIR.rear_footing",
+      "collection": "R172_Out_000275",
+      "name": "楼梯后墙条基",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "SITE.north.foundation",
+      "collection": "R172_Out_000275",
+      "name": "端墙条基",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "SITE.south.foundation",
+      "collection": "R172_Out_000275",
+      "name": "端墙条基.001",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.01.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.01",
+      "collection": "R172_In_000275",
+      "name": "铺间实体隔墙",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.02.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基.001",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.02",
+      "collection": "R172_In_000275",
+      "name": "铺间实体隔墙.001",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.03.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基.002",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.03",
+      "collection": "R172_In_000275",
+      "name": "铺间实体隔墙.002",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.04.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基.003",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.04",
+      "collection": "R172_In_000275",
+      "name": "铺间实体隔墙.003",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.05.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基.004",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.05",
+      "collection": "R172_In_000275",
+      "name": "铺间实体隔墙.004",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.06.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基.005",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.06",
+      "collection": "R172_In_000275",
+      "name": "铺间实体隔墙.005",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.07.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基.006",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.07",
+      "collection": "R172_In_000275",
+      "name": "铺间实体隔墙.006",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.08.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基.007",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.08",
+      "collection": "R172_In_000275",
+      "name": "铺间实体隔墙.007",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.09.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基.008",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.09",
+      "collection": "R172_In_000275",
+      "name": "铺间实体隔墙.008",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.partition.10.base",
+      "collection": "R172_In_000275",
+      "name": "铺间条基.009",
+      "role": "foundation",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.bakery.partition",
+      "collection": "R172_In_000275",
+      "name": "烘焙售卖与备料分隔墙",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.bakery.internal_steps",
+      "collection": "R172_In_000275",
+      "name": "烘焙备料间内部门槛",
+      "role": "stair",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.partition.01",
+      "collection": "R172_In_000275",
+      "name": "二层店务隔墙",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.partition.02",
+      "collection": "R172_In_000275",
+      "name": "二层店务隔墙.001",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.partition.03",
+      "collection": "R172_In_000275",
+      "name": "二层店务隔墙.002",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.partition.04",
+      "collection": "R172_In_000275",
+      "name": "二层店务隔墙.003",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.partition.05",
+      "collection": "R172_In_000275",
+      "name": "二层店务隔墙.004",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.partition.06",
+      "collection": "R172_In_000275",
+      "name": "二层店务隔墙.005",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.partition.07",
+      "collection": "R172_In_000275",
+      "name": "二层店务隔墙.006",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.partition.08",
+      "collection": "R172_In_000275",
+      "name": "二层店务隔墙.007",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "West.peer.01",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.01",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.01",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 152,
+      "mesh_faces": 114,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.02",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.001",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.02",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.001",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.02",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.001",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 152,
+      "mesh_faces": 114,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.03",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.002",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.03",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.002",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.03",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.002",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 120,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.04",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.003",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.04",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.003",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.04",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.003",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 120,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.05",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.004",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.05",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.004",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.05",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.004",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 168,
+      "mesh_faces": 126,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.06",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.005",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.06",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.005",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.06",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.005",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 176,
+      "mesh_faces": 132,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.07",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.006",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.07",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.006",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.07",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.006",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 176,
+      "mesh_faces": 132,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.08",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.007",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.08",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.007",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.08",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.007",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 176,
+      "mesh_faces": 132,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.09",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.008",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.09",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.008",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.09",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.008",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 168,
+      "mesh_faces": 126,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.10",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.009",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.10",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.009",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.10",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.009",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 120,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.11",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.010",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.11",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.010",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.11",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.010",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 152,
+      "mesh_faces": 114,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.12",
+      "collection": "R172_Out_000275",
+      "name": "沿街承重砖墩.011",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.base.12",
+      "collection": "R172_Out_000275",
+      "name": "砖墩座脚收边.011",
+      "role": "base",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.peer.cladding.12",
+      "collection": "R172_Out_000275",
+      "name": "浅色砖墩皮数.011",
+      "role": "cladding",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 136,
+      "mesh_faces": 102,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.L1.lintel",
+      "collection": "R172_Out_000275",
+      "name": "一层连续门头结构梁",
+      "role": "beam",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.gallery.soffit_edge",
+      "collection": "R172_Out_000275",
+      "name": "窗前外廊板底明线",
+      "role": "trim",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "L1-01.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.001",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.001",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.001",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.002",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.002",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.002",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.003",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.003",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.003",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.004",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.004",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.004",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.005",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.005",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.005",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.006",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.006",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.006",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.007",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.007",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.007",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.008",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.008",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.008",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.009",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.009",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.009",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.stair.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.010",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.stair.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.010",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.stair.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.010",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.011",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.011",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.011",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.012",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 56,
+      "mesh_faces": 42,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.012",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.012",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.013",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.013",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.013",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.014",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.014",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.014",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.015",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 56,
+      "mesh_faces": 42,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.015",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.015",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.016",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 56,
+      "mesh_faces": 42,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.016",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.016",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.017",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 56,
+      "mesh_faces": 42,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.017",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.017",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.018",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.018",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.018",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.stair.east.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · east.019",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.stair.east.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.019",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.stair.east.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.019",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.north.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · north",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.north.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.020",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.north.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.020",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.north.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · north.001",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.north.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.021",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.north.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.021",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.south.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · south",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.south.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.022",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1.south.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.022",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.south.wall",
+      "collection": "R172_Out_000275",
+      "name": "背墙及端墙 · south.001",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.south.frame",
+      "collection": "R172_Out_000275",
+      "name": "后窗实体窗台、框及防护条.023",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2.south.glazing",
+      "collection": "R172_Out_000275",
+      "name": "后窗玻璃.023",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 16,
+      "mesh_faces": 12,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.level_band",
+      "collection": "R172_Out_000275",
+      "name": "后墙外凸楼板线",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.seam.0",
+      "collection": "R172_Out_000275",
+      "name": "背立面竖缝转角压条",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.seam.1",
+      "collection": "R172_Out_000275",
+      "name": "背立面竖缝转角压条.001",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.seam.2",
+      "collection": "R172_Out_000275",
+      "name": "背立面竖缝转角压条.002",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.seam.3",
+      "collection": "R172_Out_000275",
+      "name": "背立面竖缝转角压条.003",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.seam.4",
+      "collection": "R172_Out_000275",
+      "name": "背立面竖缝转角压条.004",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.seam.5",
+      "collection": "R172_Out_000275",
+      "name": "背立面竖缝转角压条.005",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.seam.6",
+      "collection": "R172_Out_000275",
+      "name": "背立面竖缝转角压条.006",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 88,
+      "mesh_faces": 66,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 鲜果店",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 4624,
+      "mesh_faces": 4062,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 水果 · 鲜切",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 6208,
+      "mesh_faces": 5432,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.001",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.001",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 64,
+      "mesh_faces": 48,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.001",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.001",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.001",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 眼镜",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 4376,
+      "mesh_faces": 3841,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 验光 · 配镜",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8872,
+      "mesh_faces": 7743,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.002",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.002",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 88,
+      "mesh_faces": 66,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.002",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.002",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.002",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · M&G 晨光文具",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 7360,
+      "mesh_faces": 6436,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 文具 · 学习用品",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 6304,
+      "mesh_faces": 5512,
+      "source_ids": [
+        "GROUND-2023",
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.003",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.003",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 72,
+      "mesh_faces": 54,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.003",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.door",
+      "collection": "R172_Out_000275",
+      "name": "蓝牌铺卷门导轨与收卷门片",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.003",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 电子维修",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 6192,
+      "mesh_faces": 5414,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 配件 · 检测",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 7696,
+      "mesh_faces": 6686,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.004",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.004",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.004",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.003",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.004",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 照相馆",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 5328,
+      "mesh_faces": 4662,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 证件照 · 冲印",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 7392,
+      "mesh_faces": 6428,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.005",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2015",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.005",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 72,
+      "mesh_faces": 54,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2015",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.005",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2015",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.004",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2015",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.005",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2015",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 生活用品",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 4912,
+      "mesh_faces": 4294,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2015",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.006",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.006",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.006",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.005",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.006",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 校园礼品",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 5816,
+      "mesh_faces": 5069,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 纪念品 · 文创",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 7888,
+      "mesh_faces": 6858,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.007",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.007",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 88,
+      "mesh_faces": 66,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.007",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.006",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.007",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · luckin coffee",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 4808,
+      "mesh_faces": 4167,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 瑞幸咖啡",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 7600,
+      "mesh_faces": 6630,
+      "source_ids": [
+        "GROUND-2023",
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.008",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.008",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 88,
+      "mesh_faces": 66,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.008",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.007",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.008",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 面包 · 西点",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 4736,
+      "mesh_faces": 4148,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · BAKERY",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 1552,
+      "mesh_faces": 1350,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.009",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.009",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 72,
+      "mesh_faces": 54,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.009",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.008",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.009",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.010",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.010",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 96,
+      "mesh_faces": 72,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.010",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.009",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.010",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 理发",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 3000,
+      "mesh_faces": 2625,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 预约 · 等候",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8408,
+      "mesh_faces": 7313,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.011",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.011",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 112,
+      "mesh_faces": 84,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.011",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.010",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.011",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 快剪",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 4008,
+      "mesh_faces": 3491,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.subtitle",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 理发 · 洗护",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 6288,
+      "mesh_faces": 5478,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.012",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.012",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 104,
+      "mesh_faces": 78,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.012",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.011",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.012",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 缝补",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 4976,
+      "mesh_faces": 4334,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.013",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.013",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 112,
+      "mesh_faces": 84,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.013",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.012",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.013",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.letter",
+      "collection": "R172_Out_000275",
+      "name": "店招几何字 · 校园服务",
+      "role": "sign_letter",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 6656,
+      "mesh_faces": 5816,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.014",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.014",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 112,
+      "mesh_faces": 84,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.014",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.013",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.014",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.015",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.015",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 112,
+      "mesh_faces": 84,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.015",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 40,
+      "mesh_faces": 30,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.014",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.015",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.016",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.016",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 104,
+      "mesh_faces": 78,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.016",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.015",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.016",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.reveal",
+      "collection": "R172_Out_000275",
+      "name": "店面窗洞止口和过梁.017",
+      "role": "wall",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.front_frame",
+      "collection": "R172_Out_000275",
+      "name": "玻璃门窗框与分格.017",
+      "role": "window_frame",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 96,
+      "mesh_faces": 72,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.front_glass",
+      "collection": "R172_Out_000275",
+      "name": "实厚固定玻璃及亮窗.017",
+      "role": "glazing",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 32,
+      "mesh_faces": 24,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.door",
+      "collection": "R172_Out_000275",
+      "name": "开启的实体玻璃门扇.016",
+      "role": "door",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 144,
+      "mesh_faces": 94,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.fascia",
+      "collection": "R172_Out_000275",
+      "name": "店面招牌托盘与收边.017",
+      "role": "sign_board",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 18,
+      "source_ids": [
+        "GROUND-2023",
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "West.gallery.parapet",
+      "collection": "R172_Out_000275",
+      "name": "粉棕外廊低墙",
+      "role": "balustrade",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.gallery.parapet.cap",
+      "collection": "R172_Out_000275",
+      "name": "低墙浅色盖板",
+      "role": "trim",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.gallery.columns",
+      "collection": "R172_Out_000275",
+      "name": "上廊柱列及柱脚",
+      "role": "column",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 184,
+      "mesh_faces": 138,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.roof.soffit_joists",
+      "collection": "R172_Out_000275",
+      "name": "屋檐板底托梁",
+      "role": "beam",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 118,
+      "mesh_faces": 83,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.gallery.battens",
+      "collection": "R172_Out_000275",
+      "name": "腰带分仓浅色竖条",
+      "role": "trim",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 344,
+      "mesh_faces": 258,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.gallery.rail_frames",
+      "collection": "R172_Out_000275",
+      "name": "上廊栏板框和固定脚",
+      "role": "guardrail",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 1032,
+      "mesh_faces": 774,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.gallery.rail_panels",
+      "collection": "R172_Out_000275",
+      "name": "上廊深灰及青绿栏板",
+      "role": "guardrail",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 344,
+      "mesh_faces": 258,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "West.gallery.end.north",
+      "collection": "R172_Out_000275",
+      "name": "外廊端部返栏",
+      "role": "guardrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "West.gallery.endcap.north",
+      "collection": "R172_Out_000275",
+      "name": "返栏浅色收口",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "West.gallery.end.south",
+      "collection": "R172_Out_000275",
+      "name": "外廊端部返栏.001",
+      "role": "guardrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "West.gallery.endcap.south",
+      "collection": "R172_Out_000275",
+      "name": "返栏浅色收口.001",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Roof.slab",
+      "collection": "R172_Out_000275",
+      "name": "坡向两侧的建筑顶板",
+      "role": "roof",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 12,
+      "mesh_faces": 8,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Roof.parapets_and_flashing",
+      "collection": "R172_Out_000275",
+      "name": "滴水边、后女儿墙与山墙压顶",
+      "role": "roof_trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 66,
+      "mesh_faces": 49,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Roof.joints",
+      "collection": "R172_Out_000275",
+      "name": "屋面防水分仓搭接",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 96,
+      "mesh_faces": 60,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "West.eave_lights",
+      "collection": "R172_Out_000275",
+      "name": "沿廊灯座与灯罩",
+      "role": "equipment",
+      "state": "photo_estimated",
+      "room_id": null,
+      "mesh_vertices": 176,
+      "mesh_faces": 132,
+      "source_ids": [
+        "GROUND-2019",
+        "GROUND-2023"
+      ]
+    },
+    {
+      "component_id": "East.drain.pipe.0",
+      "collection": "R172_Out_000275",
+      "name": "背墙连续弯头落水管",
+      "role": "drainpipe",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 336,
+      "mesh_faces": 326,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.drain.bracket.0",
+      "collection": "R172_Out_000275",
+      "name": "落水管墙箍和支座",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 104,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.drain.pipe.1",
+      "collection": "R172_Out_000275",
+      "name": "背墙连续弯头落水管.001",
+      "role": "drainpipe",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 336,
+      "mesh_faces": 326,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.drain.bracket.1",
+      "collection": "R172_Out_000275",
+      "name": "落水管墙箍和支座.001",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 104,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.drain.pipe.2",
+      "collection": "R172_Out_000275",
+      "name": "背墙连续弯头落水管.002",
+      "role": "drainpipe",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 336,
+      "mesh_faces": 326,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.drain.bracket.2",
+      "collection": "R172_Out_000275",
+      "name": "落水管墙箍和支座.002",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 104,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.drain.pipe.3",
+      "collection": "R172_Out_000275",
+      "name": "背墙连续弯头落水管.003",
+      "role": "drainpipe",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 336,
+      "mesh_faces": 326,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.drain.bracket.3",
+      "collection": "R172_Out_000275",
+      "name": "落水管墙箍和支座.003",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 104,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.hvac.0",
+      "collection": "R172_Out_000275",
+      "name": "空调外机、护网和三角钢托架",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 116,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.hvac.1",
+      "collection": "R172_Out_000275",
+      "name": "空调外机、护网和三角钢托架.001",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 116,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.hvac.2",
+      "collection": "R172_Out_000275",
+      "name": "空调外机、护网和三角钢托架.002",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 116,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.hvac.3",
+      "collection": "R172_Out_000275",
+      "name": "空调外机、护网和三角钢托架.003",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 116,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.hvac.4",
+      "collection": "R172_Out_000275",
+      "name": "空调外机、护网和三角钢托架.004",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 116,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.hvac.5",
+      "collection": "R172_Out_000275",
+      "name": "空调外机、护网和三角钢托架.005",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 116,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "East.hvac.6",
+      "collection": "R172_Out_000275",
+      "name": "空调外机、护网和三角钢托架.006",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 160,
+      "mesh_faces": 116,
+      "source_ids": [
+        "AIR-ESRI",
+        "AIR-OBLIQUE",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.ground.floor",
+      "collection": "R172_In_000275",
+      "name": "梯下实体地坪",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.mid.land",
+      "collection": "R172_In_000275",
+      "name": "双跑回转平台",
+      "role": "floor",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.mid.beam",
+      "collection": "R172_In_000275",
+      "name": "回转平台承重横梁",
+      "role": "beam",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.gallery.edge_beam.north",
+      "collection": "R172_In_000275",
+      "name": "梯井侧桥梁与楼板收口",
+      "role": "beam",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.gallery.edge_beam.south",
+      "collection": "R172_In_000275",
+      "name": "梯井侧桥梁与楼板收口.001",
+      "role": "beam",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.lower.body",
+      "collection": "R172_Out_000275",
+      "name": "一体实步踏段 · lower",
+      "role": "stair",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 46,
+      "mesh_faces": 25,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.lower.nosing",
+      "collection": "R172_Out_000275",
+      "name": "各级踏鼻防滑压条",
+      "role": "stair_trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.upper.body",
+      "collection": "R172_Out_000275",
+      "name": "一体实步踏段 · upper",
+      "role": "stair",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 46,
+      "mesh_faces": 25,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.upper.nosing",
+      "collection": "R172_Out_000275",
+      "name": "各级踏鼻防滑压条.001",
+      "role": "stair_trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 80,
+      "mesh_faces": 60,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.lower.north.posts",
+      "collection": "R172_Out_000275",
+      "name": "梯栏立柱、脚盘及螺栓",
+      "role": "guardrail_post",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 384,
+      "mesh_faces": 240,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.lower.north.infill",
+      "collection": "R172_Out_000275",
+      "name": "梯栏竖杆插接",
+      "role": "guardrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 384,
+      "mesh_faces": 240,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.lower.south.posts",
+      "collection": "R172_Out_000275",
+      "name": "梯栏立柱、脚盘及螺栓.001",
+      "role": "guardrail_post",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 384,
+      "mesh_faces": 240,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.lower.south.infill",
+      "collection": "R172_Out_000275",
+      "name": "梯栏竖杆插接.001",
+      "role": "guardrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 384,
+      "mesh_faces": 240,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.upper.north.posts",
+      "collection": "R172_Out_000275",
+      "name": "梯栏立柱、脚盘及螺栓.002",
+      "role": "guardrail_post",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 384,
+      "mesh_faces": 240,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.upper.north.infill",
+      "collection": "R172_Out_000275",
+      "name": "梯栏竖杆插接.002",
+      "role": "guardrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 384,
+      "mesh_faces": 240,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.upper.south.posts",
+      "collection": "R172_Out_000275",
+      "name": "梯栏立柱、脚盘及螺栓.003",
+      "role": "guardrail_post",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 384,
+      "mesh_faces": 240,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.upper.south.infill",
+      "collection": "R172_Out_000275",
+      "name": "梯栏竖杆插接.003",
+      "role": "guardrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 384,
+      "mesh_faces": 240,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.turn.outer.rail",
+      "collection": "R172_Out_000275",
+      "name": "跨两跑的连续弯制扶手",
+      "role": "handrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 700,
+      "mesh_faces": 688,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.turn.outer.chord",
+      "collection": "R172_Out_000275",
+      "name": "跨平台连续下弦弯管",
+      "role": "guardrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 700,
+      "mesh_faces": 688,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.turn.outer.posts",
+      "collection": "R172_Out_000275",
+      "name": "回转平台杆件插接与底脚",
+      "role": "guardrail_post",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 832,
+      "mesh_faces": 504,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.turn.inner.rail",
+      "collection": "R172_Out_000275",
+      "name": "跨两跑的连续弯制扶手.001",
+      "role": "handrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 700,
+      "mesh_faces": 688,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.turn.inner.chord",
+      "collection": "R172_Out_000275",
+      "name": "跨平台连续下弦弯管.001",
+      "role": "guardrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 700,
+      "mesh_faces": 688,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.turn.inner.posts",
+      "collection": "R172_Out_000275",
+      "name": "回转平台杆件插接与底脚.001",
+      "role": "guardrail_post",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 108,
+      "mesh_faces": 66,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.gallery.guard.cap",
+      "collection": "R172_Out_000275",
+      "name": "平台连续管式收边",
+      "role": "handrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 28,
+      "mesh_faces": 16,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.gallery.guard.low",
+      "collection": "R172_Out_000275",
+      "name": "平台栏杆下弦",
+      "role": "guardrail",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 24,
+      "mesh_faces": 14,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.gallery.guard.posts",
+      "collection": "R172_Out_000275",
+      "name": "平台立柱与竖杆",
+      "role": "guardrail_post",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 336,
+      "mesh_faces": 210,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.mid.corner_block",
+      "collection": "R172_Out_000275",
+      "name": "平台右侧砖柱脚护角",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.portal.flash",
+      "collection": "R172_Out_000275",
+      "name": "梯间门楣下的防雨金属折边",
+      "role": "trim",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.portal.sconce.16.85",
+      "collection": "R172_Out_000275",
+      "name": "梯口灯具壁托",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "Stair.portal.sconce.20.77",
+      "collection": "R172_Out_000275",
+      "name": "梯口灯具壁托.001",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "GROUND-2023",
+        "GRADE-R187",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.produce",
+      "collection": "R172_In_000275",
+      "name": "鲜果陈列架、实箱与果品",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-01",
+      "mesh_vertices": 7416,
+      "mesh_faces": 8166,
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.scale_and_till",
+      "collection": "R172_In_000275",
+      "name": "收款台与台秤",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-01",
+      "mesh_vertices": 104,
+      "mesh_faces": 78,
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-01",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-01.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.eyewear_display",
+      "collection": "R172_In_000275",
+      "name": "成排镜架与实心展柜",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-02",
+      "mesh_vertices": 18132,
+      "mesh_faces": 16984,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.optometry",
+      "collection": "R172_In_000275",
+      "name": "验光台、镜筒、托架与受检座",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-02",
+      "mesh_vertices": 236,
+      "mesh_faces": 156,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.001",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-02",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-02.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口.001",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.stationery_racks",
+      "collection": "R172_In_000275",
+      "name": "文具壁架、笔盒与本册",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-03",
+      "mesh_vertices": 4064,
+      "mesh_faces": 3048,
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.register",
+      "collection": "R172_In_000275",
+      "name": "文具收款柜台",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-03",
+      "mesh_vertices": 200,
+      "mesh_faces": 138,
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.002",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-03",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "GROUND-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-03.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口.002",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.diagnostic_bench",
+      "collection": "R172_In_000275",
+      "name": "维修台、表头和工具托盘",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-04",
+      "mesh_vertices": 478,
+      "mesh_faces": 386,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.parts_shelves",
+      "collection": "R172_In_000275",
+      "name": "维修配件柜架",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-04",
+      "mesh_vertices": 1312,
+      "mesh_faces": 984,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.003",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-04",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-04.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口.003",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.camera_studio",
+      "collection": "R172_In_000275",
+      "name": "弧底布景、相机镜头、灯架与坐椅",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-05",
+      "mesh_vertices": 468,
+      "mesh_faces": 294,
+      "source_ids": [
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.photo_counter",
+      "collection": "R172_In_000275",
+      "name": "照相馆接待柜台与终端",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-05",
+      "mesh_vertices": 160,
+      "mesh_faces": 114,
+      "source_ids": [
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.004",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-05",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "GUIDE-2023",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-05.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口.004",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.supplies_shelves",
+      "collection": "R172_In_000275",
+      "name": "分类陈列架和标准日用品",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-06",
+      "mesh_vertices": 5856,
+      "mesh_faces": 3864,
+      "source_ids": [
+        "GUIDE-2015",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.service_counter",
+      "collection": "R172_In_000275",
+      "name": "生活用品服务柜台",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-06",
+      "mesh_vertices": 88,
+      "mesh_faces": 66,
+      "source_ids": [
+        "GUIDE-2015",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.005",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-06",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "GUIDE-2015",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-06.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口.005",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.gifts_display",
+      "collection": "R172_In_000275",
+      "name": "文创柜架、包装与纪念杯",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-07",
+      "mesh_vertices": 5582,
+      "mesh_faces": 4761,
+      "source_ids": [
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.gift_island",
+      "collection": "R172_In_000275",
+      "name": "岛式礼品陈列桌",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-07",
+      "mesh_vertices": 96,
+      "mesh_faces": 72,
+      "source_ids": [
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.006",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-07",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2019",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-07.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口.006",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.bar_equipment",
+      "collection": "R172_In_000275",
+      "name": "咖啡吧台、双头机、磨豆机、杯具和收银",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-08",
+      "mesh_vertices": 920,
+      "mesh_faces": 660,
+      "source_ids": [
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.coffee_wait",
+      "collection": "R172_In_000275",
+      "name": "咖啡等候长凳与双人桌",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-08",
+      "mesh_vertices": 288,
+      "mesh_faces": 196,
+      "source_ids": [
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.007",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-08",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "GUIDE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-08.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口.007",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.bread_display",
+      "collection": "R172_In_000275",
+      "name": "三层玻璃烘焙展柜及面包盘",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-09",
+      "mesh_vertices": 4332,
+      "mesh_faces": 4920,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.bakery_checkout",
+      "collection": "R172_In_000275",
+      "name": "烘焙包装及结账台",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-09",
+      "mesh_vertices": 88,
+      "mesh_faces": 66,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.008",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-09",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-09.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口.008",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.oven_and_worktops",
+      "collection": "R172_In_000275",
+      "name": "后场烤炉、钢台和水嘴",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-10",
+      "mesh_vertices": 554,
+      "mesh_faces": 465,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.cooling_trays",
+      "collection": "R172_In_000275",
+      "name": "冷却层架和实厚烤盘",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L1-10",
+      "mesh_vertices": 368,
+      "mesh_faces": 276,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.009",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L1-10",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L1-10.ceiling",
+      "collection": "R172_In_000275",
+      "name": "店内平顶收口.009",
+      "role": "ceiling",
+      "state": "inferred",
+      "room_id": null,
+      "mesh_vertices": 8,
+      "mesh_faces": 6,
+      "source_ids": [
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.waiting",
+      "collection": "R172_In_000275",
+      "name": "理发等候长凳和边桌",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-01",
+      "mesh_vertices": 192,
+      "mesh_faces": 136,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.salon_register",
+      "collection": "R172_In_000275",
+      "name": "接待台与排队终端",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-01",
+      "mesh_vertices": 88,
+      "mesh_faces": 66,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-01.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.010",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-01",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.salon_station_1",
+      "collection": "R172_In_000275",
+      "name": "理发镜台、液压转椅、扶手和脚托",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-02",
+      "mesh_vertices": 384,
+      "mesh_faces": 302,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.salon_station_2",
+      "collection": "R172_In_000275",
+      "name": "理发镜台、液压转椅、扶手和脚托.001",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-02",
+      "mesh_vertices": 384,
+      "mesh_faces": 302,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.salon_station_3",
+      "collection": "R172_In_000275",
+      "name": "理发镜台、液压转椅、扶手和脚托.002",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-02",
+      "mesh_vertices": 384,
+      "mesh_faces": 302,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.salon_station_4",
+      "collection": "R172_In_000275",
+      "name": "理发镜台、液压转椅、扶手和脚托.003",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-02",
+      "mesh_vertices": 384,
+      "mesh_faces": 302,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.wash_stations",
+      "collection": "R172_In_000275",
+      "name": "洗头盆、实腔与座位",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-02",
+      "mesh_vertices": 472,
+      "mesh_faces": 314,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-02.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.011",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-02",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.sewing_machine",
+      "collection": "R172_In_000275",
+      "name": "缝纫机架、踏板、线卷与工作桌",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-03",
+      "mesh_vertices": 244,
+      "mesh_faces": 166,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.cloth_stock",
+      "collection": "R172_In_000275",
+      "name": "布卷与缝补物料架",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-03",
+      "mesh_vertices": 296,
+      "mesh_faces": 192,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-03.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.012",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-03",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2024",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.reception_desk",
+      "collection": "R172_In_000275",
+      "name": "店务接待长台和终端",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-04",
+      "mesh_vertices": 200,
+      "mesh_faces": 138,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.reception_seats",
+      "collection": "R172_In_000275",
+      "name": "访客等候椅列",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-04",
+      "mesh_vertices": 336,
+      "mesh_faces": 216,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-04.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.013",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-04",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.office_workstations",
+      "collection": "R172_In_000275",
+      "name": "店务办公桌、电脑和转座",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-05",
+      "mesh_vertices": 464,
+      "mesh_faces": 324,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.office_files",
+      "collection": "R172_In_000275",
+      "name": "文件存放架",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-05",
+      "mesh_vertices": 752,
+      "mesh_faces": 564,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-05.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.014",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-05",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.archive_racks",
+      "collection": "R172_In_000275",
+      "name": "资料架与文件盒",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-06",
+      "mesh_vertices": 3024,
+      "mesh_faces": 2268,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.archive_desk",
+      "collection": "R172_In_000275",
+      "name": "档案整理桌和阅件椅",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-06",
+      "mesh_vertices": 176,
+      "mesh_faces": 120,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-06.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.015",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-06",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.meeting_table",
+      "collection": "R172_In_000275",
+      "name": "会商桌和六座椅",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-07",
+      "mesh_vertices": 760,
+      "mesh_faces": 498,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-07.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.016",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-07",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.stock_rack",
+      "collection": "R172_In_000275",
+      "name": "备品架和实心收纳箱",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-08",
+      "mesh_vertices": 1312,
+      "mesh_faces": 984,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.staff_table",
+      "collection": "R172_In_000275",
+      "name": "后勤整理台和工作椅",
+      "role": "furniture",
+      "state": "inferred",
+      "room_id": "L2-08",
+      "mesh_vertices": 168,
+      "mesh_faces": 114,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    },
+    {
+      "component_id": "L2-08.ceiling_lights",
+      "collection": "R172_In_000275",
+      "name": "室内实体灯盘.017",
+      "role": "equipment",
+      "state": "inferred",
+      "room_id": "L2-08",
+      "mesh_vertices": 48,
+      "mesh_faces": 36,
+      "source_ids": [
+        "LEASE-2021",
+        "DESIGN-275"
+      ]
+    }
+  ]
+}

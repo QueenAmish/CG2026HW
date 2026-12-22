@@ -1,0 +1,86 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000025",
+  "display_name": "园东区 122 栋学生宿舍",
+  "records": [
+    {
+      "id": "D122-MAP",
+      "title": "中山大学南校园校图 2024-10",
+      "url": "https://www.sysu.edu.cn/images/map-south-2024-10.jpg",
+      "sha256": "74a1955f6a5e139010333551a0c03f1c9e14e5ff9c88380518977c6e2ebc939b",
+      "state": "documented",
+      "observations": "以园东路及综合运动场东侧的 124、122、120、118 纵列定位，122 东对 123。使用原图像素区域 (6220,2420)–(6960,3300) 核对楼号和道路尺度关系。底图用途为身份、道路与相邻关系。"
+    },
+    {
+      "id": "D122-PLAN",
+      "title": "冻结平面、GBA 高度候选与校园支路",
+      "source_ids": ["SRC/osm_v01/way/300957355", "SRC/gba_v01/osm/300957355", "SYSU-SC-DRAFT-GEOM-000025-R001", "V01/校园显示地形"],
+      "state": "documented",
+      "observations": "冻结四角约 49.50 × 12.67 m、面积 627.2057 m²，底高 14.4107 m 和相对体量 25.52 m 是工程参考。北侧是 way/301016472、南侧是 way/301016485，园东路沿西侧。真实墙脚与高程需现场核准。"
+    },
+    {
+      "id": "D122-ROOF",
+      "title": "Esri World Imagery 19 级原瓦片对读",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227550/427146",
+      "sha256": "fd15d98f0542aedf8afa484ef5453af00f036472112c9fb34bf85752d13d1b9f",
+      "companion_url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227550/427147",
+      "companion_sha256": "1b49c42d3bb2b7ead631c42438674da84e758243de264a250a5603978170c85e",
+      "state": "photo_estimated",
+      "observations": "按 V01 源坐标投影到 227550 行，和 124、123、120 位置互证。122 北缘有约三组浅弧，南缘可辨约十至十一段阳台分隔，主屋面近中部前后相邻两个圆件，两端有浅色返边。高处影像朝西北移，保留冻结脚线。真实航片日期、两端实体洞列及首层门位未能从瓦片判定。"
+    },
+    {
+      "id": "D122-GALLERY",
+      "title": "校总务部维修改造后的 122 栋楼廊原图",
+      "url": "https://zwc.sysu.edu.cn/article/542",
+      "media_url": "https://zwc.sysu.edu.cn/sites/default/files/inline-images/13_5.jpg",
+      "sha256": "ca192caef65f16ec3e8260314b2cedf6aa8c720ab654a222f41ef513b5322360",
+      "state": "photo_estimated",
+      "observations": "文章明确标为维修改造后的 122 栋。1000×750 原图右手见 210 门牌、单扇门竖格上亮、双联有弧帽的窗栅、沿墙消防柜、明线桥架及灯具，左手是弧出实栏板与架空开敞廊边。照相方向按北侧屋缘与南阳台分带比对为北廊向东候选。照片仅支持所见段落。"
+    },
+    {
+      "id": "D122-ROOM-PHOTO",
+      "title": "校方 2014-09-13 报道中的 122 栋学生寝室内景",
+      "url": "https://www.sysu.edu.cn/news/info/2161/629491.htm",
+      "media_url": "https://www.sysu.edu.cn/__local/3/76/97/BF80C221C655A4594405FBF2E9B_4710E94D_10793.jpg?e=.jpg",
+      "sha256": "0330f1b2d14d413c3ac3af647e5edc569decf04ffb66b34ec4162c3a172633cb",
+      "state": "photo_estimated",
+      "observations": "原图说明同栋。两排床的上铺为金属边框，带细杆护沿、倾斜直梯，下面有桌面、层格和柜门，中央留通路。作为历史室内构造和家具参考。图中具体房号和拍摄方向未标。"
+    },
+    {
+      "id": "D122-LEVELS",
+      "title": "中山大学 2021 学年住宿费原表第 2 页",
+      "url": "https://xxgk.sysu.edu.cn/sites/default/files/2022-06/2021%E5%AD%A6%E5%B9%B4%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%AD%A6%E7%94%9F%E5%AE%BF%E8%88%8D%E4%BD%8F%E5%AE%BF%E8%B4%B9%E6%94%B6%E8%B4%B9%E6%A0%87%E5%87%86%E5%85%AC%E7%A4%BA%E8%A1%A8.pdf#page=2",
+      "sha256": "3d7ccf2aec4b71e748da21a472696aecba1efca175815a678341abf2957d9426",
+      "state": "documented",
+      "observations": "原表实读，明确列为首层与 2–8 层，有阳台、独立卫生间和家具等。与 https://news.sciencenet.cn/htmlnews/2011/11/255817.shtm 的两栋七层概报有冲突，采用 2021 年官方逐层表。楼层结构尺寸沿冻结相对高度推定。"
+    },
+    {
+      "id": "D122-FIT",
+      "title": "中山大学 2026 学年学生宿舍原表第 2 页",
+      "url": "https://xxgk.sysu.edu.cn/sites/default/files/2026-08/2026%E5%AD%A6%E5%B9%B4%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%AD%A6%E7%94%9F%E5%AE%BF%E8%88%8D%E4%BD%8F%E5%AE%BF%E8%B4%B9%E6%94%B6%E8%B4%B9%E6%A0%87%E5%87%86%E5%85%AC%E7%A4%BA%E8%A1%A8.pdf#page=2",
+      "sha256": "ab15b11ee66bf90a7778e00076ef6e2cb0612167aa47de31954e0a57a7142af4",
+      "state": "documented",
+      "observations": "首层、二层、三层及以上均四床、人均建筑面积 12.5 m²、独卫、阳台、床桌柜椅及空调、风扇、热水和网络接口。三层及以上列电梯。收费分组无法判定真实井位和逐层停靠。"
+    },
+    {
+      "id": "D122-POWER",
+      "title": "中山大学总务部 2024 年 8 月南校园停电通知",
+      "url": "https://zwc.sysu.edu.cn/node/660",
+      "state": "documented",
+      "observations": "以园东区 122 栋高压室命名供电分区。配电用房与宿舍的精确位置关系、房间平面和设备样式待核。"
+    },
+    {
+      "id": "D122-SOUTH-RETURN",
+      "title": "120 栋许可总平北侧绘有 122 栋既有南边界",
+      "url": "https://ghzyj.gz.gov.cn/attachment/7/7423/7423053/9168988.pdf#page=1",
+      "sha256": "ee5421053c0d8678d37c1e6c7dec6061399e64712dea354de3b379f0434bff12",
+      "state": "documented",
+      "observations": "2023 盖章公示矢向底图在目标北邻处标注122栋，露出的南向长边两端各有小返折。只作为南两角端部收边依据，120许可不提供122的楼层平面或电梯工程口径。"
+    },
+    {
+      "id": "D122-DESIGN",
+      "title": "122 栋白模空间和标高方案",
+      "state": "inferred",
+      "observations": "首层西北入楼，北侧支路接西侧园东路，真实门位暂缺。北廊和屋面北缘做局部弧出，以南面约十住室开间为设计约束，门窗和阳台均实际开洞。东西双梯，端部候选井道，设首层和三层以上的模型停靠层级。各级标高、灯架和其他设备尺寸、未见面与楼层平面都是白模设计。"
+    }
+  ]
+}

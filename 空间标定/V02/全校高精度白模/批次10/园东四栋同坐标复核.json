@@ -1,0 +1,346 @@
+{
+  "passed": true,
+  "append_test_in_blender": "5.2.3 LTS",
+  "part_count": 4,
+  "parts": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000021",
+      "mesh_count": 1404,
+      "control_points": 9,
+      "max_error_m": 6.291359902370698e-05,
+      "source_blend": "000021_南校园建筑 021/model.blend"
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000020",
+      "mesh_count": 1367,
+      "control_points": 9,
+      "max_error_m": 6.103515625e-05,
+      "source_blend": "000020_南校园建筑 020/model.blend"
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000026",
+      "mesh_count": 1463,
+      "control_points": 9,
+      "max_error_m": 6.104260637590507e-05,
+      "source_blend": "000026_南校园建筑 026/model.blend"
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000027",
+      "mesh_count": 1812,
+      "control_points": 9,
+      "max_error_m": 6.103515625e-05,
+      "source_blend": "000027_南校园建筑 027/model.blend"
+    }
+  ],
+  "scope": "工程显示网格与冻结地面的衔接",
+  "site_edges": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000021",
+      "samples": 219,
+      "largest_delta_m": 4.285485875499262e-06,
+      "area_m2": 1095.4364850455895
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000020",
+      "samples": 323,
+      "largest_delta_m": 1.3391658116645999e-05,
+      "area_m2": 1018.8722381759435
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000026",
+      "samples": 178,
+      "largest_delta_m": 2.1699781775907923e-06,
+      "area_m2": 1066.3977089850232
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000027",
+      "samples": 186,
+      "largest_delta_m": 3.1632776895662573e-06,
+      "area_m2": 1072.0134290894493
+    }
+  ],
+  "site_overlap_m2": 0.0,
+  "roads": [
+    {
+      "osm_id": "way/301016423",
+      "name": null,
+      "samples": 202,
+      "largest_delta_from_frozen_m": 1.4651213945171548e-05,
+      "largest_sample_step_m": 0.06667327880859375
+    },
+    {
+      "osm_id": "way/301016429",
+      "name": null,
+      "samples": 227,
+      "largest_delta_from_frozen_m": 1.5888018102927504e-05,
+      "largest_sample_step_m": 0.0874786376953125
+    },
+    {
+      "osm_id": "way/301016472",
+      "name": null,
+      "samples": 220,
+      "largest_delta_from_frozen_m": 1.2192453898052236e-05,
+      "largest_sample_step_m": 0.078399658203125
+    },
+    {
+      "osm_id": "way/301016542",
+      "name": "园东路",
+      "samples": 149,
+      "largest_delta_from_frozen_m": 1.3335608555209433e-05,
+      "largest_sample_step_m": 0.038360595703125
+    },
+    {
+      "osm_id": "way/301016548",
+      "name": "松园路",
+      "samples": 14,
+      "largest_delta_from_frozen_m": 1.322101441125767e-05,
+      "largest_sample_step_m": 0.00682830810546875
+    }
+  ],
+  "plan_comparison": [
+    {
+      "label": "132 栋",
+      "part_id": "SYSU-SC-DRAFT-PART-000021",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000021-R001",
+      "reference_area_m2": 534.5465823263769,
+      "model_design_area_m2": 555.1442781773155,
+      "symmetric_difference_m2": 20.969793411215676,
+      "approach": {
+        "facing": "south",
+        "road_id": "way/301016429",
+        "outer_foot_xyz_m": [
+          602.6212425302103,
+          171.34317732108926,
+          13.563470735153855
+        ],
+        "road_center_xy_m": [
+          602.823510744212,
+          169.15204245658532
+        ],
+        "wall_to_road_center_m": 12.910878382338336
+      },
+      "saved_outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              589.9666936920257,
+              180.94798611616716
+            ],
+            [
+              637.0232779931976,
+              185.22328316792846
+            ],
+            [
+              635.5765691208653,
+              200.94385775970295
+            ],
+            [
+              628.9028373064438,
+              200.34549226432762
+            ],
+            [
+              629.5119845399278,
+              193.7301101984847
+            ],
+            [
+              615.9468734659309,
+              192.50705023302325
+            ],
+            [
+              615.4237391928721,
+              198.18157483025314
+            ],
+            [
+              611.8180222729884,
+              197.85802777994246
+            ],
+            [
+              612.3414621525778,
+              192.18197849477286
+            ],
+            [
+              597.6485246392839,
+              190.85723124062142
+            ],
+            [
+              597.0362255564121,
+              197.48833805796045
+            ],
+            [
+              588.5089164962992,
+              196.72378118755296
+            ],
+            [
+              589.9666936920257,
+              180.94798611616716
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "131 栋",
+      "part_id": "SYSU-SC-DRAFT-PART-000020",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000020-R001",
+      "reference_area_m2": 534.546699476298,
+      "model_design_area_m2": 534.5120774546969,
+      "symmetric_difference_m2": 0.3432580247260525,
+      "approach": {
+        "facing": "west",
+        "road_id": "way/301016423",
+        "outer_foot_xyz_m": [
+          641.4314956731898,
+          196.22991448105643,
+          10.926180025214482
+        ],
+        "road_center_xy_m": [
+          639.917654231015,
+          196.0932961157531
+        ],
+        "wall_to_road_center_m": 6.067083357658018
+      },
+      "saved_outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              646.7071395134553,
+              188.55550233926624
+            ],
+            [
+              693.7637017788365,
+              192.8309813598171
+            ],
+            [
+              692.3169325407362,
+              208.5515557085164
+            ],
+            [
+              685.6432038207887,
+              207.95316440816327
+            ],
+            [
+              686.2523764566531,
+              201.33778244639186
+            ],
+            [
+              654.3889313936123,
+              198.4647802788672
+            ],
+            [
+              653.7766068486227,
+              205.095886984973
+            ],
+            [
+              645.2493017421803,
+              204.33129714243114
+            ],
+            [
+              646.7071395134553,
+              188.55550233926624
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "124 栋",
+      "part_id": "SYSU-SC-DRAFT-PART-000026",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000026-R001",
+      "reference_area_m2": 627.2042780917332,
+      "model_design_area_m2": 627.2042780917332,
+      "symmetric_difference_m2": 0.0,
+      "approach": {
+        "facing": "north",
+        "road_id": "way/301016429",
+        "outer_foot_xyz_m": [
+          601.5970984351778,
+          167.45293013113263,
+          13.818878662133349
+        ],
+        "road_center_xy_m": [
+          601.4299152015523,
+          168.99388782247257
+        ],
+        "wall_to_road_center_m": 6.650531404515986
+      },
+      "saved_outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              587.962562572211,
+              148.11130878934637
+            ],
+            [
+              637.1759334042436,
+              153.4065951476805
+            ],
+            [
+              635.8091593694407,
+              166.00413037044927
+            ],
+            [
+              586.5958304606611,
+              160.7088448801078
+            ],
+            [
+              587.962562572211,
+              148.11130878934637
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "label": "125 栋",
+      "part_id": "SYSU-SC-DRAFT-PART-000027",
+      "geometry_revision": "SYSU-SC-DRAFT-GEOM-000027-R001",
+      "reference_area_m2": 627.204476823609,
+      "model_design_area_m2": 627.204476823609,
+      "symmetric_difference_m2": 0.0,
+      "approach": {
+        "facing": "west",
+        "road_id": "way/301016423",
+        "outer_foot_xyz_m": [
+          644.6883351635569,
+          165.50838041655064,
+          12.033244314751778
+        ],
+        "road_center_xy_m": [
+          643.2367128574498,
+          165.35218144083228
+        ],
+        "wall_to_road_center_m": 8.080874653975165
+      },
+      "saved_outline": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              652.4102452337975,
+              155.71832901611924
+            ],
+            [
+              701.6235897270963,
+              161.01383154513314
+            ],
+            [
+              700.2567607867531,
+              173.61136563727632
+            ],
+            [
+              651.0434582172893,
+              168.31586397532374
+            ],
+            [
+              652.4102452337975,
+              155.71832901611924
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

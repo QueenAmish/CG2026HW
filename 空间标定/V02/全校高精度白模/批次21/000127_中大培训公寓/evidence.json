@@ -1,0 +1,625 @@
+{
+  "status": "builder_review_ready",
+  "part_id": "SYSU-SC-DRAFT-PART-000127",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000127",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000127-R001",
+  "display_geometry_id": "103-S02",
+  "name": "103 栋留学生公寓",
+  "frozen_name": "中大培训公寓",
+  "osm_id": "way/301319537",
+  "school_number": {
+    "value": "103",
+    "state": "documented",
+    "source_ids": [
+      "I01",
+      "I02",
+      "I06",
+      "F01",
+      "F05",
+      "F06"
+    ]
+  },
+  "model_period": {
+    "exterior_first_choice": "2024年航拍可辨结构",
+    "first_floor": "2025–2026配置用途，门窗构造参照2018直接实拍，准确现状未审定",
+    "residential": "2025收费公示使用条件",
+    "construction_date": null
+  },
+  "identity_resolution": {
+    "state": "documented",
+    "project_feature": "way/301319537",
+    "current": "园东区103栋留学生公寓",
+    "historical_training_hotel_address": "2009公示为园东区102",
+    "historic_same_building_link_verified": false,
+    "reason": "校图103的北凸芯长形与冻结折点对应，校图101和102另列于南缘，2019告知独立标101车队及103宿舍。2025考点示意的标签靠近103但其原图未把101当成103。"
+  },
+  "verified_facades": [
+    {
+      "aspect": "北",
+      "state": "photo_estimated",
+      "source_ids": [
+        "G02",
+        "G03",
+        "G04",
+        "G05"
+      ],
+      "supported": "宽中凸芯、两侧平行窗带和墙带、整条屋顶栏杆与角部。",
+      "uncertain": "窗间准确分段、北中宿管门和各首层分门位置。"
+    },
+    {
+      "aspect": "南",
+      "state": "inferred",
+      "source_ids": [
+        "I01",
+        "G02",
+        "G03",
+        "F01"
+      ],
+      "supported": "南屋缘连续、房间须采光，校方示意轴测能见南向。",
+      "uncertain": "完整南立面照片、门窗柱网和挂件仍缺。"
+    },
+    {
+      "aspect": "东",
+      "state": "inferred",
+      "source_ids": [
+        "G02",
+        "G03",
+        "G04",
+        "F01"
+      ],
+      "supported": "短端与校界方向清楚，东北高斜采到屋边。",
+      "uncertain": "立面偏向图外，低层门窗回转与屋脚待核。"
+    },
+    {
+      "aspect": "西",
+      "state": "inferred",
+      "source_ids": [
+        "G02",
+        "G03",
+        "G04",
+        "F01"
+      ],
+      "supported": "短端现状边与近处104、106位置由影像吻合。",
+      "uncertain": "树冠遮脚，西墙窗数量及收口推定。"
+    },
+    {
+      "aspect": "屋面",
+      "state": "photo_estimated",
+      "source_ids": [
+        "G02",
+        "G03",
+        "G04",
+        "G06"
+      ],
+      "supported": "平屋面、北中加宽区、局部低凸起及细杆防护，保留分段落点。",
+      "uncertain": "绝对高度、防护栏节点、屋面设备排布。"
+    },
+    {
+      "aspect": "首层餐饮门",
+      "state": "photo_estimated",
+      "source_ids": [
+        "F02",
+        "F03",
+        "F05",
+        "F09"
+      ],
+      "supported": "玻璃门及大窗，二级台阶，门前平台，裙带和远近赭灰窗台。",
+      "uncertain": "入口方向据场地、旧照片与东半部地址标点推在北东翼，实际门位及2026装修保留待核。"
+    }
+  ],
+  "private_media_policy": "私有原片不进入提交或公开包。其路径与同坐标叠件由工作站私存索引定位。",
+  "records": [
+    {
+      "id": "I01",
+      "title": "学校党委办公室、基建处、总务部与网信部门联合编制的《中山大学校园地图册》",
+      "state": "documented",
+      "date_or_period": "2023-04-23发布",
+      "url": "https://cse.sysu.edu.cn/node/1343",
+      "locator": "附件南校园高清平面图，园东湖右下、105南面、104东北侧",
+      "observation": "与 way/301319537 形状相合的长楼，北面中央凸芯，图中印103并为黄色宿舍公寓；101和102各为南面临校界的小体。地图立体版用于侧别与邻楼关系。重复小窗为表示符号。",
+      "private_media": [
+        {
+          "filename": "sysu-south-campus-map-atlas.zip",
+          "sha256": "21f0c1811a67d12c1368894f0cda73e02be788be0c2282ecf478a20e35f9e8b5",
+          "size_bytes": 15948795,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "sysu-atlas-2023-plan.jpg",
+          "sha256": "7be3be202f0434dbe186cecb1d25dfbb7d672628795d9f7b182c13b858fba8e5",
+          "size_bytes": 7645782,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "sysu-atlas-2023-axon.jpg",
+          "sha256": "06d6516bb72bd1900e40f527d10cd2ff6209e0983ff6b16a54f390f9e1e83e56",
+          "size_bytes": 9003085,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "title": "总务处停电公告确认101和103的不同楼号/使用",
+      "state": "documented",
+      "date_or_period": "2019-01-24",
+      "url": "https://math.sysu.edu.cn/article/1952",
+      "locator": "第五项二号中心专变房",
+      "observation": "公告分列101栋车队、103栋学生宿舍、104栋教学楼、106栋计算中心。",
+      "private_media": [
+        {
+          "filename": "sysu-power-notice-2019.html",
+          "sha256": "01e209376ca33c32eacba5e8cb8b72b5b85e8f3317b29c68a66150c74e58360e",
+          "size_bytes": 43241,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "title": "考点图中培训公寓标签与101、103的实际图面关系",
+      "state": "documented",
+      "date_or_period": "2025-08发布",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf#page=1",
+      "locator": "第1页右下园东湖东岸；按原图印字和建筑位置读",
+      "observation": "图中的103靠近中部的培训公寓英文标签，101位在校园界南端；标签文字不等于101楼号。沿用旧名的示意底图只用于追溯冲突。",
+      "private_media": [
+        {
+          "filename": "sysu-exam-campus-map-2025.pdf",
+          "sha256": "76c11ca99b450d4916d754eeef6661a9731bfea96324456f9a197203ac0f1ed9",
+          "size_bytes": 2175695,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "title": "化学学院《南校区住宿服务》的培训公寓条目",
+      "state": "documented",
+      "date_or_period": "页面2009-08-10；含2017宾馆调整补记",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/1222",
+      "locator": "中大培训公寓酒店独立段及右对齐旧图链接",
+      "observation": "历史地址园东区102，定位南校园东门旁。酒店文字列110间、豪华单／双、标准单／三人、空调电视电话冷热水、电梯及餐饮会议和商务美发。该历史经营规模和房型留作独立记录。原图链接返回404，归档查询无快照。",
+      "private_media": [
+        {
+          "filename": "sysu-chemistry-accommodation.html",
+          "sha256": "589261113576278446c7e15f912db86252dc2e88f58a4a5a336f22bdd81de7f3",
+          "size_bytes": 58303,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "archive-official-photo-availability.json",
+          "sha256": "2f3c9856db3bc614757dc67fb0b1ad7430e3a08aaf354deced5141086cc45269",
+          "size_bytes": 120,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ],
+      "unavailable_image_url": "https://ce.sysu.edu.cn/UploadFiles/old/zsuInfo_UploadFiles_2519/200908/2009081313022208.jpg"
+    },
+    {
+      "id": "I05",
+      "title": "2008年会议组织者培训公寓到达指引",
+      "state": "documented",
+      "date_or_period": "2008-12-12指引文件",
+      "url": "https://www.albany.edu/chinanet/events/past_conferences/guangzhou09/GZ%20Hotel%20Direction_Dec_12_2008.pdf#page=1",
+      "locator": "第一页中段培训公寓地址与乘车路线",
+      "observation": "老接待地点从南校园东门内第二路口右转，支持历史方位。无法独立识别哪一门洞。",
+      "private_media": [
+        {
+          "filename": "albany-hotel-direction-2008.pdf",
+          "sha256": "5166ef0120564f14f92997c18fe96f4f74911ecbda82eb46c988592c0841463a",
+          "size_bytes": 101005,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "I06",
+      "title": "中山大学网信中心无线网覆盖确认在用学生宿舍",
+      "state": "documented",
+      "date_or_period": "页面2021-02-10，表更新到2024-03",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "locator": "广州校区南校园第一条",
+      "observation": "103列为学生宿舍，104为课室、106单列。与校图用途一致。"
+    },
+    {
+      "id": "I07",
+      "title": "校方2017国际学生入学生活指南",
+      "state": "documented",
+      "date_or_period": "2017-10-22",
+      "url": "https://www.sohu.com/a/199635247_100000325",
+      "locator": "国金学生会港澳台与留学生部撰写，住宿条目",
+      "observation": "南校园并列紫荆园、351和103宿舍。两图列在四校区住宿栏目末尾，无单图楼号签名。明窗双床图保留作可能的家具比例参考，二层架床图与103收费表组别不匹配。",
+      "private_media": [
+        {
+          "filename": "south-dorm-student-2017-a.jpeg",
+          "sha256": "ec6358ebadeb2115ed9ace221673e6d300208f790d42db2d54d8edc7167c04c1",
+          "size_bytes": 11667,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "south-dorm-student-2017-b.jpeg",
+          "sha256": "fe916b3221c7395a35f31119989def94e05e1b33299440d8b4c02ea121a4653b",
+          "size_bytes": 11517,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ],
+      "image_attribution": "图仅能支持本条同组发表事实；无法独立归属103。"
+    },
+    {
+      "id": "I08",
+      "title": "冻结OSM实地对象名称与位置",
+      "state": "documented",
+      "date_or_period": "项目OSM快照，网站动态",
+      "url": "https://www.openstreetmap.org/way/301319537",
+      "locator": "冻结快照的way及与学校地图同坐标对照",
+      "observation": "way的第三方地理名称为中大培训公寓。保留其编号、旧名和轮廓作为历史映射，当前实体名称依据学校原图及公示。"
+    },
+    {
+      "id": "F01",
+      "title": "2025学年同栋住宿收费标准及可查设施",
+      "state": "documented",
+      "date_or_period": "2025学年公示",
+      "url": "https://xxgk.sysu.edu.cn/sites/default/files/2025-07/2025%E5%AD%A6%E5%B9%B4%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%AD%A6%E7%94%9F%E5%AE%BF%E8%88%8D%E4%BD%8F%E5%AE%BF%E8%B4%B9%E6%94%B6%E8%B4%B9%E6%A0%87%E5%87%86%E5%85%AC%E7%A4%BA%E8%A1%A8.pdf#page=16",
+      "locator": "第16页末两行国际生、第6页部分国内生行",
+      "observation": "L1–L6按双人及每人17.5㎡列示，L7按单人及35㎡列示。各型有客梯、独卫、床、衣柜、椅、书桌、网口、热水、空调，无阳台。表未逐室给出墙位或间数。",
+      "private_media": [
+        {
+          "filename": "sysu-dorm-rate-2025.pdf",
+          "sha256": "dbf0bd2f08fad758f03cfe48b07649ff142b828978976866d59c6775c90215d7",
+          "size_bytes": 231406,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "title": "总务部园东103栋源味食堂",
+      "state": "documented",
+      "date_or_period": "2019-09-11",
+      "url": "https://zwc.sysu.edu.cn/article/219",
+      "locator": "南校园第04项源味食堂",
+      "observation": "源味食堂地址明载园东区103栋首层，历史菜品为北方面食。该年代具备食堂经营，具体设备及厨房平面未公布。"
+    },
+    {
+      "id": "F03",
+      "title": "同栋源味食堂地面外观与厅内陈设原图",
+      "state": "photo_estimated",
+      "date_or_period": "2018-08-29刊图",
+      "url": "https://www.sohu.com/a/250697335_657656",
+      "locator": "南校园源味食堂段，图署中山大学微信公众号",
+      "observation": "画面可见连续玻璃门头、两级整石踏步和平台、底部石裙、门头压条、上层两行窗带，玻璃内可见长窗旁木质桌椅和菜单服务面。原图的所在商业段确立，朝向、门轴和是否保留到2026均须分开。",
+      "private_media": [
+        {
+          "filename": "yuanwei-2018.jpeg",
+          "sha256": "3869938e517f4c14f6f3fa48cc8aef3273583d397a4042daeca4a4851efb97de",
+          "size_bytes": 133718,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ],
+      "image_url": "https://5b0988e595225.cdn.sohucs.com/images/20180829/23f64c4e668242d5b4ef7f049e058008.jpeg"
+    },
+    {
+      "id": "F04",
+      "title": "总务部2024年首层办公和咖啡餐饮招租",
+      "state": "documented",
+      "date_or_period": "2024-01-23",
+      "url": "https://zwc.sysu.edu.cn/node/596",
+      "locator": "南校园第1–2项",
+      "observation": "112、113为学术研究及学校相关业务，面积248.13㎡（本期登记口径）；101–108为咖啡轻食，276.28㎡，禁止明火。未附施工图。",
+      "private_media": [
+        {
+          "filename": "sysu-103-lease-2024.html",
+          "sha256": "329840c47e7edb298a89a603b0c2f5d7829ee3740cba42818890bc33fc923a43",
+          "size_bytes": 136087,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "title": "总务部2026年6月首层101–108招租",
+      "state": "documented",
+      "date_or_period": "2026-06-08",
+      "url": "https://zwc.sysu.edu.cn/article/897",
+      "locator": "广州校区南校园第2项",
+      "observation": "103栋101–108合计276.28㎡为生活配套，允许满足条件的餐饮。经营类型报审与施工平面由承租方案另行提供。",
+      "private_media": [
+        {
+          "filename": "sysu-103-lease-2026jun.html",
+          "sha256": "0f50277519be307d393cb951f6343217fe39d74acc55b8648f5c0884bba331a7",
+          "size_bytes": 47169,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "title": "总务部2026年11月首层112、113招租",
+      "state": "documented",
+      "date_or_period": "2026-11-20",
+      "url": "https://zwc.sysu.edu.cn/node/963",
+      "locator": "广州校区南校园第2项",
+      "observation": "首层112、113房用于学术研究及开展学校相关业务，本期面积129.28㎡。相对2024年面积记录不同，本期草图采用最新的129.28㎡。",
+      "private_media": [
+        {
+          "filename": "sysu-103-lease-2026nov.html",
+          "sha256": "41a5b62047b998513147b4468b4b4a07bf4dba686a3dfca0ca48bfc2d9aca444",
+          "size_bytes": 137424,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "title": "学校毕业生行李托运地址提及103栋门前",
+      "state": "documented",
+      "date_or_period": "2016-06-16",
+      "url": "https://nursing.sysu.edu.cn/zh-hans/node/2028",
+      "locator": "托运地点南校园行",
+      "observation": "103有与园东区托运联系的出入口。文献无朝向，候选位置落在可通达北侧校道的中凸芯。"
+    },
+    {
+      "id": "F08",
+      "title": "店面地址的同址目录线索",
+      "state": "documented",
+      "date_or_period": "取证日期2026-12-04",
+      "url": "https://www.openrice.com/zh-cn/guangzhou/r-%E4%B8%9C%E6%B9%96%E5%B0%8F%E7%81%B6-%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6-r11335311",
+      "locator": "东湖小灶（中山大学南校园店）地址",
+      "observation": "目录明确登记在103栋101–108。公开网页的地址条目内坐标转换得U33.994、V6.954。在东半正文与2018年入口相片可见的长墙端部相互参照。点位在室内，店门门轴、实际启用日期和现行室内均待核。",
+      "private_media": [
+        {
+          "filename": "openrice-103-store.html",
+          "sha256": "85f4f7036c5e2e5d85b93dab7eb194c7473f8d4dbc6d06a6eda87fbc509ffcde",
+          "size_bytes": 380426,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ],
+      "restaurant_address_pin": {
+        "longitude": 113.29939270585193,
+        "latitude": 23.09836633142346,
+        "working_crs": "WGS84",
+        "V01_xy_m": [
+          708.4034,
+          -125.5358
+        ],
+        "building_uv_m": [
+          33.9943,
+          6.9539
+        ],
+        "second_map_position": [
+          113.304774,
+          23.095724
+        ],
+        "second_field_not_independent": "两套坐标采用广州常见的WGS84/GCJ02变换后约1.3 m以内复合。最终只计一个地址点。"
+      }
+    },
+    {
+      "id": "F09",
+      "title": "2015 JUNO会议接待指引，原Me Too Coffee定向",
+      "state": "documented",
+      "date_or_period": "2015-01",
+      "url": "https://indico.ihep.ac.cn/event/4684/attachments/35064/40607/TravelSurvival-Guide-JUNO-Jan2015Meeting.pdf#page=4",
+      "locator": "第4页东湖东南、园东路东面Me Too Coffee及第5页东大门说明",
+      "observation": "旧图独立把营业点置于同片区。与2018年源味食堂同址沿革相合，地图标点精度不足以确定门位。",
+      "private_media": [
+        {
+          "filename": "IHEP-sysu-survival-map-2015.pdf",
+          "sha256": "26e710a1ffbb024f2d1950d2539ed72def87bd984b26cae6e02f6d356f861acb",
+          "size_bytes": 7225935,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "title": "广东省高校后勤协会在103栋首层的办公地址",
+      "state": "documented",
+      "date_or_period": "2024-10-08",
+      "url": "https://www2.scut.edu.cn/_upload/article/files/d3/f0/0f65e20e45bbac39cf540a83f6ac/c75539a4-d550-4fd1-ab4d-96667178a862.pdf#page=6",
+      "locator": "第6页协会秘书处联系方式",
+      "observation": "公告视觉可核，确认该期103一层曾有后勤协会办公室。使用面积以对应招租当期分别登记。"
+    },
+    {
+      "id": "G01",
+      "title": "V01及B1.1提供的冻结轮廓、坐标与地形显示面",
+      "state": "documented",
+      "date_or_period": "第21批导出",
+      "url": null,
+      "locator": "本栋campus_input.json及terrain_input.json.gz",
+      "observation": "50.54 m长、10.79 m常规宽、北部约15.1 m长且突3.745 m；地面接触显示Z约14.907 m，旧屋顶Z33.048 m是既有体块先验。",
+      "frozen_sha256": {
+        "campus_input.json": "679db480a4f591ee43362ab45c9de3c67b57b7d6a5583b5487422689dda284fc",
+        "terrain_input.json.gz": "f3125e093070b1bbffbae6cfd438ed0b5c4726b5eba4d17e14cb9d9df09642d4"
+      }
+    },
+    {
+      "id": "G02",
+      "title": "Google 北向卫片与冻结墙脚叠图",
+      "state": "photo_estimated",
+      "date_or_period": "影像成像日未见",
+      "url": "https://mt1.google.com/vt/lyrs=s&x=427148&y=227554&z=19",
+      "locator": "z19，目标跨427147、427148瓦片。由UTM转WGS84再投WebMercator",
+      "observation": "目标是105南面、106的东南、104东北的平顶长楼。北中凸芯和两翼接折可见，较细屋间和屋边金属栏杆在航片复核。局部屋缘错开可受斜视、影像配准和挑檐影响。",
+      "private_media": [
+        {
+          "filename": "tiles/google-19-427147-227554.jpg",
+          "sha256": "c3de1056e3821b38914e2de08602d50008ecf21ae60e47f1919590d51a44395b",
+          "size_bytes": 13382,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "tiles/google-19-427148-227554.jpg",
+          "sha256": "33c9014c476de488c43192af18886989af4f0faffeb4ce64ff4f7057b7d6ae66",
+          "size_bytes": 12588,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "tiles/google-19-427147-227555.jpg",
+          "sha256": "379a88e166922d1756eaf84361b9b5c79f4aed630828fe6f33952f0190ef1565",
+          "size_bytes": 12922,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "tiles/google-19-427148-227555.jpg",
+          "sha256": "8facafe3a6a71f866abb5687018a79c8b10da97487afd18cd21a5b97a2291c1e",
+          "size_bytes": 12296,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "title": "Esri World Imagery 北向卫片",
+      "state": "photo_estimated",
+      "date_or_period": "影像成像日未见",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227554/427148",
+      "locator": "tile顺序z/y/x，冻结投影方法同G02",
+      "observation": "辨北向中凸芯和连续长矩形带。局部影像偏移方向与Google不同，沿用两源同时支持的基底而不以单片屋缘改写墙脚。",
+      "private_media": [
+        {
+          "filename": "tiles/esri-19-427147-227554.jpg",
+          "sha256": "4c131ebb7f60469e0a3cb4506fdc5bda51b8cf86fcef07c714adfb3655410a79",
+          "size_bytes": 16336,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "tiles/esri-19-427148-227554.jpg",
+          "sha256": "b5fc3b392eb6fa6e14d2960e32af097bfc3ad4d8ba1b160c793be2808d342c40",
+          "size_bytes": 17007,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "tiles/esri-19-427147-227555.jpg",
+          "sha256": "41cacdf853e46975041e5e23eb42d8173c3467557fb86b4a9cb326354f49368d",
+          "size_bytes": 18112,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "tiles/esri-19-427148-227555.jpg",
+          "sha256": "c299e7e2b274a50c1c674cedb829cd9036c087227a0fdef3fcde81fcb0f44a99",
+          "size_bytes": 15644,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "title": "2024飞翔xmfly南校园百年航拍",
+      "state": "photo_estimated",
+      "date_or_period": "2024-10-23上传",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=164",
+      "locator": "约02:44–02:46连续帧，高清原帧005、009、012",
+      "observation": "从东北向西南，以105屋面、右侧106及后方红色104锁定103。可见北墙两段横向纤细框扇、厚层间浅墙带、宽实心中凸芯、屋面薄檐口与边缘细金属水平栏杆，端部树挡遮住底部。屋面中央有体量与低高差。各单樘窗精确尺寸无据。",
+      "private_media": [
+        {
+          "filename": "bili-2024-roof24-005.jpg",
+          "sha256": "c739d1075a98dcf9620606e085b4b227415421039fcefa85c8571a8652aa7e9d",
+          "size_bytes": 628898,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "bili-2024-roof24-009.jpg",
+          "sha256": "4b622d5e87be0ae303ce5c5983b26041489fe880d7ebfdff2109c70ba694c3ed",
+          "size_bytes": 593611,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "bili-2024-roof24-012.jpg",
+          "sha256": "4f542d656a0f8756953e3dcc68ee28a68733c1e60fc3ad79a03ebba044ceb8e8",
+          "size_bytes": 642366,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "title": "2021年原创校园航拍作为年代和转角复核",
+      "state": "photo_estimated",
+      "date_or_period": "2021-08-28上传",
+      "url": "https://www.bilibili.com/video/BV1Y3411i7wY/?t=130",
+      "locator": "约02:10东北；后段02:50–02:54沿东大门入校",
+      "observation": "旧画面仍见105后方的凸芯北带和103与104、106的相对顺序。东门段主要成像104及园东湖，103底部遮挡，无法据此确定首层门轴。",
+      "private_media": [
+        {
+          "filename": "drone2021-130.00.png",
+          "sha256": "7408d615d7526cf807acfc5db8882822d3eaf70d9836661a6818ea267548f5df",
+          "size_bytes": 656896,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        },
+        {
+          "filename": "drone2021-172.00.png",
+          "sha256": "bb5766e066dc68c4f6d31200bc86fb2731bca1033ceba2cb359f774de6d63072",
+          "size_bytes": 597839,
+          "kind": "original_or_transferred_frame",
+          "reuse_status": "workstation_evidence_only"
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "title": "按可尺辨的北面墙带与源味店面提出构造位置",
+      "state": "inferred",
+      "date_or_period": "2026-12-04尺寸草案",
+      "url": null,
+      "locator": "同坐标板、四向草图及高度对照。",
+      "observation": "106已验几何的高屋面Z27.42 m作为工程参考，009近106已解算相机用于回投103同向屋角，103高约7–9 m。候选主体平顶Z35.33 m；中间屋面小梯间、各层高、屋面栏杆高均为工程推定。冻结名、标高与体块留作独立对照。"
+    },
+    {
+      "id": "X01",
+      "title": "化学学院东校园住宿服务",
+      "state": "documented",
+      "date_or_period": "2009-08-17",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/1223",
+      "locator": "东苑培训公寓一段",
+      "observation": "番禺大学城东校园格致园3号。其房型及图片与园东103无关。"
+    },
+    {
+      "id": "X02",
+      "title": "中大学人馆的校方企业页面",
+      "state": "documented",
+      "date_or_period": "页面取证于2026-12-04",
+      "url": "https://cyjt.sysu.edu.cn/article/206",
+      "locator": "广州中大凯丰酒店／学人馆",
+      "observation": "校北门凯丰酒店为另址，网站客房保留作排除。"
+    },
+    {
+      "id": "X03",
+      "title": "学校校园生活中的南校园住宿公示",
+      "state": "documented",
+      "date_or_period": "取证于2026-12-04",
+      "url": "https://www.sysu.edu.cn/zdkd1/xysh.htm",
+      "locator": "紫荆园宾馆与中大学人馆",
+      "observation": "紫荆园位于南门东近外国语学院；中大学人馆靠北门。商业图搜前列的这两种客房均另址。"
+    }
+  ]
+}

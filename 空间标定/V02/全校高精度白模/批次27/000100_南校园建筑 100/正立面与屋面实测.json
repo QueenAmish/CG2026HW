@@ -1,0 +1,201 @@
+{
+  "scene_sha256": "6e263bc42e796a55f2eff15286a5e13e381491770e6d2c8c32488b32db3e91ce",
+  "primary_masonry": [
+    {
+      "component": "M27.329.Site.Terrace.Airwell",
+      "normal": "N",
+      "plane_offset": 7.049,
+      "height": 15.006,
+      "span_limit": [
+        1.143,
+        9.126
+      ],
+      "increment": 0.002,
+      "merged_thin_bar_m": 0.036,
+      "masonry_voids": [
+        {
+          "from_m": 2.137000000000001,
+          "to_m": 3.0070000000000014,
+          "width_m": 0.8700000000000006,
+          "centre_m": 2.572000000000001
+        },
+        {
+          "from_m": 4.581000000000003,
+          "to_m": 5.451000000000004,
+          "width_m": 0.870000000000001,
+          "centre_m": 5.016000000000004
+        }
+      ],
+      "expected": 2
+    },
+    {
+      "component": "M27.329.L1.Wall.East",
+      "normal": "E",
+      "plane_offset": 9.527,
+      "height": 17.889,
+      "span_limit": [
+        -4.098,
+        4.098
+      ],
+      "increment": 0.002,
+      "merged_thin_bar_m": 0,
+      "masonry_voids": [
+        {
+          "from_m": 0.4499999999994996,
+          "to_m": 1.7439999999993572,
+          "width_m": 1.2939999999998575,
+          "centre_m": 1.0969999999994284
+        }
+      ],
+      "expected": 1
+    },
+    {
+      "component": "M27.329.L1.Wall.Front",
+      "normal": "N",
+      "plane_offset": 5.201,
+      "height": 17.841,
+      "span_limit": [
+        1.515,
+        5.378
+      ],
+      "increment": 0.002,
+      "merged_thin_bar_m": 0,
+      "masonry_voids": [
+        {
+          "from_m": 1.7590000000000001,
+          "to_m": 2.4090000000000003,
+          "width_m": 0.6500000000000001,
+          "centre_m": 2.084
+        },
+        {
+          "from_m": 2.667000000000001,
+          "to_m": 4.141000000000003,
+          "width_m": 1.4740000000000015,
+          "centre_m": 3.4040000000000017
+        },
+        {
+          "from_m": 4.397000000000002,
+          "to_m": 5.051000000000004,
+          "width_m": 0.6540000000000017,
+          "centre_m": 4.724000000000003
+        }
+      ],
+      "expected": 3
+    },
+    {
+      "component": "M27.329.L2.Wall.East",
+      "normal": "E",
+      "plane_offset": 9.527,
+      "height": 21.402,
+      "span_limit": [
+        -4.098,
+        4.098
+      ],
+      "increment": 0.002,
+      "merged_thin_bar_m": 0,
+      "masonry_voids": [
+        {
+          "from_m": 0.4499999999994996,
+          "to_m": 1.7439999999993572,
+          "width_m": 1.2939999999998575,
+          "centre_m": 1.0969999999994284
+        }
+      ],
+      "expected": 1
+    },
+    {
+      "component": "M27.329.L2.Wall.Front",
+      "normal": "N",
+      "plane_offset": 5.201,
+      "height": 21.354,
+      "span_limit": [
+        1.515,
+        5.378
+      ],
+      "increment": 0.002,
+      "merged_thin_bar_m": 0,
+      "masonry_voids": [
+        {
+          "from_m": 1.7590000000000001,
+          "to_m": 2.4090000000000003,
+          "width_m": 0.6500000000000001,
+          "centre_m": 2.084
+        },
+        {
+          "from_m": 2.667000000000001,
+          "to_m": 4.141000000000003,
+          "width_m": 1.4740000000000015,
+          "centre_m": 3.4040000000000017
+        },
+        {
+          "from_m": 4.397000000000002,
+          "to_m": 5.051000000000004,
+          "width_m": 0.6540000000000017,
+          "centre_m": 4.724000000000003
+        }
+      ],
+      "expected": 3
+    }
+  ],
+  "nodes": [
+    {
+      "element": "Roof.Stack.-1",
+      "ridge_intrusion": null,
+      "foot": [
+        414.4983825683594,
+        256.1871032714844,
+        23.6299991607666
+      ],
+      "support": [
+        414.4983825683594,
+        256.1871032714844,
+        23.6299991607666
+      ],
+      "crown": [
+        414.4983825683594,
+        256.1871032714844,
+        27.948623657226562
+      ]
+    },
+    {
+      "element": "Roof.Stack.1",
+      "ridge_intrusion": null,
+      "foot": [
+        425.9157409667969,
+        259.59814453125,
+        23.6299991607666
+      ],
+      "support": [
+        425.9157409667969,
+        259.59814453125,
+        23.6299991607666
+      ],
+      "crown": [
+        425.9157409667969,
+        259.59814453125,
+        28.03362274169922
+      ]
+    },
+    {
+      "element": "Roof.Dormer.0",
+      "original_slope_in_void": null,
+      "shed_cover": [
+        416.06500244140625,
+        260.0575256347656,
+        25.682186126708984
+      ]
+    },
+    {
+      "element": "Roof.Dormer.1",
+      "original_slope_in_void": null,
+      "shed_cover": [
+        422.48272705078125,
+        261.974853515625,
+        25.68218994140625
+      ]
+    }
+  ],
+  "description": "法线沿楼体局部轴。洞口从主砌体回读，玻璃与框扇在另件。329 栏廊底窗把厚度不超过 36 mm 的细格栅作为同一窗洞内部。",
+  "passed": true,
+  "issues": []
+}

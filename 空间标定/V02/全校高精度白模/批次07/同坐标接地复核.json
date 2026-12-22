@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "append_test_in_blender": "5.2.3 LTS",
+  "part_count": 2,
+  "parts": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000065",
+      "mesh_count": 2724,
+      "control_points": 9,
+      "max_error_m": 3.0517578125e-05,
+      "source_blend": "000065_东区173/model.blend"
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000066",
+      "mesh_count": 2833,
+      "control_points": 9,
+      "max_error_m": 3.0517578125e-05,
+      "source_blend": "000066_东区180/model.blend"
+    }
+  ],
+  "scope": "已保存白模接边、冻结显示路面抽样与坐标复现",
+  "site_edge_runs": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000065",
+      "samples": 298,
+      "maximum_difference_m": 3.2061436261443532e-06,
+      "replacement_area_m2": 1846.1198038076982
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000066",
+      "samples": 257,
+      "maximum_difference_m": 1.7649665995378427e-06,
+      "replacement_area_m2": 1490.8606628198177
+    }
+  ],
+  "overlapping_site_area_m2": 0.0,
+  "roads": [
+    {
+      "osm_id": "way/301016439",
+      "name": null,
+      "checkpoints": 174,
+      "maximum_difference_from_frozen_display_m": 8.854929859580807e-06,
+      "maximum_sample_elevation_step_m": 0.07503509521484375
+    },
+    {
+      "osm_id": "way/301016458",
+      "name": null,
+      "checkpoints": 188,
+      "maximum_difference_from_frozen_display_m": 8.250963977829429e-06,
+      "maximum_sample_elevation_step_m": 0.052257537841796875
+    },
+    {
+      "osm_id": "way/301016478",
+      "name": null,
+      "checkpoints": 25,
+      "maximum_difference_from_frozen_display_m": 6.65317789838582e-06,
+      "maximum_sample_elevation_step_m": 0.03885650634765625
+    },
+    {
+      "osm_id": "way/301016542",
+      "name": "园东路",
+      "checkpoints": 177,
+      "maximum_difference_from_frozen_display_m": 7.79142474272021e-06,
+      "maximum_sample_elevation_step_m": 0.0527496337890625
+    }
+  ],
+  "plan_comparison": {
+    "parts": [
+      {
+        "part_id": "SYSU-SC-DRAFT-PART-000065",
+        "geometry_revision": "SYSU-SC-DRAFT-GEOM-000065-R001",
+        "reference_area_m2": 965.1162624170637,
+        "model_design_area_m2": 1075.8800094808782,
+        "added_area_m2": 110.76374706381512,
+        "removed_area_m2": 0.0,
+        "entry_road": "way/301016458",
+        "approach_distance_to_road_xy_m": 1.5159056744988046
+      },
+      {
+        "part_id": "SYSU-SC-DRAFT-PART-000066",
+        "geometry_revision": "SYSU-SC-DRAFT-GEOM-000066-R001",
+        "reference_area_m2": 862.6003438667332,
+        "model_design_area_m2": 862.6003438667332,
+        "added_area_m2": 0.0,
+        "removed_area_m2": 0.0,
+        "entry_road": "way/301016458",
+        "approach_distance_to_road_xy_m": 1.5200006447643646
+      }
+    ],
+    "frozen_plan_separation_m": 24.59677713252975,
+    "model_design_separation_m": 20.448790307897426,
+    "design_outline_overlap_m2": 0.0
+  }
+}

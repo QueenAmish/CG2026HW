@@ -1,0 +1,731 @@
+{
+  "model_sha256": "bc9f497c6e901170bb05f6851572ab99c10ae079519acab33710e04779f0961e",
+  "generated_from_saved_model": true,
+  "views": {
+    "ref_north_entry": {
+      "eye": [
+        -40.108070308608006,
+        2.626391095127911,
+        19.1
+      ],
+      "target": [
+        -41.061218518060635,
+        -2.607680741939694,
+        21.52
+      ],
+      "lens": 21,
+      "size": [
+        1150,
+        1150
+      ],
+      "source_id": "507-N26",
+      "relative_file": "visual/ref_north_entry.png",
+      "sha256": "b41988e385ba1824bb2e64c95cc04eaff06465d4dc7b714f69a24bef062cae71"
+    },
+    "north_arch_window_detail": {
+      "eye": [
+        -40.24839571629185,
+        1.0064192639850091,
+        21.12
+      ],
+      "target": [
+        -41.074959008735604,
+        -2.6864919010736052,
+        22.41
+      ],
+      "lens": 28,
+      "size": [
+        1210,
+        1260
+      ],
+      "source_id": "507-N26-DETAIL-REVIEW",
+      "relative_file": "visual/north_arch_window_detail.png",
+      "sha256": "186b04341bc6d8c1a0d7f343e0ffa9eeb78f9b2ec9c012e9501745099a6e47b2"
+    },
+    "section_north_door": {
+      "eye": [
+        -28.891613947194998,
+        -0.344249296579509,
+        21.38
+      ],
+      "target": [
+        -41.06534066526313,
+        -2.6313240896798664,
+        20.2
+      ],
+      "width": 6.55,
+      "size": [
+        1350,
+        1040
+      ],
+      "cuts": [
+        [
+          "u",
+          20.13,
+          1
+        ],
+        [
+          "u",
+          21.500999999999998,
+          -1
+        ]
+      ],
+      "source_id": "507-N26-DETAIL-REVIEW",
+      "relative_file": "visual/section_north_door.png",
+      "sha256": "1830a241c0525d49f0f1e86c788b82bb89ee6b5b1a03f7d0341f7628afa0f505"
+    },
+    "south": {
+      "eye": [
+        -42.03799629558343,
+        -111.02528188535943,
+        23.67
+      ],
+      "target": [
+        -42.03799629558343,
+        -9.025281885359437,
+        23.67
+      ],
+      "width": 47.5,
+      "size": [
+        1536,
+        920
+      ],
+      "camera_orientation": "EPSG:32649 cardinal axis",
+      "relative_file": "visual/south.png",
+      "sha256": "3c62c1a969c17e55371ede54d77859caf74a9d2ad7291e09ba5ce6951fc47f1c"
+    },
+    "north": {
+      "eye": [
+        -42.03799629558343,
+        92.97471811464057,
+        23.67
+      ],
+      "target": [
+        -42.03799629558343,
+        -9.025281885359437,
+        23.67
+      ],
+      "width": 47.5,
+      "size": [
+        1536,
+        920
+      ],
+      "camera_orientation": "EPSG:32649 cardinal axis",
+      "relative_file": "visual/north.png",
+      "sha256": "48f353860e55b3f16855a62c6f2797da73a4fd4955b5e397099e6b9148fa0a20"
+    },
+    "east": {
+      "eye": [
+        59.96200370441657,
+        -9.025281885359437,
+        23.67
+      ],
+      "target": [
+        -42.03799629558343,
+        -9.025281885359437,
+        23.67
+      ],
+      "width": 27,
+      "size": [
+        1536,
+        920
+      ],
+      "camera_orientation": "EPSG:32649 cardinal axis",
+      "relative_file": "visual/east.png",
+      "sha256": "e91f7c062a613c6f362a08082efdfe62c877e38986142438ddb26cbbb1cf84ac"
+    },
+    "west": {
+      "eye": [
+        -144.03799629558344,
+        -9.025281885359437,
+        23.67
+      ],
+      "target": [
+        -42.03799629558343,
+        -9.025281885359437,
+        23.67
+      ],
+      "width": 27,
+      "size": [
+        1536,
+        920
+      ],
+      "camera_orientation": "EPSG:32649 cardinal axis",
+      "relative_file": "visual/west.png",
+      "sha256": "d6c2640341700306c9418ff9b1caa680c1bbdd34d28190d101da1768e54c47f1"
+    },
+    "exterior": {
+      "eye": [
+        -24.582697617006488,
+        -41.76993830362335,
+        35.8
+      ],
+      "target": [
+        -42.798308946085164,
+        -10.009316766057163,
+        23.15
+      ],
+      "width": 47.5,
+      "size": [
+        1550,
+        968
+      ],
+      "relative_file": "visual/exterior.png",
+      "sha256": "7c8e281f65d5d12f9f1f171c01fff1e45d04d98578b9e7eedee65d409d505e8f"
+    },
+    "corner_ne": {
+      "eye": [
+        -11.927974166464992,
+        1.7025580420158803,
+        38.9
+      ],
+      "target": [
+        -39.761673440230076,
+        -8.894307967219502,
+        23.68
+      ],
+      "width": 43,
+      "size": [
+        1450,
+        940
+      ],
+      "relative_file": "visual/corner_ne.png",
+      "sha256": "93784530bd8ab819abeb6968749ce681a7612ad3f8e690ab6deda47d79d0ef0c"
+    },
+    "corner_sw": {
+      "eye": [
+        -77.66870337624567,
+        -21.957670983765276,
+        27.5
+      ],
+      "target": [
+        -48.11346180785913,
+        -9.346557719353587,
+        23.65
+      ],
+      "width": 46,
+      "size": [
+        1450,
+        940
+      ],
+      "relative_file": "visual/corner_sw.png",
+      "sha256": "64d8e21125411a463e639090933d1cc881268060ee360e8c558750a29fae12c4"
+    },
+    "corner_nw": {
+      "eye": [
+        -70.6559069146635,
+        10.11444567432627,
+        30.9
+      ],
+      "target": [
+        -48.08346189979929,
+        -4.225610585603864,
+        23.8
+      ],
+      "width": 43,
+      "size": [
+        1450,
+        940
+      ],
+      "relative_file": "visual/corner_nw.png",
+      "sha256": "9f84ab8f476a0f7858638012a6aa4b4553546118925c0a4a07dfc4442e8ac335"
+    },
+    "wall_site": {
+      "eye": [
+        -38.76685446922202,
+        -24.730507978890095,
+        21.13
+      ],
+      "target": [
+        -43.144386071902694,
+        -12.98408238137141,
+        18.99
+      ],
+      "width": 15.6,
+      "size": [
+        1340,
+        890
+      ],
+      "relative_file": "visual/wall_site.png",
+      "sha256": "28e9e40d12e17bcaf4fc236aa6be5087d86e7777425341678056799c23da7b71"
+    },
+    "roof": {
+      "eye": [
+        -41.98818701688666,
+        -8.739591433499008,
+        67
+      ],
+      "target": [
+        -41.98818701688666,
+        -8.739591433499008,
+        23.24
+      ],
+      "width": 49.1,
+      "size": [
+        1500,
+        760
+      ],
+      "overhead_orientation": true,
+      "relative_file": "visual/roof.png",
+      "sha256": "fe00cd11702bda86857fe5861dab072053110af5a13a8e561a2dc1bfec174cf1"
+    },
+    "ref_south_entry": {
+      "eye": [
+        -44.400142418514385,
+        -27.173358164779096,
+        17.7
+      ],
+      "target": [
+        -41.77001086223442,
+        -14.315322644806653,
+        22.5736
+      ],
+      "lens": 20.1166,
+      "size": [
+        1600,
+        900
+      ],
+      "source_id": "507-S26",
+      "source_comparison": "根据所见墙角、窗列与层带拟合参考机位，模型尺度和机位均为估计",
+      "relative_file": "visual/ref_south_entry.png",
+      "sha256": "06fd2ccec5f8429a57d40b87f5b199bd07b95c070957c62d89617a04e7c8ba37"
+    },
+    "ref_north_oblique": {
+      "eye": [
+        -24.30003236918915,
+        9.392511462258547,
+        21.5
+      ],
+      "target": [
+        -31.859686375722475,
+        -2.158830211629718,
+        23.8278
+      ],
+      "lens": 16.2835,
+      "size": [
+        1600,
+        900
+      ],
+      "source_id": "507-N26",
+      "source_comparison": "根据所见墙角、窗列与层带拟合参考机位，模型尺度和机位均为估计",
+      "relative_file": "visual/ref_north_oblique.png",
+      "sha256": "617e78b9a75d1fb349a6b07a0a4c3667ed8f49896e1f6c631be06a629b864b85"
+    },
+    "ref_east_1919": {
+      "eye": [
+        -17.72243255574722,
+        -56.56813949951901,
+        27.0
+      ],
+      "target": [
+        -41.47640613813419,
+        -9.996166262123733,
+        24.5
+      ],
+      "lens": 36,
+      "size": [
+        1500,
+        980
+      ],
+      "source_id": "507-1919",
+      "relative_file": "visual/ref_east_1919.png",
+      "sha256": "ca8e4e8469d2ddff3708d16e16aef340cebcb24415ef144e82cfe5e0efcd4ed8"
+    },
+    "north_grazing": {
+      "eye": [
+        -19.408844106984326,
+        -3.6521299462951724,
+        20.35
+      ],
+      "target": [
+        -33.71140432734508,
+        -5.340670000258832,
+        23.14
+      ],
+      "lens": 26,
+      "size": [
+        1490,
+        960
+      ],
+      "source_id": "507-N26-DETAIL-REVIEW",
+      "relative_file": "visual/north_grazing.png",
+      "sha256": "ecef6dd09b8edaa3fdbeb8362fc13f9a9fb1b92f03196bdec6c13f595af8799a"
+    },
+    "north_pier_foot": {
+      "eye": [
+        -22.18466760088224,
+        -2.863647996578363,
+        18.94
+      ],
+      "target": [
+        -25.070872226622885,
+        -6.842045593056829,
+        18.39
+      ],
+      "lens": 38,
+      "size": [
+        1310,
+        935
+      ],
+      "source_id": "507-N26-DETAIL-REVIEW",
+      "relative_file": "visual/north_pier_foot.png",
+      "sha256": "bff537ebf2210f39cef9bf9271cb056f98630c547799b3d026ee92df2135daf8"
+    },
+    "north_pier_head": {
+      "eye": [
+        -23.67884116400499,
+        -3.049780539665372,
+        25.96
+      ],
+      "target": [
+        -25.213662222129294,
+        -6.787713127855211,
+        27.62
+      ],
+      "lens": 35,
+      "size": [
+        1280,
+        970
+      ],
+      "source_id": "507-N26-DETAIL-REVIEW",
+      "relative_file": "visual/north_pier_head.png",
+      "sha256": "b76f3b5583bf17af71748443cc8b86a86915e9dc6ac9a8cd12b5b5531dd1086f"
+    },
+    "arcade_eave": {
+      "eye": [
+        -46.855138202053496,
+        -15.869618422035128,
+        23.5
+      ],
+      "target": [
+        -41.240895323348234,
+        -13.244894393328577,
+        28.05
+      ],
+      "lens": 29,
+      "size": [
+        1240,
+        910
+      ],
+      "source_id": "507-S26",
+      "relative_file": "visual/arcade_eave.png",
+      "sha256": "7572609f43653e3a05f79c55becaa7b36f2a3241d967e2b19a7c85e27e3a3648"
+    },
+    "alcove_north": {
+      "eye": [
+        -39.79430063892622,
+        -0.9303557852841919,
+        19.5
+      ],
+      "target": [
+        -41.035099456054155,
+        -2.632536215726285,
+        21.6
+      ],
+      "lens": 28,
+      "size": [
+        1280,
+        980
+      ],
+      "source_id": "507-N26",
+      "relative_file": "visual/alcove_north.png",
+      "sha256": "d50c93c753f1938499f73b06782c39032036a70806fdebdcb5d9f3d5e24b2bab"
+    },
+    "interior": {
+      "eye": [
+        -37.85968062464614,
+        -10.677485807631165,
+        19.52
+      ],
+      "target": [
+        -32.85839576367754,
+        -8.016950301770121,
+        19.06
+      ],
+      "lens": 21,
+      "size": [
+        1440,
+        920
+      ],
+      "source_id": "507-105",
+      "relative_file": "visual/interior.png",
+      "sha256": "a0965165a7daab0754bda4752d3c14efef5a05666cc4378b38366454a6ba4b00"
+    },
+    "interior_105_reverse": {
+      "eye": [
+        -31.21126091067214,
+        -6.7205912854708725,
+        19.56
+      ],
+      "target": [
+        -35.21473271776456,
+        -8.956192574147135,
+        19.1
+      ],
+      "lens": 22,
+      "size": [
+        1420,
+        900
+      ],
+      "source_id": "507-105",
+      "relative_file": "visual/interior_105_reverse.png",
+      "sha256": "7cae10232d8ee5d8e56081319f0162d2d82c14fb4e9e23f4237017a3f66c87cb"
+    },
+    "interior_L2": {
+      "eye": [
+        -49.57774851043243,
+        -7.7310502543486646,
+        22.99
+      ],
+      "target": [
+        -46.961053517502734,
+        -4.94914316410199,
+        22.7
+      ],
+      "lens": 23,
+      "size": [
+        1370,
+        900
+      ],
+      "source_id": "507-IASH-USE",
+      "relative_file": "visual/interior_L2.png",
+      "sha256": "9850954a9f5f7aa0ba0400cc27c2a6f40fc0474ee3ec0f74a80537d3f3f4a782"
+    },
+    "interior_L3": {
+      "eye": [
+        -25.762425008458088,
+        -12.380572401229294,
+        26.4
+      ],
+      "target": [
+        -24.13481924910564,
+        -8.634454517308622,
+        26.05
+      ],
+      "lens": 24,
+      "size": [
+        1370,
+        900
+      ],
+      "source_id": "507-IASH-USE",
+      "relative_file": "visual/interior_L3.png",
+      "sha256": "15d5a16fd86231aece76e3728aa9e5068d41d74d179f676f1ec06be141897522"
+    },
+    "gallery_L3": {
+      "eye": [
+        -27.043930675876325,
+        -15.131343759093433,
+        26.45
+      ],
+      "target": [
+        -41.30612497155089,
+        -12.512811690662057,
+        26.12
+      ],
+      "lens": 25,
+      "size": [
+        1440,
+        910
+      ],
+      "source_id": "507-S26",
+      "relative_file": "visual/gallery_L3.png",
+      "sha256": "1b21371b90de06b6118bde45bc2567a8df65917bbb1e65e1b23cbd6e6fc14822"
+    },
+    "central_stair": {
+      "eye": [
+        -40.086353181046434,
+        -9.883238221053034,
+        19.56
+      ],
+      "target": [
+        -42.58762417231221,
+        -7.112454363647848,
+        20.4
+      ],
+      "lens": 22,
+      "size": [
+        1340,
+        935
+      ],
+      "source_id": "507-HIST-PLAN",
+      "relative_file": "visual/central_stair.png",
+      "sha256": "14d18fb3c3f855d09813aba7ae798382ea5fe4ae9f7da1a9e106da10a399272c"
+    },
+    "section": {
+      "eye": [
+        -34.84471743155736,
+        -48.81202227184549,
+        31.7
+      ],
+      "target": [
+        -41.73661344696303,
+        -7.413088245783,
+        23.49
+      ],
+      "width": 44.3,
+      "size": [
+        1510,
+        914
+      ],
+      "cuts": [
+        [
+          "v",
+          4.13,
+          1
+        ]
+      ],
+      "relative_file": "visual/section.png",
+      "sha256": "175fb6411177526ac1d039b557d6b35de17664bf7338dfaf35422a46fcfbf42c"
+    },
+    "section_stair_cross": {
+      "eye": [
+        -52.36900709022302,
+        -9.010649947915226,
+        26.0
+      ],
+      "target": [
+        -42.72208561201114,
+        -9.048124804440885,
+        23.65
+      ],
+      "width": 18.7,
+      "size": [
+        1250,
+        1050
+      ],
+      "cuts": [
+        [
+          "u",
+          18.16,
+          1
+        ],
+        [
+          "u",
+          22.48,
+          -1
+        ]
+      ],
+      "relative_file": "visual/section_stair_cross.png",
+      "sha256": "4e381b9095595ee6a1222c6939030bd0e9aeb5cc749e18636d36ad6f69e6617e"
+    },
+    "section_north_bay": {
+      "eye": [
+        -9.206211155694909,
+        -7.43064536774531,
+        24.73
+      ],
+      "target": [
+        -26.96284318451304,
+        -6.689825911466032,
+        22.99
+      ],
+      "width": 5.82,
+      "size": [
+        1060,
+        1210
+      ],
+      "cuts": [
+        [
+          "u",
+          34.67,
+          1
+        ],
+        [
+          "u",
+          36.46,
+          -1
+        ]
+      ],
+      "source_id": "507-N26-DETAIL-REVIEW",
+      "relative_file": "visual/section_north_bay.png",
+      "sha256": "2452ad316bdadc7e1cf13399c4832ee5e101e6fff23c0ad1417efad78bf7dc63"
+    },
+    "floor_L1": {
+      "eye": [
+        -42.041787060243074,
+        -8.872358277980238,
+        85.96000000000001
+      ],
+      "target": [
+        -42.041787060243074,
+        -8.872358277980238,
+        17.96
+      ],
+      "width": 44.7,
+      "size": [
+        1640,
+        830
+      ],
+      "floor": "L1",
+      "cuts": [
+        [
+          "z",
+          19.53,
+          -1
+        ]
+      ],
+      "floor_z": 17.96,
+      "overhead_orientation": true,
+      "relative_file": "visual/floor_L1.png",
+      "sha256": "6efd781f1f66b9b3e2bd7c92c40e4ae37d96181218f9e170ae731b4126e57f85"
+    },
+    "floor_L2": {
+      "eye": [
+        -42.041787060243074,
+        -8.872358277980238,
+        89.46000000000001
+      ],
+      "target": [
+        -42.041787060243074,
+        -8.872358277980238,
+        21.46
+      ],
+      "width": 44.7,
+      "size": [
+        1640,
+        830
+      ],
+      "floor": "L2",
+      "cuts": [
+        [
+          "z",
+          23.03,
+          -1
+        ]
+      ],
+      "floor_z": 21.46,
+      "overhead_orientation": true,
+      "relative_file": "visual/floor_L2.png",
+      "sha256": "6e76ee57acaa683555bfb4265f3ed145a3abe49ea3b09aec4f9e82e61bc4bd55"
+    },
+    "floor_L3": {
+      "eye": [
+        -42.041787060243074,
+        -8.872358277980238,
+        92.86
+      ],
+      "target": [
+        -42.041787060243074,
+        -8.872358277980238,
+        24.86
+      ],
+      "width": 44.7,
+      "size": [
+        1640,
+        830
+      ],
+      "floor": "L3",
+      "cuts": [
+        [
+          "z",
+          26.43,
+          -1
+        ]
+      ],
+      "floor_z": 24.86,
+      "overhead_orientation": true,
+      "relative_file": "visual/floor_L3.png",
+      "sha256": "fb47aadc2249ee32bc1740d73256aad271c05cce1d87545fa9a72fde1cfb1cbd"
+    }
+  }
+}

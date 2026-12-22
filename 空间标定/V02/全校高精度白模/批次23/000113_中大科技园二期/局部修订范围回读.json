@@ -1,0 +1,146 @@
+{
+  "passed": true,
+  "current_model_blend_sha256": "18509aa5cc1f2d4f094703778b1efadf853b7bb2922708170f113d755006835e",
+  "scope_comparison": {
+    "baseline_sha256": "4ff4d2fcc4e315935607fb9ce4ca13580344f028a00ba874e3e8a9379dc7d657",
+    "changed_existing_components": [
+      "L01-PATENT-FIXTURES",
+      "L02-PATENT-FIXTURES",
+      "L02-PATENT-VOID-GUARD",
+      "L02-PODIUM-FRAMES",
+      "L02-PODIUM-RETURN-JAMBS",
+      "L02-PODIUM-TRANSFER-LATTICE",
+      "L02-PODIUM-WALLS",
+      "L02-PODIUM-WINDOWS",
+      "SIGN-SOUTH-TRANSFER-SCREEN",
+      "STAIR-P-L01-L02-HANDRAIL"
+    ],
+    "added_components": [
+      "L02-PODIUM-TRANSFER-LATTICE-RIGHT",
+      "STAIR-P-L01-L02-GLASS-INFILL",
+      "STAIR-P-L01-L02-WALL-RAILS"
+    ],
+    "removed_components": [],
+    "all_other_meshes_and_world_matrices_equal": 1420,
+    "preserved_manifest_fields": [
+      "entity_id",
+      "geometry_revision",
+      "part_id",
+      "levels",
+      "paths",
+      "site_contacts",
+      "control_points",
+      "display_outline_by_level_world_m"
+    ]
+  },
+  "shopfront_probes": {
+    "left_full_height_rod": {
+      "component": "L02-PODIUM-TRANSFER-LATTICE",
+      "point_uvz_m": [
+        20.3666,
+        -0.02502,
+        20.69
+      ]
+    },
+    "middle_white_pier": {
+      "component": "L02-PODIUM-RETURN-JAMBS",
+      "point_uvz_m": [
+        26.34002,
+        -0.19,
+        20.69
+      ]
+    },
+    "right_recessed_glazing": {
+      "component": "L02-PODIUM-WINDOWS",
+      "point_uvz_m": [
+        30.31,
+        0.795,
+        20.55
+      ]
+    },
+    "right_lower_rod": {
+      "component": "L02-PODIUM-TRANSFER-LATTICE-RIGHT",
+      "point_uvz_m": [
+        31.01201,
+        -0.025,
+        19.13
+      ]
+    },
+    "right_upper_rod": {
+      "component": "L02-PODIUM-TRANSFER-LATTICE-RIGHT",
+      "point_uvz_m": [
+        31.01201,
+        -0.025,
+        22.23
+      ]
+    },
+    "right_glazed_opening_clear_width_m": 7.58
+  },
+  "patent_guard_probes": {
+    "lower_tube": {
+      "component": "STAIR-P-L01-L02-HANDRAIL",
+      "point_at_uvz_m": [
+        24.24951,
+        6.0218,
+        15.4532
+      ]
+    },
+    "clear_panel": {
+      "component": "STAIR-P-L01-L02-GLASS-INFILL",
+      "point_at_uvz_m": [
+        24.27097,
+        6.0218,
+        15.5822
+      ]
+    },
+    "upper_tube": {
+      "component": "STAIR-P-L01-L02-HANDRAIL",
+      "point_at_uvz_m": [
+        24.2505,
+        6.0218,
+        15.8042
+      ]
+    },
+    "air_gap": {
+      "component": null,
+      "point_at_uvz_m": [
+        23.83999,
+        6.02181,
+        15.9572
+      ]
+    },
+    "top_rail": {
+      "component": "STAIR-P-L01-L02-HANDRAIL",
+      "point_at_uvz_m": [
+        24.23852,
+        6.02182,
+        16.1152
+      ]
+    },
+    "outer_wall_rail": {
+      "component": "STAIR-P-L01-L02-WALL-RAILS",
+      "point_uvz_m": [
+        22.35001,
+        6.0218,
+        16.0082
+      ]
+    },
+    "guard_steel_face_count": 492,
+    "upper_opening_guard_face_count": 132,
+    "landing_return": "photo_estimated"
+  },
+  "roof_vertical_view": {
+    "camera_uvz_m": [
+      41.1,
+      12.43,
+      196.0
+    ],
+    "target_uvz_m": [
+      41.1,
+      12.43,
+      79.33
+    ],
+    "image_sha256": "be2b48ff34cd8d29bd13573246352aa89d09a6a0a2146f921cb7fb82353683ec",
+    "separate_perspective_available": true
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "passed": true,
+  "connected": {
+    "passed": true,
+    "reachable_routes": 535,
+    "total_routes": 535,
+    "connected_level_route_count": {
+      "L1": 61,
+      "L2": 62,
+      "L3": 62,
+      "L4": 62,
+      "L5": 62,
+      "L6": 62,
+      "L7": 62,
+      "L8": 51,
+      "L9": 51
+    },
+    "missing": []
+  },
+  "openings": {
+    "passed": true,
+    "actual_clear_apertures": {
+      "window": 428,
+      "balcony": 86,
+      "entry": 1,
+      "door": 299
+    },
+    "solid_in_opening": []
+  },
+  "physical_fixture_count": {
+    "passed": true,
+    "fixture_mesh_beds": 254,
+    "suite_expected_bed_count": 254,
+    "sizes_and_suite_allocations": {
+      "4": 41,
+      "2": 45
+    },
+    "max_difference_m": 0.0020005798339823855,
+    "failed_bed_room_ids": []
+  },
+  "roof_and_column_station_check": {
+    "passed": true,
+    "roof_height_breaks_m": {
+      "west_main": {
+        "actual_m": 36.02000045776367,
+        "target_m": 36.02,
+        "pass": true
+      },
+      "east_main": {
+        "actual_m": 36.02000427246094,
+        "target_m": 36.02,
+        "pass": true
+      },
+      "lower_bridge": {
+        "actual_m": 29.84000015258789,
+        "target_m": 29.84,
+        "pass": true
+      },
+      "north_open_notch": {
+        "actual_m": null,
+        "target_m": null,
+        "pass": true
+      }
+    },
+    "entrance_column_feet_differences_m": [
+      3.814697180359872e-08,
+      3.814697180359872e-08
+    ]
+  },
+  "site_display": {
+    "input_surface": "V01/校园显示地形",
+    "patch_local_boundary": [
+      [
+        -12,
+        -16
+      ],
+      [
+        76.32571732272118,
+        -16
+      ],
+      [
+        76.32571732272118,
+        42.99446802278334
+      ],
+      [
+        -12,
+        42.99446802278334
+      ]
+    ],
+    "approx_cut_m3": 99.93145030718462,
+    "approx_fill_m3": 0.02880306196343302,
+    "max_cut_m": 0.5021369323730465,
+    "max_fill_m": 0.006057732988645981,
+    "toe_nominal_z_m": 7.57183837890625,
+    "apron_projection": [
+      [
+        31.960000000000004,
+        0.30600000000000005
+      ],
+      [
+        37.82,
+        0.30600000000000005
+      ],
+      [
+        37.82,
+        2.406
+      ],
+      [
+        31.960000000000004,
+        2.406
+      ]
+    ],
+    "profiles": [
+      {
+        "offset_x_m": -1.8620000000000019,
+        "stations": [
+          {
+            "y": -1.294,
+            "old_z_m": 7.566013336181641,
+            "surface_z_m": 7.566001892089844
+          },
+          {
+            "y": 0.306,
+            "old_z_m": 7.567501068115234,
+            "surface_z_m": 7.57135009765625
+          },
+          {
+            "y": 2.406,
+            "old_z_m": 7.567989349365234,
+            "surface_z_m": 7.571842193603516
+          },
+          {
+            "y": 2.806,
+            "old_z_m": 7.568088531494141,
+            "surface_z_m": 7.520927429199219
+          },
+          {
+            "y": 6.216,
+            "old_z_m": 7.574577331542969,
+            "surface_z_m": 7.501838684082031
+          }
+        ]
+      },
+      {
+        "offset_x_m": 0.0,
+        "stations": [
+          {
+            "y": -1.294,
+            "old_z_m": 7.569847106933594,
+            "surface_z_m": 7.569847106933594
+          },
+          {
+            "y": 0.306,
+            "old_z_m": 7.571346282958984,
+            "surface_z_m": 7.57135009765625
+          },
+          {
+            "y": 2.406,
+            "old_z_m": 7.57183837890625,
+            "surface_z_m": 7.571842193603516
+          },
+          {
+            "y": 2.806,
+            "old_z_m": 7.573024749755859,
+            "surface_z_m": 7.522434234619141
+          },
+          {
+            "y": 6.216,
+            "old_z_m": 7.584877014160156,
+            "surface_z_m": 7.501842498779297
+          }
+        ]
+      },
+      {
+        "offset_x_m": 1.8620000000000019,
+        "stations": [
+          {
+            "y": -1.294,
+            "old_z_m": 7.5736846923828125,
+            "surface_z_m": 7.573158264160156
+          },
+          {
+            "y": 0.306,
+            "old_z_m": 7.5751953125,
+            "surface_z_m": 7.57135009765625
+          },
+          {
+            "y": 2.406,
+            "old_z_m": 7.581935882568359,
+            "surface_z_m": 7.571842193603516
+          },
+          {
+            "y": 2.806,
+            "old_z_m": 7.583320617675781,
+            "surface_z_m": 7.5355072021484375
+          },
+          {
+            "y": 6.216,
+            "old_z_m": 7.595184326171875,
+            "surface_z_m": 7.502052307128906
+          }
+        ]
+      }
+    ],
+    "riser_count": 4,
+    "riser_m": 0.1595394515991213,
+    "tread_run_m": 0.625
+  }
+}

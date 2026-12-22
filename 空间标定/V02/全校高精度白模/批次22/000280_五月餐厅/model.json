@@ -1,0 +1,2124 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000280",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000280",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000280-R001",
+  "scene": "SYSU107_Canteen",
+  "collection": "Campus_Model",
+  "design_revision": "107-R01",
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 15.56,
+      "state": "inferred",
+      "source_ids": [
+        "SYSU-107-HISTORY",
+        "SYSU-2026-KFC",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 19.4,
+      "state": "inferred",
+      "source_ids": [
+        "SOHU-2017-FRONT",
+        "SYSU-NEWSPAPER-L2",
+        "INFER-280"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L1-CUSTOMER",
+      "level": "L1",
+      "name": "快餐门厅与就餐区",
+      "use": "quick_service_dining",
+      "state": "inferred",
+      "source_ids": [
+        "SYSU-2026-KFC",
+        "SOHU-2017-ROOM"
+      ],
+      "fixture_ids": [
+        "L1-FREE-TABLE-01",
+        "L1-FREE-TABLE-01-SEAT-1",
+        "L1-FREE-TABLE-01-SEAT-2",
+        "L1-FREE-TABLE-01-SEAT-3",
+        "L1-FREE-TABLE-01-SEAT-4",
+        "L1-FREE-TABLE-02",
+        "L1-FREE-TABLE-02-SEAT-1",
+        "L1-FREE-TABLE-02-SEAT-2",
+        "L1-FREE-TABLE-02-SEAT-3",
+        "L1-FREE-TABLE-02-SEAT-4",
+        "L1-FREE-TABLE-03",
+        "L1-FREE-TABLE-03-SEAT-1",
+        "L1-FREE-TABLE-03-SEAT-2",
+        "L1-FREE-TABLE-03-SEAT-3",
+        "L1-FREE-TABLE-03-SEAT-4",
+        "L1-FREE-TABLE-04",
+        "L1-FREE-TABLE-04-SEAT-1",
+        "L1-FREE-TABLE-04-SEAT-2",
+        "L1-FREE-TABLE-04-SEAT-3",
+        "L1-FREE-TABLE-04-SEAT-4",
+        "L1-BOOTH-1",
+        "L1-BOOTH-TABLE-1",
+        "L1-BOOTH-1-CHAIR-1",
+        "L1-BOOTH-1-CHAIR-2",
+        "L1-BOOTH-2",
+        "L1-BOOTH-TABLE-2",
+        "L1-BOOTH-2-CHAIR-1",
+        "L1-BOOTH-2-CHAIR-2",
+        "L1-BOOTH-3",
+        "L1-BOOTH-TABLE-3",
+        "L1-BOOTH-3-CHAIR-1",
+        "L1-BOOTH-3-CHAIR-2",
+        "L1-BOOTH-4",
+        "L1-BOOTH-TABLE-4",
+        "L1-BOOTH-4-CHAIR-1",
+        "L1-BOOTH-4-CHAIR-2",
+        "L1-BOOTH-5",
+        "L1-BOOTH-TABLE-5",
+        "L1-BOOTH-5-CHAIR-1",
+        "L1-BOOTH-5-CHAIR-2",
+        "L1-ORDER-COUNTER",
+        "L1-RETURN-STATION",
+        "L1-POS-1",
+        "L1-POS-2"
+      ]
+    },
+    {
+      "id": "L1-SERVICE",
+      "level": "L1",
+      "name": "点取餐与前置备餐",
+      "use": "service_counter",
+      "state": "inferred",
+      "source_ids": [
+        "SYSU-2026-KFC",
+        "SYSU-2019-107"
+      ],
+      "fixture_ids": [
+        "L1-PICKUP-COUNTER",
+        "L1-PICKUP-BACK",
+        "L1-PREP-FRONT"
+      ]
+    },
+    {
+      "id": "L1-HOT",
+      "level": "L1",
+      "name": "热厨与备餐",
+      "use": "kitchen",
+      "state": "inferred",
+      "source_ids": [
+        "SYSU-2026-KFC"
+      ],
+      "fixture_ids": [
+        "L1-COOK-1",
+        "L1-COOK-2",
+        "L1-COOK-3",
+        "L1-HOOD",
+        "L1-PREP-HOT",
+        "L1-HOT-COOL"
+      ]
+    },
+    {
+      "id": "L1-WASH",
+      "level": "L1",
+      "name": "南翼洗消",
+      "use": "dishwashing",
+      "state": "inferred",
+      "source_ids": [
+        "INFER-280"
+      ],
+      "fixture_ids": [
+        "L1-WASH-SINK",
+        "L1-WASH-RACK",
+        "L1-WASH-CABINET"
+      ]
+    },
+    {
+      "id": "L1-COLD",
+      "level": "L1",
+      "name": "南翼冷备",
+      "use": "cold_prep",
+      "state": "inferred",
+      "source_ids": [
+        "INFER-280"
+      ],
+      "fixture_ids": [
+        "L1-COLD-PREP",
+        "L1-COLD-FRIDGE-1",
+        "L1-COLD-FRIDGE-2"
+      ]
+    },
+    {
+      "id": "L1-SAN",
+      "level": "L1",
+      "name": "清洁及卫生间",
+      "use": "washroom",
+      "state": "inferred",
+      "source_ids": [
+        "INFER-280"
+      ],
+      "fixture_ids": [
+        "L1-SAN-BASINS",
+        "L1-WC-1",
+        "L1-WC-2",
+        "L1-SAN-CLEAN"
+      ]
+    },
+    {
+      "id": "L1-EAST",
+      "level": "L1",
+      "name": "东后勤储物与设备",
+      "use": "utility_storage",
+      "state": "inferred",
+      "source_ids": [
+        "INFER-280"
+      ],
+      "fixture_ids": [
+        "L1-EAST-RACK1",
+        "L1-EAST-RACK2",
+        "L1-EAST-PLANT"
+      ]
+    },
+    {
+      "id": "L2-HALL",
+      "level": "L2",
+      "name": "历史五月餐厅主厅复原",
+      "use": "historical_dining",
+      "state": "inferred",
+      "source_ids": [
+        "SYSU-NEWSPAPER-L2",
+        "SOHU-2017-FRONT"
+      ],
+      "fixture_ids": [
+        "L2-TABLE-01-1",
+        "L2-TABLE-01-1-CHAIR-01",
+        "L2-TABLE-01-1-CHAIR-02",
+        "L2-TABLE-01-1-CHAIR-03",
+        "L2-TABLE-01-1-CHAIR-04",
+        "L2-TABLE-01-1-CHAIR-05",
+        "L2-TABLE-01-1-CHAIR-06",
+        "L2-TABLE-01-2",
+        "L2-TABLE-01-2-CHAIR-01",
+        "L2-TABLE-01-2-CHAIR-02",
+        "L2-TABLE-01-2-CHAIR-03",
+        "L2-TABLE-01-2-CHAIR-04",
+        "L2-TABLE-01-2-CHAIR-05",
+        "L2-TABLE-01-2-CHAIR-06",
+        "L2-TABLE-02-1",
+        "L2-TABLE-02-1-CHAIR-01",
+        "L2-TABLE-02-1-CHAIR-02",
+        "L2-TABLE-02-1-CHAIR-03",
+        "L2-TABLE-02-1-CHAIR-04",
+        "L2-TABLE-02-1-CHAIR-05",
+        "L2-TABLE-02-1-CHAIR-06",
+        "L2-TABLE-02-2",
+        "L2-TABLE-02-2-CHAIR-01",
+        "L2-TABLE-02-2-CHAIR-02",
+        "L2-TABLE-02-2-CHAIR-03",
+        "L2-TABLE-02-2-CHAIR-04",
+        "L2-TABLE-02-2-CHAIR-05",
+        "L2-TABLE-02-2-CHAIR-06",
+        "L2-TABLE-03-1",
+        "L2-TABLE-03-1-CHAIR-01",
+        "L2-TABLE-03-1-CHAIR-02",
+        "L2-TABLE-03-1-CHAIR-03",
+        "L2-TABLE-03-1-CHAIR-04",
+        "L2-TABLE-03-1-CHAIR-05",
+        "L2-TABLE-03-1-CHAIR-06",
+        "L2-TABLE-03-2",
+        "L2-TABLE-03-2-CHAIR-01",
+        "L2-TABLE-03-2-CHAIR-02",
+        "L2-TABLE-03-2-CHAIR-03",
+        "L2-TABLE-03-2-CHAIR-04",
+        "L2-TABLE-03-2-CHAIR-05",
+        "L2-TABLE-03-2-CHAIR-06",
+        "L2-TABLE-04-1",
+        "L2-TABLE-04-1-CHAIR-01",
+        "L2-TABLE-04-1-CHAIR-02",
+        "L2-TABLE-04-1-CHAIR-03",
+        "L2-TABLE-04-1-CHAIR-04",
+        "L2-TABLE-04-1-CHAIR-05",
+        "L2-TABLE-04-1-CHAIR-06",
+        "L2-TABLE-04-2",
+        "L2-TABLE-04-2-CHAIR-01",
+        "L2-TABLE-04-2-CHAIR-02",
+        "L2-TABLE-04-2-CHAIR-03",
+        "L2-TABLE-04-2-CHAIR-04",
+        "L2-TABLE-04-2-CHAIR-05",
+        "L2-TABLE-04-2-CHAIR-06",
+        "L2-TABLE-05-1",
+        "L2-TABLE-05-1-CHAIR-01",
+        "L2-TABLE-05-1-CHAIR-02",
+        "L2-TABLE-05-1-CHAIR-03",
+        "L2-TABLE-05-1-CHAIR-04",
+        "L2-TABLE-05-1-CHAIR-05",
+        "L2-TABLE-05-1-CHAIR-06",
+        "L2-TABLE-05-2",
+        "L2-TABLE-05-2-CHAIR-01",
+        "L2-TABLE-05-2-CHAIR-02",
+        "L2-TABLE-05-2-CHAIR-03",
+        "L2-TABLE-05-2-CHAIR-04",
+        "L2-TABLE-05-2-CHAIR-05",
+        "L2-TABLE-05-2-CHAIR-06",
+        "L2-TEA-BAR"
+      ]
+    },
+    {
+      "id": "L2-VIP-1",
+      "level": "L2",
+      "name": "包厢 1",
+      "use": "private_dining",
+      "state": "inferred",
+      "source_ids": [
+        "SYSU-NEWSPAPER-L2"
+      ],
+      "fixture_ids": [
+        "L2-VIP-1-ROUND",
+        "L2-VIP-1-ROUND-CHAIR-01",
+        "L2-VIP-1-ROUND-CHAIR-02",
+        "L2-VIP-1-ROUND-CHAIR-03",
+        "L2-VIP-1-ROUND-CHAIR-04",
+        "L2-VIP-1-ROUND-CHAIR-05",
+        "L2-VIP-1-ROUND-CHAIR-06",
+        "L2-VIP-1-ROUND-CHAIR-07",
+        "L2-VIP-1-ROUND-CHAIR-08",
+        "L2-VIP-1-SIDEBOARD",
+        "L2-VIP-1-WALL-PANEL"
+      ]
+    },
+    {
+      "id": "L2-VIP-2",
+      "level": "L2",
+      "name": "包厢 2",
+      "use": "private_dining",
+      "state": "inferred",
+      "source_ids": [
+        "SYSU-NEWSPAPER-L2"
+      ],
+      "fixture_ids": [
+        "L2-VIP-2-ROUND",
+        "L2-VIP-2-ROUND-CHAIR-01",
+        "L2-VIP-2-ROUND-CHAIR-02",
+        "L2-VIP-2-ROUND-CHAIR-03",
+        "L2-VIP-2-ROUND-CHAIR-04",
+        "L2-VIP-2-ROUND-CHAIR-05",
+        "L2-VIP-2-ROUND-CHAIR-06",
+        "L2-VIP-2-ROUND-CHAIR-07",
+        "L2-VIP-2-ROUND-CHAIR-08",
+        "L2-VIP-2-SIDEBOARD",
+        "L2-VIP-2-WALL-PANEL"
+      ]
+    },
+    {
+      "id": "L2-VIP-3",
+      "level": "L2",
+      "name": "包厢 3",
+      "use": "private_dining",
+      "state": "inferred",
+      "source_ids": [
+        "SYSU-NEWSPAPER-L2"
+      ],
+      "fixture_ids": [
+        "L2-VIP-3-ROUND",
+        "L2-VIP-3-ROUND-CHAIR-01",
+        "L2-VIP-3-ROUND-CHAIR-02",
+        "L2-VIP-3-ROUND-CHAIR-03",
+        "L2-VIP-3-ROUND-CHAIR-04",
+        "L2-VIP-3-ROUND-CHAIR-05",
+        "L2-VIP-3-ROUND-CHAIR-06",
+        "L2-VIP-3-ROUND-CHAIR-07",
+        "L2-VIP-3-ROUND-CHAIR-08",
+        "L2-VIP-3-SIDEBOARD",
+        "L2-VIP-3-WALL-PANEL"
+      ]
+    },
+    {
+      "id": "L2-SERVICE",
+      "level": "L2",
+      "name": "备餐与库房",
+      "use": "finishing_and_storage",
+      "state": "inferred",
+      "source_ids": [
+        "INFER-280"
+      ],
+      "fixture_ids": [
+        "L2-PLATING-TABLE",
+        "L2-PREP-SINK",
+        "L2-STORAGE-RACK",
+        "L2-CUP-RACK"
+      ]
+    },
+    {
+      "id": "L1-CORRIDOR",
+      "level": "L1",
+      "name": "后勤横廊及南翼侧廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ],
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-CORRIDOR",
+      "level": "L2",
+      "name": "后勤横廊及南翼侧廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ],
+      "fixture_ids": []
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "FLOOR-L1",
+      "vertex_index": 8,
+      "expected_xyz": [
+        672.8902949267067,
+        -25.99931507697329,
+        15.56
+      ]
+    },
+    {
+      "component_id": "FLOOR-L2",
+      "vertex_index": 12,
+      "expected_xyz": [
+        710.9566135637518,
+        -45.89782020733301,
+        19.4
+      ]
+    },
+    {
+      "component_id": "ROOF-E",
+      "vertex_index": 10,
+      "expected_xyz": [
+        715.5547934336973,
+        -19.114734614301955,
+        22.24
+      ]
+    },
+    {
+      "component_id": "ROOF-S",
+      "vertex_index": 5,
+      "expected_xyz": [
+        711.1507650182386,
+        -46.03841257099711,
+        22.07
+      ]
+    },
+    {
+      "component_id": "STAIR-UPPER",
+      "vertex_index": 7,
+      "expected_xyz": [
+        678.9450273750928,
+        -39.163621020640065,
+        19.4
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "west-to-L1-hall",
+      "level": "L1",
+      "points": [
+        [
+          663.9397837276157,
+          -29.853968015299436,
+          15.25121278187897
+        ],
+        [
+          667.2196195174035,
+          -29.33911153818545,
+          15.25791894560888
+        ],
+        [
+          667.8716350659759,
+          -29.236760551771223,
+          15.258000000000001
+        ],
+        [
+          668.2470379575781,
+          -29.177831195956973,
+          15.41
+        ],
+        [
+          668.6323198726435,
+          -29.117351067621293,
+          15.56
+        ],
+        [
+          672.9494531260692,
+          -28.4396634757574,
+          15.56
+        ],
+        [
+          673.7002589092737,
+          -28.321804764128895,
+          15.56
+        ],
+        [
+          677.2665863794949,
+          -27.761975883893506,
+          15.56
+        ],
+        [
+          686.7208118337932,
+          -26.277886580887227,
+          15.56
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "west-to-L2-main",
+      "level": "L2",
+      "points": [
+        [
+          663.9397837276157,
+          -29.853968015299436,
+          15.25121278187897
+        ],
+        [
+          667.2196195174035,
+          -29.33911153818545,
+          15.25791894560888
+        ],
+        [
+          667.8716350659759,
+          -29.236760551771223,
+          15.258000000000001
+        ],
+        [
+          668.2470379575781,
+          -29.177831195956973,
+          15.41
+        ],
+        [
+          668.6323198726435,
+          -29.117351067621293,
+          15.56
+        ],
+        [
+          669.8511149321754,
+          -30.626602074863204,
+          15.56
+        ],
+        [
+          670.085281582911,
+          -32.11833461780892,
+          15.56
+        ],
+        [
+          669.1566533773686,
+          -32.26410723482312,
+          15.56
+        ],
+        [
+          669.3218106509007,
+          -33.31622323365569,
+          15.56
+        ],
+        [
+          669.7653788043992,
+          -33.24659354744359,
+          15.72
+        ],
+        [
+          670.0400156566766,
+          -33.2034820713479,
+          15.88
+        ],
+        [
+          670.314652508954,
+          -33.16037059525221,
+          16.04
+        ],
+        [
+          670.5892893612315,
+          -33.117259119156515,
+          16.2
+        ],
+        [
+          670.8639262135089,
+          -33.074147643060826,
+          16.36
+        ],
+        [
+          671.1385630657863,
+          -33.03103616696514,
+          16.52
+        ],
+        [
+          672.0439755661902,
+          -32.8889078653763,
+          16.52
+        ],
+        [
+          672.1098833983508,
+          -33.308766362563006,
+          16.52
+        ],
+        [
+          672.1810638570843,
+          -33.76221353952465,
+          16.68
+        ],
+        [
+          672.22417533318,
+          -34.03685039180207,
+          16.84
+        ],
+        [
+          672.2672868092757,
+          -34.311487244079494,
+          17.0
+        ],
+        [
+          672.3103982853714,
+          -34.58612409635691,
+          17.16
+        ],
+        [
+          672.3535097614671,
+          -34.860760948634336,
+          17.32
+        ],
+        [
+          672.3966212375627,
+          -35.13539780091176,
+          17.48
+        ],
+        [
+          672.4397327136585,
+          -35.410034653189186,
+          17.64
+        ],
+        [
+          672.4828441897541,
+          -35.6846715054666,
+          17.8
+        ],
+        [
+          672.5259556658499,
+          -35.95930835774403,
+          17.96
+        ],
+        [
+          672.5690671419455,
+          -36.23394521002145,
+          18.12
+        ],
+        [
+          672.6121786180412,
+          -36.50858206229887,
+          18.28
+        ],
+        [
+          672.655290094137,
+          -36.783218914576295,
+          18.439999999999998
+        ],
+        [
+          672.6984015702326,
+          -37.05785576685372,
+          18.6
+        ],
+        [
+          672.7415130463282,
+          -37.332492619131145,
+          18.759999999999998
+        ],
+        [
+          672.784624522424,
+          -37.60712947140856,
+          18.919999999999998
+        ],
+        [
+          672.8277359985196,
+          -37.88176632368599,
+          19.08
+        ],
+        [
+          672.8708474746154,
+          -38.15640317596341,
+          19.24
+        ],
+        [
+          672.913958950711,
+          -38.43104002824083,
+          19.4
+        ],
+        [
+          673.0440687652588,
+          -39.2598900968047,
+          19.4
+        ],
+        [
+          678.0374211747416,
+          -38.47605212584909,
+          19.4
+        ],
+        [
+          677.5390028863548,
+          -35.30093398477126,
+          19.4
+        ],
+        [
+          677.4288980373334,
+          -34.59952331888288,
+          19.4
+        ],
+        [
+          676.8070382562408,
+          -30.63803491013301,
+          19.4
+        ],
+        [
+          681.7959451051653,
+          -29.854894786812032,
+          19.4
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L1-order-and-collection",
+      "level": "L1",
+      "points": [
+        [
+          686.7208118337932,
+          -26.277886580887227,
+          15.56
+        ],
+        [
+          687.632093967522,
+          -26.92438860930391,
+          15.56
+        ],
+        [
+          688.2672798619069,
+          -28.77831387197618,
+          15.56
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L1-staff-link-heat",
+      "level": "L1",
+      "points": [
+        [
+          686.7208118337932,
+          -26.277886580887227,
+          15.56
+        ],
+        [
+          690.1173583183617,
+          -24.89442281982735,
+          15.56
+        ],
+        [
+          695.7681597393215,
+          -24.007380937570723,
+          15.56
+        ],
+        [
+          696.1605051872427,
+          -26.50677387376453,
+          15.56
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L1-staff-pickup-back",
+      "level": "L1",
+      "points": [
+        [
+          690.1173583183617,
+          -24.89442281982735,
+          15.56
+        ],
+        [
+          691.727639142866,
+          -24.64164689883464,
+          15.56
+        ],
+        [
+          692.1277384533944,
+          -27.190434952344532,
+          15.56
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L1-staff-wash",
+      "level": "L1",
+      "points": [
+        [
+          695.7681597393215,
+          -24.007380937570723,
+          15.56
+        ],
+        [
+          699.6209788899761,
+          -23.40257965421393,
+          15.56
+        ],
+        [
+          701.2229269046109,
+          -33.60761089171672,
+          15.56
+        ],
+        [
+          703.8309890989,
+          -33.19820694605981,
+          15.56
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L1-staff-cold",
+      "level": "L1",
+      "points": [
+        [
+          701.2229269046109,
+          -33.60761089171672,
+          15.56
+        ],
+        [
+          702.0029654828891,
+          -38.57675969371469,
+          15.56
+        ],
+        [
+          704.3541730671346,
+          -38.2076758336149,
+          15.56
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L1-staff-san",
+      "level": "L1",
+      "points": [
+        [
+          702.0029654828891,
+          -38.57675969371469,
+          15.56
+        ],
+        [
+          702.7442347481315,
+          -43.29893290913223,
+          15.56
+        ],
+        [
+          705.0855633089138,
+          -42.93139982155388,
+          15.56
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L1-staff-east",
+      "level": "L1",
+      "points": [
+        [
+          699.6209788899761,
+          -23.40257965421393,
+          15.56
+        ],
+        [
+          711.4856860692992,
+          -21.540101855979298,
+          15.56
+        ],
+        [
+          711.927656237906,
+          -24.35562354299604,
+          15.56
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L2-hall-crossing",
+      "level": "L2",
+      "points": [
+        [
+          681.7959451051653,
+          -29.854894786812032,
+          19.4
+        ],
+        [
+          693.729805448731,
+          -27.981561580927405,
+          19.4
+        ],
+        [
+          693.1234533928529,
+          -24.1188634068097,
+          19.4
+        ],
+        [
+          699.6930039958919,
+          -23.0875996800603,
+          19.4
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L2-route-vip1",
+      "level": "L2",
+      "points": [
+        [
+          699.6930039958919,
+          -23.0875996800603,
+          19.4
+        ],
+        [
+          701.2391241997552,
+          -32.93698607288729,
+          19.4
+        ],
+        [
+          703.3038401035675,
+          -32.61287461590891,
+          19.4
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L2-route-vip2",
+      "level": "L2",
+      "points": [
+        [
+          701.2391241997552,
+          -32.93698607288729,
+          19.4
+        ],
+        [
+          702.0765413613261,
+          -38.271658743024275,
+          19.4
+        ],
+        [
+          704.0622250774327,
+          -37.95995346621731,
+          19.4
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L2-route-vip3",
+      "level": "L2",
+      "points": [
+        [
+          702.0765413613261,
+          -38.271658743024275,
+          19.4
+        ],
+        [
+          702.9108569778542,
+          -43.58657336623483,
+          19.4
+        ],
+        [
+          704.7878714358654,
+          -43.29192658716357,
+          19.4
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L2-route-finishing",
+      "level": "L2",
+      "points": [
+        [
+          693.1234533928529,
+          -24.1188634068097,
+          19.4
+        ],
+        [
+          696.3538940653247,
+          -23.611760792302853,
+          19.4
+        ],
+        [
+          696.8423874095743,
+          -26.723653183216094,
+          19.4
+        ]
+      ],
+      "clearance_m": 0.16
+    },
+    {
+      "id": "L2-route-east-storeroom",
+      "level": "L2",
+      "points": [
+        [
+          699.6930039958919,
+          -23.0875996800603,
+          19.4
+        ],
+        [
+          710.4710185942613,
+          -21.39570685918271,
+          19.4
+        ],
+        [
+          710.9781212087681,
+          -24.62614753165455,
+          19.4
+        ]
+      ],
+      "clearance_m": 0.16
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "弧棚西北外柱脚",
+      "xyz": [
+        668.4490419008584,
+        -27.11150730873619,
+        15.177582547897373
+      ]
+    },
+    {
+      "id": "外梯1",
+      "xyz": [
+        671.6972617762789,
+        -33.56586487869801,
+        15.56
+      ]
+    },
+    {
+      "id": "外梯2",
+      "xyz": [
+        672.8612065489581,
+        -32.17858063740035,
+        15.56
+      ]
+    },
+    {
+      "id": "外梯3",
+      "xyz": [
+        672.7370720671265,
+        -39.99640844507304,
+        15.21948231933804
+      ]
+    },
+    {
+      "id": "外梯4",
+      "xyz": [
+        678.9810399280507,
+        -39.00613103356325,
+        15.084589574828108
+      ]
+    },
+    {
+      "id": "外梯5",
+      "xyz": [
+        678.3754459432029,
+        -35.341714036888874,
+        15.092085507562123
+      ]
+    },
+    {
+      "id": "西入口校道",
+      "xyz": [
+        667.2196195174035,
+        -29.33911153818545,
+        15.25791894560888
+      ]
+    },
+    {
+      "id": "西一级弧阶",
+      "xyz": [
+        668.2371589341149,
+        -29.1793819684784,
+        15.41
+      ]
+    },
+    {
+      "id": "西门槛平台",
+      "xyz": [
+        672.9198160556796,
+        -28.44431579332168,
+        15.56
+      ]
+    },
+    {
+      "id": "北墙脚",
+      "xyz": [
+        685.9053915419577,
+        -23.662702123212625,
+        14.885027589289429
+      ]
+    },
+    {
+      "id": "南长边墙脚",
+      "xyz": [
+        686.376650956704,
+        -33.82253059440312,
+        14.916007785131558
+      ]
+    },
+    {
+      "id": "南翼墙脚",
+      "xyz": [
+        706.5663237429715,
+        -46.81879593424027,
+        14.472016644323318
+      ]
+    },
+    {
+      "id": "东翼墙脚",
+      "xyz": [
+        710.1159405397071,
+        -38.80133869417147,
+        14.38580586070506
+      ]
+    },
+    {
+      "id": "东端墙脚",
+      "xyz": [
+        716.5836046818202,
+        -25.578384389447248,
+        14.379453107698772
+      ]
+    },
+    {
+      "id": "东后勤门外",
+      "xyz": [
+        715.8236109647253,
+        -21.44625303263196,
+        15.56
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "id": "W-L1-MAIN",
+      "kind": "door",
+      "center_world_xyz": [
+        673.3594326104466,
+        -28.37530649167399,
+        15.56
+      ],
+      "clear_width_m": 1.996,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.78,
+      "state": "photo_estimated",
+      "source_ids": [
+        "SOHU-2017-FRONT"
+      ]
+    },
+    {
+      "id": "W-L1-STAIR-SCREEN",
+      "kind": "grille",
+      "center_world_xyz": [
+        674.1417973593383,
+        -33.35927390423775,
+        16.72
+      ],
+      "clear_width_m": 2.6060000000000003,
+      "bottom_z_m": 16.72,
+      "head_z_m": 18.490000000000002,
+      "state": "photo_estimated",
+      "source_ids": [
+        "SOHU-2017-FRONT"
+      ]
+    },
+    {
+      "id": "W-L2-BAND-N",
+      "kind": "window",
+      "center_world_xyz": [
+        673.2919739961513,
+        -27.945568909785152,
+        20.15
+      ],
+      "clear_width_m": 2.606,
+      "bottom_z_m": 20.15,
+      "head_z_m": 21.86,
+      "state": "photo_estimated",
+      "source_ids": [
+        "SOHU-2017-FRONT"
+      ]
+    },
+    {
+      "id": "W-L2-BAND-C",
+      "kind": "window",
+      "center_world_xyz": [
+        673.7347195724635,
+        -30.766030245143384,
+        20.15
+      ],
+      "clear_width_m": 2.576,
+      "bottom_z_m": 20.15,
+      "head_z_m": 21.86,
+      "state": "photo_estimated",
+      "source_ids": [
+        "SOHU-2017-FRONT"
+      ]
+    },
+    {
+      "id": "W-L2-BAND-S",
+      "kind": "window",
+      "center_world_xyz": [
+        674.171262046119,
+        -33.54697540656709,
+        20.15
+      ],
+      "clear_width_m": 2.5260000000000002,
+      "bottom_z_m": 20.15,
+      "head_z_m": 21.86,
+      "state": "photo_estimated",
+      "source_ids": [
+        "SOHU-2017-FRONT"
+      ]
+    },
+    {
+      "id": "S-L1-01",
+      "kind": "window",
+      "center_world_xyz": [
+        688.9825133707263,
+        -33.14117747917215,
+        17.34
+      ],
+      "clear_width_m": 1.8559999999999985,
+      "bottom_z_m": 17.34,
+      "head_z_m": 18.53,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L1-02",
+      "kind": "vent",
+      "center_world_xyz": [
+        695.3050889524673,
+        -32.148682976722526,
+        17.37
+      ],
+      "clear_width_m": 2.255999999999999,
+      "bottom_z_m": 17.37,
+      "head_z_m": 18.36,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L2-STAIR",
+      "kind": "door",
+      "center_world_xyz": [
+        677.498148594737,
+        -34.94395053533182,
+        19.4
+      ],
+      "clear_width_m": 1.6060000000000003,
+      "bottom_z_m": 19.4,
+      "head_z_m": 21.59,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L2-01",
+      "kind": "window",
+      "center_world_xyz": [
+        681.5090320642747,
+        -34.31433690050578,
+        20.209999999999997
+      ],
+      "clear_width_m": 2.406,
+      "bottom_z_m": 20.209999999999997,
+      "head_z_m": 21.75,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L2-02",
+      "kind": "window",
+      "center_world_xyz": [
+        686.4436046421636,
+        -33.539725969853244,
+        20.209999999999997
+      ],
+      "clear_width_m": 2.456,
+      "bottom_z_m": 20.209999999999997,
+      "head_z_m": 21.75,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L2-03",
+      "kind": "window",
+      "center_world_xyz": [
+        691.8375514907652,
+        -32.69300416723801,
+        20.209999999999997
+      ],
+      "clear_width_m": 2.635999999999998,
+      "bottom_z_m": 20.209999999999997,
+      "head_z_m": 21.75,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L2-04",
+      "kind": "window",
+      "center_world_xyz": [
+        696.6486348621582,
+        -31.937778114943107,
+        20.31
+      ],
+      "clear_width_m": 2.116000000000002,
+      "bottom_z_m": 20.31,
+      "head_z_m": 21.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "SW-L1-WASH",
+      "kind": "window",
+      "center_world_xyz": [
+        700.3600446124002,
+        -33.94652442611664,
+        17.38
+      ],
+      "clear_width_m": 1.706,
+      "bottom_z_m": 17.38,
+      "head_z_m": 18.37,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "SW-L1-COLD",
+      "kind": "vent",
+      "center_world_xyz": [
+        701.0578922470426,
+        -38.39208498456412,
+        17.48
+      ],
+      "clear_width_m": 1.5059999999999998,
+      "bottom_z_m": 17.48,
+      "head_z_m": 18.34,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "SW-L2-STAIR-SIDE",
+      "kind": "window",
+      "center_world_xyz": [
+        700.5818051302901,
+        -35.35922508284049,
+        21.119999999999997
+      ],
+      "clear_width_m": 1.4660000000000002,
+      "bottom_z_m": 21.119999999999997,
+      "head_z_m": 21.759999999999998,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "SW-L2-CORRIDOR",
+      "kind": "window",
+      "center_world_xyz": [
+        701.6099671818507,
+        -41.909016809872476,
+        21.02
+      ],
+      "clear_width_m": 1.5260000000000002,
+      "bottom_z_m": 21.02,
+      "head_z_m": 21.689999999999998,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L1-TAIL",
+      "kind": "grille",
+      "center_world_xyz": [
+        706.5753515808999,
+        -46.48941266787776,
+        17.27
+      ],
+      "clear_width_m": 2.0559999999999996,
+      "bottom_z_m": 17.27,
+      "head_z_m": 18.39,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L2-TAIL",
+      "kind": "window",
+      "center_world_xyz": [
+        706.767994121223,
+        -46.45917235524935,
+        20.31
+      ],
+      "clear_width_m": 2.7060000000000004,
+      "bottom_z_m": 20.31,
+      "head_z_m": 21.72,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L1-01",
+      "kind": "grille",
+      "center_world_xyz": [
+        710.4161395631097,
+        -43.067393666007646,
+        17.19
+      ],
+      "clear_width_m": 1.496,
+      "bottom_z_m": 17.19,
+      "head_z_m": 18.17,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L1-02",
+      "kind": "vent",
+      "center_world_xyz": [
+        709.450008353249,
+        -36.912762500649485,
+        17.3
+      ],
+      "clear_width_m": 1.8159999999999994,
+      "bottom_z_m": 17.3,
+      "head_z_m": 18.44,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L1-03",
+      "kind": "vent",
+      "center_world_xyz": [
+        708.4334770660206,
+        -30.437063261164205,
+        17.23
+      ],
+      "clear_width_m": 1.4459999999999984,
+      "bottom_z_m": 17.23,
+      "head_z_m": 18.39,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L2-VIP3",
+      "kind": "window",
+      "center_world_xyz": [
+        710.4773951486949,
+        -43.45761554503051,
+        20.15
+      ],
+      "clear_width_m": 1.9860000000000002,
+      "bottom_z_m": 20.15,
+      "head_z_m": 21.79,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L2-VIP2",
+      "kind": "window",
+      "center_world_xyz": [
+        709.611288837455,
+        -37.940181845275625,
+        20.16
+      ],
+      "clear_width_m": 2.5160000000000005,
+      "bottom_z_m": 20.16,
+      "head_z_m": 21.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L2-VIP1",
+      "kind": "window",
+      "center_world_xyz": [
+        708.8172933242312,
+        -32.88212194516516,
+        20.189999999999998
+      ],
+      "clear_width_m": 2.2560000000000007,
+      "bottom_z_m": 20.189999999999998,
+      "head_z_m": 21.779999999999998,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L2-RETURN",
+      "kind": "window",
+      "center_world_xyz": [
+        708.2311013525416,
+        -29.147851339867657,
+        20.84
+      ],
+      "clear_width_m": 0.9560000000000018,
+      "bottom_z_m": 20.84,
+      "head_z_m": 21.759999999999998,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L1-REAR-VENT",
+      "kind": "vent",
+      "center_world_xyz": [
+        711.1395059868373,
+        -27.10511022371058,
+        17.43
+      ],
+      "clear_width_m": 1.8059999999999996,
+      "bottom_z_m": 17.43,
+      "head_z_m": 18.240000000000002,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L1-REAR-GLASS",
+      "kind": "grille",
+      "center_world_xyz": [
+        714.4292188404434,
+        -26.588703281693004,
+        17.02
+      ],
+      "clear_width_m": 1.4460000000000002,
+      "bottom_z_m": 17.02,
+      "head_z_m": 18.19,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "S-L2-REAR",
+      "kind": "window",
+      "center_world_xyz": [
+        712.0137979051708,
+        -26.967867115856247,
+        20.52
+      ],
+      "clear_width_m": 3.556,
+      "bottom_z_m": 20.52,
+      "head_z_m": 21.72,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L1-HIGH",
+      "kind": "grille",
+      "center_world_xyz": [
+        716.1320243319191,
+        -24.49429920478058,
+        17.310000000000002
+      ],
+      "clear_width_m": 1.576,
+      "bottom_z_m": 17.310000000000002,
+      "head_z_m": 18.34,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L1-SERVICE",
+      "kind": "door",
+      "center_world_xyz": [
+        715.6582634271903,
+        -21.476258177421123,
+        15.56
+      ],
+      "clear_width_m": 1.246,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "E-L2-TAIL",
+      "kind": "window",
+      "center_world_xyz": [
+        715.9815995038238,
+        -23.536034607187275,
+        20.56
+      ],
+      "clear_width_m": 2.536,
+      "bottom_z_m": 20.56,
+      "head_z_m": 21.849999999999998,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "N-L1-01",
+      "kind": "vent",
+      "center_world_xyz": [
+        708.367757158268,
+        -20.52635777791149,
+        17.57
+      ],
+      "clear_width_m": 1.5959999999999996,
+      "bottom_z_m": 17.57,
+      "head_z_m": 18.37,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "N-L1-02",
+      "kind": "grille",
+      "center_world_xyz": [
+        698.5776469412365,
+        -22.063173027197017,
+        17.580000000000002
+      ],
+      "clear_width_m": 1.3959999999999995,
+      "bottom_z_m": 17.580000000000002,
+      "head_z_m": 18.41,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "N-L1-03",
+      "kind": "grille",
+      "center_world_xyz": [
+        690.6694876037379,
+        -23.304566596240242,
+        17.580000000000002
+      ],
+      "clear_width_m": 1.526000000000002,
+      "bottom_z_m": 17.580000000000002,
+      "head_z_m": 18.45,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "N-L1-04",
+      "kind": "grille",
+      "center_world_xyz": [
+        682.0302807560744,
+        -24.660717296374752,
+        17.57
+      ],
+      "clear_width_m": 1.4959999999999973,
+      "bottom_z_m": 17.57,
+      "head_z_m": 18.36,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "N-L2-01",
+      "kind": "window",
+      "center_world_xyz": [
+        710.2101966923192,
+        -20.237138442373208,
+        20.83
+      ],
+      "clear_width_m": 2.206,
+      "bottom_z_m": 20.83,
+      "head_z_m": 21.72,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "N-L2-02",
+      "kind": "window",
+      "center_world_xyz": [
+        700.3608090935568,
+        -21.783258835539883,
+        20.889999999999997
+      ],
+      "clear_width_m": 2.3860000000000015,
+      "bottom_z_m": 20.889999999999997,
+      "head_z_m": 21.72,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "N-L2-03",
+      "kind": "window",
+      "center_world_xyz": [
+        690.4719082650382,
+        -23.335581869196965,
+        20.869999999999997
+      ],
+      "clear_width_m": 2.406000000000001,
+      "bottom_z_m": 20.869999999999997,
+      "head_z_m": 21.729999999999997,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "N-L2-04",
+      "kind": "window",
+      "center_world_xyz": [
+        680.9929840461464,
+        -24.823548292810102,
+        20.799999999999997
+      ],
+      "clear_width_m": 2.395999999999996,
+      "bottom_z_m": 20.799999999999997,
+      "head_z_m": 21.74,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-SERVING-PASS",
+      "kind": "pass",
+      "center_world_xyz": [
+        690.8074001122371,
+        -30.044720119850226,
+        16.62
+      ],
+      "clear_width_m": 3.6759999999999997,
+      "bottom_z_m": 16.62,
+      "head_z_m": 17.67,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-D-PREP",
+      "kind": "door",
+      "center_world_xyz": [
+        693.9147259873232,
+        -28.559881363067618,
+        15.56
+      ],
+      "clear_width_m": 1.0559999999999996,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-D-STAFF",
+      "kind": "door",
+      "center_world_xyz": [
+        691.881745737511,
+        -25.784575263185392,
+        15.56
+      ],
+      "clear_width_m": 1.1060000000000003,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-D-HOT",
+      "kind": "door",
+      "center_world_xyz": [
+        695.9370863012098,
+        -25.14798291834168,
+        15.56
+      ],
+      "clear_width_m": 1.276000000000002,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-D-SOUTH",
+      "kind": "door",
+      "center_world_xyz": [
+        699.9232721178757,
+        -24.522246229608523,
+        15.56
+      ],
+      "clear_width_m": 1.8259999999999992,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-D-HOT2",
+      "kind": "door",
+      "center_world_xyz": [
+        702.8524027254615,
+        -24.06244215334231,
+        15.56
+      ],
+      "clear_width_m": 1.2359999999999993,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-D-REAR",
+      "kind": "door",
+      "center_world_xyz": [
+        711.6793077779746,
+        -22.676827284053257,
+        15.56
+      ],
+      "clear_width_m": 1.2260000000000013,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-D-SAN",
+      "kind": "door",
+      "center_world_xyz": [
+        704.0535549371431,
+        -43.108583048354795,
+        15.56
+      ],
+      "clear_width_m": 1.126,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-D-COLD",
+      "kind": "door",
+      "center_world_xyz": [
+        703.3192643493818,
+        -38.43086671982817,
+        15.56
+      ],
+      "clear_width_m": 1.135999999999998,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L1-D-WASH",
+      "kind": "door",
+      "center_world_xyz": [
+        702.5337979844585,
+        -33.42714080811216,
+        15.56
+      ],
+      "clear_width_m": 1.1459999999999995,
+      "bottom_z_m": 15.56,
+      "head_z_m": 17.77,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L2-D-SERVICE-SIDE",
+      "kind": "door",
+      "center_world_xyz": [
+        694.355463172537,
+        -28.981635419493983,
+        19.4
+      ],
+      "clear_width_m": 1.0859999999999999,
+      "bottom_z_m": 19.4,
+      "head_z_m": 21.61,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L2-D-FINISH",
+      "kind": "door",
+      "center_world_xyz": [
+        696.6435499371476,
+        -25.19904428753317,
+        19.4
+      ],
+      "clear_width_m": 1.175999999999997,
+      "bottom_z_m": 19.4,
+      "head_z_m": 21.61,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L2-D-SOUTH",
+      "kind": "door",
+      "center_world_xyz": [
+        700.0419345360909,
+        -24.665578457341862,
+        19.4
+      ],
+      "clear_width_m": 1.9359999999999986,
+      "bottom_z_m": 19.4,
+      "head_z_m": 21.61,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L2-D-BACK-PREP",
+      "kind": "door",
+      "center_world_xyz": [
+        704.5171328432667,
+        -23.96307839865203,
+        19.4
+      ],
+      "clear_width_m": 1.2960000000000016,
+      "bottom_z_m": 19.4,
+      "head_z_m": 21.61,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L2-D-EAST",
+      "kind": "door",
+      "center_world_xyz": [
+        710.7211583722313,
+        -22.98919344449874,
+        19.4
+      ],
+      "clear_width_m": 1.1760000000000042,
+      "bottom_z_m": 19.4,
+      "head_z_m": 21.61,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L2-D-VIP3",
+      "kind": "door",
+      "center_world_xyz": [
+        704.2102989593366,
+        -43.39777554000458,
+        19.4
+      ],
+      "clear_width_m": 1.045999999999998,
+      "bottom_z_m": 19.4,
+      "head_z_m": 21.61,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L2-D-VIP2",
+      "kind": "door",
+      "center_world_xyz": [
+        703.3721063050218,
+        -38.05816267979728,
+        19.4
+      ],
+      "clear_width_m": 1.0559999999999996,
+      "bottom_z_m": 19.4,
+      "head_z_m": 21.61,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    },
+    {
+      "id": "L2-D-VIP1",
+      "kind": "door",
+      "center_world_xyz": [
+        702.5354646066161,
+        -32.72843001130319,
+        19.4
+      ],
+      "clear_width_m": 1.085999999999999,
+      "bottom_z_m": 19.4,
+      "head_z_m": 21.61,
+      "state": "inferred",
+      "source_ids": [
+        "FROZEN-280",
+        "INFER-280"
+      ]
+    }
+  ],
+  "site_grade": {
+    "grid_cell_m": [
+      0.5,
+      0.4896774193548387
+    ],
+    "mean_triangle_signed_volume_method": true,
+    "positive_m3_est": 10.341622547403238,
+    "negative_m3_est": 0.11800475364525305,
+    "max_cut_m": 0.02130012851541352,
+    "max_fill_m": 0.08031585754970472,
+    "bounds_local_xy_m": [
+      -11.0,
+      47.0,
+      -29.75,
+      0.61
+    ],
+    "road_contact_line": [
+      [
+        -10,
+        -2.4,
+        15.255300699638129
+      ],
+      [
+        -6,
+        -2.4,
+        15.258000000000001
+      ]
+    ]
+  },
+  "outline_check": {
+    "frozen_area_m2": 532.1727028198766,
+    "display_candidate_area_m2": 532.303283,
+    "intersection_over_union": 0.9992034291122293,
+    "hausdorff_m": 0.01753876647074206,
+    "closest_109_outline_m": 1.0858207692263315,
+    "method": "V01 投影内的 Shapely 面叠合与线距离。采样为候选墙脚和冻结轮廓。"
+  },
+  "model_seats": {
+    "L1": 36,
+    "L2": 84
+  },
+  "modeled_epoch": "2026 restaurant operation with a historical reconstruction of the second level",
+  "proven_current_operation": "南学五亲新餐厅（肯德基）",
+  "historical_name": "五月餐厅",
+  "uncertainties": "2026 肯德基层位和门面、二层现营业情况、完整实景后勤布局和部分屋顶标高待证。"
+}

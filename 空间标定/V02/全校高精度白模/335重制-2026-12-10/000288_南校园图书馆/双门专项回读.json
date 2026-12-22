@@ -1,0 +1,5325 @@
+{
+  "passed": true,
+  "blend": "model.blend",
+  "saved_blend_sha256": "11a12504fa47314c0af97d7612dd6f6f69fa0d0d12a11a6e601da06fc95a2bf0",
+  "design_revision": "335-Independent-20261210-R01",
+  "blender_version": "5.2.3 LTS",
+  "registration_sha256": "8d37b06f05a69caf523327ce87b0f1ae9d361ec98c8e9d8d6388ff7d1a059343",
+  "registration_opening_uv_m": {
+    "W": [
+      1.6454866500516971,
+      17.25356425833894
+    ],
+    "E": [
+      73.17405964018458,
+      68.75604582602995
+    ]
+  },
+  "archive_comparison": {
+    "file": "335-批次15-R03-撤出.blend（工作站封存）",
+    "saved_blend_sha256": "7b2687bef8b55cbaba0c0c6eb6e58a0891e9f3a6f5d9c41b3f4af6379864e145",
+    "screens": {
+      "west": {
+        "saved_component_id": "WEST-DOOR-THREE",
+        "glass_panes": [
+          {
+            "v_span": [
+              37.014,
+              38.75
+            ],
+            "glass_face_u": [
+              4.1946,
+              4.2186
+            ]
+          },
+          {
+            "v_span": [
+              38.814,
+              40.55
+            ],
+            "glass_face_u": [
+              4.194,
+              4.218
+            ]
+          },
+          {
+            "v_span": [
+              40.614,
+              42.35
+            ],
+            "glass_face_u": [
+              4.1934,
+              4.2173
+            ]
+          }
+        ],
+        "axis_uv": [
+          4.206,
+          39.682
+        ],
+        "axis_world_xy": [
+          177.5458,
+          82.024
+        ],
+        "new_minus_old_delta_uv_m": [
+          -0.356,
+          -21.332
+        ]
+      },
+      "east": {
+        "saved_component_id": "EAST-SCREEN-EIGHT",
+        "glass_panes": [
+          {
+            "v_span": [
+              67.53,
+              68.34
+            ],
+            "glass_face_u": [
+              79.4144,
+              79.4384
+            ]
+          },
+          {
+            "v_span": [
+              68.385,
+              69.195
+            ],
+            "glass_face_u": [
+              79.4141,
+              79.4381
+            ]
+          },
+          {
+            "v_span": [
+              69.24,
+              70.05
+            ],
+            "glass_face_u": [
+              79.4138,
+              79.4378
+            ]
+          },
+          {
+            "v_span": [
+              70.095,
+              70.905
+            ],
+            "glass_face_u": [
+              79.4136,
+              79.4375
+            ]
+          },
+          {
+            "v_span": [
+              70.95,
+              71.76
+            ],
+            "glass_face_u": [
+              79.4133,
+              79.4373
+            ]
+          },
+          {
+            "v_span": [
+              71.805,
+              72.615
+            ],
+            "glass_face_u": [
+              79.413,
+              79.437
+            ]
+          },
+          {
+            "v_span": [
+              72.66,
+              73.47
+            ],
+            "glass_face_u": [
+              79.4127,
+              79.4367
+            ]
+          },
+          {
+            "v_span": [
+              73.515,
+              74.325
+            ],
+            "glass_face_u": [
+              79.4124,
+              79.4364
+            ]
+          }
+        ],
+        "axis_uv": [
+          79.4254,
+          70.9275
+        ],
+        "axis_world_xy": [
+          257.7198,
+          96.3893
+        ],
+        "new_minus_old_delta_uv_m": [
+          -5.4254,
+          -2.4275
+        ]
+      }
+    }
+  },
+  "gates": {
+    "west": {
+      "saved_landing": {
+        "uvz": [
+          -0.62,
+          18.4003,
+          25.65
+        ],
+        "component_id": "W-LANDING",
+        "material": "granite",
+        "normal_uvz": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "distance_m": 0.2
+      },
+      "screen": {
+        "glass_axis_uv": [
+          3.85,
+          18.35
+        ],
+        "upper_span_v_m": 5.27,
+        "clear_spans": [
+          {
+            "v_span": [
+              17.5,
+              19.2
+            ],
+            "v_center": 18.35,
+            "width_m": 1.725
+          }
+        ],
+        "section_heights_above_landing_m": [
+          3.02
+        ],
+        "aperture_scan_heights_m": [
+          0.55,
+          1.15,
+          1.83
+        ],
+        "glass_axis_world_xyz": [
+          172.6176,
+          61.2661,
+          25.65
+        ]
+      },
+      "through_passage": [
+        {
+          "center_v_m": 18.35,
+          "clearance_rays": 9,
+          "floor_samples": 28,
+          "clearance_hits": [],
+          "bad_threshold_floor_samples": []
+        }
+      ],
+      "pier_feet": {
+        "outer": [
+          {
+            "foot_uv": [
+              0.2865,
+              15.0625
+            ],
+            "outer_face": {
+              "uvz": [
+                0.0765,
+                15.0625,
+                25.86
+              ],
+              "component_id": "W-PLINTH-CAPS",
+              "material": "granite",
+              "normal_uvz": [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              "distance_m": 0.6765
+            },
+            "foot_bottom": {
+              "uvz": [
+                0.2865,
+                15.0625,
+                25.65
+              ],
+              "component_id": "W-PLINTH-CAPS",
+              "material": "granite",
+              "normal_uvz": [
+                -0.0,
+                0.0,
+                -1.0
+              ],
+              "distance_m": 0.22
+            },
+            "floor_support": {
+              "uvz": [
+                0.2865,
+                15.0625,
+                25.65
+              ],
+              "component_id": "L1-SLAB",
+              "material": "plaster",
+              "normal_uvz": [
+                0.0,
+                -0.0,
+                1.0
+              ],
+              "distance_m": 0.06
+            },
+            "support_gap_m": 0.0,
+            "top_of_base": {
+              "uvz": [
+                0.2865,
+                15.0625,
+                26.21
+              ],
+              "component_id": "W-PLINTH-CAPS",
+              "material": "granite",
+              "normal_uvz": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "distance_m": 0.58
+            },
+            "bottom_of_shaft": {
+              "uvz": [
+                0.2865,
+                15.0625,
+                26.21
+              ],
+              "component_id": "W-PILASTERS",
+              "material": "masonry",
+              "normal_uvz": [
+                -0.0,
+                0.0,
+                -1.0
+              ],
+              "distance_m": 0.32
+            },
+            "shaft_to_base_gap_m": 0.0
+          },
+          {
+            "foot_uv": [
+              0.2865,
+              21.6375
+            ],
+            "outer_face": {
+              "uvz": [
+                0.0765,
+                21.6375,
+                25.86
+              ],
+              "component_id": "W-PLINTH-CAPS",
+              "material": "granite",
+              "normal_uvz": [
+                -1.0,
+                -0.0,
+                0.0
+              ],
+              "distance_m": 0.6765
+            },
+            "foot_bottom": {
+              "uvz": [
+                0.2865,
+                21.6375,
+                25.65
+              ],
+              "component_id": "W-PLINTH-CAPS",
+              "material": "granite",
+              "normal_uvz": [
+                -0.0,
+                0.0,
+                -1.0
+              ],
+              "distance_m": 0.22
+            },
+            "floor_support": {
+              "uvz": [
+                0.2865,
+                21.6375,
+                25.65
+              ],
+              "component_id": "L1-SLAB",
+              "material": "plaster",
+              "normal_uvz": [
+                0.0,
+                -0.0,
+                1.0
+              ],
+              "distance_m": 0.06
+            },
+            "support_gap_m": 0.0,
+            "top_of_base": {
+              "uvz": [
+                0.2865,
+                21.6375,
+                26.21
+              ],
+              "component_id": "W-PLINTH-CAPS",
+              "material": "granite",
+              "normal_uvz": [
+                -0.0,
+                0.0,
+                1.0
+              ],
+              "distance_m": 0.58
+            },
+            "bottom_of_shaft": {
+              "uvz": [
+                0.2865,
+                21.6375,
+                26.21
+              ],
+              "component_id": "W-PILASTERS",
+              "material": "masonry",
+              "normal_uvz": [
+                -0.0,
+                0.0,
+                -1.0
+              ],
+              "distance_m": 0.32
+            },
+            "shaft_to_base_gap_m": 0.0
+          }
+        ],
+        "inner_round": [
+          {
+            "foot_uv": [
+              3.0172,
+              15.4375
+            ],
+            "outer_face": {
+              "uvz": [
+                2.8072,
+                15.4375,
+                25.86
+              ],
+              "component_id": "W-CIRCULAR-SHAFTS",
+              "material": "granite",
+              "normal_uvz": [
+                -0.9969,
+                0.0786,
+                0.0
+              ],
+              "distance_m": 1.0072
+            },
+            "foot_bottom": {
+              "uvz": [
+                3.0172,
+                15.4375,
+                25.65
+              ],
+              "component_id": "W-CIRCULAR-SHAFTS",
+              "material": "granite",
+              "normal_uvz": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "distance_m": 0.22
+            },
+            "floor_support": {
+              "uvz": [
+                3.0172,
+                15.4375,
+                25.65
+              ],
+              "component_id": "L1-SLAB",
+              "material": "plaster",
+              "normal_uvz": [
+                0.0,
+                -0.0,
+                1.0
+              ],
+              "distance_m": 0.06
+            },
+            "support_gap_m": 0.0,
+            "top_of_base": null,
+            "bottom_of_shaft": null,
+            "shaft_to_base_gap_m": null
+          },
+          {
+            "foot_uv": [
+              3.0172,
+              21.2625
+            ],
+            "outer_face": {
+              "uvz": [
+                2.8072,
+                21.2625,
+                25.86
+              ],
+              "component_id": "W-CIRCULAR-SHAFTS",
+              "material": "granite",
+              "normal_uvz": [
+                -0.9969,
+                -0.0784,
+                0.0
+              ],
+              "distance_m": 1.0072
+            },
+            "foot_bottom": {
+              "uvz": [
+                3.0172,
+                21.2625,
+                25.65
+              ],
+              "component_id": "W-CIRCULAR-SHAFTS",
+              "material": "granite",
+              "normal_uvz": [
+                0.0,
+                0.0,
+                -1.0
+              ],
+              "distance_m": 0.22
+            },
+            "floor_support": {
+              "uvz": [
+                3.0172,
+                21.2625,
+                25.65
+              ],
+              "component_id": "L1-SLAB",
+              "material": "plaster",
+              "normal_uvz": [
+                0.0,
+                -0.0,
+                1.0
+              ],
+              "distance_m": 0.06
+            },
+            "support_gap_m": 0.0,
+            "top_of_base": null,
+            "bottom_of_shaft": null,
+            "shaft_to_base_gap_m": null
+          }
+        ]
+      },
+      "stairs": {
+        "profiles": [
+          {
+            "v": 18.35,
+            "groups": [
+              [
+                {
+                  "u_span": [
+                    -12.501,
+                    -12.1889
+                  ],
+                  "z": 21.45,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -12.1758,
+                    -11.8767
+                  ],
+                  "z": 21.59,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -11.8637,
+                    -11.5646
+                  ],
+                  "z": 21.73,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -11.5516,
+                    -11.2394
+                  ],
+                  "z": 21.87,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -11.2264,
+                    -10.9273
+                  ],
+                  "z": 22.01,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -10.9143,
+                    -10.6152
+                  ],
+                  "z": 22.15,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -10.6021,
+                    -10.29
+                  ],
+                  "z": 22.29,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -10.277,
+                    -9.9779
+                  ],
+                  "z": 22.43,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -9.9649,
+                    -9.6657
+                  ],
+                  "z": 22.57,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -9.6527,
+                    -9.3536
+                  ],
+                  "z": 22.71,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -9.3406,
+                    -9.0285
+                  ],
+                  "z": 22.85,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -9.0154,
+                    -8.7163
+                  ],
+                  "z": 22.99,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -8.7033,
+                    -8.4042
+                  ],
+                  "z": 23.13,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -8.3912,
+                    -8.079
+                  ],
+                  "z": 23.27,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -8.066,
+                    -7.7539
+                  ],
+                  "z": 23.41,
+                  "tread_run_m": 0.3251
+                }
+              ],
+              [
+                {
+                  "u_span": [
+                    -6.3102,
+                    -6.0111
+                  ],
+                  "z": 23.55,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -5.9981,
+                    -5.699
+                  ],
+                  "z": 23.69,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -5.686,
+                    -5.3738
+                  ],
+                  "z": 23.83,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -5.3608,
+                    -5.0617
+                  ],
+                  "z": 23.97,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -5.0487,
+                    -4.7496
+                  ],
+                  "z": 24.11,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -4.7366,
+                    -4.4374
+                  ],
+                  "z": 24.25,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -4.4244,
+                    -4.1123
+                  ],
+                  "z": 24.39,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -4.0993,
+                    -3.8001
+                  ],
+                  "z": 24.53,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -3.7871,
+                    -3.488
+                  ],
+                  "z": 24.67,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -3.475,
+                    -3.1629
+                  ],
+                  "z": 24.81,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -3.1498,
+                    -2.8507
+                  ],
+                  "z": 24.95,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -2.8377,
+                    -2.5386
+                  ],
+                  "z": 25.09,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -2.5256,
+                    -2.2134
+                  ],
+                  "z": 25.23,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -2.2004,
+                    -1.9013
+                  ],
+                  "z": 25.37,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -1.8883,
+                    -1.5892
+                  ],
+                  "z": 25.51,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -1.5762,
+                    -1.251
+                  ],
+                  "z": 25.65,
+                  "tread_run_m": 0.3381
+                }
+              ]
+            ]
+          },
+          {
+            "v": 17.82,
+            "groups": [
+              [
+                {
+                  "u_span": [
+                    -12.501,
+                    -12.1889
+                  ],
+                  "z": 21.45,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -12.1758,
+                    -11.8767
+                  ],
+                  "z": 21.59,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -11.8637,
+                    -11.5646
+                  ],
+                  "z": 21.73,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -11.5516,
+                    -11.2394
+                  ],
+                  "z": 21.87,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -11.2264,
+                    -10.9273
+                  ],
+                  "z": 22.01,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -10.9143,
+                    -10.6152
+                  ],
+                  "z": 22.15,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -10.6021,
+                    -10.29
+                  ],
+                  "z": 22.29,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -10.277,
+                    -9.9779
+                  ],
+                  "z": 22.43,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -9.9649,
+                    -9.6657
+                  ],
+                  "z": 22.57,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -9.6527,
+                    -9.3536
+                  ],
+                  "z": 22.71,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -9.3406,
+                    -9.0285
+                  ],
+                  "z": 22.85,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -9.0154,
+                    -8.7163
+                  ],
+                  "z": 22.99,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -8.7033,
+                    -8.4042
+                  ],
+                  "z": 23.13,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -8.3912,
+                    -8.079
+                  ],
+                  "z": 23.27,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -8.066,
+                    -7.7539
+                  ],
+                  "z": 23.41,
+                  "tread_run_m": 0.3251
+                }
+              ],
+              [
+                {
+                  "u_span": [
+                    -6.3102,
+                    -6.0111
+                  ],
+                  "z": 23.55,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -5.9981,
+                    -5.699
+                  ],
+                  "z": 23.69,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -5.686,
+                    -5.3738
+                  ],
+                  "z": 23.83,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -5.3608,
+                    -5.0617
+                  ],
+                  "z": 23.97,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -5.0487,
+                    -4.7496
+                  ],
+                  "z": 24.11,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -4.7366,
+                    -4.4374
+                  ],
+                  "z": 24.25,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -4.4244,
+                    -4.1123
+                  ],
+                  "z": 24.39,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -4.0993,
+                    -3.8001
+                  ],
+                  "z": 24.53,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -3.7871,
+                    -3.488
+                  ],
+                  "z": 24.67,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -3.475,
+                    -3.1629
+                  ],
+                  "z": 24.81,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -3.1498,
+                    -2.8507
+                  ],
+                  "z": 24.95,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -2.8377,
+                    -2.5386
+                  ],
+                  "z": 25.09,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -2.5256,
+                    -2.2134
+                  ],
+                  "z": 25.23,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -2.2004,
+                    -1.9013
+                  ],
+                  "z": 25.37,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -1.8883,
+                    -1.5892
+                  ],
+                  "z": 25.51,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -1.5762,
+                    -1.251
+                  ],
+                  "z": 25.65,
+                  "tread_run_m": 0.3381
+                }
+              ]
+            ]
+          },
+          {
+            "v": 18.88,
+            "groups": [
+              [
+                {
+                  "u_span": [
+                    -12.501,
+                    -12.1889
+                  ],
+                  "z": 21.45,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -12.1758,
+                    -11.8767
+                  ],
+                  "z": 21.59,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -11.8637,
+                    -11.5646
+                  ],
+                  "z": 21.73,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -11.5516,
+                    -11.2394
+                  ],
+                  "z": 21.87,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -11.2264,
+                    -10.9273
+                  ],
+                  "z": 22.01,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -10.9143,
+                    -10.6152
+                  ],
+                  "z": 22.15,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -10.6021,
+                    -10.29
+                  ],
+                  "z": 22.29,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -10.277,
+                    -9.9779
+                  ],
+                  "z": 22.43,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -9.9649,
+                    -9.6657
+                  ],
+                  "z": 22.57,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -9.6527,
+                    -9.3536
+                  ],
+                  "z": 22.71,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -9.3406,
+                    -9.0285
+                  ],
+                  "z": 22.85,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -9.0154,
+                    -8.7163
+                  ],
+                  "z": 22.99,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -8.7033,
+                    -8.4042
+                  ],
+                  "z": 23.13,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -8.3912,
+                    -8.079
+                  ],
+                  "z": 23.27,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -8.066,
+                    -7.7539
+                  ],
+                  "z": 23.41,
+                  "tread_run_m": 0.3251
+                }
+              ],
+              [
+                {
+                  "u_span": [
+                    -6.3102,
+                    -6.0111
+                  ],
+                  "z": 23.55,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -5.9981,
+                    -5.699
+                  ],
+                  "z": 23.69,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -5.686,
+                    -5.3738
+                  ],
+                  "z": 23.83,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -5.3608,
+                    -5.0617
+                  ],
+                  "z": 23.97,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -5.0487,
+                    -4.7496
+                  ],
+                  "z": 24.11,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -4.7366,
+                    -4.4374
+                  ],
+                  "z": 24.25,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -4.4244,
+                    -4.1123
+                  ],
+                  "z": 24.39,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -4.0993,
+                    -3.8001
+                  ],
+                  "z": 24.53,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -3.7871,
+                    -3.488
+                  ],
+                  "z": 24.67,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -3.475,
+                    -3.1629
+                  ],
+                  "z": 24.81,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -3.1498,
+                    -2.8507
+                  ],
+                  "z": 24.95,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -2.8377,
+                    -2.5386
+                  ],
+                  "z": 25.09,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -2.5256,
+                    -2.2134
+                  ],
+                  "z": 25.23,
+                  "tread_run_m": 0.3251
+                },
+                {
+                  "u_span": [
+                    -2.2004,
+                    -1.9013
+                  ],
+                  "z": 25.37,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -1.8883,
+                    -1.5892
+                  ],
+                  "z": 25.51,
+                  "tread_run_m": 0.3121
+                },
+                {
+                  "u_span": [
+                    -1.5762,
+                    -1.251
+                  ],
+                  "z": 25.65,
+                  "tread_run_m": 0.3381
+                }
+              ]
+            ]
+          }
+        ],
+        "junctions": [
+          {
+            "foot": {
+              "uvz": [
+                -12.576,
+                18.35,
+                21.31
+              ],
+              "component_id": "W-APPROACH",
+              "material": "paving",
+              "normal_uvz": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "distance_m": 4.43
+            },
+            "rise_m": 0.14000000000000057
+          },
+          {
+            "top": {
+              "uvz": [
+                -1.176,
+                18.35,
+                25.65
+              ],
+              "component_id": "W-LANDING",
+              "material": "granite",
+              "normal_uvz": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "distance_m": 0.09
+            },
+            "height_error_m": 0.0
+          },
+          {
+            "middle_landing": {
+              "uvz": [
+                -7.0321,
+                18.35,
+                23.41
+              ],
+              "component_id": "W-LANDING",
+              "material": "granite",
+              "normal_uvz": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "distance_m": 2.33
+            },
+            "length_m": 1.4436999999999998,
+            "height_error_m": 0.0
+          }
+        ]
+      },
+      "west_wall_finish_diagnostics": [
+        {
+          "v": 9.3,
+          "z": 34.373,
+          "brick_hit": {
+            "uvz": [
+              1.14,
+              9.3,
+              34.3725
+            ],
+            "component_id": "W-UPPER-BRICK-WINGS",
+            "material": "masonry",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.14
+          },
+          "floor_hit": {
+            "uvz": [
+              1.23,
+              9.3,
+              34.3725
+            ],
+            "component_id": "L3-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              -1.0,
+              -0.0,
+              0.0
+            ],
+            "distance_m": 4.23
+          },
+          "floor_setback_from_brick_m": 0.09000000000000008,
+          "coincident_or_projecting": false
+        },
+        {
+          "v": 10.45,
+          "z": 34.373,
+          "brick_hit": {
+            "uvz": [
+              1.14,
+              10.45,
+              34.3725
+            ],
+            "component_id": "W-UPPER-BRICK-WINGS",
+            "material": "masonry",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.14
+          },
+          "floor_hit": {
+            "uvz": [
+              1.23,
+              10.45,
+              34.3725
+            ],
+            "component_id": "L3-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              -1.0,
+              -0.0,
+              0.0
+            ],
+            "distance_m": 4.23
+          },
+          "floor_setback_from_brick_m": 0.09000000000000008,
+          "coincident_or_projecting": false
+        },
+        {
+          "v": 26.25,
+          "z": 34.373,
+          "brick_hit": {
+            "uvz": [
+              1.14,
+              26.25,
+              34.3725
+            ],
+            "component_id": "W-UPPER-BRICK-WINGS",
+            "material": "masonry",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.14
+          },
+          "floor_hit": {
+            "uvz": [
+              1.23,
+              26.25,
+              34.3725
+            ],
+            "component_id": "L3-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.23
+          },
+          "floor_setback_from_brick_m": 0.09000000000000008,
+          "coincident_or_projecting": false
+        },
+        {
+          "v": 27.4,
+          "z": 34.373,
+          "brick_hit": {
+            "uvz": [
+              1.14,
+              27.4,
+              34.3725
+            ],
+            "component_id": "W-UPPER-BRICK-WINGS",
+            "material": "masonry",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.14
+          },
+          "floor_hit": {
+            "uvz": [
+              1.23,
+              27.4,
+              34.3725
+            ],
+            "component_id": "L3-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.23
+          },
+          "floor_setback_from_brick_m": 0.09000000000000008,
+          "coincident_or_projecting": false
+        },
+        {
+          "v": 9.3,
+          "z": 38.573,
+          "brick_hit": {
+            "uvz": [
+              1.14,
+              9.3,
+              38.5725
+            ],
+            "component_id": "W-UPPER-BRICK-WINGS",
+            "material": "masonry",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.14
+          },
+          "floor_hit": {
+            "uvz": [
+              1.23,
+              9.3,
+              38.5725
+            ],
+            "component_id": "L4-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              -1.0,
+              -0.0,
+              0.0
+            ],
+            "distance_m": 4.23
+          },
+          "floor_setback_from_brick_m": 0.09000000000000008,
+          "coincident_or_projecting": false
+        },
+        {
+          "v": 10.45,
+          "z": 38.573,
+          "brick_hit": {
+            "uvz": [
+              1.14,
+              10.45,
+              38.5725
+            ],
+            "component_id": "W-UPPER-BRICK-WINGS",
+            "material": "masonry",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.14
+          },
+          "floor_hit": {
+            "uvz": [
+              1.23,
+              10.45,
+              38.5725
+            ],
+            "component_id": "L4-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              -1.0,
+              -0.0,
+              0.0
+            ],
+            "distance_m": 4.23
+          },
+          "floor_setback_from_brick_m": 0.09000000000000008,
+          "coincident_or_projecting": false
+        },
+        {
+          "v": 26.25,
+          "z": 38.573,
+          "brick_hit": {
+            "uvz": [
+              1.14,
+              26.25,
+              38.5725
+            ],
+            "component_id": "W-UPPER-BRICK-WINGS",
+            "material": "masonry",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.14
+          },
+          "floor_hit": {
+            "uvz": [
+              1.23,
+              26.25,
+              38.5725
+            ],
+            "component_id": "L4-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.23
+          },
+          "floor_setback_from_brick_m": 0.09000000000000008,
+          "coincident_or_projecting": false
+        },
+        {
+          "v": 27.4,
+          "z": 38.573,
+          "brick_hit": {
+            "uvz": [
+              1.14,
+              27.4,
+              38.5725
+            ],
+            "component_id": "W-UPPER-BRICK-WINGS",
+            "material": "masonry",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.14
+          },
+          "floor_hit": {
+            "uvz": [
+              1.23,
+              27.4,
+              38.5725
+            ],
+            "component_id": "L4-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 4.23
+          },
+          "floor_setback_from_brick_m": 0.09000000000000008,
+          "coincident_or_projecting": false
+        }
+      ]
+    },
+    "east": {
+      "saved_landing": {
+        "uvz": [
+          80.13,
+          68.756,
+          25.65
+        ],
+        "component_id": "E-APRON",
+        "material": "granite",
+        "normal_uvz": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "distance_m": 0.2
+      },
+      "screen": {
+        "glass_axis_uv": [
+          74.0,
+          68.5
+        ],
+        "upper_span_v_m": 7.132,
+        "clear_spans": [
+          {
+            "v_span": [
+              66.0142,
+              67.3883
+            ],
+            "v_center": 66.7013,
+            "width_m": 1.399
+          },
+          {
+            "v_span": [
+              67.813,
+              69.187
+            ],
+            "v_center": 68.5,
+            "width_m": 1.399
+          }
+        ],
+        "section_heights_above_landing_m": [
+          3.02,
+          5.91,
+          7.43
+        ],
+        "aperture_scan_heights_m": [
+          0.55,
+          1.15,
+          1.83
+        ],
+        "glass_axis_world_xyz": [
+          251.8997,
+          95.1834,
+          25.65
+        ]
+      },
+      "through_passage": [
+        {
+          "center_v_m": 66.7013,
+          "clearance_rays": 9,
+          "floor_samples": 57,
+          "clearance_hits": [],
+          "bad_threshold_floor_samples": []
+        },
+        {
+          "center_v_m": 68.5,
+          "clearance_rays": 9,
+          "floor_samples": 57,
+          "clearance_hits": [],
+          "bad_threshold_floor_samples": []
+        }
+      ],
+      "pier_feet": [
+        {
+          "foot_uv": [
+            79.079,
+            64.325
+          ],
+          "outer_face": {
+            "uvz": [
+              79.289,
+              64.325,
+              25.86
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.311
+          },
+          "foot_bottom": {
+            "uvz": [
+              79.079,
+              64.325,
+              25.65
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              79.079,
+              64.325,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              79.079,
+              64.325,
+              26.34
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.45
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              79.079,
+              64.325,
+              26.34
+            ],
+            "component_id": "E-COLONNADE",
+            "material": "masonry",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.45
+          },
+          "shaft_to_base_gap_m": 0.0
+        },
+        {
+          "foot_uv": [
+            79.079,
+            72.6625
+          ],
+          "outer_face": {
+            "uvz": [
+              79.289,
+              72.6625,
+              25.86
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.311
+          },
+          "foot_bottom": {
+            "uvz": [
+              79.079,
+              72.6625,
+              25.65
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              79.079,
+              72.6625,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              79.079,
+              72.6625,
+              26.34
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.45
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              79.079,
+              72.6625,
+              26.34
+            ],
+            "component_id": "E-COLONNADE",
+            "material": "masonry",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.45
+          },
+          "shaft_to_base_gap_m": 0.0
+        }
+      ],
+      "arch": {
+        "front_crown": {
+          "uvz": [
+            79.21,
+            68.5,
+            32.19
+          ],
+          "component_id": "E-SEGMENTAL-ARCH",
+          "material": "joint",
+          "normal_uvz": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "distance_m": 1.7925
+        },
+        "intrados": {
+          "uvz": [
+            78.9662,
+            68.5,
+            31.93
+          ],
+          "component_id": "E-SEGMENTAL-ARCH",
+          "material": "joint",
+          "normal_uvz": [
+            0.0,
+            -0.0075,
+            -1.0
+          ],
+          "distance_m": 2.28
+        },
+        "extrados": {
+          "uvz": [
+            78.9662,
+            68.5,
+            32.66
+          ],
+          "component_id": "E-SEGMENTAL-ARCH",
+          "material": "joint",
+          "normal_uvz": [
+            0.0,
+            0.0075,
+            1.0
+          ],
+          "distance_m": 1.39
+        },
+        "springing_joints": {
+          "south": {
+            "intersecting_face_pairs": 34,
+            "examples": [
+              {
+                "arch_uvz": [
+                  79.21,
+                  65.0175,
+                  31.4812
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  79.21,
+                  64.9119,
+                  31.428
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  78.87,
+                  64.8558,
+                  31.8084
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  78.53,
+                  65.0175,
+                  31.4812
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  78.87,
+                  64.9645,
+                  31.455
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  78.87,
+                  64.9645,
+                  31.455
+                ],
+                "pier_component_id": "E-COLONNADE"
+              }
+            ]
+          },
+          "north": {
+            "intersecting_face_pairs": 34,
+            "examples": [
+              {
+                "arch_uvz": [
+                  79.21,
+                  71.9825,
+                  31.4812
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  78.53,
+                  71.9825,
+                  31.4812
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  78.87,
+                  72.1442,
+                  31.8084
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  78.53,
+                  72.0881,
+                  31.428
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  78.87,
+                  72.0355,
+                  31.455
+                ],
+                "pier_component_id": "E-COLONNADE"
+              },
+              {
+                "arch_uvz": [
+                  79.21,
+                  72.0881,
+                  31.428
+                ],
+                "pier_component_id": "E-COLONNADE"
+              }
+            ]
+          }
+        }
+      },
+      "stairs": {
+        "profiles": [
+          {
+            "v": 68.5,
+            "groups": [
+              [
+                {
+                  "u_span": [
+                    82.5251,
+                    82.1362
+                  ],
+                  "z": 25.185,
+                  "tread_run_m": 0.4018
+                },
+                {
+                  "u_span": [
+                    82.1233,
+                    81.7474
+                  ],
+                  "z": 25.34,
+                  "tread_run_m": 0.3889
+                },
+                {
+                  "u_span": [
+                    81.7345,
+                    81.3457
+                  ],
+                  "z": 25.495,
+                  "tread_run_m": 0.4018
+                },
+                {
+                  "u_span": [
+                    81.3327,
+                    80.9309
+                  ],
+                  "z": 25.65,
+                  "tread_run_m": 0.4148
+                }
+              ]
+            ]
+          },
+          {
+            "v": 67.97,
+            "groups": [
+              [
+                {
+                  "u_span": [
+                    82.5251,
+                    82.1362
+                  ],
+                  "z": 25.185,
+                  "tread_run_m": 0.4018
+                },
+                {
+                  "u_span": [
+                    82.1233,
+                    81.7474
+                  ],
+                  "z": 25.34,
+                  "tread_run_m": 0.3889
+                },
+                {
+                  "u_span": [
+                    81.7345,
+                    81.3457
+                  ],
+                  "z": 25.495,
+                  "tread_run_m": 0.4018
+                },
+                {
+                  "u_span": [
+                    81.3327,
+                    80.9309
+                  ],
+                  "z": 25.65,
+                  "tread_run_m": 0.4148
+                }
+              ]
+            ]
+          },
+          {
+            "v": 69.03,
+            "groups": [
+              [
+                {
+                  "u_span": [
+                    82.5251,
+                    82.1362
+                  ],
+                  "z": 25.185,
+                  "tread_run_m": 0.4018
+                },
+                {
+                  "u_span": [
+                    82.1233,
+                    81.7474
+                  ],
+                  "z": 25.34,
+                  "tread_run_m": 0.3889
+                },
+                {
+                  "u_span": [
+                    81.7345,
+                    81.3457
+                  ],
+                  "z": 25.495,
+                  "tread_run_m": 0.4018
+                },
+                {
+                  "u_span": [
+                    81.3327,
+                    80.9309
+                  ],
+                  "z": 25.65,
+                  "tread_run_m": 0.4148
+                }
+              ]
+            ]
+          }
+        ],
+        "junctions": [
+          {
+            "foot": {
+              "uvz": [
+                82.6001,
+                68.5,
+                25.03
+              ],
+              "component_id": "E-APPROACH",
+              "material": "paving",
+              "normal_uvz": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "distance_m": 0.71
+            },
+            "rise_m": 0.15499999999999758
+          },
+          {
+            "top": {
+              "uvz": [
+                80.8559,
+                68.5,
+                25.65
+              ],
+              "component_id": "E-APRON",
+              "material": "granite",
+              "normal_uvz": [
+                -0.0,
+                0.0,
+                1.0
+              ],
+              "distance_m": 0.09
+            },
+            "height_error_m": 0.0
+          }
+        ]
+      },
+      "ramp": {
+        "axis_v_m": 65.51249885559082,
+        "extents_u_m": [
+          80.93,
+          85.7
+        ],
+        "width_m": 1.2550010681152344,
+        "center_samples": [
+          {
+            "uvz": [
+              85.65,
+              65.5125,
+              25.0365
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.7335
+          },
+          {
+            "uvz": [
+              85.4276,
+              65.5125,
+              25.0654
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.7046
+          },
+          {
+            "uvz": [
+              85.2052,
+              65.5125,
+              25.0943
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.6757
+          },
+          {
+            "uvz": [
+              84.9829,
+              65.5125,
+              25.1232
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.6468
+          },
+          {
+            "uvz": [
+              84.7605,
+              65.5125,
+              25.1521
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.6179
+          },
+          {
+            "uvz": [
+              84.5381,
+              65.5125,
+              25.181
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.589
+          },
+          {
+            "uvz": [
+              84.3157,
+              65.5125,
+              25.2099
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.5601
+          },
+          {
+            "uvz": [
+              84.0933,
+              65.5125,
+              25.2388
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.5312
+          },
+          {
+            "uvz": [
+              83.8709,
+              65.5125,
+              25.2677
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.5023
+          },
+          {
+            "uvz": [
+              83.6486,
+              65.5125,
+              25.2966
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.4734
+          },
+          {
+            "uvz": [
+              83.4262,
+              65.5125,
+              25.3255
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.4445
+          },
+          {
+            "uvz": [
+              83.2038,
+              65.5125,
+              25.3545
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.4155
+          },
+          {
+            "uvz": [
+              82.9814,
+              65.5125,
+              25.3834
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.3866
+          },
+          {
+            "uvz": [
+              82.759,
+              65.5125,
+              25.4123
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.3577
+          },
+          {
+            "uvz": [
+              82.5367,
+              65.5125,
+              25.4412
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.3288
+          },
+          {
+            "uvz": [
+              82.3143,
+              65.5125,
+              25.4701
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.2999
+          },
+          {
+            "uvz": [
+              82.0919,
+              65.5125,
+              25.499
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.271
+          },
+          {
+            "uvz": [
+              81.8695,
+              65.5125,
+              25.5279
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.2421
+          },
+          {
+            "uvz": [
+              81.6471,
+              65.5125,
+              25.5568
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.2132
+          },
+          {
+            "uvz": [
+              81.4248,
+              65.5125,
+              25.5857
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.1843
+          },
+          {
+            "uvz": [
+              81.2024,
+              65.5125,
+              25.6146
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.1554
+          },
+          {
+            "uvz": [
+              80.98,
+              65.5125,
+              25.6435
+            ],
+            "component_id": "E-RAMP",
+            "material": "granite",
+            "normal_uvz": [
+              0.1289,
+              0.0,
+              0.9917
+            ],
+            "distance_m": 0.1265
+          }
+        ],
+        "top_support": {
+          "uvz": [
+            80.87,
+            65.5125,
+            25.65
+          ],
+          "component_id": "E-APRON",
+          "material": "granite",
+          "normal_uvz": [
+            -0.0,
+            0.0,
+            1.0
+          ],
+          "distance_m": 0.09
+        },
+        "bottom_support": {
+          "uvz": [
+            85.76,
+            65.5125,
+            25.0261
+          ],
+          "component_id": "E-APPROACH",
+          "material": "paving",
+          "normal_uvz": [
+            0.0643,
+            -0.0,
+            0.9979
+          ],
+          "distance_m": 0.7139
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "id": "saved_part_and_frozen_geometry_identity",
+      "passed": true,
+      "actual": [
+        "SYSU-SC-DRAFT-PART-000288",
+        "SYSU-SC-DRAFT-GEOM-000288-R001"
+      ],
+      "criterion": [
+        "SYSU-SC-DRAFT-PART-000288",
+        "SYSU-SC-DRAFT-GEOM-000288-R001"
+      ]
+    },
+    {
+      "id": "blender_m_per_unit",
+      "passed": true,
+      "actual": 1.0,
+      "criterion": [
+        0.9999,
+        1.0001
+      ]
+    },
+    {
+      "id": "component_ids_unique_in_entry_regions",
+      "passed": true,
+      "actual": [],
+      "criterion": []
+    },
+    {
+      "id": "west_required_saved_meshes",
+      "passed": true,
+      "actual": [],
+      "criterion": "All named entrance pieces exist in Campus_Model."
+    },
+    {
+      "id": "west_saved_glass_lites_z_3.02",
+      "passed": true,
+      "actual": [
+        {
+          "v_span": [
+            15.715,
+            17.425
+          ],
+          "glass_face_u": [
+            3.837,
+            3.863
+          ]
+        },
+        {
+          "v_span": [
+            17.495,
+            19.205
+          ],
+          "glass_face_u": [
+            3.837,
+            3.863
+          ]
+        },
+        {
+          "v_span": [
+            19.275,
+            20.985
+          ],
+          "glass_face_u": [
+            3.837,
+            3.863
+          ]
+        }
+      ],
+      "criterion": 3
+    },
+    {
+      "id": "west_two_faces_per_lite_z_3.02",
+      "passed": true,
+      "actual": [
+        [
+          3.837,
+          3.863
+        ],
+        [
+          3.837,
+          3.863
+        ],
+        [
+          3.837,
+          3.863
+        ]
+      ],
+      "criterion": "Each pane has front and rear faces 0.008–0.12 m apart."
+    },
+    {
+      "id": "west_actual_mullion_gaps_z_3.02",
+      "passed": true,
+      "actual": [
+        {
+          "v": 17.46,
+          "glass_gap_m": 0.07,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              3.789,
+              17.46,
+              28.67
+            ],
+            "component_id": "W-SCREEN-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              -1.0,
+              0.0001,
+              0.0
+            ],
+            "distance_m": 1.159
+          }
+        },
+        {
+          "v": 19.24,
+          "glass_gap_m": 0.07,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              3.789,
+              19.24,
+              28.67
+            ],
+            "component_id": "W-SCREEN-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              -1.0,
+              0.0001,
+              0.0
+            ],
+            "distance_m": 1.159
+          }
+        }
+      ],
+      "criterion": "2 clear cuts in the glass, each backed by a saved frame surface."
+    },
+    {
+      "id": "west_open_screen_spans",
+      "passed": true,
+      "actual": [
+        {
+          "v_span": [
+            17.5,
+            19.2
+          ],
+          "v_center": 18.35,
+          "width_m": 1.725
+        }
+      ],
+      "criterion": "1 span(s), each 0.85–2.65 m across three heights in a photo-based check."
+    },
+    {
+      "id": "west_passable_span_center_relative_to_glass",
+      "passed": true,
+      "actual": 0.0,
+      "criterion": [
+        -0.2,
+        0.2
+      ]
+    },
+    {
+      "id": "west_screen_v_from_independent_evidence",
+      "passed": true,
+      "actual": 18.35,
+      "criterion": [
+        16.950313998985546,
+        19.850313998985545
+      ]
+    },
+    {
+      "id": "west_screen_u_from_guide_and_setback",
+      "passed": true,
+      "actual": 3.85,
+      "criterion": [
+        1.9,
+        6.0
+      ]
+    },
+    {
+      "id": "west_whole_collection_through_portal",
+      "passed": true,
+      "actual": [
+        {
+          "center_v_m": 18.35,
+          "clearance_rays": 9,
+          "floor_samples": 28,
+          "clearance_hits": [],
+          "bad_threshold_floor_samples": []
+        }
+      ],
+      "criterion": "Nine body rays per opening cross the reserved approach and screen into the hall."
+    },
+    {
+      "id": "west_whole_collection_threshold_support",
+      "passed": true,
+      "actual": [
+        {
+          "center_v_m": 18.35,
+          "clearance_rays": 9,
+          "floor_samples": 28,
+          "clearance_hits": [],
+          "bad_threshold_floor_samples": []
+        }
+      ],
+      "criterion": "At the span centers, floor rays every 0.13 m match the landing within 0.03 m."
+    },
+    {
+      "id": "west_W-PLINTH-CAPS_two_feet_seated",
+      "passed": true,
+      "actual": [
+        {
+          "foot_uv": [
+            0.2865,
+            15.0625
+          ],
+          "outer_face": {
+            "uvz": [
+              0.0765,
+              15.0625,
+              25.86
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -1.0,
+              -0.0,
+              0.0
+            ],
+            "distance_m": 0.6765
+          },
+          "foot_bottom": {
+            "uvz": [
+              0.2865,
+              15.0625,
+              25.65
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              0.2865,
+              15.0625,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              -0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              0.2865,
+              15.0625,
+              26.21
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.58
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              0.2865,
+              15.0625,
+              26.21
+            ],
+            "component_id": "W-PILASTERS",
+            "material": "masonry",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.32
+          },
+          "shaft_to_base_gap_m": 0.0
+        },
+        {
+          "foot_uv": [
+            0.2865,
+            21.6375
+          ],
+          "outer_face": {
+            "uvz": [
+              0.0765,
+              21.6375,
+              25.86
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -1.0,
+              -0.0,
+              0.0
+            ],
+            "distance_m": 0.6765
+          },
+          "foot_bottom": {
+            "uvz": [
+              0.2865,
+              21.6375,
+              25.65
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              0.2865,
+              21.6375,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              -0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              0.2865,
+              21.6375,
+              26.21
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.58
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              0.2865,
+              21.6375,
+              26.21
+            ],
+            "component_id": "W-PILASTERS",
+            "material": "masonry",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.32
+          },
+          "shaft_to_base_gap_m": 0.0
+        }
+      ],
+      "criterion": "Two saved feet, each meeting a support surface within 0.03 m."
+    },
+    {
+      "id": "west_W-PLINTH-CAPS_shaft_to_base",
+      "passed": true,
+      "actual": [
+        {
+          "foot_uv": [
+            0.2865,
+            15.0625
+          ],
+          "outer_face": {
+            "uvz": [
+              0.0765,
+              15.0625,
+              25.86
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -1.0,
+              -0.0,
+              0.0
+            ],
+            "distance_m": 0.6765
+          },
+          "foot_bottom": {
+            "uvz": [
+              0.2865,
+              15.0625,
+              25.65
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              0.2865,
+              15.0625,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              -0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              0.2865,
+              15.0625,
+              26.21
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.58
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              0.2865,
+              15.0625,
+              26.21
+            ],
+            "component_id": "W-PILASTERS",
+            "material": "masonry",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.32
+          },
+          "shaft_to_base_gap_m": 0.0
+        },
+        {
+          "foot_uv": [
+            0.2865,
+            21.6375
+          ],
+          "outer_face": {
+            "uvz": [
+              0.0765,
+              21.6375,
+              25.86
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -1.0,
+              -0.0,
+              0.0
+            ],
+            "distance_m": 0.6765
+          },
+          "foot_bottom": {
+            "uvz": [
+              0.2865,
+              21.6375,
+              25.65
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              0.2865,
+              21.6375,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              -0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              0.2865,
+              21.6375,
+              26.21
+            ],
+            "component_id": "W-PLINTH-CAPS",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.58
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              0.2865,
+              21.6375,
+              26.21
+            ],
+            "component_id": "W-PILASTERS",
+            "material": "masonry",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.32
+          },
+          "shaft_to_base_gap_m": 0.0
+        }
+      ],
+      "criterion": "Both shafts meet the top of their own stone bases within 0.03 m."
+    },
+    {
+      "id": "west_W-CIRCULAR-SHAFTS_two_feet_seated",
+      "passed": true,
+      "actual": [
+        {
+          "foot_uv": [
+            3.0172,
+            15.4375
+          ],
+          "outer_face": {
+            "uvz": [
+              2.8072,
+              15.4375,
+              25.86
+            ],
+            "component_id": "W-CIRCULAR-SHAFTS",
+            "material": "granite",
+            "normal_uvz": [
+              -0.9969,
+              0.0786,
+              0.0
+            ],
+            "distance_m": 1.0072
+          },
+          "foot_bottom": {
+            "uvz": [
+              3.0172,
+              15.4375,
+              25.65
+            ],
+            "component_id": "W-CIRCULAR-SHAFTS",
+            "material": "granite",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              3.0172,
+              15.4375,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              -0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": null,
+          "bottom_of_shaft": null,
+          "shaft_to_base_gap_m": null
+        },
+        {
+          "foot_uv": [
+            3.0172,
+            21.2625
+          ],
+          "outer_face": {
+            "uvz": [
+              2.8072,
+              21.2625,
+              25.86
+            ],
+            "component_id": "W-CIRCULAR-SHAFTS",
+            "material": "granite",
+            "normal_uvz": [
+              -0.9969,
+              -0.0784,
+              0.0
+            ],
+            "distance_m": 1.0072
+          },
+          "foot_bottom": {
+            "uvz": [
+              3.0172,
+              21.2625,
+              25.65
+            ],
+            "component_id": "W-CIRCULAR-SHAFTS",
+            "material": "granite",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              3.0172,
+              21.2625,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              -0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": null,
+          "bottom_of_shaft": null,
+          "shaft_to_base_gap_m": null
+        }
+      ],
+      "criterion": "Two saved feet, each meeting a support surface within 0.03 m."
+    },
+    {
+      "id": "west_two_structural_rows_before_glass",
+      "passed": true,
+      "actual": [
+        0.0765,
+        2.8072,
+        3.85
+      ],
+      "criterion": "Saved square piers precede inner round columns and rear glass."
+    },
+    {
+      "id": "west_clear_span_to_front_pier_spacing",
+      "passed": true,
+      "actual": 0.2623574144486692,
+      "criterion": [
+        0.185,
+        0.34
+      ]
+    },
+    {
+      "id": "west_clear_span_to_three_light_group_width",
+      "passed": true,
+      "actual": 0.3273244781783682,
+      "criterion": [
+        0.24,
+        0.44
+      ]
+    },
+    {
+      "id": "west_saved_riser_count_v_18.35",
+      "passed": true,
+      "actual": [
+        15,
+        16
+      ],
+      "criterion": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "west_saved_riser_heights_v_18.35",
+      "passed": true,
+      "actual": [
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14
+      ],
+      "criterion": "Successive tread elevations increase by 0.075–0.26 m in the photo-based reconstruction."
+    },
+    {
+      "id": "west_saved_riser_count_v_17.82",
+      "passed": true,
+      "actual": [
+        15,
+        16
+      ],
+      "criterion": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "west_saved_riser_heights_v_17.82",
+      "passed": true,
+      "actual": [
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14
+      ],
+      "criterion": "Successive tread elevations increase by 0.075–0.26 m in the photo-based reconstruction."
+    },
+    {
+      "id": "west_saved_riser_count_v_18.88",
+      "passed": true,
+      "actual": [
+        15,
+        16
+      ],
+      "criterion": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "west_saved_riser_heights_v_18.88",
+      "passed": true,
+      "actual": [
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14,
+        0.14
+      ],
+      "criterion": "Successive tread elevations increase by 0.075–0.26 m in the photo-based reconstruction."
+    },
+    {
+      "id": "west_first_riser_from_lower_approach",
+      "passed": true,
+      "actual": 0.14000000000000057,
+      "criterion": [
+        0.075,
+        0.26
+      ]
+    },
+    {
+      "id": "west_last_tread_matches_landing",
+      "passed": true,
+      "actual": 0.0,
+      "criterion": [
+        0.0,
+        0.03
+      ]
+    },
+    {
+      "id": "west_mid_landing_length",
+      "passed": true,
+      "actual": 1.4437,
+      "criterion": [
+        0.48,
+        2.3
+      ]
+    },
+    {
+      "id": "west_mid_landing_matches_lower_flight",
+      "passed": true,
+      "actual": 0.0,
+      "criterion": [
+        0.0,
+        0.03
+      ]
+    },
+    {
+      "id": "west_lower_flight_is_wider",
+      "passed": true,
+      "actual": [
+        12.4693,
+        11.2784
+      ],
+      "criterion": "Lower stone flight widens at the intermediate landing by more than 0.20 m."
+    },
+    {
+      "id": "east_required_saved_meshes",
+      "passed": true,
+      "actual": [],
+      "criterion": "All named entrance pieces exist in Campus_Model."
+    },
+    {
+      "id": "east_saved_glass_lites_z_3.02",
+      "passed": true,
+      "actual": [
+        {
+          "v_span": [
+            64.934,
+            65.766
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            65.834,
+            66.666
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            66.734,
+            67.566
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            67.634,
+            68.466
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            68.534,
+            69.366
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            69.434,
+            70.266
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            70.334,
+            71.166
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            71.234,
+            72.066
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        }
+      ],
+      "criterion": 8
+    },
+    {
+      "id": "east_two_faces_per_lite_z_3.02",
+      "passed": true,
+      "actual": [
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ]
+      ],
+      "criterion": "Each pane has front and rear faces 0.008–0.12 m apart."
+    },
+    {
+      "id": "east_saved_glass_lites_z_5.91",
+      "passed": true,
+      "actual": [
+        {
+          "v_span": [
+            64.934,
+            65.766
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            65.834,
+            66.666
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            66.734,
+            67.566
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            67.634,
+            68.466
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            68.534,
+            69.366
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            69.434,
+            70.266
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            70.334,
+            71.166
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            71.234,
+            72.066
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        }
+      ],
+      "criterion": 8
+    },
+    {
+      "id": "east_two_faces_per_lite_z_5.91",
+      "passed": true,
+      "actual": [
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ]
+      ],
+      "criterion": "Each pane has front and rear faces 0.008–0.12 m apart."
+    },
+    {
+      "id": "east_saved_glass_lites_z_7.43",
+      "passed": true,
+      "actual": [
+        {
+          "v_span": [
+            64.934,
+            65.766
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            65.834,
+            66.666
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            66.734,
+            67.566
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            67.634,
+            68.466
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            68.534,
+            69.366
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            69.434,
+            70.266
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            70.334,
+            71.166
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        },
+        {
+          "v_span": [
+            71.234,
+            72.066
+          ],
+          "glass_face_u": [
+            73.987,
+            74.013
+          ]
+        }
+      ],
+      "criterion": 8
+    },
+    {
+      "id": "east_two_faces_per_lite_z_7.43",
+      "passed": true,
+      "actual": [
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ],
+        [
+          73.987,
+          74.013
+        ]
+      ],
+      "criterion": "Each pane has front and rear faces 0.008–0.12 m apart."
+    },
+    {
+      "id": "east_actual_mullion_gaps_z_3.02",
+      "passed": true,
+      "actual": [
+        {
+          "v": 65.8,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              65.8,
+              28.67
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 66.7,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              66.7,
+              28.67
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 67.6,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              67.6,
+              28.67
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 68.5,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              68.5,
+              28.67
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 69.4,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              69.4,
+              28.67
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              -0.0001,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 70.3,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              70.3,
+              28.67
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              -0.0001,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 71.2,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              71.2,
+              28.67
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        }
+      ],
+      "criterion": "7 clear cuts in the glass, each backed by a saved frame surface."
+    },
+    {
+      "id": "east_actual_mullion_gaps_z_5.91",
+      "passed": true,
+      "actual": [
+        {
+          "v": 65.8,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              65.8,
+              31.56
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 66.7,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              66.7,
+              31.56
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 67.6,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              67.6,
+              31.56
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 68.5,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              68.5,
+              31.56
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 69.4,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              69.4,
+              31.56
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              -0.0001,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 70.3,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              70.3,
+              31.56
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              -0.0001,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 71.2,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              71.2,
+              31.56
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        }
+      ],
+      "criterion": "7 clear cuts in the glass, each backed by a saved frame surface."
+    },
+    {
+      "id": "east_actual_mullion_gaps_z_7.43",
+      "passed": true,
+      "actual": [
+        {
+          "v": 65.8,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              65.8,
+              33.08
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 66.7,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              66.7,
+              33.08
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 67.6,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              67.6,
+              33.08
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 68.5,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              68.5,
+              33.08
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 69.4,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              69.4,
+              33.08
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              -0.0001,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 70.3,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              70.3,
+              33.08
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              -0.0001,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        },
+        {
+          "v": 71.2,
+          "glass_gap_m": 0.068,
+          "glass_hit": null,
+          "frame_hit": {
+            "uvz": [
+              74.0735,
+              71.2,
+              33.08
+            ],
+            "component_id": "E-RECESSED-FRAME",
+            "material": "frame",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.1465
+          }
+        }
+      ],
+      "criterion": "7 clear cuts in the glass, each backed by a saved frame surface."
+    },
+    {
+      "id": "east_open_screen_spans",
+      "passed": true,
+      "actual": [
+        {
+          "v_span": [
+            66.0142,
+            67.3883
+          ],
+          "v_center": 66.7013,
+          "width_m": 1.399
+        },
+        {
+          "v_span": [
+            67.813,
+            69.187
+          ],
+          "v_center": 68.5,
+          "width_m": 1.399
+        }
+      ],
+      "criterion": "2 span(s), each 0.85–2.65 m across three heights in a photo-based check."
+    },
+    {
+      "id": "east_screen_v_from_independent_evidence",
+      "passed": true,
+      "actual": 68.5,
+      "criterion": [
+        67.30604582602994,
+        70.20604582602995
+      ]
+    },
+    {
+      "id": "east_screen_u_from_guide_and_setback",
+      "passed": true,
+      "actual": 74.0,
+      "criterion": [
+        70.7,
+        76.7
+      ]
+    },
+    {
+      "id": "east_whole_collection_through_portal",
+      "passed": true,
+      "actual": [
+        {
+          "center_v_m": 66.7013,
+          "clearance_rays": 9,
+          "floor_samples": 57,
+          "clearance_hits": [],
+          "bad_threshold_floor_samples": []
+        },
+        {
+          "center_v_m": 68.5,
+          "clearance_rays": 9,
+          "floor_samples": 57,
+          "clearance_hits": [],
+          "bad_threshold_floor_samples": []
+        }
+      ],
+      "criterion": "Nine body rays per opening cross the reserved approach and screen into the hall."
+    },
+    {
+      "id": "east_whole_collection_threshold_support",
+      "passed": true,
+      "actual": [
+        {
+          "center_v_m": 66.7013,
+          "clearance_rays": 9,
+          "floor_samples": 57,
+          "clearance_hits": [],
+          "bad_threshold_floor_samples": []
+        },
+        {
+          "center_v_m": 68.5,
+          "clearance_rays": 9,
+          "floor_samples": 57,
+          "clearance_hits": [],
+          "bad_threshold_floor_samples": []
+        }
+      ],
+      "criterion": "At the span centers, floor rays every 0.13 m match the landing within 0.03 m."
+    },
+    {
+      "id": "east_E-COLUMN-STONE_two_feet_seated",
+      "passed": true,
+      "actual": [
+        {
+          "foot_uv": [
+            79.079,
+            64.325
+          ],
+          "outer_face": {
+            "uvz": [
+              79.289,
+              64.325,
+              25.86
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.311
+          },
+          "foot_bottom": {
+            "uvz": [
+              79.079,
+              64.325,
+              25.65
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              79.079,
+              64.325,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              79.079,
+              64.325,
+              26.34
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.45
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              79.079,
+              64.325,
+              26.34
+            ],
+            "component_id": "E-COLONNADE",
+            "material": "masonry",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.45
+          },
+          "shaft_to_base_gap_m": 0.0
+        },
+        {
+          "foot_uv": [
+            79.079,
+            72.6625
+          ],
+          "outer_face": {
+            "uvz": [
+              79.289,
+              72.6625,
+              25.86
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.311
+          },
+          "foot_bottom": {
+            "uvz": [
+              79.079,
+              72.6625,
+              25.65
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              79.079,
+              72.6625,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              79.079,
+              72.6625,
+              26.34
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.45
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              79.079,
+              72.6625,
+              26.34
+            ],
+            "component_id": "E-COLONNADE",
+            "material": "masonry",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.45
+          },
+          "shaft_to_base_gap_m": 0.0
+        }
+      ],
+      "criterion": "Two saved feet, each meeting a support surface within 0.03 m."
+    },
+    {
+      "id": "east_E-COLUMN-STONE_shaft_to_base",
+      "passed": true,
+      "actual": [
+        {
+          "foot_uv": [
+            79.079,
+            64.325
+          ],
+          "outer_face": {
+            "uvz": [
+              79.289,
+              64.325,
+              25.86
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.311
+          },
+          "foot_bottom": {
+            "uvz": [
+              79.079,
+              64.325,
+              25.65
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              79.079,
+              64.325,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              79.079,
+              64.325,
+              26.34
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.45
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              79.079,
+              64.325,
+              26.34
+            ],
+            "component_id": "E-COLONNADE",
+            "material": "masonry",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.45
+          },
+          "shaft_to_base_gap_m": 0.0
+        },
+        {
+          "foot_uv": [
+            79.079,
+            72.6625
+          ],
+          "outer_face": {
+            "uvz": [
+              79.289,
+              72.6625,
+              25.86
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "distance_m": 1.311
+          },
+          "foot_bottom": {
+            "uvz": [
+              79.079,
+              72.6625,
+              25.65
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.22
+          },
+          "floor_support": {
+            "uvz": [
+              79.079,
+              72.6625,
+              25.65
+            ],
+            "component_id": "L1-SLAB",
+            "material": "plaster",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.06
+          },
+          "support_gap_m": 0.0,
+          "top_of_base": {
+            "uvz": [
+              79.079,
+              72.6625,
+              26.34
+            ],
+            "component_id": "E-COLUMN-STONE",
+            "material": "granite",
+            "normal_uvz": [
+              -0.0,
+              0.0,
+              1.0
+            ],
+            "distance_m": 0.45
+          },
+          "bottom_of_shaft": {
+            "uvz": [
+              79.079,
+              72.6625,
+              26.34
+            ],
+            "component_id": "E-COLONNADE",
+            "material": "masonry",
+            "normal_uvz": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "distance_m": 0.45
+          },
+          "shaft_to_base_gap_m": 0.0
+        }
+      ],
+      "criterion": "Both shafts meet the top of their own stone bases within 0.03 m."
+    },
+    {
+      "id": "east_saved_arch_crown",
+      "passed": true,
+      "actual": {
+        "front_face": {
+          "uvz": [
+            79.21,
+            68.5,
+            32.19
+          ],
+          "component_id": "E-SEGMENTAL-ARCH",
+          "material": "joint",
+          "normal_uvz": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "distance_m": 1.7925
+        },
+        "intrados": {
+          "uvz": [
+            78.9662,
+            68.5,
+            31.93
+          ],
+          "component_id": "E-SEGMENTAL-ARCH",
+          "material": "joint",
+          "normal_uvz": [
+            0.0,
+            -0.0075,
+            -1.0
+          ],
+          "distance_m": 2.28
+        },
+        "extrados": {
+          "uvz": [
+            78.9662,
+            68.5,
+            32.66
+          ],
+          "component_id": "E-SEGMENTAL-ARCH",
+          "material": "joint",
+          "normal_uvz": [
+            0.0,
+            0.0075,
+            1.0
+          ],
+          "distance_m": 1.39
+        }
+      },
+      "criterion": "The solid arched member has actual intrados and extrados faces at center."
+    },
+    {
+      "id": "east_crown_thickness_m",
+      "passed": true,
+      "actual": 0.7299999999999969,
+      "criterion": [
+        0.43,
+        1.15
+      ]
+    },
+    {
+      "id": "east_glass_recess_behind_arch_m",
+      "passed": true,
+      "actual": 5.209999999999994,
+      "criterion": [
+        3.1,
+        7.2
+      ]
+    },
+    {
+      "id": "east_saved_arch_has_two_bearing_joints",
+      "passed": true,
+      "actual": {
+        "south": {
+          "intersecting_face_pairs": 34,
+          "examples": [
+            {
+              "arch_uvz": [
+                79.21,
+                65.0175,
+                31.4812
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                79.21,
+                64.9119,
+                31.428
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                78.87,
+                64.8558,
+                31.8084
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                78.53,
+                65.0175,
+                31.4812
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                78.87,
+                64.9645,
+                31.455
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                78.87,
+                64.9645,
+                31.455
+              ],
+              "pier_component_id": "E-COLONNADE"
+            }
+          ]
+        },
+        "north": {
+          "intersecting_face_pairs": 34,
+          "examples": [
+            {
+              "arch_uvz": [
+                79.21,
+                71.9825,
+                31.4812
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                78.53,
+                71.9825,
+                31.4812
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                78.87,
+                72.1442,
+                31.8084
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                78.53,
+                72.0881,
+                31.428
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                78.87,
+                72.0355,
+                31.455
+              ],
+              "pier_component_id": "E-COLONNADE"
+            },
+            {
+              "arch_uvz": [
+                79.21,
+                72.0881,
+                31.428
+              ],
+              "pier_component_id": "E-COLONNADE"
+            }
+          ]
+        }
+      },
+      "criterion": "Arch springing faces meet the adjacent masonry pier or its stone cap at both sides."
+    },
+    {
+      "id": "east_saved_riser_count_v_68.50",
+      "passed": true,
+      "actual": [
+        4
+      ],
+      "criterion": [
+        4
+      ]
+    },
+    {
+      "id": "east_saved_riser_heights_v_68.50",
+      "passed": true,
+      "actual": [
+        0.155,
+        0.155,
+        0.155
+      ],
+      "criterion": "Successive tread elevations increase by 0.075–0.26 m in the photo-based reconstruction."
+    },
+    {
+      "id": "east_saved_riser_count_v_67.97",
+      "passed": true,
+      "actual": [
+        4
+      ],
+      "criterion": [
+        4
+      ]
+    },
+    {
+      "id": "east_saved_riser_heights_v_67.97",
+      "passed": true,
+      "actual": [
+        0.155,
+        0.155,
+        0.155
+      ],
+      "criterion": "Successive tread elevations increase by 0.075–0.26 m in the photo-based reconstruction."
+    },
+    {
+      "id": "east_saved_riser_count_v_69.03",
+      "passed": true,
+      "actual": [
+        4
+      ],
+      "criterion": [
+        4
+      ]
+    },
+    {
+      "id": "east_saved_riser_heights_v_69.03",
+      "passed": true,
+      "actual": [
+        0.155,
+        0.155,
+        0.155
+      ],
+      "criterion": "Successive tread elevations increase by 0.075–0.26 m in the photo-based reconstruction."
+    },
+    {
+      "id": "east_first_riser_from_lower_approach",
+      "passed": true,
+      "actual": 0.15499999999999758,
+      "criterion": [
+        0.075,
+        0.26
+      ]
+    },
+    {
+      "id": "east_last_tread_matches_landing",
+      "passed": true,
+      "actual": 0.0,
+      "criterion": [
+        0.0,
+        0.03
+      ]
+    },
+    {
+      "id": "east_ramp_south_of_steps",
+      "passed": true,
+      "actual": {
+        "ramp_v": [
+          64.885,
+          66.14
+        ],
+        "stair_v": [
+          66.14,
+          72.02
+        ],
+        "entry_v": 68.5
+      },
+      "criterion": "Ramp is on the building-south side and does not run through the stair solids."
+    },
+    {
+      "id": "east_ramp_continuous_saved_faces",
+      "passed": true,
+      "actual": [
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.1304,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.13
+      ],
+      "criterion": "Each sampled surface interval rises toward the entry in the photo-based reconstruction."
+    },
+    {
+      "id": "east_ramp_top_joins_landing",
+      "passed": true,
+      "actual": 0.006499999999999062,
+      "criterion": [
+        0.0,
+        0.03
+      ]
+    },
+    {
+      "id": "east_ramp_bottom_joins_outer_paving",
+      "passed": true,
+      "actual": 0.010400000000000631,
+      "criterion": [
+        0.0,
+        0.03
+      ]
+    },
+    {
+      "id": "requested_review_views_rendered",
+      "passed": true,
+      "actual": [
+        "east_arch_oblique",
+        "match_east_2021",
+        "match_west_2026",
+        "west_door_detail"
+      ],
+      "criterion": "The reopened file provided at least one saved entrance comparison camera."
+    },
+    {
+      "id": "saved_file_unchanged_during_readback",
+      "passed": true,
+      "actual": "11a12504fa47314c0af97d7612dd6f6f69fa0d0d12a11a6e601da06fc95a2bf0",
+      "criterion": "11a12504fa47314c0af97d7612dd6f6f69fa0d0d12a11a6e601da06fc95a2bf0"
+    },
+    {
+      "id": "archived_file_unchanged_during_readback",
+      "passed": true,
+      "actual": "7b2687bef8b55cbaba0c0c6eb6e58a0891e9f3a6f5d9c41b3f4af6379864e145",
+      "criterion": "7b2687bef8b55cbaba0c0c6eb6e58a0891e9f3a6f5d9c41b3f4af6379864e145"
+    },
+    {
+      "id": "both_archived_screens_read_from_geometry",
+      "passed": true,
+      "actual": {
+        "west": {
+          "saved_component_id": "WEST-DOOR-THREE",
+          "glass_panes": [
+            {
+              "v_span": [
+                37.014,
+                38.75
+              ],
+              "glass_face_u": [
+                4.1946,
+                4.2186
+              ]
+            },
+            {
+              "v_span": [
+                38.814,
+                40.55
+              ],
+              "glass_face_u": [
+                4.194,
+                4.218
+              ]
+            },
+            {
+              "v_span": [
+                40.614,
+                42.35
+              ],
+              "glass_face_u": [
+                4.1934,
+                4.2173
+              ]
+            }
+          ],
+          "axis_uv": [
+            4.206,
+            39.682
+          ],
+          "axis_world_xy": [
+            177.5458,
+            82.024
+          ],
+          "new_minus_old_delta_uv_m": [
+            -0.356,
+            -21.332
+          ]
+        },
+        "east": {
+          "saved_component_id": "EAST-SCREEN-EIGHT",
+          "glass_panes": [
+            {
+              "v_span": [
+                67.53,
+                68.34
+              ],
+              "glass_face_u": [
+                79.4144,
+                79.4384
+              ]
+            },
+            {
+              "v_span": [
+                68.385,
+                69.195
+              ],
+              "glass_face_u": [
+                79.4141,
+                79.4381
+              ]
+            },
+            {
+              "v_span": [
+                69.24,
+                70.05
+              ],
+              "glass_face_u": [
+                79.4138,
+                79.4378
+              ]
+            },
+            {
+              "v_span": [
+                70.095,
+                70.905
+              ],
+              "glass_face_u": [
+                79.4136,
+                79.4375
+              ]
+            },
+            {
+              "v_span": [
+                70.95,
+                71.76
+              ],
+              "glass_face_u": [
+                79.4133,
+                79.4373
+              ]
+            },
+            {
+              "v_span": [
+                71.805,
+                72.615
+              ],
+              "glass_face_u": [
+                79.413,
+                79.437
+              ]
+            },
+            {
+              "v_span": [
+                72.66,
+                73.47
+              ],
+              "glass_face_u": [
+                79.4127,
+                79.4367
+              ]
+            },
+            {
+              "v_span": [
+                73.515,
+                74.325
+              ],
+              "glass_face_u": [
+                79.4124,
+                79.4364
+              ]
+            }
+          ],
+          "axis_uv": [
+            79.4254,
+            70.9275
+          ],
+          "axis_world_xy": [
+            257.7198,
+            96.3893
+          ],
+          "new_minus_old_delta_uv_m": [
+            -5.4254,
+            -2.4275
+          ]
+        }
+      },
+      "criterion": "West and east R03 glazing planes and centers were located."
+    }
+  ],
+  "renders": {
+    "match_west_2026": {
+      "file": "诊断图/双门独立/match_west_2026.png",
+      "camera_matrix": [
+        [
+          -0.23323173820972443,
+          -0.23998892307281494,
+          -0.9423419237136841,
+          119.08889770507812
+        ],
+        [
+          -0.9724209308624268,
+          0.056797705590724945,
+          0.22621148824691772,
+          73.28216552734375
+        ],
+        [
+          -0.0007653714856132865,
+          0.9691126942634583,
+          -0.24661728739738464,
+          23.110000610351562
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens_mm": 24.961509704589844,
+      "image_sha256": "43070f583dc3699fd1edc9ed2e330f00168405026c339bc5badc85930e285dc9",
+      "saved_blend_sha256": "11a12504fa47314c0af97d7612dd6f6f69fa0d0d12a11a6e601da06fc95a2bf0"
+    },
+    "west_door_detail": {
+      "file": "诊断图/双门独立/west_door_detail.png",
+      "camera_matrix": [
+        [
+          -0.32525956630706787,
+          -0.16306352615356445,
+          -0.9314594864845276,
+          158.66358947753906
+        ],
+        [
+          -0.9456249475479126,
+          0.05608760565519333,
+          0.3203870952129364,
+          66.02327728271484
+        ],
+        [
+          -1.737614141461563e-08,
+          0.9850201606750488,
+          -0.1724400818347931,
+          24.979999542236328
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens_mm": 29.0,
+      "image_sha256": "f82f24014a8beb5a872573bfcb2fefe2542978ef49b2d28af0a4b9ae419ea600",
+      "saved_blend_sha256": "11a12504fa47314c0af97d7612dd6f6f69fa0d0d12a11a6e601da06fc95a2bf0"
+    },
+    "match_east_2021": {
+      "file": "诊断图/双门独立/match_east_2021.png",
+      "camera_matrix": [
+        [
+          0.17559625208377838,
+          0.12391294538974762,
+          0.9766327142715454,
+          271.68707275390625
+        ],
+        [
+          0.984450101852417,
+          -0.027034878730773926,
+          -0.1735716611146927,
+          91.84278869628906
+        ],
+        [
+          0.004895388148725033,
+          0.9919247031211853,
+          -0.12673331797122955,
+          26.782211303710938
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens_mm": 23.921445846557617,
+      "image_sha256": "65a4de858cd23db669d4f376c34e5e9447c538da5c5a582e301d3d937f881ce1",
+      "saved_blend_sha256": "11a12504fa47314c0af97d7612dd6f6f69fa0d0d12a11a6e601da06fc95a2bf0"
+    },
+    "east_arch_oblique": {
+      "file": "诊断图/双门独立/east_arch_oblique.png",
+      "camera_matrix": [
+        [
+          0.7164926528930664,
+          0.12091600894927979,
+          0.6870354413986206,
+          263.1959533691406
+        ],
+        [
+          0.6975947022438049,
+          -0.12419187277555466,
+          -0.7056475281715393,
+          85.78870391845703
+        ],
+        [
+          8.554032149277191e-09,
+          0.9848635196685791,
+          -0.17333297431468964,
+          27.989999771118164
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "lens_mm": 23.0,
+      "image_sha256": "7538a529f08917dae4033fc1a3796d4bb19ecd8ba1e60bdc31f77360200f4532",
+      "saved_blend_sha256": "11a12504fa47314c0af97d7612dd6f6f69fa0d0d12a11a6e601da06fc95a2bf0"
+    }
+  },
+  "scope": "Photo agreement and measurements of saved entry geometry. Architectural metric details are estimates."
+}

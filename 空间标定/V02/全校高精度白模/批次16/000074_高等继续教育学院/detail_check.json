@@ -1,0 +1,1142 @@
+{
+  "passed": true,
+  "part_id": "SYSU-SC-DRAFT-PART-000074",
+  "routes": 126,
+  "route_issues": {},
+  "seats": 154,
+  "seat_indexes_unique": 154,
+  "seat_support_errors": [],
+  "electric_pianos": {
+    "teaching": 12,
+    "master": 1
+  },
+  "stage": {
+    "support_component": "L2-206-STAGE-AND-LOW-STEP",
+    "support_error_m": 1.9073486328125e-06
+  },
+  "open_courtyard_vertical_rays": {
+    "count": 36,
+    "unexpected_floor_hits": []
+  },
+  "ground_level_arch_probes": [
+    {
+      "test": "south_arch_1",
+      "expected_masonry_opening": true,
+      "pass": true
+    },
+    {
+      "test": "south_arch_2",
+      "expected_masonry_opening": true,
+      "pass": true
+    },
+    {
+      "test": "north_arch_1",
+      "expected_masonry_opening": true,
+      "pass": true
+    },
+    {
+      "test": "north_arch_2",
+      "expected_masonry_opening": true,
+      "pass": true
+    },
+    {
+      "test": "door_clear_center",
+      "expected_masonry_opening": true,
+      "pass": true
+    },
+    {
+      "test": "solid_between_arches",
+      "expected_masonry_opening": false,
+      "pass": true
+    },
+    {
+      "test": "solid_over_arch",
+      "expected_masonry_opening": false,
+      "pass": true
+    }
+  ],
+  "missing_registered_equipment": [],
+  "courtyard_and_303": {
+    "passed": true,
+    "courtyard_two_wing_routes": [
+      {
+        "wing": "N",
+        "real_threshold_opening": true,
+        "route_stations": 9,
+        "end_stair": "NORTH-STAIR-L1-TREADS-AND-MIDLANDING",
+        "first_stair_riser_ahead": true
+      },
+      {
+        "wing": "S",
+        "real_threshold_opening": true,
+        "route_stations": 11,
+        "end_stair": "SOUTH-STAIR-L1-TREADS-AND-MIDLANDING",
+        "first_stair_riser_ahead": true
+      }
+    ],
+    "room_303": {
+      "walkable_room_span_from_floor_m": [
+        13.640039296792564,
+        6.160006109847018
+      ],
+      "ceiling_wells": [
+        "L3-303-RECESSED-OVAL-LIGHT-1-1",
+        "L3-303-RECESSED-OVAL-LIGHT-1-2",
+        "L3-303-RECESSED-OVAL-LIGHT-2-1",
+        "L3-303-RECESSED-OVAL-LIGHT-2-2"
+      ],
+      "curtain_meshes": 5,
+      "movable_tables": 18,
+      "movable_chairs": 28,
+      "entry_to_center_stations": 4,
+      "maximum_table_support_gap_m": 0.0
+    }
+  },
+  "site_grade_and_single_surface": {
+    "max_walkway_uphill_grade": 0.0638991194521332,
+    "max_walkway_absolute_grade": 0.0638991194521332,
+    "walkway_segments": 66,
+    "single_terrain_component_ids": [
+      "SITE-V01-ADJUSTED-TERRAIN"
+    ],
+    "duplicate_or_missing_ground_probes": [],
+    "ground_probe_count": 16
+  },
+  "west_facade_depth_and_continuity": {
+    "passed": true,
+    "evidence_state": "photo_estimated",
+    "saved_depth_probes": {
+      "arcade_front": {
+        "component_id": "W-ARCADE-WALL",
+        "local_x_m": -1.0099638573665102,
+        "probe_y_m": 16.06,
+        "probe_z_m": 20.520000000000003,
+        "expected_x_m": -1.01,
+        "coordinate_readback_pass": true
+      },
+      "arcade_rear_wall": {
+        "component_id": "W-FOYER-RECESSED-WALL",
+        "local_x_m": 1.5000016567926382,
+        "probe_y_m": 16.06,
+        "probe_z_m": 20.520000000000003,
+        "expected_x_m": 1.5,
+        "coordinate_readback_pass": true
+      },
+      "arcade_rear_glazing": {
+        "component_id": "W-ARCADE-RECESSED-W2-GLASS",
+        "local_x_m": 1.6879548914396496,
+        "probe_y_m": 17.84,
+        "probe_z_m": 20.520000000000003,
+        "expected_x_m": 1.69,
+        "coordinate_readback_pass": true
+      },
+      "central_wall_front": {
+        "component_id": "W-CENTRAL-PROJECTING-MASONRY",
+        "local_x_m": -0.6600185916371215,
+        "probe_y_m": 23.0805,
+        "probe_z_m": 27.070000000000004,
+        "expected_x_m": -0.66,
+        "coordinate_readback_pass": true
+      },
+      "recessed_wall": {
+        "component_id": "W-RECESSED-S-L4-WALL",
+        "local_x_m": 0.32997798201178785,
+        "probe_y_m": 14.62,
+        "probe_z_m": 28.610000000000003,
+        "expected_x_m": 0.33,
+        "coordinate_readback_pass": true
+      },
+      "ribbon_body": {
+        "component_id": "W-RIBBON-SOLID-GLAZING-BODY",
+        "local_x_m": -1.0299697459183603,
+        "probe_y_m": 15.13,
+        "probe_z_m": 32.14000000000001,
+        "expected_x_m": -1.03,
+        "coordinate_readback_pass": true
+      },
+      "ribbon_beam": {
+        "component_id": "W-RIBBON-PROJECTING-CONTINUOUS-BEAM",
+        "local_x_m": -1.0610039479613347,
+        "probe_y_m": 15.13,
+        "probe_z_m": 31.52,
+        "expected_x_m": -1.061,
+        "coordinate_readback_pass": true
+      }
+    },
+    "saved_wall_plane_differences_m": {
+      "arcade_clear_front_to_window_wall": 2.5099655141591484,
+      "central_wall_projection_from_window_wall": 0.9899965736489094,
+      "ribbon_body_projection_from_window_wall": 1.3599477279301482,
+      "ribbon_beam_projection_from_window_wall": 1.3909819299731225
+    },
+    "ribbon_underside_z_m_from_saved_mesh": [
+      31.406999588012695,
+      31.406999588012695,
+      31.406999588012695,
+      31.406999588012695,
+      31.406999588012695,
+      31.406999588012695,
+      31.406999588012695,
+      31.406999588012695,
+      31.406999588012695
+    ],
+    "pier_continuity": [
+      {
+        "component_id": "W-RECESSED-S-CONTINUOUS-PIER-1",
+        "base_z_m": 22.450000762939453,
+        "head_z_m": 31.43999862670898,
+        "connected_mesh_pieces": 1,
+        "uninterrupted_ray_stations": 65,
+        "lower_ledge_mesh_intersection": true,
+        "upper_bearing_mesh_intersection": true
+      },
+      {
+        "component_id": "W-RECESSED-S-CONTINUOUS-PIER-2",
+        "base_z_m": 22.450000762939453,
+        "head_z_m": 31.43999862670898,
+        "connected_mesh_pieces": 1,
+        "uninterrupted_ray_stations": 65,
+        "lower_ledge_mesh_intersection": true,
+        "upper_bearing_mesh_intersection": true
+      },
+      {
+        "component_id": "W-RECESSED-N-CONTINUOUS-PIER-1",
+        "base_z_m": 22.450000762939453,
+        "head_z_m": 31.43999862670898,
+        "connected_mesh_pieces": 1,
+        "uninterrupted_ray_stations": 65,
+        "lower_ledge_mesh_intersection": true,
+        "upper_bearing_mesh_intersection": true
+      },
+      {
+        "component_id": "W-RECESSED-N-CONTINUOUS-PIER-2",
+        "base_z_m": 22.450000762939453,
+        "head_z_m": 31.43999862670898,
+        "connected_mesh_pieces": 1,
+        "uninterrupted_ray_stations": 65,
+        "lower_ledge_mesh_intersection": true,
+        "upper_bearing_mesh_intersection": true
+      }
+    ]
+  },
+  "east_court_gallery": {
+    "passed": true,
+    "open_bay_support_and_backwall": [
+      {
+        "side": "N",
+        "level": 2,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L2-N-RECEPTION-PARTITION-S",
+            "clear_recess_m": 2.6751148090057026,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L2-N-SEMINAR-PARTITION-S",
+            "clear_recess_m": 2.6766209530836087,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L2-N-SEMINAR-PARTITION-S",
+            "clear_recess_m": 2.6793478814495204,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L2-N-PRACTICE-PARTITION-S",
+            "clear_recess_m": 2.6806050083902924,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L2-N-PRACTICE-PARTITION-S",
+            "clear_recess_m": 2.6838997578957406,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 29.9,
+            "back_wall_component_id": "L2-N-STORE-PARTITION-S",
+            "clear_recess_m": 2.6853450990649455,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L2-N-STORE-PARTITION-S",
+            "clear_recess_m": 2.68652641049397,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          }
+        ]
+      },
+      {
+        "side": "N",
+        "level": 3,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L3-301-PARTITION-S",
+            "clear_recess_m": 2.675130049271562,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L3-301-PARTITION-S",
+            "clear_recess_m": 2.6766209530836087,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L3-301-PARTITION-S",
+            "clear_recess_m": 2.677969181442026,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L3-301-PARTITION-S",
+            "clear_recess_m": 2.6793478814495204,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L3-301-PARTITION-S",
+            "clear_recess_m": 2.6806050083902924,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L3-301-PARTITION-S",
+            "clear_recess_m": 2.682059614396556,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L3-301-PARTITION-S",
+            "clear_recess_m": 2.6838997578957406,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L3-N-STORE-PARTITION-S",
+            "clear_recess_m": 2.68652641049397,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          }
+        ]
+      },
+      {
+        "side": "N",
+        "level": 4,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L4-N-PIANO-1-PARTITION-S",
+            "clear_recess_m": 2.6751148090057026,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L4-N-PIANO-2-PARTITION-S",
+            "clear_recess_m": 2.6766209530836087,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L4-N-PIANO-2-PARTITION-S",
+            "clear_recess_m": 2.677954046363824,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L4-N-PRACTICE-PARTITION-S",
+            "clear_recess_m": 2.6793478814495204,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L4-N-PRACTICE-PARTITION-S",
+            "clear_recess_m": 2.6806050083902924,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L4-N-PRACTICE-PARTITION-S",
+            "clear_recess_m": 2.6820747263068374,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L4-N-SEMINAR-PARTITION-S",
+            "clear_recess_m": 2.683914948277398,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L4-N-SEMINAR-PARTITION-S",
+            "clear_recess_m": 2.68652641049397,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          }
+        ]
+      },
+      {
+        "side": "N",
+        "level": 5,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L5-N-SEMINAR-PARTITION-S",
+            "clear_recess_m": 2.6751148090057026,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L5-N-LAB-PARTITION-S",
+            "clear_recess_m": 2.6766209530836087,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L5-N-LAB-PARTITION-S",
+            "clear_recess_m": 2.677954046363824,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L5-N-LAB-PARTITION-S",
+            "clear_recess_m": 2.6806050083902924,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L5-N-LAB-PARTITION-S",
+            "clear_recess_m": 2.6820747263068374,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L5-N-STORE-PARTITION-S",
+            "clear_recess_m": 2.683914948277398,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L5-N-STORE-PARTITION-S",
+            "clear_recess_m": 2.68652641049397,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          }
+        ]
+      },
+      {
+        "side": "N",
+        "level": 6,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L6-N-OFFICE-PARTITION-S",
+            "clear_recess_m": 2.6751148090057026,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L6-N-MEETING-PARTITION-S",
+            "clear_recess_m": 2.6766209530836087,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L6-N-MEETING-PARTITION-S",
+            "clear_recess_m": 2.6793478814495204,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L6-N-ARCHIVE-PARTITION-S",
+            "clear_recess_m": 2.6806050083902924,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L6-N-ARCHIVE-PARTITION-S",
+            "clear_recess_m": 2.682059614396556,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L6-610-PARTITION-S",
+            "clear_recess_m": 2.683914948277398,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L6-610-PARTITION-S",
+            "clear_recess_m": 2.68652641049397,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          }
+        ]
+      },
+      {
+        "side": "N",
+        "level": 7,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L7-701-PARTITION-S",
+            "clear_recess_m": 2.6751148090057026,
+            "support_component_id": "L7-DECK",
+            "support_difference_m": 3.204345702556566e-06
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L7-701-PARTITION-S",
+            "clear_recess_m": 2.677954046363824,
+            "support_component_id": "L7-DECK",
+            "support_difference_m": 3.204345702556566e-06
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L7-701-PARTITION-S",
+            "clear_recess_m": 2.6793478814495204,
+            "support_component_id": "L7-DECK",
+            "support_difference_m": 3.204345702556566e-06
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L7-701-PARTITION-S",
+            "clear_recess_m": 2.680620217442443,
+            "support_component_id": "L7-DECK",
+            "support_difference_m": 3.204345702556566e-06
+          },
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L7-702-PARTITION-S",
+            "clear_recess_m": 2.6820747263068374,
+            "support_component_id": "L7-DECK",
+            "support_difference_m": 3.204345702556566e-06
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L7-702-PARTITION-S",
+            "clear_recess_m": 2.683914948277398,
+            "support_component_id": "L7-DECK",
+            "support_difference_m": 3.204345702556566e-06
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L7-702-PARTITION-S",
+            "clear_recess_m": 2.68652641049397,
+            "support_component_id": "L7-DECK",
+            "support_difference_m": 3.204345702556566e-06
+          }
+        ]
+      },
+      {
+        "side": "S",
+        "level": 3,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L3-S-PREP-PARTITION-N",
+            "clear_recess_m": 3.0256920252497426,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 29.9,
+            "back_wall_component_id": "L3-S-PREP-PARTITION-N",
+            "clear_recess_m": 3.020080279615876,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L3-S-PREP-PARTITION-N",
+            "clear_recess_m": 3.0180426699882674,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          }
+        ]
+      },
+      {
+        "side": "S",
+        "level": 4,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L4-S-PIANO-1-PARTITION-N",
+            "clear_recess_m": 3.0376502484574837,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L4-S-VOICE-PARTITION-N",
+            "clear_recess_m": 3.0350598549478893,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L4-S-VOICE-PARTITION-N",
+            "clear_recess_m": 3.0327794085490165,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L4-S-ENSEMBLE-PARTITION-N",
+            "clear_recess_m": 3.030371354267099,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L4-S-ENSEMBLE-PARTITION-N",
+            "clear_recess_m": 3.0256920252497426,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L4-S-STORE-PARTITION-N",
+            "clear_recess_m": 3.0225158415261695,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 29.9,
+            "back_wall_component_id": "L4-S-STORE-PARTITION-N",
+            "clear_recess_m": 3.020095436912397,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L4-S-STORE-PARTITION-N",
+            "clear_recess_m": 3.0180426699882674,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          }
+        ]
+      },
+      {
+        "side": "S",
+        "level": 5,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L5-S-CHAMBER-PARTITION-N",
+            "clear_recess_m": 3.0376502484574837,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L5-S-THEORY-PARTITION-N",
+            "clear_recess_m": 3.0350750945446134,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L5-S-THEORY-PARTITION-N",
+            "clear_recess_m": 3.0327794085490165,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L5-S-THEORY-PARTITION-N",
+            "clear_recess_m": 3.0303866174419567,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L5-S-INSTRUMENTS-PARTITION-N",
+            "clear_recess_m": 3.028191156225648,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L5-S-INSTRUMENTS-PARTITION-N",
+            "clear_recess_m": 3.0225158415261695,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 29.9,
+            "back_wall_component_id": "L5-S-WORK-PARTITION-N",
+            "clear_recess_m": 3.020080279615876,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L5-S-WORK-PARTITION-N",
+            "clear_recess_m": 3.0180426699882674,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          }
+        ]
+      },
+      {
+        "side": "S",
+        "level": 6,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L6-S-VOICE-PARTITION-N",
+            "clear_recess_m": 3.0376502484574837,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L6-S-SCORES-PARTITION-N",
+            "clear_recess_m": 3.0350598549478893,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L6-S-SCORES-PARTITION-N",
+            "clear_recess_m": 3.0327794085490165,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L6-S-SCORES-PARTITION-N",
+            "clear_recess_m": 3.0303866174419567,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L6-S-SEMINAR-PARTITION-N",
+            "clear_recess_m": 3.028191156225648,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L6-S-SEMINAR-PARTITION-N",
+            "clear_recess_m": 3.0225158415261695,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L6-S-PIANO-PARTITION-N",
+            "clear_recess_m": 3.0180426699882674,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          }
+        ]
+      },
+      {
+        "side": "C",
+        "level": 2,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L2-C-S-PARTITION-E",
+            "clear_recess_m": 3.058337108275598,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L2-C-S-PARTITION-E",
+            "clear_recess_m": 3.05790890106535,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L2-C-S-PARTITION-E",
+            "clear_recess_m": 3.057597776465266,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L2-C-N-PARTITION-E",
+            "clear_recess_m": 3.0558864589379886,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 29.9,
+            "back_wall_component_id": "L2-C-N-PARTITION-E",
+            "clear_recess_m": 3.0555160854811505,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L2-C-N-PARTITION-E",
+            "clear_recess_m": 3.0552093811284813,
+            "support_component_id": "L2-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          }
+        ]
+      },
+      {
+        "side": "C",
+        "level": 3,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L3-C-S-PARTITION-E",
+            "clear_recess_m": 3.058337108275598,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L3-C-S-PARTITION-E",
+            "clear_recess_m": 3.05790890106535,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L3-C-S-PARTITION-E",
+            "clear_recess_m": 3.057597776465266,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L3-C-N-PARTITION-E",
+            "clear_recess_m": 3.0558864589379886,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 29.9,
+            "back_wall_component_id": "L3-C-N-PARTITION-E",
+            "clear_recess_m": 3.0555160854811505,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L3-C-N-PARTITION-E",
+            "clear_recess_m": 3.0552093811284813,
+            "support_component_id": "L3-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          }
+        ]
+      },
+      {
+        "side": "C",
+        "level": 4,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L4-C-S-PARTITION-E",
+            "clear_recess_m": 3.058337108275598,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L4-C-S-PARTITION-E",
+            "clear_recess_m": 3.05790890106535,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L4-C-S-PARTITION-E",
+            "clear_recess_m": 3.057597776465266,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L4-C-MIDDLE-PARTITION-E",
+            "clear_recess_m": 3.057234797146466,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L4-C-MIDDLE-PARTITION-E",
+            "clear_recess_m": 3.056865771596952,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L4-C-MIDDLE-PARTITION-E",
+            "clear_recess_m": 3.0564361711075656,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L4-C-N-PARTITION-E",
+            "clear_recess_m": 3.0558864589379886,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 29.9,
+            "back_wall_component_id": "L4-C-N-PARTITION-E",
+            "clear_recess_m": 3.0555767913674066,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L4-C-N-PARTITION-E",
+            "clear_recess_m": 3.0552093811284813,
+            "support_component_id": "L4-DECK",
+            "support_difference_m": 4.5776367230132564e-07
+          }
+        ]
+      },
+      {
+        "side": "C",
+        "level": 5,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L5-C-S-PARTITION-E",
+            "clear_recess_m": 3.0583386077281016,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L5-C-S-PARTITION-E",
+            "clear_recess_m": 3.05790890106535,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L5-C-S-PARTITION-E",
+            "clear_recess_m": 3.057597776465266,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L5-C-MIDDLE-PARTITION-E",
+            "clear_recess_m": 3.057173968209823,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L5-C-MIDDLE-PARTITION-E",
+            "clear_recess_m": 3.056805091308889,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L5-C-MIDDLE-N-PARTITION-E",
+            "clear_recess_m": 3.0564361711075656,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L5-C-N-PARTITION-E",
+            "clear_recess_m": 3.0558864589379886,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 29.9,
+            "back_wall_component_id": "L5-C-N-PARTITION-E",
+            "clear_recess_m": 3.055578290955293,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L5-C-N-PARTITION-E",
+            "clear_recess_m": 3.0552093811284813,
+            "support_component_id": "L5-DECK",
+            "support_difference_m": 7.629394538355427e-07
+          }
+        ]
+      },
+      {
+        "side": "C",
+        "level": 6,
+        "passed": true,
+        "samples": [
+          {
+            "local_station_m": 12.56,
+            "back_wall_component_id": "L6-C-S-PARTITION-E",
+            "clear_recess_m": 3.058337108275598,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 15.12,
+            "back_wall_component_id": "L6-C-S-PARTITION-E",
+            "clear_recess_m": 3.05790890106535,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 17.38,
+            "back_wall_component_id": "L6-C-S-PARTITION-E",
+            "clear_recess_m": 3.057597776465266,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 19.74,
+            "back_wall_component_id": "L6-C-MIDDLE-PARTITION-E",
+            "clear_recess_m": 3.057234797146466,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 21.9,
+            "back_wall_component_id": "L6-C-MIDDLE-PARTITION-E",
+            "clear_recess_m": 3.056865771596952,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 24.37,
+            "back_wall_component_id": "L6-C-MIDDLE-PARTITION-E",
+            "clear_recess_m": 3.0564361711075656,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 27.5,
+            "back_wall_component_id": "L6-C-N-PARTITION-E",
+            "clear_recess_m": 3.0558864589379886,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 29.9,
+            "back_wall_component_id": "L6-C-N-PARTITION-E",
+            "clear_recess_m": 3.0555767913674066,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          },
+          {
+            "local_station_m": 31.93,
+            "back_wall_component_id": "L6-C-N-PARTITION-E",
+            "clear_recess_m": 3.0552093811284813,
+            "support_component_id": "L6-DECK",
+            "support_difference_m": 1.5258789076710855e-07
+          }
+        ]
+      }
+    ],
+    "north_upper_railing_profile": [
+      {
+        "level": 5,
+        "samples": 180,
+        "upper_jamb": 0,
+        "cap_rail": 180,
+        "infill_hits": 38,
+        "infill_openings": 142,
+        "passed": true
+      },
+      {
+        "level": 6,
+        "samples": 180,
+        "upper_jamb": 0,
+        "cap_rail": 180,
+        "infill_hits": 35,
+        "infill_openings": 145,
+        "passed": true
+      },
+      {
+        "level": 7,
+        "samples": 180,
+        "upper_jamb": 0,
+        "cap_rail": 180,
+        "infill_hits": 30,
+        "infill_openings": 150,
+        "passed": true
+      }
+    ],
+    "north_l6_recessed_lights": [
+      "L6-N-MEETING-PARTITION-S-LOW-GALLERY-LIGHT-GLASS",
+      "L6-N-ARCHIVE-PARTITION-S-LOW-GALLERY-LIGHT-GLASS"
+    ]
+  },
+  "roof_and_folds": {
+    "passed": true,
+    "terrace_z_m": 34.88999938964844,
+    "wing_flat_z_m": [
+      38.130001068115234,
+      38.130001068115234
+    ],
+    "annex_flat_z_m": 21.660001754760742,
+    "west_tiled_eave_vertical_extent_m": 0.9199981689453125,
+    "western_wing_masonry_depth_ranges_m": {
+      "N": 1.1000708119399856,
+      "S": 1.1000366863298723
+    }
+  }
+}

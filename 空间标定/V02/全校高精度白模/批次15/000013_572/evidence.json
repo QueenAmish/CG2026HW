@@ -1,0 +1,177 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000013",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000013",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000013-R001",
+  "public_name": "南校园572栋",
+  "building_number": 572,
+  "public_2026_use": "博雅学院维修项目",
+  "frozen_osm": "way/300957341",
+  "collected_at": "2026-12-03",
+  "records": [
+    {
+      "id": "B572-FROZEN",
+      "title": "V01 与 B1.1 R001 冻结轮廓及局部地形",
+      "url": "campus_input.json",
+      "state": "documented",
+      "observations": "冻结名572，投影面积673.8468平方米，东西主轴长44.6869米，南向凹口连通两翼。旧试显屋顶22.3523米，来源 gba_candidate，真基底和真高度未批准。",
+      "limits": "轮廓是冻结地图工程输入，屋顶与基底均为试显。"
+    },
+    {
+      "id": "B572-MAP",
+      "title": "中山大学考点官方平面图",
+      "publisher": "中山大学马克思主义学院",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf#page=1",
+      "state": "documented",
+      "observations": "第1页北部、逸仙路西侧读到572，在571哲生堂正西，576伍舜德图书馆西南，与565陆佑堂明显分栋。",
+      "limits": "地图示意只用于楼号和相对关系。",
+      "inspected_assets": [{"sha256": "76c11ca99b450d4916d754eeef6661a9731bfea96324456f9a197203ac0f1ed9", "selector": "地图影像格 D3/E3交界，571左上邻为572"}]
+    },
+    {
+      "id": "B572-ROOF",
+      "title": "Esri World Imagery 第19级航片与V01定位",
+      "publisher": "Esri及影像供应商",
+      "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+      "state": "photo_estimated",
+      "observations": "WGS84 Web Mercator瓦片投影到V01后，西侧独立三段灰屋面及向南凹口和冻结足迹相合，东侧571是明显不同的连续歇山屋顶。572上可辨浅色外缘，未辨连续起坡脊线。",
+      "limits": "日期未核，约0.27米每像素，有树冠遮挡和正射差。屋面排水、设备位置和女儿墙尺寸从照片无法读取。",
+      "inspected_assets": [
+        {"url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227547/427138", "sha256": "3c9f670e118d4b1275f7167f4e67f1e4b31ecc8041835750d4a30f807e2efe87"},
+        {"url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227547/427137", "sha256": "f360ec1d5146d38fa305e88afe271c8d35401945cb8f363236358d364a3f0a8f", "selector": "572西翼邻接瓦片"},
+        {"url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227547/427139", "sha256": "8f507030fa54b3f194f4afc689428ad7201bf5359d9a96f1df111564a036d424"}
+      ]
+    },
+    {
+      "id": "B572-D21",
+      "title": "空中俯望中山大学南校区",
+      "publisher": "666花下客666",
+      "url": "https://www.bilibili.com/video/BV1Y3411i7wY/",
+      "era": "2021-08-28 公布",
+      "state": "photo_estimated",
+      "observations": "00:12 自北向南见 571 坡瓦和邻西的 572 平屋顶；01:27 至 01:32 由西南向北，珠江、逸仙路、571 坡瓦、576 浅墙及北侧屋顶顺序对应 V01。572 的南院外凹、上部竖向开口与中央浅色硬面可辨。",
+      "limits": "现场树冠遮挡西面大部分、南墙首层和入口末段。檐下粗略节奏可参照，勿从视频逐扇追读每层窗数。",
+      "inspected_assets": [
+        {"url": "https://www.bilibili.com/video/BV1Y3411i7wY/?t=12", "selector": "00:12 原始视频画幅 852×480，xp 548–667、yp 145–218", "sha256": "2be6c8e56082dda007dbed9d1c5d62f392e20d24c60a4469819df4fa47635218"},
+        {"url": "https://www.bilibili.com/video/BV1Y3411i7wY/?t=91", "selector": "01:31 原始视频画幅 852×480，xp 79–323、yp 320–469", "sha256": "3d0c22742c4f499c16db5acc1e9ce64496f4a4d2966fc4069bb1f124cf779255"}
+      ]
+    },
+    {
+      "id": "B572-D23",
+      "title": "飞越中山大学本校一镜到底",
+      "publisher": "旅拍者园子",
+      "url": "https://www.bilibili.com/video/BV1Mj411q77W/?t=159",
+      "era": "2023 年公布",
+      "state": "photo_estimated",
+      "observations": "02:39 中轴近垂直取景，将 572 深灰平屋顶定位在 571 蓝脊大瓦顶正西、576 浅墙平顶的西南。褶入南院的屋面、低压顶、后跨长浅线、东端边带和若干小亮点可辨。",
+      "limits": "西端略裁切，院内树冠挡住地面。端部线带和小亮点的用途未核。内院西翼可见棕色矩形留待别的视角确认。",
+      "inspected_assets": [
+        {"selector": "02:39 原始视频画幅 852×480，xp 0–172、yp 205–342", "sha256": "f356f1f8eec8bc2811cf13f7122c2a15fb48b8b3cf1adfb3f40bb2d6b5a550d4"}
+      ]
+    },
+    {
+      "id": "B572-D24",
+      "title": "航拍985校园之中山大学南校园完整版",
+      "publisher": "飞翔xmfly",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=20",
+      "era": "2024-10-23 公布",
+      "state": "photo_estimated",
+      "observations": "00:19 至 00:21 自北沿逸仙路向南，字幕列出哲生堂、陆佑堂和伍舜德图书馆，可将哲生堂右侧平顶判为 572。近东端上层各可见两口小横洞，浅框向西重复可辨。",
+      "limits": "四面未完整露出。树和截幅遮挡近地墙，开间总数和具体尺寸在白模中按推定处理。",
+      "inspected_assets": [
+        {"selector": "00:20 原始视频画幅 852×480，xp 711–852、yp 337–448", "sha256": "e4e6ecc1c8d378d9c0151fd9ec86026074edca102db2f219669bdf61e9f4bafc"}
+      ]
+    },
+    {
+      "id": "B572-PORCH",
+      "title": "2009级城市规划专业校友返校活动",
+      "publisher": "中山大学地理科学与规划学院",
+      "url": "https://gp.sysu.edu.cn/article/4361",
+      "era": "2024-10-26",
+      "state": "photo_estimated",
+      "observations": "随段校友合照为572会议活动的同栋入口。两根饰面方柱挑横梁，设薄壁檐底、台阶和实砌端帮。柱间后墙两扇矩形窗，柱外各有一扇更窄的竖窗，两侧最外为格栅门。低墙局部花格、平压顶、两组柱牌、左柱内侧上下两个探头和支架可辨。",
+      "limits": "照片有同栋航拍、同日事件与牌板反证。南院硬面在 B572-D21 可见，入户最后数米被树冠遮挡。柱廊横向位置、台阶完整级数和门窗尺度属于推定或图像估算。随后05级校友合照背景为571。",
+      "inspected_assets": [
+        {"url": "https://gp.sysu.edu.cn/sites/default/files/inline-images/8-2.png", "sha256": "b48a4f2d2927513f2de951cc10bf264c118c1e4254287a606d639ccd7562a7b8", "selector": "两柱、台阶、背窗和左右门"},
+        {"url": "https://gp.sysu.edu.cn/sites/default/files/inline-images/8.png", "sha256": "27bada44ece585dcfe50c870c617144bca23df2b0388c54c056467670842a737", "selector": "同一机位第二张校友合照"}
+      ]
+    },
+    {
+      "id": "B572-PLATES",
+      "title": "广东省公共安全与灾害工程技术研究中心",
+      "publisher": "中山大学地理科学与规划学院",
+      "url": "https://gp.sysu.edu.cn/node/4069",
+      "state": "documented",
+      "observations": "学院确认该中心由其牵头并曾名综合地理信息研究中心。2018 年研讨会公开通知将该前身的南校区地址落在 572 二楼。两处机构名和 2024 合照左柱牌板互证。",
+      "limits": "平台网页枚举研究设备和机构沿革，具体仪器房间及近年迁移情况未标。",
+      "inspected_assets": [
+        {"url": "https://www.sohu.com/a/227750452_169228", "selector": "2018 年主办方通知转载的联系地点，572二楼"},
+        {"url": "https://gdstc.gd.gov.cn/attachment/0/408/408172/3156278.pdf#page=145", "selector": "水环境遥感监测工程技术研究中心与地理科学与规划学院"}
+      ]
+    },
+    {
+      "id": "B572-MEET",
+      "title": "地理科学与规划学院教师试讲活动",
+      "publisher": "中山大学地理科学与规划学院",
+      "url": "https://gp.sysu.edu.cn/article/3984",
+      "era": "2023-08-07拍摄",
+      "state": "photo_estimated",
+      "observations": "正文明确国土资源与环境系在南校园572栋会议室。现场一图可辨U形桌、扶手座椅、一侧一列玻璃书柜、投影幕、桌上投影机和麦克风、窗带、方形灯及吊顶设备。",
+      "limits": "正文和照片均未给这张照片的具体房号。将这组可见特征作为205型会议空间复原，物件尺寸、数量和真实楼层位置仍待核。",
+      "inspected_assets": [{"url": "https://gp.sysu.edu.cn/sites/default/files/inline-images/image-20230827185258-2.jpeg", "sha256": "8ce648e44d9f78af22b9d49ad2ae416e2b168cb8c47efa08ab5df3903ea629b9", "selector": "第三组照片，本场会议室现场"}]
+    },
+    {
+      "id": "B572-NUMBERS",
+      "title": "地理科学与规划学院博士招生复试、学术活动公开通知",
+      "publisher": "中山大学地理科学与规划学院、中山大学科学研究院",
+      "url": "https://gp.sysu.edu.cn/article/3671",
+      "era": "2021、2023、2025",
+      "state": "documented",
+      "observations": "官方考核与活动通知出现110、205和306-1三个实证房号。110、205用作考核或会议，306-1用于考核。按房号约定采用至少三层，保留这三个号码，其具体平面位置待核。",
+      "inspected_assets": [
+        {"url": "https://gp.sysu.edu.cn/sites/default/files/2024-02/中山大学地理科学与规划学院2024年以“申请-考核”制招收博士研究生考核安排.pdf#page=2", "selector": "第2页，第一至第四组"},
+        {"url": "https://gp.sysu.edu.cn/event/4004", "selector": "205会议室"},
+        {"url": "https://research.sysu.edu.cn/academic-events?page=44", "selector": "2025-04-08上午，205会议室"}
+      ]
+    },
+    {
+      "id": "B572-PROCURE",
+      "title": "中山大学2026年南校园博雅学院572栋维修工程竞争性磋商公告",
+      "publisher": "中国政府采购网、中山大学",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/jzxcs/202608/t20260805_27080350.htm",
+      "era": "2026-08-05",
+      "state": "documented",
+      "observations": "中大招（工）[2026]030号，目标为博雅学院572栋房屋维修，工期口径为120日历天且起算由开工令确定。",
+      "limits": "已查看正文和通过公开概要下载的93页包组1。第17–18页明确施工图和工程量清单均电子另册，正文指向供应商获取平台。本项目尚无可核验的竣工时间、另册施工图或改造后室内实测。",
+      "inspected_assets": [
+        {"sha256": "c1696a76728b6d5a9e2056973e78dd49817d20d143e22ecc2bf33fd54e5add86", "selector": "公告正文和包组1公开附件按钮"},
+        {"url": "https://download.ccgp.gov.cn/oss/download?uuid=312438C4DA088FE43E381F67CC4A14", "sha256": "221eae77a2e80ff63520786a0850aafa96d4a9d5d9a95d2f10fad666774d96a8", "selector": "官方包组1，PDF第16至18、24、29页"}
+      ]
+    },
+    {
+      "id": "B572-HISTORY",
+      "title": "中山大学地质学的百年学科发展",
+      "publisher": "中山大学学报（自然科学版）",
+      "url": "https://xuebaozr.sysu.edu.cn/en/article/doi/10.13471/j.cnki.acta.snus.ZR20240135/",
+      "state": "documented",
+      "observations": "1988年新地环大楼落成后，原分设于565陆佑堂、572等处的教研和实验空间迁入。572在1988年已有使用记录。",
+      "limits": "段落未记572的初建年和1988年前各房号。当前白模采用近期会议照片和2026年用途，不复原历史实验设备。"
+    },
+    {
+      "id": "B572-FITOUT",
+      "title": "博雅学院的人才培养功能与572三层功能补全",
+      "publisher": "中山大学博雅学院",
+      "url": "https://lac.sysu.edu.cn/xyjj/index.htm",
+      "state": "inferred",
+      "observations": "学院采用通专结合和跨学科人文教学。结合维修项目、已用房和楼型，以研讨教学、办公、阅览、学生交流及实体后勤功能补全未公开房间。",
+      "limits": "用途推演及房间排布无施工图或实测支持。"
+    },
+    {
+      "id": "B572-SITE",
+      "title": "南院台阶与工程显示场地",
+      "url": "terrain_input.json.gz",
+      "state": "inferred",
+      "observations": "用冻结TIN高度控制邻路和外缘，南院入口位置按同栋合影方柱、低墙、阶梯与基地空地校定为推定；首层地坪按可通行条件估算。",
+      "limits": "非实测地形或门槛。体量、地形及剖面数值写入工程复核。"
+    }
+  ],
+  "distribution": "校方图片、公告、原始图件及Esri瓦片仅用于本地查证，关联地址与摘要可随模型分发。"
+}

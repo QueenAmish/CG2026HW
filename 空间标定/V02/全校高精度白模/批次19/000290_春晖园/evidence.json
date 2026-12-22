@@ -1,0 +1,464 @@
+{
+  "schema": "campus-building-evidence-1",
+  "part_id": "SYSU-SC-DRAFT-PART-000290",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000290",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000290-R001",
+  "status": "candidate_ready_for_independent_model_review",
+  "subject": "中山大学广州校区南校园 353 栋春晖园食堂主厅及同栋宿舍",
+  "epoch": "2025 暑期餐饮装修后，2026 校方视频校核室内",
+  "coordinate_input": "校园冻结输入只读，EPSG:32649 地方平移，项目 EGM2008 显示",
+  "direction_sources": {
+    "south": [
+      "CH353-SITE25",
+      "CH353-SOUTH19",
+      "CH353-AIR23",
+      "CH353-PORTICO-REVERSE"
+    ],
+    "east": [
+      "CH353-SITE25",
+      "CH353-AIR21",
+      "CH353-SAT-ROOF"
+    ],
+    "north": [
+      "CH353-SITE25",
+      "CH353-AIR21",
+      "CH353-AIR23",
+      "CH353-AIR24"
+    ],
+    "west": [
+      "CH353-SITE25",
+      "CH353-AIR23",
+      "CH353-LIFT21",
+      "CH353-AIR24"
+    ],
+    "roof": [
+      "CH353-SITE25",
+      "CH353-AIR21",
+      "CH353-AIR23",
+      "CH353-SAT-ROOF"
+    ],
+    "equipment": [
+      "CH353-CANTEEN26",
+      "CH353-KITCHEN25",
+      "CH353-VENT25",
+      "CH353-OUTLETS25",
+      "CH353-WASH25",
+      "CH353-OUTLETS26"
+    ],
+    "site": [
+      "CH353-SITE25",
+      "CH353-FROZEN",
+      "CH353-REG",
+      "CH353-357-2015"
+    ]
+  },
+  "facts": [
+    {
+      "id": "levels_food",
+      "value": [
+        "L1 大众伙食",
+        "L2 风味小吃"
+      ],
+      "state": "documented",
+      "source_ids": [
+        "CH353-REOPEN25",
+        "CH353-OUTLETS25",
+        "CH353-OUTLETS26"
+      ]
+    },
+    {
+      "id": "levels_high",
+      "value": 9,
+      "state": "documented",
+      "source_ids": [
+        "CH353-SITE25",
+        "CH353-AIR21",
+        "CH353-AIR23"
+      ]
+    },
+    {
+      "id": "levels_low",
+      "value": 2,
+      "state": "documented",
+      "source_ids": [
+        "CH353-SITE25",
+        "CH353-REOPEN25"
+      ]
+    },
+    {
+      "id": "dorm_floor_assignment",
+      "value": [
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7",
+        "L8",
+        "L9"
+      ],
+      "state": "inferred",
+      "source_ids": [
+        "CH353-SITE25",
+        "CH353-DORM25",
+        "CH353-AIR23"
+      ]
+    },
+    {
+      "id": "food_seats",
+      "value": null,
+      "state": "inferred",
+      "source_ids": [
+        "CH353-NEW-GEOMETRY"
+      ]
+    },
+    {
+      "id": "main_portico_entrance",
+      "value": "南偏西，高侧松园路方向，暂定 XY 461.58,264.51",
+      "state": "photo_estimated",
+      "source_ids": [
+        "CH353-SITE25",
+        "CH353-SOUTH19",
+        "CH353-REG"
+      ]
+    },
+    {
+      "id": "dorm_lifts",
+      "value": [
+        "south",
+        "west"
+      ],
+      "state": "documented",
+      "source_ids": [
+        "CH353-LIFT21"
+      ]
+    },
+    {
+      "id": "east_hall_scope",
+      "value": "围蔽图的 357 独立地物与东厅运营空间相互定位；353 只预留通往 357 的室外接边",
+      "state": "inferred",
+      "source_ids": [
+        "CH353-357-2015",
+        "CH353-SITE25",
+        "CH353-FOOD17",
+        "CH353-REOPEN25"
+      ]
+    },
+    {
+      "id": "level_elevations_m",
+      "value": [
+        12.58,
+        16.38,
+        20.0,
+        22.82,
+        25.64,
+        28.46,
+        31.28,
+        34.1,
+        36.92
+      ],
+      "state": "inferred",
+      "source_ids": [
+        "CH353-NEW-GEOMETRY"
+      ]
+    },
+    {
+      "id": "main_l2_stall_lower_bound",
+      "value": 6,
+      "state": "documented",
+      "source_ids": [
+        "CH353-OUTLETS25",
+        "CH353-OUTLETS26"
+      ]
+    }
+  ],
+  "limitations": [
+    "部分地面照片受树和相邻宿舍遮挡，近期装修后只有校方部分室内镜头。",
+    "围蔽图可定身份、两／三／九层分段及场地标注，公开页没有逐层竣工图与设备点位。",
+    "每处房间和陈设位置、席数、住宿房数、门窗总数、标高和南东衔接细部需按工程推定及后续保存网格复核。",
+    "2025 图示 353 和 357 北端接合，描线存在约 6.504 m² 重叠。工作候选以 357 边界切分，实际是否存在结构缝及其尺寸待核。",
+    "私有原图、视频、采购资料与带底图取证在本机保存，开工包为自绘与来源索引。"
+  ],
+  "records": [
+    {
+      "id": "CH353-FROZEN",
+      "title": "V01／B1.1 春晖园冻结轮廓、地势和显示高",
+      "state": "documented",
+      "locator": "全校高精度白模/批次19/000290_春晖园/campus_input.json及terrain_input.json.gz",
+      "finding": "relation/4003342，带内环投影面积 1119.274 m²，GBA 候选名义高 26.444 m，显示顶 Z37.6575267，原始真高和真实基础标高为空。"
+    },
+    {
+      "id": "CH353-SITE25",
+      "title": "总务部关于 2025 年南校园 353 栋春晖园食堂维修工程的施工公告及围蔽附件",
+      "state": "documented",
+      "date": "2025-05-27",
+      "url": "https://zwc.sysu.edu.cn/node/740",
+      "attachment_url": "https://zwc.sysu.edu.cn/sites/default/files/2025-05/2025%E5%B9%B4%E5%8D%97%E6%A0%A1%E5%9B%AD353%E6%A0%8B%E6%98%A5%E6%99%96%E5%9B%AD%E9%A3%9F%E5%A0%82%E7%BB%B4%E4%BF%AE%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E5%9B%B4%E8%94%BD%E5%B9%B3%E9%9D%A2%E5%B8%83%E7%BD%AE%E5%9B%BE_1.pdf",
+      "sha256": "5c021329cedcfbcc0787500c6afe2587b4b4c3641090dbfe985ef45d92f8c285",
+      "locator": "公告一至三。附件第 1 页，PDF A1 页面 1683.72×2383.92 pt，施工围蔽图03。353 南侧弧内 PDF x460–870/y1170–1610，357 矩形 x690–1175/y780–1260，356 指状宿舍 x945–1530/y820–1680。图下说明 1:300 与广州城建高程。",
+      "finding": "353 各翼标九层，中央低区与南、东柱廊标两层。357 另列楼号且有食堂文字和两／三层分段；356 及施工期临时通道向东。图上圆柱、实际砖铺和长阶可用于开工量读，品种设备与室内分隔暂无平面。",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-REPAIR25",
+      "title": "2025 年南校园 353 栋春晖园食堂维修工程更正公告",
+      "state": "documented",
+      "date": "2025-04-25",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/gzgg/202504/t20250425_24504587.htm",
+      "locator": "一、项目基本情况，中大招（工）[2025]010 号，首次公告 2025-04-22。二、更正信息。",
+      "finding": "建设项目身份和采购时间。附件和开放公告未见逐层竣工尺寸。"
+    },
+    {
+      "id": "CH353-REOPEN25",
+      "title": "总务部与产业集团关于春晖园食堂、西北风味食堂供餐服务调整的通知",
+      "state": "documented",
+      "date": "2025-09-17",
+      "url": "https://zwc.sysu.edu.cn/article/791",
+      "locator": "第 1–2 个正文段，停餐起点另见总务部 2025-05-13 通知。",
+      "finding": "353 主厅一层大众伙食、二层风味小吃已开餐。东厅一层、二层拟分别 9 月 19／22 日复餐，西北风味迁至东厅二层。"
+    },
+    {
+      "id": "CH353-PAUSE25",
+      "title": "总务部关于南校园春晖园食堂暂停供餐服务的通知",
+      "state": "documented",
+      "date": "2025-05-13",
+      "url": "https://zwc.sysu.edu.cn/article/736",
+      "locator": "一、停餐安排。",
+      "finding": "5 月 17 日起为整体改造暂停供餐，确定装修前证据的时间边界。"
+    },
+    {
+      "id": "CH353-OUTLETS25",
+      "title": "广州中大餐饮管理有限公司风味窗口引入合作项目遴选结果",
+      "state": "documented",
+      "date": "2025-07-25",
+      "url": "https://cyjt.sysu.edu.cn/article/1054",
+      "locator": "二、中选信息，春晖园食堂表行。",
+      "finding": "主厅 L2 档口从 1 到 5 分别为川湘小炒、猪手饭、石锅饭、米粉、鱼类风味。东厅 L1 公开 1、3、4 号，东厅 L2 公开西北风味 1 号。三维档口进深、栏杆、货位和器具点位为推定。"
+    },
+    {
+      "id": "CH353-WASH25",
+      "title": "2025 年中大餐饮春晖园食堂保洁及餐具洗消服务项目及采购附件",
+      "state": "documented",
+      "date": "2025-07-31",
+      "url": "https://cyjt.sysu.edu.cn/article/1057",
+      "attachment_url": "https://cyjt.sysu.edu.cn/sites/default/files/2025-07/2025%E5%B9%B4%E4%B8%AD%E5%A4%A7%E9%A4%90%E9%A5%AE%E6%98%A5%E6%99%96%E5%9B%AD%E9%A3%9F%E5%A0%82%E4%BF%9D%E6%B4%81%E5%8F%8A%E9%A4%90%E5%85%B7%E6%B4%97%E6%B6%88%E6%9C%8D_1.docx",
+      "sha256": "b59397756c405f8066f37d38987cae2927544bce02aed307a8fc7495929d2d38",
+      "locator": "公开 DOCX 第二部分《用户需求书》一、项目概况 1、2(1)–(6)，第四部分合同第一条、附件3《服务质量检查表》及餐具洗消各流程。",
+      "finding": "明确 353 运营地址并列出了大厅、包房、回收区、洗碗间、消毒间、员工更衣和餐厅、办公室、卫生间、保洁工具间和垃圾房。确认洗碗机、消毒池、隔渣池、地沟、保洁柜、运送和筷勺消毒车等功能设备。运营区域包括两厅的实际服务范围，具体房间栋别和层位保持推定。",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-OUTLETS26",
+      "title": "广州中大餐饮管理有限公司 2026 年风味档引入拟中选公示",
+      "state": "documented",
+      "date": "2026-07-21",
+      "url": "https://cyjt.sysu.edu.cn/article/1079",
+      "locator": "公开表格南校园两行，明确写春晖园主厅二楼 4 号和 6 号。",
+      "finding": "6 号档由运营公示直接确认。2026 新拟经营为 4 号现烫牛肉饭和 6 号麻辣烫／麻辣香锅，代表招租时点，经营落地和分段精确位置保持待核。"
+    },
+    {
+      "id": "CH353-KITCHEN25",
+      "title": "2025 年春晖园食堂厨具设备购置采购项目",
+      "state": "documented",
+      "date": "2025-05-23",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202505/t20250523_24653616.htm",
+      "locator": "一、项目基本情况及采购需求，项目号 067。六、电子采购系统获取文件。",
+      "finding": "2025 改造中另有食堂厨具设备采购；公开页面登记一批，明细需登录采购系统。"
+    },
+    {
+      "id": "CH353-VENT25",
+      "title": "2025 年春晖园食堂抽排鲜风系统购置采购项目",
+      "state": "documented",
+      "url": "https://bidding.sysu.edu.cn/node/18192",
+      "locator": "公开结果页，中大招（货）[2025]068号。",
+      "finding": "有独立抽排鲜风采购。招采详细页返回登录信息，点位和管道走向按本楼功能推定。"
+    },
+    {
+      "id": "CH353-POWER24",
+      "title": "总务部关于南校园春晖园 2024-01-18 停电的通知",
+      "state": "documented",
+      "date": "2024-01-10",
+      "url": "https://zwc.sysu.edu.cn/article/628",
+      "locator": "并列停电影响项目一、二。",
+      "finding": "春晖园食堂与 353 栋宿舍楼应急照明、走廊灯等用途分开列明。"
+    },
+    {
+      "id": "CH353-DORM25",
+      "title": "2025 学年中山大学学生宿舍住宿费收费标准公示表",
+      "state": "documented",
+      "date": "2025-07",
+      "url": "https://xxgk.sysu.edu.cn/sites/default/files/2025-07/2025%E5%AD%A6%E5%B9%B4%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%AD%A6%E7%94%9F%E5%AE%BF%E8%88%8D%E4%BD%8F%E5%AE%BF%E8%B4%B9%E6%94%B6%E8%B4%B9%E6%A0%87%E5%87%86%E5%85%AC%E7%A4%BA%E8%A1%A8.pdf#page=5",
+      "sha256": "dbf0bd2f08fad758f03cfe48b07649ff142b828978976866d59c6775c90215d7",
+      "locator": "第 5 页的南校园 353 栋行，与 351 和 356 行分别登记。",
+      "finding": "标两人，11.2 m²/生，列有电梯、床柜椅、书架、书台、电脑桌、风扇、独卫、阳台及冷气热水。11.2 为公示的人均指标，室内净尺寸和房位仍待量读。",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-LIFT21",
+      "title": "中山大学基建处工作报道及校媒宿舍电梯同栋条目",
+      "state": "documented",
+      "date": "2021-12",
+      "url": "https://www.sysu.edu.cn/news/info/2161/477041.htm",
+      "related_url": "https://www.sohu.com/a/509609443_121124322",
+      "locator": "校方正文的南校园 351／353／356／364 加梯段。学生记者团稿中 353 栋加梯完成段及南侧／西侧图片标题。",
+      "finding": "353 栋高层住宿加梯。两处方向由同栋专门图注确认。在线转载图片编码未解出，井道外饰和精确尺度依影像与推定。"
+    },
+    {
+      "id": "CH353-357-2015",
+      "title": "总务处关于南校区停水的通知",
+      "state": "documented",
+      "date": "2015-12",
+      "url": "https://sese.sysu.edu.cn/article/2719",
+      "locator": "影响楼栋名单 353、357、359 段。",
+      "finding": "353 春晖园与 357 园中园分别存在，现状名号再用 2025 围蔽图与复餐公告对照。"
+    },
+    {
+      "id": "CH353-FOOD17",
+      "title": "中大校园通食堂使用者图文",
+      "state": "documented",
+      "date": "2017-04-06",
+      "url": "https://mt.sohu.com/20170406/n486859321.shtml",
+      "locator": "春晖园一节前两段，夹在清真食堂和后面的菜式段之间。",
+      "finding": "主饭堂上下两层，同一运营下的东厅物理上走数十米到另一栋。现状运营再用 2025 通告核实。"
+    },
+    {
+      "id": "CH353-SOUTH19",
+      "title": "总务部食堂介绍的春晖园主入口照",
+      "state": "photo_estimated",
+      "date": "2019-09-11",
+      "url": "https://zwc.sysu.edu.cn/article/219",
+      "image_url": "https://zwc.sysu.edu.cn/sites/default/files/inline-images/11_2.png",
+      "locator": "南校园 01 春晖园，alt=11，1000×602。x20–790/y395–560 读长阶，x90/465/650 读三根柱，x691–835/y250–456 读端梯，x0–745/y132–300 读层间招牌带及檐心。",
+      "finding": "招牌、圆柱脚、两层檐厚与退入的门窗。按 2025 图三圆柱及南侧长直阶定为南偏西入口，小角度及摄影高度仍为估计。",
+      "local_preview_sha256": "63183cb4b54db38cd5a0152ea1381afd1563ddfc4749dc3208623cb49834c4bc",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-L2-2021",
+      "title": "中山大学产业集团 2021 年春晖园二楼改造照",
+      "state": "photo_estimated",
+      "date": "2021-10-23",
+      "url": "https://www.sysu.edu.cn/news/info/1201/71461.htm",
+      "locator": "南校园四宫格改造图左下“春晖园食堂二楼改造后”，原拼图 580×343。",
+      "finding": "窗侧双排卡座、方桌、吊顶槽和端部档口。证据早于 2025 维修，按室内配置历史处理。",
+      "local_preview_sha256": "2bd72b53d725ca08f138034959f71857819e43f36d04a0b3c1714cdc6c878bfc",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-AIR21",
+      "title": "666 花下客 666 的南校园航拍原片",
+      "state": "photo_estimated",
+      "date": "2021",
+      "url": "https://www.bilibili.com/video/BV1Y3411i7wY/?t=110",
+      "locator": "01:46–01:52，尤其 01:50 原画 852×480，353 位于右下 x673–851/y303–478，隔 357 低矩形临球场。05:40–05:43 在 359 斜右方复核本栋三角环。",
+      "finding": "北弧高体密集开间、内院白色层带、尖角竖向核心与邻楼。局部绿色护网和树冠影响柱角识别。",
+      "local_keyframe_sha256": "ebc23f344a490b7213f3555fe732c93d43cefe1ceebdf9d8bfb5c9a4b2725eac",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-AIR23",
+      "title": "旅拍者园子，飞越中山大学本校一镜到底",
+      "state": "photo_estimated",
+      "date": "2023",
+      "url": "https://www.bilibili.com/video/BV1Mj411q77W/?t=133",
+      "locator": "02:10–02:13，02:13 原画 852×480，353 位于 x636–787/y148–283。359 右侧弧形绿屋顶与 353 粉浅竖条相邻。",
+      "finding": "三翼九层环形轮廓，白色内廊带、南端塔、粉浅竖向条及两层南／西脚边。邻近 356 的底层被树遮。",
+      "local_keyframe_sha256": "e3b97dbf3c46186544f7b16c3c9a05736bf519325bf9deb70291c900b72941ec",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-SAT-ROOF",
+      "title": "Esri World Imagery z19 航卫片及 V01 落点复核",
+      "state": "photo_estimated",
+      "url": "https://server.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer",
+      "locator": "部件中心 V01 XY 约(463,284)，EPSG:32649，私有拼片 619×455 原像素。左上 359，矩形 357 居于 353 正北，上边球场，东侧为 356 指状多翼。",
+      "finding": "三角弧形高屋面可辨，中央暗区与低跨对应。图片未获得成像日期，高层屋缘与地面底图存在投影偏差。",
+      "local_mosaic_sha256": "92895c273c1f06f5f8c464f941c1deceff8b457f3f9c84e2e30599fb3b621aa2",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-CANTEEN26",
+      "title": "中山大学发布的春晖园绿豆糖水实景视频",
+      "state": "photo_estimated",
+      "date": "2026-08-31",
+      "url": "https://www.youtube.com/watch?v=3yIQaObs9R8",
+      "locator": "00:00–00:14 就餐区及木色桌椅。00:26–00:39 透明隔断、框柱、实出餐开口和餐盆。00:42–00:44 不锈钢锅槽。00:48–01:06 工作案、洗槽、水龙头与盛具。00:17–00:18、01:07–01:09 和 01:16–01:25 可看后厨纵深和顶上设备。逐秒看公开预览。",
+      "finding": "2025 维修之后的用餐和工作设施。原片缺少明确层号、厅号与完整通行起点，餐线和设备类型可用，具体层位、进深和落位为推定。",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-SCHOOL26",
+      "title": "中山大学校园食堂夏日新品视频",
+      "state": "photo_estimated",
+      "date": "2026-06-13",
+      "url": "https://www.bilibili.com/video/BV1k6JJ6LE8H/",
+      "locator": "00:00–00:10 木色桌椅和浅色地面。之后分校区介绍食物。",
+      "finding": "木桌椅与春晖园视频所见家具可比较。本片跨五校园，单凭画面不可定位楼层或正东厅。",
+      "local_video_sha256": "fa3e64d8f1d07dad825f03a6aa99750392102c0dd66c8cbbf1e55102c74dad5f",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-AIR24",
+      "title": "飞翔xmfly 南校园全景视频，353 高体补核",
+      "state": "photo_estimated",
+      "date": "2024-10-23",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=136",
+      "locator": "02:08 与 02:14–02:16。02:16 截帧原画 852×480，高体轮廓位于 x674–795/y184–230，在前景绿屋顶 359 右后，356 条形宿舍再向右后。",
+      "finding": "能识别本栋粉浅色连续窗带及靠东的白色角部，底部和 357 多被前景覆盖。与 2023 年 02:10–02:13 侧摄交叉核对。",
+      "local_keyframe_sha256": "5044b8af5dfe3070a681c4d4b1cd91b1bbae1a9932677d59f6264819eabf6300",
+      "archive": "private_local"
+    },
+    {
+      "id": "CH353-RECENT-AIR-SEARCH",
+      "title": "2024 及 2026 近期南校园航拍排查",
+      "state": "documented",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/?t=136",
+      "related_url": "https://www.youtube.com/watch?v=JfD9RqZlgvo",
+      "locator": "2024 为 02:09–02:58 与 04:06–04:16。2026 为全片 00:00–00:35 的逐秒预览。",
+      "finding": "2024 同栋已在远景中定向核对。2026 没找到可可靠定向并量读 353 的镜头。"
+    },
+    {
+      "id": "CH353-REG",
+      "title": "围蔽图同坐标重绘和相邻轮廓复核",
+      "state": "photo_estimated",
+      "derived_from": [
+        "CH353-SITE25",
+        "CH353-FROZEN",
+        "CH353-AIR21",
+        "CH353-AIR23",
+        "CH353-SAT-ROOF"
+      ],
+      "locator": "草图量读输入.json、开工草图坐标.json 的 pdf_registration 和 polygons。",
+      "finding": "四配准点残差 0.07–0.11 m，五未拟合核验点 0.62–1.23 m。选择独立地物轮廓，353 高体原量读 1039.429 m²，东北分界裁掉小重叠后约 1032.925 m²，低层墙体 1639.783 m²。357 候选独立轮廓保留为上下文。"
+    },
+    {
+      "id": "CH353-NEW-GEOMETRY",
+      "title": "开工拟定体量、楼层净空和场地接口",
+      "state": "inferred",
+      "derived_from": [
+        "CH353-REG",
+        "CH353-SOUTH19",
+        "CH353-CANTEEN26",
+        "CH353-DORM25",
+        "CH353-OUTLETS25"
+      ],
+      "locator": "01–04 草图与开工草图坐标.json。",
+      "finding": "L1 和 L2 含完整主厅与后勤操作，L3–L9 三翼宿舍。南主门、西和南宿舍进出、高低场地与东厅接口。屋板、楼板、门槛标高和档口进深均保留推定。"
+    },
+    {
+      "id": "CH353-PORTICO-REVERSE",
+      "title": "南主入口逆向与由 L1 回望的同组旧照",
+      "state": "photo_estimated",
+      "date": "2017-04-06",
+      "url": "https://mt.sohu.com/20170406/n486859321.shtml",
+      "locator": "春晖园小节首张门面外照 640×427，随后同组 1280×852 餐厅回望照。图二 x1025–1094/y239–299 可见窗外同一组斜梯背面。",
+      "image_url": "http://img.mp.itc.cn/upload/20170406/ad8230f4a1b842519e2b6a79e664e383_th.jpeg",
+      "related_url": "http://img.mp.itc.cn/upload/20170406/d3a89680f0a749b6932f54c22fc7658e_th.jpeg",
+      "finding": "照片同时支持连贯弧形招牌边、低压顶、门组、柱脚、外廊和本栋侧梯。与 2019 总务部左侧机位及 2025 围蔽图南廊长阶、柱点对齐。后续公告明列室内改造，2026 原片用于现行室内。外饰替换情况保持待核。",
+      "preview_sha256s": {
+        "entry-2017-61.jpg": "a9c6d1d52a22e7c3b57539f82a7893ee2c22198c51c3e2b97ab9f46be1b46583",
+        "entry-2017-63.jpg": "132c95eb4792bc36a0dd633f53cc4f075d5fdaf228e0e1116ab4c7e46d991353"
+      },
+      "archive": "private_local"
+    }
+  ]
+}

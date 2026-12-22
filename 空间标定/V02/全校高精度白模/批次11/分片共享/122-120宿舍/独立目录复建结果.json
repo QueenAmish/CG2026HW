@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "isolation": "只复制冻结输入、设计、取证、生成器和独立检查程序",
+  "buildings": [
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000025",
+      "matched_rebuilt_hashes": {
+        "site_display.json.gz": true,
+        "model.json": true,
+        "寝具北廊与井道专项自检.json": true
+      },
+      "saved_mesh_count": 1931,
+      "saved_floor_count": 8,
+      "saved_path_stations": 1739,
+      "saved_clearance_rays": 8772,
+      "max_world_roundtrip_m": 0.0,
+      "delivered_model_sha256": "d9138ff757a7ac2a9bd0ce8bfc47167cee0e2ec46187fe6156900b81b9ee3f47",
+      "seconds_from_inputs_to_mesh_checks": 22.572
+    },
+    {
+      "part_id": "SYSU-SC-DRAFT-PART-000030",
+      "matched_rebuilt_hashes": {
+        "site_display.json.gz": true,
+        "model.json": true,
+        "内院双梯与寝具专项自检.json": true
+      },
+      "saved_mesh_count": 2858,
+      "saved_floor_count": 8,
+      "saved_path_stations": 2458,
+      "saved_clearance_rays": 12366,
+      "max_world_roundtrip_m": 6.151014517439689e-05,
+      "delivered_model_sha256": "2362341f25c3bf6daeda6275548fe48a8cb361cd91fc9d82e969e37e41440b2b",
+      "seconds_from_inputs_to_mesh_checks": 30.165
+    }
+  ],
+  "common_road": {
+    "passed": true,
+    "shared_road_id": "way/301016485",
+    "probes": 78,
+    "max_between_saved_ground_surfaces_m": 1.9073486328125e-06,
+    "part_ids": [
+      "SYSU-SC-DRAFT-PART-000025",
+      "SYSU-SC-DRAFT-PART-000030"
+    ]
+  },
+  "same_world_append": {
+    "passed": true,
+    "append_test_in_blender": "5.2.3 LTS",
+    "part_count": 2,
+    "parts": [
+      {
+        "part_id": "SYSU-SC-DRAFT-PART-000025",
+        "mesh_count": 1931,
+        "control_points": 7,
+        "max_error_m": 0.0,
+        "source_blend": "000025_南校园建筑 025/model.blend"
+      },
+      {
+        "part_id": "SYSU-SC-DRAFT-PART-000030",
+        "mesh_count": 2858,
+        "control_points": 9,
+        "max_error_m": 6.151014517439689e-05,
+        "source_blend": "000030_南校园建筑 030/model.blend"
+      }
+    ],
+    "scope": "collection_link_and_coordinate_repeatability"
+  },
+  "total_seconds": 101.828
+}

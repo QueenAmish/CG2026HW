@@ -1,0 +1,6586 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000043",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000043",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000043-R001",
+  "display_revision": "WM-336-R1",
+  "name": "336栋旧数学楼",
+  "represented_period": "Historical public teaching and academic use, c. 2015–2019.",
+  "model_limit": "Exterior is partial aerial interpretation. All room positions, internal passage arrangements, counts and elevations are designed. Given historical room functions do not identify their mapped location or its present-day use.",
+  "scene": "SYSU · 336 historic mathematics building",
+  "collection": "Campus_Model",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "local_origin_xy_m": [
+    102.3675765991211,
+    110.1051025390625
+  ],
+  "local_x_axis_world": [
+    0.9856273531913757,
+    -0.16893436014652252
+  ],
+  "local_y_axis_world": [
+    0.16893436014652252,
+    0.9856273531913757
+  ],
+  "wall_footprint_local_m": [
+    0.56,
+    49.36127576298217,
+    0.56,
+    21.415972175598146
+  ],
+  "frozen_perimeter_local_m": [
+    0,
+    49.92127576298217,
+    0,
+    21.975972175598145
+  ],
+  "wall_footprint_area_m2": 1017.7980494464483,
+  "south_eave_z_m": 34.85,
+  "main_ridge_z_m": 38.82,
+  "frozen_roof_z_m": 37.80491113461139,
+  "roof_state": "photo_estimated",
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 20.73,
+      "state": "inferred",
+      "existence_state": "documented",
+      "existence_source_ids": [
+        "E04"
+      ]
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 24.27,
+      "state": "inferred",
+      "existence_state": "documented",
+      "existence_source_ids": [
+        "E04"
+      ]
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 27.77,
+      "state": "inferred",
+      "existence_state": "documented",
+      "existence_source_ids": [
+        "E04"
+      ]
+    },
+    {
+      "id": "L4",
+      "floor_z_m": 31.27,
+      "state": "inferred",
+      "existence_state": "documented",
+      "existence_source_ids": [
+        "E04"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L1-west_classroom",
+      "level": "L1",
+      "name": "104 课室",
+      "use": "classroom",
+      "state": "documented",
+      "layout_state": "inferred",
+      "source_ids": [
+        "E05",
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L1-west_classroom-student-tables",
+        "336-L1-west_classroom-student-chairs",
+        "336-L1-west_classroom-teaching-station",
+        "336-L1-west_classroom-course-cabinet",
+        "336-L1-west_classroom-boards-and-screen",
+        "336-L1-west_classroom-ceiling-projector",
+        "336-L1-west_classroom-ceiling-strip-lights"
+      ],
+      "bounds_local_m": [
+        0.9600000000000001,
+        12.655318940745541,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        10.565318940745541,
+        11.905318940745541
+      ],
+      "designed_places": 40
+    },
+    {
+      "id": "L1-south_study",
+      "level": "L1",
+      "name": "数学自习室",
+      "use": "study",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L1-south_study-reading-and-study-tables",
+        "336-L1-south_study-reading-chairs",
+        "336-L1-south_study-resource-storage"
+      ],
+      "bounds_local_m": [
+        12.865318940745542,
+        20.78886490124257,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        18.80886490124257,
+        19.928864901242566
+      ]
+    },
+    {
+      "id": "L1-foyer",
+      "level": "L1",
+      "name": "南门厅",
+      "use": "lobby",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L1-foyer-waiting-benches",
+        "336-L1-foyer-teaching-noticeboard"
+      ],
+      "bounds_local_m": [
+        20.99886490124257,
+        28.922410861739593,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        23.440637881491085,
+        26.480637881491084
+      ]
+    },
+    {
+      "id": "L1-registrar",
+      "level": "L1",
+      "name": "教学接待室",
+      "use": "office",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L1-registrar-office-workstations",
+        "336-L1-registrar-office-and-visitor-chairs",
+        "336-L1-registrar-office-computers",
+        "336-L1-registrar-office-cabinets"
+      ],
+      "bounds_local_m": [
+        29.132410861739594,
+        37.05595682223663,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        35.07595682223663,
+        36.19595682223663
+      ]
+    },
+    {
+      "id": "L1-south_meeting",
+      "level": "L1",
+      "name": "一楼会议室",
+      "use": "meeting",
+      "state": "documented",
+      "layout_state": "inferred",
+      "source_ids": [
+        "E07",
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L1-south_meeting-conference-table",
+        "336-L1-south_meeting-ring-of-conference-chairs",
+        "336-L1-south_meeting-audiovisual-and-board",
+        "336-L1-south_meeting-table-terminals",
+        "336-L1-south_meeting-side-storage",
+        "336-L1-south_meeting-ceiling-strip-lights"
+      ],
+      "bounds_local_m": [
+        37.265956822236625,
+        48.96127576298217,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        46.871275762982165,
+        48.21127576298217
+      ],
+      "designed_places": 18
+    },
+    {
+      "id": "L1-association",
+      "level": "L1",
+      "name": "学会办公室",
+      "use": "office",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L1-association-office-workstations",
+        "336-L1-association-office-and-visitor-chairs",
+        "336-L1-association-office-computers",
+        "336-L1-association-office-cabinets"
+      ],
+      "bounds_local_m": [
+        0.9600000000000001,
+        8.588545960497028,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        1.8199999999999998,
+        2.94
+      ]
+    },
+    {
+      "id": "L1-west_stair",
+      "level": "L1",
+      "name": "西端楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [],
+      "bounds_local_m": [
+        8.798545960497028,
+        16.722091920994053,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        9.492274289041164,
+        12.612274289041165
+      ]
+    },
+    {
+      "id": "L1-workshop",
+      "level": "L1",
+      "name": "教学设备室",
+      "use": "storage",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L1-workshop-equipment-shelving-and-cases",
+        "336-L1-workshop-equipment-cart"
+      ],
+      "bounds_local_m": [
+        16.932091920994054,
+        24.85563788149108,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        17.792091920994057,
+        18.912091920994055
+      ]
+    },
+    {
+      "id": "L1-north_study",
+      "level": "L1",
+      "name": "学生讨论室",
+      "use": "meeting",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L1-north_study-conference-table",
+        "336-L1-north_study-ring-of-conference-chairs",
+        "336-L1-north_study-audiovisual-and-board",
+        "336-L1-north_study-table-terminals",
+        "336-L1-north_study-side-storage",
+        "336-L1-north_study-ceiling-strip-lights"
+      ],
+      "bounds_local_m": [
+        25.06563788149108,
+        32.989183841988115,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        25.815637881491078,
+        27.15563788149108
+      ],
+      "designed_places": 12
+    },
+    {
+      "id": "L1-east_stair",
+      "level": "L1",
+      "name": "东端楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [],
+      "bounds_local_m": [
+        33.19918384198811,
+        41.122729802485146,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        37.309001473941,
+        40.42900147394101
+      ]
+    },
+    {
+      "id": "L1-wc",
+      "level": "L1",
+      "name": "盥洗室",
+      "use": "washroom",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L1-wc-washroom-cubicles",
+        "336-L1-wc-ceramic-sanitary-fixtures",
+        "336-L1-wc-washbasins-and-fittings",
+        "336-L1-wc-mirrors-and-washroom-fittings"
+      ],
+      "bounds_local_m": [
+        41.33272980248514,
+        48.96127576298217,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        42.19272980248514,
+        43.312729802485144
+      ]
+    },
+    {
+      "id": "L1-main-corridor",
+      "level": "L1",
+      "name": "通长走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": []
+    },
+    {
+      "id": "L2-faculty",
+      "level": "L2",
+      "name": "教研办公室",
+      "use": "office",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L2-faculty-office-workstations",
+        "336-L2-faculty-office-and-visitor-chairs",
+        "336-L2-faculty-office-computers",
+        "336-L2-faculty-office-cabinets"
+      ],
+      "bounds_local_m": [
+        0.9600000000000001,
+        8.588545960497028,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        6.608545960497027,
+        7.728545960497028
+      ]
+    },
+    {
+      "id": "L2-seminar",
+      "level": "L2",
+      "name": "210 研讨会议室",
+      "use": "meeting",
+      "state": "documented",
+      "layout_state": "inferred",
+      "source_ids": [
+        "E06",
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L2-seminar-conference-table",
+        "336-L2-seminar-ring-of-conference-chairs",
+        "336-L2-seminar-audiovisual-and-board",
+        "336-L2-seminar-table-terminals",
+        "336-L2-seminar-side-storage",
+        "336-L2-seminar-ceiling-strip-lights"
+      ],
+      "bounds_local_m": [
+        8.798545960497028,
+        20.78886490124257,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        18.698864901242565,
+        20.03886490124257
+      ],
+      "designed_places": 18
+    },
+    {
+      "id": "L2-center_office",
+      "level": "L2",
+      "name": "计算科学办公室",
+      "use": "office",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L2-center_office-office-workstations",
+        "336-L2-center_office-office-and-visitor-chairs",
+        "336-L2-center_office-office-computers",
+        "336-L2-center_office-office-cabinets"
+      ],
+      "bounds_local_m": [
+        20.99886490124257,
+        28.922410861739593,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        26.942410861739592,
+        28.06241086173959
+      ]
+    },
+    {
+      "id": "L2-mathematics",
+      "level": "L2",
+      "name": "数学教研室",
+      "use": "study",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L2-mathematics-reading-and-study-tables",
+        "336-L2-mathematics-reading-chairs",
+        "336-L2-mathematics-resource-storage"
+      ],
+      "bounds_local_m": [
+        29.132410861739594,
+        37.05595682223663,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        35.07595682223663,
+        36.19595682223663
+      ]
+    },
+    {
+      "id": "L2-east_group",
+      "level": "L2",
+      "name": "联合讨论室",
+      "use": "meeting",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L2-east_group-conference-table",
+        "336-L2-east_group-ring-of-conference-chairs",
+        "336-L2-east_group-audiovisual-and-board",
+        "336-L2-east_group-table-terminals",
+        "336-L2-east_group-side-storage",
+        "336-L2-east_group-ceiling-strip-lights"
+      ],
+      "bounds_local_m": [
+        37.265956822236625,
+        48.96127576298217,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        46.871275762982165,
+        48.21127576298217
+      ],
+      "designed_places": 18
+    },
+    {
+      "id": "L2-research",
+      "level": "L2",
+      "name": "计算工作室",
+      "use": "lab",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L2-research-student-tables",
+        "336-L2-research-student-chairs",
+        "336-L2-research-teaching-station",
+        "336-L2-research-course-cabinet",
+        "336-L2-research-boards-and-screen",
+        "336-L2-research-ceiling-projector",
+        "336-L2-research-ceiling-strip-lights",
+        "336-L2-research-computers-and-keyboards"
+      ],
+      "bounds_local_m": [
+        0.9600000000000001,
+        8.588545960497028,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        1.71,
+        3.05
+      ],
+      "designed_places": 20
+    },
+    {
+      "id": "L2-west_stair",
+      "level": "L2",
+      "name": "西端楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [],
+      "bounds_local_m": [
+        8.798545960497028,
+        16.722091920994053,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        9.492274289041164,
+        12.612274289041165
+      ]
+    },
+    {
+      "id": "L2-reference",
+      "level": "L2",
+      "name": "计算科学资料室",
+      "use": "library",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L2-reference-reading-and-study-tables",
+        "336-L2-reference-reading-chairs",
+        "336-L2-reference-book-stacks"
+      ],
+      "bounds_local_m": [
+        16.932091920994054,
+        24.85563788149108,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        17.792091920994057,
+        18.912091920994055
+      ]
+    },
+    {
+      "id": "L2-worktables",
+      "level": "L2",
+      "name": "研究生工作室",
+      "use": "office",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L2-worktables-office-workstations",
+        "336-L2-worktables-office-and-visitor-chairs",
+        "336-L2-worktables-office-computers",
+        "336-L2-worktables-office-cabinets"
+      ],
+      "bounds_local_m": [
+        25.06563788149108,
+        32.989183841988115,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        25.92563788149108,
+        27.04563788149108
+      ]
+    },
+    {
+      "id": "L2-east_stair",
+      "level": "L2",
+      "name": "东端楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [],
+      "bounds_local_m": [
+        33.19918384198811,
+        41.122729802485146,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        37.309001473941,
+        40.42900147394101
+      ]
+    },
+    {
+      "id": "L2-wc",
+      "level": "L2",
+      "name": "盥洗室",
+      "use": "washroom",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L2-wc-washroom-cubicles",
+        "336-L2-wc-ceramic-sanitary-fixtures",
+        "336-L2-wc-washbasins-and-fittings",
+        "336-L2-wc-mirrors-and-washroom-fittings"
+      ],
+      "bounds_local_m": [
+        41.33272980248514,
+        48.96127576298217,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        42.19272980248514,
+        43.312729802485144
+      ]
+    },
+    {
+      "id": "L2-main-corridor",
+      "level": "L2",
+      "name": "通长走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": []
+    },
+    {
+      "id": "L3-west_classroom",
+      "level": "L3",
+      "name": "习题课室",
+      "use": "classroom",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L3-west_classroom-student-tables",
+        "336-L3-west_classroom-student-chairs",
+        "336-L3-west_classroom-teaching-station",
+        "336-L3-west_classroom-course-cabinet",
+        "336-L3-west_classroom-boards-and-screen",
+        "336-L3-west_classroom-ceiling-projector",
+        "336-L3-west_classroom-ceiling-strip-lights"
+      ],
+      "bounds_local_m": [
+        0.9600000000000001,
+        12.655318940745541,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        10.565318940745541,
+        11.905318940745541
+      ],
+      "designed_places": 40
+    },
+    {
+      "id": "L3-methods",
+      "level": "L3",
+      "name": "数学方法研讨室",
+      "use": "meeting",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L3-methods-conference-table",
+        "336-L3-methods-ring-of-conference-chairs",
+        "336-L3-methods-audiovisual-and-board",
+        "336-L3-methods-table-terminals",
+        "336-L3-methods-side-storage",
+        "336-L3-methods-ceiling-strip-lights"
+      ],
+      "bounds_local_m": [
+        12.865318940745542,
+        20.78886490124257,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        18.698864901242565,
+        20.03886490124257
+      ],
+      "designed_places": 12
+    },
+    {
+      "id": "L3-reading",
+      "level": "L3",
+      "name": "参考阅览室",
+      "use": "library",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L3-reading-reading-and-study-tables",
+        "336-L3-reading-reading-chairs",
+        "336-L3-reading-book-stacks"
+      ],
+      "bounds_local_m": [
+        20.99886490124257,
+        28.922410861739593,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        26.942410861739592,
+        28.06241086173959
+      ]
+    },
+    {
+      "id": "L3-academic",
+      "level": "L3",
+      "name": "教师办公室",
+      "use": "office",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L3-academic-office-workstations",
+        "336-L3-academic-office-and-visitor-chairs",
+        "336-L3-academic-office-computers",
+        "336-L3-academic-office-cabinets"
+      ],
+      "bounds_local_m": [
+        29.132410861739594,
+        37.05595682223663,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        35.07595682223663,
+        36.19595682223663
+      ]
+    },
+    {
+      "id": "L3-east_classroom",
+      "level": "L3",
+      "name": "计算数学课室",
+      "use": "classroom",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L3-east_classroom-student-tables",
+        "336-L3-east_classroom-student-chairs",
+        "336-L3-east_classroom-teaching-station",
+        "336-L3-east_classroom-course-cabinet",
+        "336-L3-east_classroom-boards-and-screen",
+        "336-L3-east_classroom-ceiling-projector",
+        "336-L3-east_classroom-ceiling-strip-lights"
+      ],
+      "bounds_local_m": [
+        37.265956822236625,
+        48.96127576298217,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        46.871275762982165,
+        48.21127576298217
+      ],
+      "designed_places": 38
+    },
+    {
+      "id": "L3-research",
+      "level": "L3",
+      "name": "计算机练习室",
+      "use": "lab",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L3-research-student-tables",
+        "336-L3-research-student-chairs",
+        "336-L3-research-teaching-station",
+        "336-L3-research-course-cabinet",
+        "336-L3-research-boards-and-screen",
+        "336-L3-research-ceiling-projector",
+        "336-L3-research-ceiling-strip-lights",
+        "336-L3-research-computers-and-keyboards"
+      ],
+      "bounds_local_m": [
+        0.9600000000000001,
+        8.588545960497028,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        1.71,
+        3.05
+      ],
+      "designed_places": 20
+    },
+    {
+      "id": "L3-west_stair",
+      "level": "L3",
+      "name": "西端楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [],
+      "bounds_local_m": [
+        8.798545960497028,
+        16.722091920994053,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        9.492274289041164,
+        12.612274289041165
+      ]
+    },
+    {
+      "id": "L3-workspace",
+      "level": "L3",
+      "name": "学生工作室",
+      "use": "study",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L3-workspace-reading-and-study-tables",
+        "336-L3-workspace-reading-chairs",
+        "336-L3-workspace-resource-storage"
+      ],
+      "bounds_local_m": [
+        16.932091920994054,
+        24.85563788149108,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        17.792091920994057,
+        18.912091920994055
+      ]
+    },
+    {
+      "id": "L3-files",
+      "level": "L3",
+      "name": "教学档案室",
+      "use": "storage",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L3-files-equipment-shelving-and-cases",
+        "336-L3-files-equipment-cart"
+      ],
+      "bounds_local_m": [
+        25.06563788149108,
+        32.989183841988115,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        25.92563788149108,
+        27.04563788149108
+      ]
+    },
+    {
+      "id": "L3-east_stair",
+      "level": "L3",
+      "name": "东端楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [],
+      "bounds_local_m": [
+        33.19918384198811,
+        41.122729802485146,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        37.309001473941,
+        40.42900147394101
+      ]
+    },
+    {
+      "id": "L3-wc",
+      "level": "L3",
+      "name": "盥洗室",
+      "use": "washroom",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L3-wc-washroom-cubicles",
+        "336-L3-wc-ceramic-sanitary-fixtures",
+        "336-L3-wc-washbasins-and-fittings",
+        "336-L3-wc-mirrors-and-washroom-fittings"
+      ],
+      "bounds_local_m": [
+        41.33272980248514,
+        48.96127576298217,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        42.19272980248514,
+        43.312729802485144
+      ]
+    },
+    {
+      "id": "L3-main-corridor",
+      "level": "L3",
+      "name": "通长走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": []
+    },
+    {
+      "id": "L4-west_lab",
+      "level": "L4",
+      "name": "数值计算教室",
+      "use": "lab",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L4-west_lab-student-tables",
+        "336-L4-west_lab-student-chairs",
+        "336-L4-west_lab-teaching-station",
+        "336-L4-west_lab-course-cabinet",
+        "336-L4-west_lab-boards-and-screen",
+        "336-L4-west_lab-ceiling-projector",
+        "336-L4-west_lab-ceiling-strip-lights",
+        "336-L4-west_lab-computers-and-keyboards"
+      ],
+      "bounds_local_m": [
+        0.9600000000000001,
+        12.655318940745541,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        10.565318940745541,
+        11.905318940745541
+      ],
+      "designed_places": 40
+    },
+    {
+      "id": "L4-graduate",
+      "level": "L4",
+      "name": "研究生自习室",
+      "use": "study",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L4-graduate-reading-and-study-tables",
+        "336-L4-graduate-reading-chairs",
+        "336-L4-graduate-resource-storage"
+      ],
+      "bounds_local_m": [
+        12.865318940745542,
+        20.78886490124257,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        18.80886490124257,
+        19.928864901242566
+      ]
+    },
+    {
+      "id": "L4-common",
+      "level": "L4",
+      "name": "教师交流室",
+      "use": "meeting",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L4-common-conference-table",
+        "336-L4-common-ring-of-conference-chairs",
+        "336-L4-common-audiovisual-and-board",
+        "336-L4-common-table-terminals",
+        "336-L4-common-side-storage",
+        "336-L4-common-ceiling-strip-lights"
+      ],
+      "bounds_local_m": [
+        20.99886490124257,
+        28.922410861739593,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        26.83241086173959,
+        28.172410861739593
+      ],
+      "designed_places": 12
+    },
+    {
+      "id": "L4-project",
+      "level": "L4",
+      "name": "项目教研室",
+      "use": "office",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L4-project-office-workstations",
+        "336-L4-project-office-and-visitor-chairs",
+        "336-L4-project-office-computers",
+        "336-L4-project-office-cabinets"
+      ],
+      "bounds_local_m": [
+        29.132410861739594,
+        37.05595682223663,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        35.07595682223663,
+        36.19595682223663
+      ]
+    },
+    {
+      "id": "L4-east_lab",
+      "level": "L4",
+      "name": "开放计算工作室",
+      "use": "lab",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L4-east_lab-student-tables",
+        "336-L4-east_lab-student-chairs",
+        "336-L4-east_lab-teaching-station",
+        "336-L4-east_lab-course-cabinet",
+        "336-L4-east_lab-boards-and-screen",
+        "336-L4-east_lab-ceiling-projector",
+        "336-L4-east_lab-ceiling-strip-lights",
+        "336-L4-east_lab-computers-and-keyboards"
+      ],
+      "bounds_local_m": [
+        37.265956822236625,
+        48.96127576298217,
+        0.9600000000000001,
+        9.247986087799072
+      ],
+      "side": "south",
+      "door_local_interval_m": [
+        46.871275762982165,
+        48.21127576298217
+      ],
+      "designed_places": 38
+    },
+    {
+      "id": "L4-resource",
+      "level": "L4",
+      "name": "课程资源室",
+      "use": "library",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L4-resource-reading-and-study-tables",
+        "336-L4-resource-reading-chairs",
+        "336-L4-resource-book-stacks"
+      ],
+      "bounds_local_m": [
+        0.9600000000000001,
+        8.588545960497028,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        1.8199999999999998,
+        2.94
+      ]
+    },
+    {
+      "id": "L4-west_stair",
+      "level": "L4",
+      "name": "西端楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [],
+      "bounds_local_m": [
+        8.798545960497028,
+        16.722091920994053,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        9.492274289041164,
+        12.612274289041165
+      ]
+    },
+    {
+      "id": "L4-office",
+      "level": "L4",
+      "name": "研究生办公室",
+      "use": "office",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L4-office-office-workstations",
+        "336-L4-office-office-and-visitor-chairs",
+        "336-L4-office-office-computers",
+        "336-L4-office-office-cabinets"
+      ],
+      "bounds_local_m": [
+        16.932091920994054,
+        24.85563788149108,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        17.792091920994057,
+        18.912091920994055
+      ]
+    },
+    {
+      "id": "L4-equipment",
+      "level": "L4",
+      "name": "备用教学设备室",
+      "use": "storage",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L4-equipment-equipment-shelving-and-cases",
+        "336-L4-equipment-equipment-cart"
+      ],
+      "bounds_local_m": [
+        25.06563788149108,
+        32.989183841988115,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        25.92563788149108,
+        27.04563788149108
+      ]
+    },
+    {
+      "id": "L4-east_stair",
+      "level": "L4",
+      "name": "东端楼梯",
+      "use": "stairwell",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [],
+      "bounds_local_m": [
+        33.19918384198811,
+        41.122729802485146,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        37.309001473941,
+        40.42900147394101
+      ]
+    },
+    {
+      "id": "L4-wc",
+      "level": "L4",
+      "name": "盥洗室",
+      "use": "washroom",
+      "state": "inferred",
+      "layout_state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": [
+        "336-L4-wc-washroom-cubicles",
+        "336-L4-wc-ceramic-sanitary-fixtures",
+        "336-L4-wc-washbasins-and-fittings",
+        "336-L4-wc-mirrors-and-washroom-fittings"
+      ],
+      "bounds_local_m": [
+        41.33272980248514,
+        48.96127576298217,
+        12.727986087799072,
+        21.015972175598147
+      ],
+      "side": "north",
+      "door_local_interval_m": [
+        42.19272980248514,
+        43.312729802485144
+      ]
+    },
+    {
+      "id": "L4-main-corridor",
+      "level": "L4",
+      "name": "通长走廊",
+      "use": "corridor",
+      "state": "inferred",
+      "source_ids": [
+        "I01"
+      ],
+      "fixture_ids": []
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "336-plinth-and-footing",
+      "vertex_index": 0,
+      "expected_xyz": [
+        103.01412963867188,
+        110.56244659423828,
+        18.28674591064453
+      ]
+    },
+    {
+      "component_id": "336-plinth-and-footing",
+      "vertex_index": 34,
+      "expected_xyz": [
+        119.04742431640625,
+        107.81437683105469,
+        18.64802062988281
+      ]
+    },
+    {
+      "component_id": "336-plinth-and-footing",
+      "vertex_index": 348,
+      "expected_xyz": [
+        127.06407165527344,
+        106.44033813476562,
+        20.57
+      ]
+    },
+    {
+      "component_id": "336-south-L1-wall",
+      "vertex_index": 0,
+      "expected_xyz": [
+        103.01412963867188,
+        110.56244659423828,
+        20.56
+      ]
+    },
+    {
+      "component_id": "336-north-L1-wall",
+      "vertex_index": 0,
+      "expected_xyz": [
+        106.53742218017578,
+        131.11866760253906,
+        20.56
+      ]
+    },
+    {
+      "component_id": "336-south-L4-wall",
+      "vertex_index": 0,
+      "expected_xyz": [
+        103.01412963867188,
+        110.56244659423828,
+        31.27
+      ]
+    },
+    {
+      "component_id": "336-north-L4-wall",
+      "vertex_index": 0,
+      "expected_xyz": [
+        106.53742218017578,
+        131.11866760253906,
+        31.27
+      ]
+    },
+    {
+      "component_id": "336-roof-south-deck",
+      "vertex_index": 4,
+      "expected_xyz": [
+        102.3675765991211,
+        110.1051025390625,
+        34.85
+      ]
+    },
+    {
+      "component_id": "336-roof-south-deck",
+      "vertex_index": 6,
+      "expected_xyz": [
+        146.50323486328125,
+        113.24263763427734,
+        38.82
+      ]
+    },
+    {
+      "component_id": "336-L01-slab",
+      "vertex_index": 0,
+      "expected_xyz": [
+        103.47595977783203,
+        110.88912963867188,
+        20.73
+      ]
+    },
+    {
+      "component_id": "336-L04-slab",
+      "vertex_index": 0,
+      "expected_xyz": [
+        103.47595977783203,
+        110.88912963867188,
+        31.27
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "336-site-to-L1",
+      "level": "L1",
+      "points": [
+        [
+          126.01226806640625,
+          100.3037338256836,
+          19.98028564453125
+        ],
+        [
+          126.50489807128906,
+          103.17791748046875,
+          19.928329467773438
+        ],
+        [
+          126.55000305175781,
+          103.44107818603516,
+          20.08866357421875
+        ],
+        [
+          126.6030502319336,
+          103.75056457519531,
+          20.24899768066406
+        ],
+        [
+          126.65609741210938,
+          104.06005096435547,
+          20.409331787109377
+        ],
+        [
+          126.70913696289062,
+          104.36953735351562,
+          20.56966589355469
+        ],
+        [
+          126.7621841430664,
+          104.67902374267578,
+          20.73
+        ],
+        [
+          126.9263916015625,
+          105.63705444335938,
+          20.73
+        ],
+        [
+          127.09447479248047,
+          106.61775207519531,
+          20.73
+        ],
+        [
+          127.26679229736328,
+          107.62309265136719,
+          20.73
+        ],
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.33
+    },
+    {
+      "id": "336-access-L1-west_classroom",
+      "level": "L1",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          115.29766082763672,
+          119.03712463378906,
+          20.73
+        ],
+        [
+          114.85589599609375,
+          116.459716796875,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L1-south_study",
+      "level": "L1",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          123.3143081665039,
+          117.66310119628906,
+          20.73
+        ],
+        [
+          122.87254333496094,
+          115.08567810058594,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L1-foyer",
+      "level": "L1",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          128.3839569091797,
+          114.14103698730469,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L1-registrar",
+      "level": "L1",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          139.34759521484375,
+          114.91502380371094,
+          20.73
+        ],
+        [
+          138.9058380126953,
+          112.33761596679688,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L1-south_meeting",
+      "level": "L1",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          151.08180236816406,
+          112.90380859375,
+          20.73
+        ],
+        [
+          150.64004516601562,
+          110.32638549804688,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L1-association",
+      "level": "L1",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          106.56961822509766,
+          120.53309631347656,
+          20.73
+        ],
+        [
+          107.01138305664062,
+          123.11051940917969,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L1-workshop",
+      "level": "L1",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          122.31214904785156,
+          117.83486938476562,
+          20.73
+        ],
+        [
+          122.75391387939453,
+          120.41228485107422,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L1-north_study",
+      "level": "L1",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          130.32879638671875,
+          116.46083068847656,
+          20.73
+        ],
+        [
+          130.77056884765625,
+          119.03824615478516,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L1-wc",
+      "level": "L1",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          146.36207580566406,
+          113.71275329589844,
+          20.73
+        ],
+        [
+          146.8038330078125,
+          116.29017639160156,
+          20.73
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L2-faculty",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          111.28933715820312,
+          119.72415161132812,
+          24.27
+        ],
+        [
+          110.84757232666016,
+          117.146728515625,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L2-seminar",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          123.3143081665039,
+          117.66310119628906,
+          24.27
+        ],
+        [
+          122.87254333496094,
+          115.08567810058594,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L2-center_office",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          131.33094787597656,
+          116.2890625,
+          24.27
+        ],
+        [
+          130.88919067382812,
+          113.71163940429688,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L2-mathematics",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          139.34759521484375,
+          114.91502380371094,
+          24.27
+        ],
+        [
+          138.9058380126953,
+          112.33761596679688,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L2-east_group",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          151.08180236816406,
+          112.90380859375,
+          24.27
+        ],
+        [
+          150.64004516601562,
+          110.32638549804688,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L2-research",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          106.56961822509766,
+          120.53309631347656,
+          24.27
+        ],
+        [
+          107.01138305664062,
+          123.11051940917969,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L2-reference",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          122.31214904785156,
+          117.83486938476562,
+          24.27
+        ],
+        [
+          122.75391387939453,
+          120.41228485107422,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L2-worktables",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          130.32879638671875,
+          116.46083068847656,
+          24.27
+        ],
+        [
+          130.77056884765625,
+          119.03824615478516,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L2-wc",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          146.36207580566406,
+          113.71275329589844,
+          24.27
+        ],
+        [
+          146.8038330078125,
+          116.29017639160156,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L3-west_classroom",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          115.29766082763672,
+          119.03712463378906,
+          27.77
+        ],
+        [
+          114.85589599609375,
+          116.459716796875,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L3-methods",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          123.3143081665039,
+          117.66310119628906,
+          27.77
+        ],
+        [
+          122.87254333496094,
+          115.08567810058594,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L3-reading",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          131.33094787597656,
+          116.2890625,
+          27.77
+        ],
+        [
+          130.88919067382812,
+          113.71163940429688,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L3-academic",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          139.34759521484375,
+          114.91502380371094,
+          27.77
+        ],
+        [
+          138.9058380126953,
+          112.33761596679688,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L3-east_classroom",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          151.08180236816406,
+          112.90380859375,
+          27.77
+        ],
+        [
+          150.64004516601562,
+          110.32638549804688,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L3-research",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          106.56961822509766,
+          120.53309631347656,
+          27.77
+        ],
+        [
+          107.01138305664062,
+          123.11051940917969,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L3-workspace",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          122.31214904785156,
+          117.83486938476562,
+          27.77
+        ],
+        [
+          122.75391387939453,
+          120.41228485107422,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L3-files",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          130.32879638671875,
+          116.46083068847656,
+          27.77
+        ],
+        [
+          130.77056884765625,
+          119.03824615478516,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L3-wc",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          146.36207580566406,
+          113.71275329589844,
+          27.77
+        ],
+        [
+          146.8038330078125,
+          116.29017639160156,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L4-west_lab",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ],
+        [
+          115.29766082763672,
+          119.03712463378906,
+          31.27
+        ],
+        [
+          114.85589599609375,
+          116.459716796875,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L4-graduate",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ],
+        [
+          123.3143081665039,
+          117.66310119628906,
+          31.27
+        ],
+        [
+          122.87254333496094,
+          115.08567810058594,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L4-common",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ],
+        [
+          131.33094787597656,
+          116.2890625,
+          31.27
+        ],
+        [
+          130.88919067382812,
+          113.71163940429688,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L4-project",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ],
+        [
+          139.34759521484375,
+          114.91502380371094,
+          31.27
+        ],
+        [
+          138.9058380126953,
+          112.33761596679688,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L4-east_lab",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ],
+        [
+          151.08180236816406,
+          112.90380859375,
+          31.27
+        ],
+        [
+          150.64004516601562,
+          110.32638549804688,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L4-resource",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ],
+        [
+          106.56961822509766,
+          120.53309631347656,
+          31.27
+        ],
+        [
+          107.01138305664062,
+          123.11051940917969,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L4-office",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ],
+        [
+          122.31214904785156,
+          117.83486938476562,
+          31.27
+        ],
+        [
+          122.75391387939453,
+          120.41228485107422,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L4-equipment",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ],
+        [
+          130.32879638671875,
+          116.46083068847656,
+          31.27
+        ],
+        [
+          130.77056884765625,
+          119.03824615478516,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-access-L4-wc",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ],
+        [
+          146.36207580566406,
+          113.71275329589844,
+          31.27
+        ],
+        [
+          146.8038330078125,
+          116.29017639160156,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.29
+    },
+    {
+      "id": "336-west-L1-to-L2",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          114.27946472167969,
+          119.21163940429688,
+          20.73
+        ],
+        [
+          114.71531677246094,
+          121.75456237792969,
+          20.73
+        ],
+        [
+          114.82596588134766,
+          122.400146484375,
+          20.907
+        ],
+        [
+          114.87834167480469,
+          122.7056884765625,
+          21.084
+        ],
+        [
+          114.93070983886719,
+          123.01123809814453,
+          21.261
+        ],
+        [
+          114.98307800292969,
+          123.31678009033203,
+          21.438
+        ],
+        [
+          115.03544616699219,
+          123.62232971191406,
+          21.615000000000002
+        ],
+        [
+          115.08781433105469,
+          123.92787170410156,
+          21.792
+        ],
+        [
+          115.14019012451172,
+          124.23341369628906,
+          21.969
+        ],
+        [
+          115.19255828857422,
+          124.53895568847656,
+          22.146
+        ],
+        [
+          115.24492645263672,
+          124.8445053100586,
+          22.323
+        ],
+        [
+          115.29729461669922,
+          125.1500473022461,
+          22.5
+        ],
+        [
+          115.45693969726562,
+          126.08146667480469,
+          22.5
+        ],
+        [
+          117.13250732421875,
+          125.79428100585938,
+          22.5
+        ],
+        [
+          116.97286224365234,
+          124.86286163330078,
+          22.677
+        ],
+        [
+          116.92049407958984,
+          124.55731964111328,
+          22.854
+        ],
+        [
+          116.86812591552734,
+          124.25177001953125,
+          23.031
+        ],
+        [
+          116.81575775146484,
+          123.94622802734375,
+          23.208
+        ],
+        [
+          116.76338195800781,
+          123.64068603515625,
+          23.384999999999998
+        ],
+        [
+          116.71101379394531,
+          123.33514404296875,
+          23.562
+        ],
+        [
+          116.65864562988281,
+          123.02959442138672,
+          23.739
+        ],
+        [
+          116.60627746582031,
+          122.72405242919922,
+          23.916
+        ],
+        [
+          116.55390930175781,
+          122.41850280761719,
+          24.093
+        ],
+        [
+          116.50153350830078,
+          122.11296081542969,
+          24.27
+        ],
+        [
+          116.4010238647461,
+          121.5265121459961,
+          24.27
+        ],
+        [
+          115.95503234863281,
+          118.92445373535156,
+          24.27
+        ],
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.33
+    },
+    {
+      "id": "336-west-L2-to-L3",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          114.27946472167969,
+          119.21163940429688,
+          24.27
+        ],
+        [
+          114.71531677246094,
+          121.75456237792969,
+          24.27
+        ],
+        [
+          114.82596588134766,
+          122.400146484375,
+          24.445
+        ],
+        [
+          114.87834167480469,
+          122.7056884765625,
+          24.62
+        ],
+        [
+          114.93070983886719,
+          123.01123809814453,
+          24.794999999999998
+        ],
+        [
+          114.98307800292969,
+          123.31678009033203,
+          24.97
+        ],
+        [
+          115.03544616699219,
+          123.62232971191406,
+          25.145
+        ],
+        [
+          115.08781433105469,
+          123.92787170410156,
+          25.32
+        ],
+        [
+          115.14019012451172,
+          124.23341369628906,
+          25.495
+        ],
+        [
+          115.19255828857422,
+          124.53895568847656,
+          25.669999999999998
+        ],
+        [
+          115.24492645263672,
+          124.8445053100586,
+          25.845
+        ],
+        [
+          115.29729461669922,
+          125.1500473022461,
+          26.02
+        ],
+        [
+          115.45693969726562,
+          126.08146667480469,
+          26.02
+        ],
+        [
+          117.13250732421875,
+          125.79428100585938,
+          26.02
+        ],
+        [
+          116.97286224365234,
+          124.86286163330078,
+          26.195
+        ],
+        [
+          116.92049407958984,
+          124.55731964111328,
+          26.37
+        ],
+        [
+          116.86812591552734,
+          124.25177001953125,
+          26.544999999999998
+        ],
+        [
+          116.81575775146484,
+          123.94622802734375,
+          26.72
+        ],
+        [
+          116.76338195800781,
+          123.64068603515625,
+          26.895
+        ],
+        [
+          116.71101379394531,
+          123.33514404296875,
+          27.07
+        ],
+        [
+          116.65864562988281,
+          123.02959442138672,
+          27.245
+        ],
+        [
+          116.60627746582031,
+          122.72405242919922,
+          27.419999999999998
+        ],
+        [
+          116.55390930175781,
+          122.41850280761719,
+          27.595
+        ],
+        [
+          116.50153350830078,
+          122.11296081542969,
+          27.77
+        ],
+        [
+          116.4010238647461,
+          121.5265121459961,
+          27.77
+        ],
+        [
+          115.95503234863281,
+          118.92445373535156,
+          27.77
+        ],
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.33
+    },
+    {
+      "id": "336-west-L3-to-L4",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          114.27946472167969,
+          119.21163940429688,
+          27.77
+        ],
+        [
+          114.71531677246094,
+          121.75456237792969,
+          27.77
+        ],
+        [
+          114.82596588134766,
+          122.400146484375,
+          27.945
+        ],
+        [
+          114.87834167480469,
+          122.7056884765625,
+          28.12
+        ],
+        [
+          114.93070983886719,
+          123.01123809814453,
+          28.294999999999998
+        ],
+        [
+          114.98307800292969,
+          123.31678009033203,
+          28.47
+        ],
+        [
+          115.03544616699219,
+          123.62232971191406,
+          28.645
+        ],
+        [
+          115.08781433105469,
+          123.92787170410156,
+          28.82
+        ],
+        [
+          115.14019012451172,
+          124.23341369628906,
+          28.995
+        ],
+        [
+          115.19255828857422,
+          124.53895568847656,
+          29.169999999999998
+        ],
+        [
+          115.24492645263672,
+          124.8445053100586,
+          29.345
+        ],
+        [
+          115.29729461669922,
+          125.1500473022461,
+          29.52
+        ],
+        [
+          115.45693969726562,
+          126.08146667480469,
+          29.52
+        ],
+        [
+          117.13250732421875,
+          125.79428100585938,
+          29.52
+        ],
+        [
+          116.97286224365234,
+          124.86286163330078,
+          29.695
+        ],
+        [
+          116.92049407958984,
+          124.55731964111328,
+          29.87
+        ],
+        [
+          116.86812591552734,
+          124.25177001953125,
+          30.044999999999998
+        ],
+        [
+          116.81575775146484,
+          123.94622802734375,
+          30.22
+        ],
+        [
+          116.76338195800781,
+          123.64068603515625,
+          30.395
+        ],
+        [
+          116.71101379394531,
+          123.33514404296875,
+          30.57
+        ],
+        [
+          116.65864562988281,
+          123.02959442138672,
+          30.745
+        ],
+        [
+          116.60627746582031,
+          122.72405242919922,
+          30.919999999999998
+        ],
+        [
+          116.55390930175781,
+          122.41850280761719,
+          31.095
+        ],
+        [
+          116.50153350830078,
+          122.11296081542969,
+          31.27
+        ],
+        [
+          116.4010238647461,
+          121.5265121459961,
+          31.27
+        ],
+        [
+          115.95503234863281,
+          118.92445373535156,
+          31.27
+        ],
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.33
+    },
+    {
+      "id": "336-east-L1-to-L2",
+      "level": "L2",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          20.73
+        ],
+        [
+          141.69639587402344,
+          114.512451171875,
+          20.73
+        ],
+        [
+          142.1322479248047,
+          117.05536651611328,
+          20.73
+        ],
+        [
+          142.24290466308594,
+          117.7009506225586,
+          20.907
+        ],
+        [
+          142.29527282714844,
+          118.00650024414062,
+          21.084
+        ],
+        [
+          142.34764099121094,
+          118.31204223632812,
+          21.261
+        ],
+        [
+          142.40000915527344,
+          118.61758422851562,
+          21.438
+        ],
+        [
+          142.45237731933594,
+          118.92312622070312,
+          21.615000000000002
+        ],
+        [
+          142.50474548339844,
+          119.22867584228516,
+          21.792
+        ],
+        [
+          142.55711364746094,
+          119.53421783447266,
+          21.969
+        ],
+        [
+          142.60948181152344,
+          119.83976745605469,
+          22.146
+        ],
+        [
+          142.66184997558594,
+          120.14530944824219,
+          22.323
+        ],
+        [
+          142.7142333984375,
+          120.45085144042969,
+          22.5
+        ],
+        [
+          142.87387084960938,
+          121.38227081298828,
+          22.5
+        ],
+        [
+          144.5494384765625,
+          121.09507751464844,
+          22.5
+        ],
+        [
+          144.38980102539062,
+          120.16365814208984,
+          22.677
+        ],
+        [
+          144.33741760253906,
+          119.85811614990234,
+          22.854
+        ],
+        [
+          144.28504943847656,
+          119.55256652832031,
+          23.031
+        ],
+        [
+          144.23268127441406,
+          119.24702453613281,
+          23.208
+        ],
+        [
+          144.18031311035156,
+          118.94148254394531,
+          23.384999999999998
+        ],
+        [
+          144.12794494628906,
+          118.63594055175781,
+          23.562
+        ],
+        [
+          144.07557678222656,
+          118.33039093017578,
+          23.739
+        ],
+        [
+          144.02320861816406,
+          118.02484893798828,
+          23.916
+        ],
+        [
+          143.97084045410156,
+          117.71929931640625,
+          24.093
+        ],
+        [
+          143.91847229003906,
+          117.41375732421875,
+          24.27
+        ],
+        [
+          143.8179473876953,
+          116.82730865478516,
+          24.27
+        ],
+        [
+          143.37196350097656,
+          114.22525024414062,
+          24.27
+        ],
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ]
+      ],
+      "clearance_m": 0.33
+    },
+    {
+      "id": "336-east-L2-to-L3",
+      "level": "L3",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          24.27
+        ],
+        [
+          141.69639587402344,
+          114.512451171875,
+          24.27
+        ],
+        [
+          142.1322479248047,
+          117.05536651611328,
+          24.27
+        ],
+        [
+          142.24290466308594,
+          117.7009506225586,
+          24.445
+        ],
+        [
+          142.29527282714844,
+          118.00650024414062,
+          24.62
+        ],
+        [
+          142.34764099121094,
+          118.31204223632812,
+          24.794999999999998
+        ],
+        [
+          142.40000915527344,
+          118.61758422851562,
+          24.97
+        ],
+        [
+          142.45237731933594,
+          118.92312622070312,
+          25.145
+        ],
+        [
+          142.50474548339844,
+          119.22867584228516,
+          25.32
+        ],
+        [
+          142.55711364746094,
+          119.53421783447266,
+          25.495
+        ],
+        [
+          142.60948181152344,
+          119.83976745605469,
+          25.669999999999998
+        ],
+        [
+          142.66184997558594,
+          120.14530944824219,
+          25.845
+        ],
+        [
+          142.7142333984375,
+          120.45085144042969,
+          26.02
+        ],
+        [
+          142.87387084960938,
+          121.38227081298828,
+          26.02
+        ],
+        [
+          144.5494384765625,
+          121.09507751464844,
+          26.02
+        ],
+        [
+          144.38980102539062,
+          120.16365814208984,
+          26.195
+        ],
+        [
+          144.33741760253906,
+          119.85811614990234,
+          26.37
+        ],
+        [
+          144.28504943847656,
+          119.55256652832031,
+          26.544999999999998
+        ],
+        [
+          144.23268127441406,
+          119.24702453613281,
+          26.72
+        ],
+        [
+          144.18031311035156,
+          118.94148254394531,
+          26.895
+        ],
+        [
+          144.12794494628906,
+          118.63594055175781,
+          27.07
+        ],
+        [
+          144.07557678222656,
+          118.33039093017578,
+          27.245
+        ],
+        [
+          144.02320861816406,
+          118.02484893798828,
+          27.419999999999998
+        ],
+        [
+          143.97084045410156,
+          117.71929931640625,
+          27.595
+        ],
+        [
+          143.91847229003906,
+          117.41375732421875,
+          27.77
+        ],
+        [
+          143.8179473876953,
+          116.82730865478516,
+          27.77
+        ],
+        [
+          143.37196350097656,
+          114.22525024414062,
+          27.77
+        ],
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ]
+      ],
+      "clearance_m": 0.33
+    },
+    {
+      "id": "336-east-L3-to-L4",
+      "level": "L4",
+      "points": [
+        [
+          128.82571411132812,
+          116.71844482421875,
+          27.77
+        ],
+        [
+          141.69639587402344,
+          114.512451171875,
+          27.77
+        ],
+        [
+          142.1322479248047,
+          117.05536651611328,
+          27.77
+        ],
+        [
+          142.24290466308594,
+          117.7009506225586,
+          27.945
+        ],
+        [
+          142.29527282714844,
+          118.00650024414062,
+          28.12
+        ],
+        [
+          142.34764099121094,
+          118.31204223632812,
+          28.294999999999998
+        ],
+        [
+          142.40000915527344,
+          118.61758422851562,
+          28.47
+        ],
+        [
+          142.45237731933594,
+          118.92312622070312,
+          28.645
+        ],
+        [
+          142.50474548339844,
+          119.22867584228516,
+          28.82
+        ],
+        [
+          142.55711364746094,
+          119.53421783447266,
+          28.995
+        ],
+        [
+          142.60948181152344,
+          119.83976745605469,
+          29.169999999999998
+        ],
+        [
+          142.66184997558594,
+          120.14530944824219,
+          29.345
+        ],
+        [
+          142.7142333984375,
+          120.45085144042969,
+          29.52
+        ],
+        [
+          142.87387084960938,
+          121.38227081298828,
+          29.52
+        ],
+        [
+          144.5494384765625,
+          121.09507751464844,
+          29.52
+        ],
+        [
+          144.38980102539062,
+          120.16365814208984,
+          29.695
+        ],
+        [
+          144.33741760253906,
+          119.85811614990234,
+          29.87
+        ],
+        [
+          144.28504943847656,
+          119.55256652832031,
+          30.044999999999998
+        ],
+        [
+          144.23268127441406,
+          119.24702453613281,
+          30.22
+        ],
+        [
+          144.18031311035156,
+          118.94148254394531,
+          30.395
+        ],
+        [
+          144.12794494628906,
+          118.63594055175781,
+          30.57
+        ],
+        [
+          144.07557678222656,
+          118.33039093017578,
+          30.745
+        ],
+        [
+          144.02320861816406,
+          118.02484893798828,
+          30.919999999999998
+        ],
+        [
+          143.97084045410156,
+          117.71929931640625,
+          31.095
+        ],
+        [
+          143.91847229003906,
+          117.41375732421875,
+          31.27
+        ],
+        [
+          143.8179473876953,
+          116.82730865478516,
+          31.27
+        ],
+        [
+          143.37196350097656,
+          114.22525024414062,
+          31.27
+        ],
+        [
+          128.82571411132812,
+          116.71844482421875,
+          31.27
+        ]
+      ],
+      "clearance_m": 0.33
+    }
+  ],
+  "site_contacts": [
+    {
+      "id": "336-south-west",
+      "xyz": [
+        104.9549789428711,
+        110.04716491699219,
+        18.391815185546875
+      ]
+    },
+    {
+      "id": "336-south-east",
+      "xyz": [
+        149.11233520507812,
+        102.47869110107422,
+        20.391658782958984
+      ]
+    },
+    {
+      "id": "336-north-west",
+      "xyz": [
+        108.5390853881836,
+        130.9582061767578,
+        18.241962432861328
+      ]
+    },
+    {
+      "id": "336-north-east",
+      "xyz": [
+        152.69644165039062,
+        123.38973999023438,
+        20.390033721923828
+      ]
+    },
+    {
+      "id": "336-west-wall",
+      "xyz": [
+        104.6279296875,
+        120.86590576171875,
+        18.27883529663086
+      ]
+    },
+    {
+      "id": "336-east-wall",
+      "xyz": [
+        153.0234832763672,
+        112.57099914550781,
+        20.39139175415039
+      ]
+    },
+    {
+      "id": "336-entry-foot",
+      "xyz": [
+        126.50489807128906,
+        103.17791748046875,
+        19.928329467773438
+      ]
+    },
+    {
+      "id": "336-entry-tread",
+      "xyz": [
+        126.55000305175781,
+        103.44107818603516,
+        20.08866357421875
+      ]
+    },
+    {
+      "id": "336-entry-landing",
+      "xyz": [
+        126.9263916015625,
+        105.63705444335938,
+        20.73
+      ]
+    }
+  ],
+  "site_display": {
+    "frozen_reference": "terrain_input.json.gz",
+    "patch_bounds_local_m": [
+      -7.8,
+      57.12127576298217,
+      -8.1,
+      25.275972175598145
+    ],
+    "grid_vertices": 8378,
+    "triangles": 16380,
+    "greatest_cut_at_grid_nodes_m": 1.1897860717773447,
+    "display_cut_integral_m3": 304.7478401732028,
+    "display_fill_integral_m3": 7.764446778366649,
+    "exterior_display_cut_integral_m3": 68.5563064268208,
+    "greatest_fill_at_grid_nodes_m": 0.5005300572656601,
+    "edge_design_difference_m": 0.0,
+    "method": "Local mesh has one surface with material-defined paving. Grading fades to the frozen terrain within 3.02 m of the wall. Integrators crop the frozen surface to the display patch independently of the grade calculation."
+  },
+  "entry": {
+    "design_source": "South central apron from both imagery searches. Exact historical stair width, leaf geometry and rise inferred.",
+    "tread_count": 5,
+    "riser_m": 0.1603341064453126,
+    "tread_m": 0.314,
+    "approach_road_y_local": -5.666092708914317,
+    "landing_z_m": 20.73,
+    "ground_start_z_m": 19.928329467773438
+  },
+  "opening_checks": [
+    {
+      "id": "336-south-L1-opening-01",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        104.99126434326172,
+        110.06124114990234,
+        22.0
+      ],
+      "clear_width_m": 2.05,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-south-L1-opening-02",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        108.99958801269531,
+        109.37422180175781,
+        22.0
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-south-L1-opening-03",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        113.0079116821289,
+        108.68720245361328,
+        22.0
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-south-L1-opening-04",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        117.01622772216797,
+        108.00018310546875,
+        22.0
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-south-L1-opening-05",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        121.0245590209961,
+        107.31317138671875,
+        22.0
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-south-L1-opening-08",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        133.04953002929688,
+        105.25211334228516,
+        22.0
+      ],
+      "clear_width_m": 2.3199999999999967,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-south-L1-opening-09",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        137.05784606933594,
+        104.56510162353516,
+        22.0
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-south-L1-opening-10",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        141.06617736816406,
+        103.87808227539062,
+        22.0
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-south-L1-opening-11",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        145.07449340820312,
+        103.1910629272461,
+        22.0
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-south-L1-opening-12",
+      "wall_component": "336-south-L1-wall",
+      "side": "south",
+      "level": "L1",
+      "open_probe_xyz": [
+        149.08282470703125,
+        102.50404357910156,
+        22.0
+      ],
+      "clear_width_m": 2.049999999999997,
+      "sill_z_m": 21.62,
+      "head_z_m": 23.54
+    },
+    {
+      "id": "336-north-L1-opening-01",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        108.56861114501953,
+        130.932861328125,
+        22.15
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 21.77,
+      "head_z_m": 23.490000000000002
+    },
+    {
+      "id": "336-north-L1-opening-02",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        112.57693481445312,
+        130.24583435058594,
+        22.15
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 21.77,
+      "head_z_m": 23.490000000000002
+    },
+    {
+      "id": "336-north-L1-opening-03",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        116.58525848388672,
+        129.55882263183594,
+        21.88
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 21.5,
+      "head_z_m": 23.67
+    },
+    {
+      "id": "336-north-L1-opening-04",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        120.59357452392578,
+        128.87179565429688,
+        21.88
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 21.5,
+      "head_z_m": 23.67
+    },
+    {
+      "id": "336-north-L1-opening-05",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        124.6019058227539,
+        128.18478393554688,
+        22.15
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 21.77,
+      "head_z_m": 23.490000000000002
+    },
+    {
+      "id": "336-north-L1-opening-06",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        128.6102294921875,
+        127.49777221679688,
+        22.15
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 21.77,
+      "head_z_m": 23.490000000000002
+    },
+    {
+      "id": "336-north-L1-opening-07",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        132.61856079101562,
+        126.81075286865234,
+        22.15
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 21.77,
+      "head_z_m": 23.490000000000002
+    },
+    {
+      "id": "336-north-L1-opening-08",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        136.6268768310547,
+        126.12373352050781,
+        22.15
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 21.77,
+      "head_z_m": 23.490000000000002
+    },
+    {
+      "id": "336-north-L1-opening-09",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        140.63519287109375,
+        125.43672180175781,
+        21.88
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 21.5,
+      "head_z_m": 23.67
+    },
+    {
+      "id": "336-north-L1-opening-10",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        144.64352416992188,
+        124.74970245361328,
+        21.88
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 21.5,
+      "head_z_m": 23.67
+    },
+    {
+      "id": "336-north-L1-opening-11",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        148.65184020996094,
+        124.06268310546875,
+        22.74
+      ],
+      "clear_width_m": 1.480000000000004,
+      "sill_z_m": 22.36,
+      "head_z_m": 23.43
+    },
+    {
+      "id": "336-north-L1-opening-12",
+      "wall_component": "336-north-L1-wall",
+      "side": "north",
+      "level": "L1",
+      "open_probe_xyz": [
+        152.66017150878906,
+        123.37566375732422,
+        22.74
+      ],
+      "clear_width_m": 1.480000000000004,
+      "sill_z_m": 22.36,
+      "head_z_m": 23.43
+    },
+    {
+      "id": "336-west-L1-opening-01",
+      "wall_component": "336-west-L1-wall",
+      "side": "west",
+      "level": "L1",
+      "open_probe_xyz": [
+        103.33206939697266,
+        113.36457061767578,
+        22.009999999999998
+      ],
+      "clear_width_m": 2.0399999999999996,
+      "sill_z_m": 21.63,
+      "head_z_m": 23.490000000000002
+    },
+    {
+      "id": "336-west-L1-opening-03",
+      "wall_component": "336-west-L1-wall",
+      "side": "west",
+      "level": "L1",
+      "open_probe_xyz": [
+        104.61807250976562,
+        120.86759185791016,
+        22.37
+      ],
+      "clear_width_m": 1.4699999999999989,
+      "sill_z_m": 21.990000000000002,
+      "head_z_m": 23.53
+    },
+    {
+      "id": "336-west-L1-opening-05",
+      "wall_component": "336-west-L1-wall",
+      "side": "west",
+      "level": "L1",
+      "open_probe_xyz": [
+        105.9040756225586,
+        128.37060546875,
+        22.009999999999998
+      ],
+      "clear_width_m": 2.039999999999999,
+      "sill_z_m": 21.63,
+      "head_z_m": 23.490000000000002
+    },
+    {
+      "id": "336-east-L1-opening-01",
+      "wall_component": "336-east-L1-wall",
+      "side": "east",
+      "level": "L1",
+      "open_probe_xyz": [
+        151.74734497070312,
+        105.06629943847656,
+        22.14
+      ],
+      "clear_width_m": 1.7699999999999996,
+      "sill_z_m": 21.76,
+      "head_z_m": 23.45
+    },
+    {
+      "id": "336-east-L1-opening-02",
+      "wall_component": "336-east-L1-wall",
+      "side": "east",
+      "level": "L1",
+      "open_probe_xyz": [
+        152.39915466308594,
+        108.86920166015625,
+        22.14
+      ],
+      "clear_width_m": 1.7699999999999996,
+      "sill_z_m": 21.76,
+      "head_z_m": 23.45
+    },
+    {
+      "id": "336-east-L1-opening-03",
+      "wall_component": "336-east-L1-wall",
+      "side": "east",
+      "level": "L1",
+      "open_probe_xyz": [
+        153.03334045410156,
+        112.56932067871094,
+        22.3
+      ],
+      "clear_width_m": 1.8599999999999994,
+      "sill_z_m": 21.92,
+      "head_z_m": 23.55
+    },
+    {
+      "id": "336-east-L1-opening-05",
+      "wall_component": "336-east-L1-wall",
+      "side": "east",
+      "level": "L1",
+      "open_probe_xyz": [
+        154.3193359375,
+        120.07233428955078,
+        22.14
+      ],
+      "clear_width_m": 1.7700000000000031,
+      "sill_z_m": 21.76,
+      "head_z_m": 23.45
+    },
+    {
+      "id": "336-south-L2-opening-01",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        104.99126434326172,
+        110.06124114990234,
+        25.54
+      ],
+      "clear_width_m": 2.05,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-02",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        108.99958801269531,
+        109.37422180175781,
+        25.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-03",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        113.0079116821289,
+        108.68720245361328,
+        25.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-04",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        117.01622772216797,
+        108.00018310546875,
+        25.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-05",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        121.0245590209961,
+        107.31317138671875,
+        25.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-06",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        125.03287506103516,
+        106.62615203857422,
+        25.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-07",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        129.0412139892578,
+        105.93913269042969,
+        25.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-08",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        133.04953002929688,
+        105.25211334228516,
+        25.54
+      ],
+      "clear_width_m": 2.3199999999999967,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-09",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        137.05784606933594,
+        104.56510162353516,
+        25.54
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-10",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        141.06617736816406,
+        103.87808227539062,
+        25.54
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-11",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        145.07449340820312,
+        103.1910629272461,
+        25.54
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-south-L2-opening-12",
+      "wall_component": "336-south-L2-wall",
+      "side": "south",
+      "level": "L2",
+      "open_probe_xyz": [
+        149.08282470703125,
+        102.50404357910156,
+        25.54
+      ],
+      "clear_width_m": 2.049999999999997,
+      "sill_z_m": 25.16,
+      "head_z_m": 27.08
+    },
+    {
+      "id": "336-north-L2-opening-01",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        108.56861114501953,
+        130.932861328125,
+        25.689999999999998
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 25.31,
+      "head_z_m": 27.03
+    },
+    {
+      "id": "336-north-L2-opening-02",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        112.57693481445312,
+        130.24583435058594,
+        25.689999999999998
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 25.31,
+      "head_z_m": 27.03
+    },
+    {
+      "id": "336-north-L2-opening-03",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        116.58525848388672,
+        129.55882263183594,
+        25.419999999999998
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 25.04,
+      "head_z_m": 27.21
+    },
+    {
+      "id": "336-north-L2-opening-04",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        120.59357452392578,
+        128.87179565429688,
+        25.419999999999998
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 25.04,
+      "head_z_m": 27.21
+    },
+    {
+      "id": "336-north-L2-opening-05",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        124.6019058227539,
+        128.18478393554688,
+        25.689999999999998
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 25.31,
+      "head_z_m": 27.03
+    },
+    {
+      "id": "336-north-L2-opening-06",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        128.6102294921875,
+        127.49777221679688,
+        25.689999999999998
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 25.31,
+      "head_z_m": 27.03
+    },
+    {
+      "id": "336-north-L2-opening-07",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        132.61856079101562,
+        126.81075286865234,
+        25.689999999999998
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 25.31,
+      "head_z_m": 27.03
+    },
+    {
+      "id": "336-north-L2-opening-08",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        136.6268768310547,
+        126.12373352050781,
+        25.689999999999998
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 25.31,
+      "head_z_m": 27.03
+    },
+    {
+      "id": "336-north-L2-opening-09",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        140.63519287109375,
+        125.43672180175781,
+        25.419999999999998
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 25.04,
+      "head_z_m": 27.21
+    },
+    {
+      "id": "336-north-L2-opening-10",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        144.64352416992188,
+        124.74970245361328,
+        25.419999999999998
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 25.04,
+      "head_z_m": 27.21
+    },
+    {
+      "id": "336-north-L2-opening-11",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        148.65184020996094,
+        124.06268310546875,
+        26.279999999999998
+      ],
+      "clear_width_m": 1.480000000000004,
+      "sill_z_m": 25.9,
+      "head_z_m": 26.97
+    },
+    {
+      "id": "336-north-L2-opening-12",
+      "wall_component": "336-north-L2-wall",
+      "side": "north",
+      "level": "L2",
+      "open_probe_xyz": [
+        152.66017150878906,
+        123.37566375732422,
+        26.279999999999998
+      ],
+      "clear_width_m": 1.480000000000004,
+      "sill_z_m": 25.9,
+      "head_z_m": 26.97
+    },
+    {
+      "id": "336-west-L2-opening-01",
+      "wall_component": "336-west-L2-wall",
+      "side": "west",
+      "level": "L2",
+      "open_probe_xyz": [
+        103.33206939697266,
+        113.36457061767578,
+        25.549999999999997
+      ],
+      "clear_width_m": 2.0399999999999996,
+      "sill_z_m": 25.169999999999998,
+      "head_z_m": 27.03
+    },
+    {
+      "id": "336-west-L2-opening-03",
+      "wall_component": "336-west-L2-wall",
+      "side": "west",
+      "level": "L2",
+      "open_probe_xyz": [
+        104.61807250976562,
+        120.86759185791016,
+        25.91
+      ],
+      "clear_width_m": 1.4699999999999989,
+      "sill_z_m": 25.53,
+      "head_z_m": 27.07
+    },
+    {
+      "id": "336-west-L2-opening-05",
+      "wall_component": "336-west-L2-wall",
+      "side": "west",
+      "level": "L2",
+      "open_probe_xyz": [
+        105.9040756225586,
+        128.37060546875,
+        25.549999999999997
+      ],
+      "clear_width_m": 2.039999999999999,
+      "sill_z_m": 25.169999999999998,
+      "head_z_m": 27.03
+    },
+    {
+      "id": "336-east-L2-opening-01",
+      "wall_component": "336-east-L2-wall",
+      "side": "east",
+      "level": "L2",
+      "open_probe_xyz": [
+        151.74734497070312,
+        105.06629943847656,
+        25.68
+      ],
+      "clear_width_m": 1.7699999999999996,
+      "sill_z_m": 25.3,
+      "head_z_m": 26.99
+    },
+    {
+      "id": "336-east-L2-opening-02",
+      "wall_component": "336-east-L2-wall",
+      "side": "east",
+      "level": "L2",
+      "open_probe_xyz": [
+        152.39915466308594,
+        108.86920166015625,
+        25.68
+      ],
+      "clear_width_m": 1.7699999999999996,
+      "sill_z_m": 25.3,
+      "head_z_m": 26.99
+    },
+    {
+      "id": "336-east-L2-opening-03",
+      "wall_component": "336-east-L2-wall",
+      "side": "east",
+      "level": "L2",
+      "open_probe_xyz": [
+        153.03334045410156,
+        112.56932067871094,
+        25.84
+      ],
+      "clear_width_m": 1.8599999999999994,
+      "sill_z_m": 25.46,
+      "head_z_m": 27.09
+    },
+    {
+      "id": "336-east-L2-opening-05",
+      "wall_component": "336-east-L2-wall",
+      "side": "east",
+      "level": "L2",
+      "open_probe_xyz": [
+        154.3193359375,
+        120.07233428955078,
+        25.68
+      ],
+      "clear_width_m": 1.7700000000000031,
+      "sill_z_m": 25.3,
+      "head_z_m": 26.99
+    },
+    {
+      "id": "336-south-L3-opening-01",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        104.99126434326172,
+        110.06124114990234,
+        29.04
+      ],
+      "clear_width_m": 2.05,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-02",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        108.99958801269531,
+        109.37422180175781,
+        29.04
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-03",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        113.0079116821289,
+        108.68720245361328,
+        29.04
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-04",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        117.01622772216797,
+        108.00018310546875,
+        29.04
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-05",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        121.0245590209961,
+        107.31317138671875,
+        29.04
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-06",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        125.03287506103516,
+        106.62615203857422,
+        29.04
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-07",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        129.0412139892578,
+        105.93913269042969,
+        29.04
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-08",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        133.04953002929688,
+        105.25211334228516,
+        29.04
+      ],
+      "clear_width_m": 2.3199999999999967,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-09",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        137.05784606933594,
+        104.56510162353516,
+        29.04
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-10",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        141.06617736816406,
+        103.87808227539062,
+        29.04
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-11",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        145.07449340820312,
+        103.1910629272461,
+        29.04
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-south-L3-opening-12",
+      "wall_component": "336-south-L3-wall",
+      "side": "south",
+      "level": "L3",
+      "open_probe_xyz": [
+        149.08282470703125,
+        102.50404357910156,
+        29.04
+      ],
+      "clear_width_m": 2.049999999999997,
+      "sill_z_m": 28.66,
+      "head_z_m": 30.58
+    },
+    {
+      "id": "336-north-L3-opening-01",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        108.56861114501953,
+        130.932861328125,
+        29.189999999999998
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 28.81,
+      "head_z_m": 30.53
+    },
+    {
+      "id": "336-north-L3-opening-02",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        112.57693481445312,
+        130.24583435058594,
+        29.189999999999998
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 28.81,
+      "head_z_m": 30.53
+    },
+    {
+      "id": "336-north-L3-opening-03",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        116.58525848388672,
+        129.55882263183594,
+        28.919999999999998
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 28.54,
+      "head_z_m": 30.71
+    },
+    {
+      "id": "336-north-L3-opening-04",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        120.59357452392578,
+        128.87179565429688,
+        28.919999999999998
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 28.54,
+      "head_z_m": 30.71
+    },
+    {
+      "id": "336-north-L3-opening-05",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        124.6019058227539,
+        128.18478393554688,
+        29.189999999999998
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 28.81,
+      "head_z_m": 30.53
+    },
+    {
+      "id": "336-north-L3-opening-06",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        128.6102294921875,
+        127.49777221679688,
+        29.189999999999998
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 28.81,
+      "head_z_m": 30.53
+    },
+    {
+      "id": "336-north-L3-opening-07",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        132.61856079101562,
+        126.81075286865234,
+        29.189999999999998
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 28.81,
+      "head_z_m": 30.53
+    },
+    {
+      "id": "336-north-L3-opening-08",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        136.6268768310547,
+        126.12373352050781,
+        29.189999999999998
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 28.81,
+      "head_z_m": 30.53
+    },
+    {
+      "id": "336-north-L3-opening-09",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        140.63519287109375,
+        125.43672180175781,
+        28.919999999999998
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 28.54,
+      "head_z_m": 30.71
+    },
+    {
+      "id": "336-north-L3-opening-10",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        144.64352416992188,
+        124.74970245361328,
+        28.919999999999998
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 28.54,
+      "head_z_m": 30.71
+    },
+    {
+      "id": "336-north-L3-opening-11",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        148.65184020996094,
+        124.06268310546875,
+        29.779999999999998
+      ],
+      "clear_width_m": 1.480000000000004,
+      "sill_z_m": 29.4,
+      "head_z_m": 30.47
+    },
+    {
+      "id": "336-north-L3-opening-12",
+      "wall_component": "336-north-L3-wall",
+      "side": "north",
+      "level": "L3",
+      "open_probe_xyz": [
+        152.66017150878906,
+        123.37566375732422,
+        29.779999999999998
+      ],
+      "clear_width_m": 1.480000000000004,
+      "sill_z_m": 29.4,
+      "head_z_m": 30.47
+    },
+    {
+      "id": "336-west-L3-opening-01",
+      "wall_component": "336-west-L3-wall",
+      "side": "west",
+      "level": "L3",
+      "open_probe_xyz": [
+        103.33206939697266,
+        113.36457061767578,
+        29.049999999999997
+      ],
+      "clear_width_m": 2.0399999999999996,
+      "sill_z_m": 28.669999999999998,
+      "head_z_m": 30.53
+    },
+    {
+      "id": "336-west-L3-opening-03",
+      "wall_component": "336-west-L3-wall",
+      "side": "west",
+      "level": "L3",
+      "open_probe_xyz": [
+        104.61807250976562,
+        120.86759185791016,
+        29.41
+      ],
+      "clear_width_m": 1.4699999999999989,
+      "sill_z_m": 29.03,
+      "head_z_m": 30.57
+    },
+    {
+      "id": "336-west-L3-opening-05",
+      "wall_component": "336-west-L3-wall",
+      "side": "west",
+      "level": "L3",
+      "open_probe_xyz": [
+        105.9040756225586,
+        128.37060546875,
+        29.049999999999997
+      ],
+      "clear_width_m": 2.039999999999999,
+      "sill_z_m": 28.669999999999998,
+      "head_z_m": 30.53
+    },
+    {
+      "id": "336-east-L3-opening-01",
+      "wall_component": "336-east-L3-wall",
+      "side": "east",
+      "level": "L3",
+      "open_probe_xyz": [
+        151.74734497070312,
+        105.06629943847656,
+        29.18
+      ],
+      "clear_width_m": 1.7699999999999996,
+      "sill_z_m": 28.8,
+      "head_z_m": 30.49
+    },
+    {
+      "id": "336-east-L3-opening-02",
+      "wall_component": "336-east-L3-wall",
+      "side": "east",
+      "level": "L3",
+      "open_probe_xyz": [
+        152.39915466308594,
+        108.86920166015625,
+        29.18
+      ],
+      "clear_width_m": 1.7699999999999996,
+      "sill_z_m": 28.8,
+      "head_z_m": 30.49
+    },
+    {
+      "id": "336-east-L3-opening-03",
+      "wall_component": "336-east-L3-wall",
+      "side": "east",
+      "level": "L3",
+      "open_probe_xyz": [
+        153.03334045410156,
+        112.56932067871094,
+        29.34
+      ],
+      "clear_width_m": 1.8599999999999994,
+      "sill_z_m": 28.96,
+      "head_z_m": 30.59
+    },
+    {
+      "id": "336-east-L3-opening-05",
+      "wall_component": "336-east-L3-wall",
+      "side": "east",
+      "level": "L3",
+      "open_probe_xyz": [
+        154.3193359375,
+        120.07233428955078,
+        29.18
+      ],
+      "clear_width_m": 1.7700000000000031,
+      "sill_z_m": 28.8,
+      "head_z_m": 30.49
+    },
+    {
+      "id": "336-south-L4-opening-01",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        104.99126434326172,
+        110.06124114990234,
+        32.54
+      ],
+      "clear_width_m": 2.05,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-02",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        108.99958801269531,
+        109.37422180175781,
+        32.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-03",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        113.0079116821289,
+        108.68720245361328,
+        32.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-04",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        117.01622772216797,
+        108.00018310546875,
+        32.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-05",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        121.0245590209961,
+        107.31317138671875,
+        32.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-06",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        125.03287506103516,
+        106.62615203857422,
+        32.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-07",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        129.0412139892578,
+        105.93913269042969,
+        32.54
+      ],
+      "clear_width_m": 2.3200000000000003,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-08",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        133.04953002929688,
+        105.25211334228516,
+        32.54
+      ],
+      "clear_width_m": 2.3199999999999967,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-09",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        137.05784606933594,
+        104.56510162353516,
+        32.54
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-10",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        141.06617736816406,
+        103.87808227539062,
+        32.54
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-11",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        145.07449340820312,
+        103.1910629272461,
+        32.54
+      ],
+      "clear_width_m": 2.319999999999993,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-south-L4-opening-12",
+      "wall_component": "336-south-L4-wall",
+      "side": "south",
+      "level": "L4",
+      "open_probe_xyz": [
+        149.08282470703125,
+        102.50404357910156,
+        32.54
+      ],
+      "clear_width_m": 2.049999999999997,
+      "sill_z_m": 32.16,
+      "head_z_m": 34.08
+    },
+    {
+      "id": "336-north-L4-opening-01",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        108.56861114501953,
+        130.932861328125,
+        32.690000000000005
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 32.31,
+      "head_z_m": 34.03
+    },
+    {
+      "id": "336-north-L4-opening-02",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        112.57693481445312,
+        130.24583435058594,
+        32.690000000000005
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 32.31,
+      "head_z_m": 34.03
+    },
+    {
+      "id": "336-north-L4-opening-03",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        116.58525848388672,
+        129.55882263183594,
+        32.42
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 32.04,
+      "head_z_m": 34.21
+    },
+    {
+      "id": "336-north-L4-opening-04",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        120.59357452392578,
+        128.87179565429688,
+        32.42
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 32.04,
+      "head_z_m": 34.21
+    },
+    {
+      "id": "336-north-L4-opening-05",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        124.6019058227539,
+        128.18478393554688,
+        32.690000000000005
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 32.31,
+      "head_z_m": 34.03
+    },
+    {
+      "id": "336-north-L4-opening-06",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        128.6102294921875,
+        127.49777221679688,
+        32.690000000000005
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 32.31,
+      "head_z_m": 34.03
+    },
+    {
+      "id": "336-north-L4-opening-07",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        132.61856079101562,
+        126.81075286865234,
+        32.690000000000005
+      ],
+      "clear_width_m": 2.020000000000003,
+      "sill_z_m": 32.31,
+      "head_z_m": 34.03
+    },
+    {
+      "id": "336-north-L4-opening-08",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        136.6268768310547,
+        126.12373352050781,
+        32.690000000000005
+      ],
+      "clear_width_m": 2.0199999999999996,
+      "sill_z_m": 32.31,
+      "head_z_m": 34.03
+    },
+    {
+      "id": "336-north-L4-opening-09",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        140.63519287109375,
+        125.43672180175781,
+        32.42
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 32.04,
+      "head_z_m": 34.21
+    },
+    {
+      "id": "336-north-L4-opening-10",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        144.64352416992188,
+        124.74970245361328,
+        32.42
+      ],
+      "clear_width_m": 1.5300000000000011,
+      "sill_z_m": 32.04,
+      "head_z_m": 34.21
+    },
+    {
+      "id": "336-north-L4-opening-11",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        148.65184020996094,
+        124.06268310546875,
+        33.28
+      ],
+      "clear_width_m": 1.480000000000004,
+      "sill_z_m": 32.9,
+      "head_z_m": 33.97
+    },
+    {
+      "id": "336-north-L4-opening-12",
+      "wall_component": "336-north-L4-wall",
+      "side": "north",
+      "level": "L4",
+      "open_probe_xyz": [
+        152.66017150878906,
+        123.37566375732422,
+        33.28
+      ],
+      "clear_width_m": 1.480000000000004,
+      "sill_z_m": 32.9,
+      "head_z_m": 33.97
+    },
+    {
+      "id": "336-west-L4-opening-01",
+      "wall_component": "336-west-L4-wall",
+      "side": "west",
+      "level": "L4",
+      "open_probe_xyz": [
+        103.33206939697266,
+        113.36457061767578,
+        32.550000000000004
+      ],
+      "clear_width_m": 2.0399999999999996,
+      "sill_z_m": 32.17,
+      "head_z_m": 34.03
+    },
+    {
+      "id": "336-west-L4-opening-03",
+      "wall_component": "336-west-L4-wall",
+      "side": "west",
+      "level": "L4",
+      "open_probe_xyz": [
+        104.61807250976562,
+        120.86759185791016,
+        32.910000000000004
+      ],
+      "clear_width_m": 1.4699999999999989,
+      "sill_z_m": 32.53,
+      "head_z_m": 34.07
+    },
+    {
+      "id": "336-west-L4-opening-05",
+      "wall_component": "336-west-L4-wall",
+      "side": "west",
+      "level": "L4",
+      "open_probe_xyz": [
+        105.9040756225586,
+        128.37060546875,
+        32.550000000000004
+      ],
+      "clear_width_m": 2.039999999999999,
+      "sill_z_m": 32.17,
+      "head_z_m": 34.03
+    },
+    {
+      "id": "336-east-L4-opening-01",
+      "wall_component": "336-east-L4-wall",
+      "side": "east",
+      "level": "L4",
+      "open_probe_xyz": [
+        151.74734497070312,
+        105.06629943847656,
+        32.68
+      ],
+      "clear_width_m": 1.7699999999999996,
+      "sill_z_m": 32.3,
+      "head_z_m": 33.99
+    },
+    {
+      "id": "336-east-L4-opening-02",
+      "wall_component": "336-east-L4-wall",
+      "side": "east",
+      "level": "L4",
+      "open_probe_xyz": [
+        152.39915466308594,
+        108.86920166015625,
+        32.68
+      ],
+      "clear_width_m": 1.7699999999999996,
+      "sill_z_m": 32.3,
+      "head_z_m": 33.99
+    },
+    {
+      "id": "336-east-L4-opening-03",
+      "wall_component": "336-east-L4-wall",
+      "side": "east",
+      "level": "L4",
+      "open_probe_xyz": [
+        153.03334045410156,
+        112.56932067871094,
+        32.84
+      ],
+      "clear_width_m": 1.8599999999999994,
+      "sill_z_m": 32.46,
+      "head_z_m": 34.089999999999996
+    },
+    {
+      "id": "336-east-L4-opening-05",
+      "wall_component": "336-east-L4-wall",
+      "side": "east",
+      "level": "L4",
+      "open_probe_xyz": [
+        154.3193359375,
+        120.07233428955078,
+        32.68
+      ],
+      "clear_width_m": 1.7700000000000031,
+      "sill_z_m": 32.3,
+      "head_z_m": 33.99
+    }
+  ],
+  "stairs_checks": [
+    {
+      "id": "L2-flight-1-slab-hole",
+      "kind": "slab_opening",
+      "slab_id": "336-L02-slab",
+      "xyz": [
+        115.79805755615234,
+        123.04013061523438,
+        24.43
+      ],
+      "cast_length_m": 0.4
+    },
+    {
+      "id": "L2-flight-2-slab-hole",
+      "kind": "slab_opening",
+      "slab_id": "336-L02-slab",
+      "xyz": [
+        143.21498107910156,
+        118.34093475341797,
+        24.43
+      ],
+      "cast_length_m": 0.4
+    },
+    {
+      "id": "L3-flight-1-slab-hole",
+      "kind": "slab_opening",
+      "slab_id": "336-L03-slab",
+      "xyz": [
+        115.79805755615234,
+        123.04013061523438,
+        27.93
+      ],
+      "cast_length_m": 0.4
+    },
+    {
+      "id": "L3-flight-2-slab-hole",
+      "kind": "slab_opening",
+      "slab_id": "336-L03-slab",
+      "xyz": [
+        143.21498107910156,
+        118.34093475341797,
+        27.93
+      ],
+      "cast_length_m": 0.4
+    },
+    {
+      "id": "L4-flight-1-slab-hole",
+      "kind": "slab_opening",
+      "slab_id": "336-L04-slab",
+      "xyz": [
+        115.79805755615234,
+        123.04013061523438,
+        31.43
+      ],
+      "cast_length_m": 0.4
+    },
+    {
+      "id": "L4-flight-2-slab-hole",
+      "kind": "slab_opening",
+      "slab_id": "336-L04-slab",
+      "xyz": [
+        143.21498107910156,
+        118.34093475341797,
+        31.43
+      ],
+      "cast_length_m": 0.4
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-1",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        114.82596588134766,
+        122.400146484375,
+        20.907
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-1",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.97286224365234,
+        124.86286163330078,
+        22.677
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-2",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        114.87834167480469,
+        122.7056884765625,
+        21.084
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-2",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.92049407958984,
+        124.55731964111328,
+        22.854
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-3",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        114.93070983886719,
+        123.01123809814453,
+        21.261
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-3",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.86812591552734,
+        124.25177001953125,
+        23.031
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-4",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        114.98307800292969,
+        123.31678009033203,
+        21.438
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-4",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.81575775146484,
+        123.94622802734375,
+        23.208
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-5",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        115.03544616699219,
+        123.62232971191406,
+        21.615000000000002
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-5",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.76338195800781,
+        123.64068603515625,
+        23.384999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-6",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        115.08781433105469,
+        123.92787170410156,
+        21.792
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-6",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.71101379394531,
+        123.33514404296875,
+        23.562
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-7",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        115.14019012451172,
+        124.23341369628906,
+        21.969
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-7",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.65864562988281,
+        123.02959442138672,
+        23.739
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-8",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        115.19255828857422,
+        124.53895568847656,
+        22.146
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-8",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.60627746582031,
+        122.72405242919922,
+        23.916
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-9",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        115.24492645263672,
+        124.8445053100586,
+        22.323
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-9",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.55390930175781,
+        122.41850280761719,
+        24.093
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-lower-flight-10",
+      "component": "336-west-L1-lower-flight",
+      "xyz": [
+        115.29729461669922,
+        125.1500473022461,
+        22.5
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L1-upper-flight-10",
+      "component": "336-west-L1-upper-flight",
+      "xyz": [
+        116.50153350830078,
+        122.11296081542969,
+        24.27
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-1",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        114.82596588134766,
+        122.400146484375,
+        24.445
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-1",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.97286224365234,
+        124.86286163330078,
+        26.195
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-2",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        114.87834167480469,
+        122.7056884765625,
+        24.62
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-2",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.92049407958984,
+        124.55731964111328,
+        26.37
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-3",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        114.93070983886719,
+        123.01123809814453,
+        24.794999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-3",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.86812591552734,
+        124.25177001953125,
+        26.544999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-4",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        114.98307800292969,
+        123.31678009033203,
+        24.97
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-4",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.81575775146484,
+        123.94622802734375,
+        26.72
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-5",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        115.03544616699219,
+        123.62232971191406,
+        25.145
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-5",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.76338195800781,
+        123.64068603515625,
+        26.895
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-6",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        115.08781433105469,
+        123.92787170410156,
+        25.32
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-6",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.71101379394531,
+        123.33514404296875,
+        27.07
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-7",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        115.14019012451172,
+        124.23341369628906,
+        25.495
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-7",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.65864562988281,
+        123.02959442138672,
+        27.245
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-8",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        115.19255828857422,
+        124.53895568847656,
+        25.669999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-8",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.60627746582031,
+        122.72405242919922,
+        27.419999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-9",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        115.24492645263672,
+        124.8445053100586,
+        25.845
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-9",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.55390930175781,
+        122.41850280761719,
+        27.595
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-lower-flight-10",
+      "component": "336-west-L2-lower-flight",
+      "xyz": [
+        115.29729461669922,
+        125.1500473022461,
+        26.02
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L2-upper-flight-10",
+      "component": "336-west-L2-upper-flight",
+      "xyz": [
+        116.50153350830078,
+        122.11296081542969,
+        27.77
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-1",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        114.82596588134766,
+        122.400146484375,
+        27.945
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-1",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.97286224365234,
+        124.86286163330078,
+        29.695
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-2",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        114.87834167480469,
+        122.7056884765625,
+        28.12
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-2",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.92049407958984,
+        124.55731964111328,
+        29.87
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-3",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        114.93070983886719,
+        123.01123809814453,
+        28.294999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-3",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.86812591552734,
+        124.25177001953125,
+        30.044999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-4",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        114.98307800292969,
+        123.31678009033203,
+        28.47
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-4",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.81575775146484,
+        123.94622802734375,
+        30.22
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-5",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        115.03544616699219,
+        123.62232971191406,
+        28.645
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-5",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.76338195800781,
+        123.64068603515625,
+        30.395
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-6",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        115.08781433105469,
+        123.92787170410156,
+        28.82
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-6",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.71101379394531,
+        123.33514404296875,
+        30.57
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-7",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        115.14019012451172,
+        124.23341369628906,
+        28.995
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-7",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.65864562988281,
+        123.02959442138672,
+        30.745
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-8",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        115.19255828857422,
+        124.53895568847656,
+        29.169999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-8",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.60627746582031,
+        122.72405242919922,
+        30.919999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-9",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        115.24492645263672,
+        124.8445053100586,
+        29.345
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-9",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.55390930175781,
+        122.41850280761719,
+        31.095
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-lower-flight-10",
+      "component": "336-west-L3-lower-flight",
+      "xyz": [
+        115.29729461669922,
+        125.1500473022461,
+        29.52
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-west-L3-upper-flight-10",
+      "component": "336-west-L3-upper-flight",
+      "xyz": [
+        116.50153350830078,
+        122.11296081542969,
+        31.27
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-1",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.24290466308594,
+        117.7009506225586,
+        20.907
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-1",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        144.38980102539062,
+        120.16365814208984,
+        22.677
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-2",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.29527282714844,
+        118.00650024414062,
+        21.084
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-2",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        144.33741760253906,
+        119.85811614990234,
+        22.854
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-3",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.34764099121094,
+        118.31204223632812,
+        21.261
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-3",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        144.28504943847656,
+        119.55256652832031,
+        23.031
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-4",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.40000915527344,
+        118.61758422851562,
+        21.438
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-4",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        144.23268127441406,
+        119.24702453613281,
+        23.208
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-5",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.45237731933594,
+        118.92312622070312,
+        21.615000000000002
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-5",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        144.18031311035156,
+        118.94148254394531,
+        23.384999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-6",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.50474548339844,
+        119.22867584228516,
+        21.792
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-6",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        144.12794494628906,
+        118.63594055175781,
+        23.562
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-7",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.55711364746094,
+        119.53421783447266,
+        21.969
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-7",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        144.07557678222656,
+        118.33039093017578,
+        23.739
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-8",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.60948181152344,
+        119.83976745605469,
+        22.146
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-8",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        144.02320861816406,
+        118.02484893798828,
+        23.916
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-9",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.66184997558594,
+        120.14530944824219,
+        22.323
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-9",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        143.97084045410156,
+        117.71929931640625,
+        24.093
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-lower-flight-10",
+      "component": "336-east-L1-lower-flight",
+      "xyz": [
+        142.7142333984375,
+        120.45085144042969,
+        22.5
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L1-upper-flight-10",
+      "component": "336-east-L1-upper-flight",
+      "xyz": [
+        143.91847229003906,
+        117.41375732421875,
+        24.27
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-1",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.24290466308594,
+        117.7009506225586,
+        24.445
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-1",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        144.38980102539062,
+        120.16365814208984,
+        26.195
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-2",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.29527282714844,
+        118.00650024414062,
+        24.62
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-2",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        144.33741760253906,
+        119.85811614990234,
+        26.37
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-3",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.34764099121094,
+        118.31204223632812,
+        24.794999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-3",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        144.28504943847656,
+        119.55256652832031,
+        26.544999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-4",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.40000915527344,
+        118.61758422851562,
+        24.97
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-4",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        144.23268127441406,
+        119.24702453613281,
+        26.72
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-5",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.45237731933594,
+        118.92312622070312,
+        25.145
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-5",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        144.18031311035156,
+        118.94148254394531,
+        26.895
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-6",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.50474548339844,
+        119.22867584228516,
+        25.32
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-6",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        144.12794494628906,
+        118.63594055175781,
+        27.07
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-7",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.55711364746094,
+        119.53421783447266,
+        25.495
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-7",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        144.07557678222656,
+        118.33039093017578,
+        27.245
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-8",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.60948181152344,
+        119.83976745605469,
+        25.669999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-8",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        144.02320861816406,
+        118.02484893798828,
+        27.419999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-9",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.66184997558594,
+        120.14530944824219,
+        25.845
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-9",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        143.97084045410156,
+        117.71929931640625,
+        27.595
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-lower-flight-10",
+      "component": "336-east-L2-lower-flight",
+      "xyz": [
+        142.7142333984375,
+        120.45085144042969,
+        26.02
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L2-upper-flight-10",
+      "component": "336-east-L2-upper-flight",
+      "xyz": [
+        143.91847229003906,
+        117.41375732421875,
+        27.77
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-1",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.24290466308594,
+        117.7009506225586,
+        27.945
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-1",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        144.38980102539062,
+        120.16365814208984,
+        29.695
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-2",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.29527282714844,
+        118.00650024414062,
+        28.12
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-2",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        144.33741760253906,
+        119.85811614990234,
+        29.87
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-3",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.34764099121094,
+        118.31204223632812,
+        28.294999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-3",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        144.28504943847656,
+        119.55256652832031,
+        30.044999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-4",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.40000915527344,
+        118.61758422851562,
+        28.47
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-4",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        144.23268127441406,
+        119.24702453613281,
+        30.22
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-5",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.45237731933594,
+        118.92312622070312,
+        28.645
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-5",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        144.18031311035156,
+        118.94148254394531,
+        30.395
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-6",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.50474548339844,
+        119.22867584228516,
+        28.82
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-6",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        144.12794494628906,
+        118.63594055175781,
+        30.57
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-7",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.55711364746094,
+        119.53421783447266,
+        28.995
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-7",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        144.07557678222656,
+        118.33039093017578,
+        30.745
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-8",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.60948181152344,
+        119.83976745605469,
+        29.169999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-8",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        144.02320861816406,
+        118.02484893798828,
+        30.919999999999998
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-9",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.66184997558594,
+        120.14530944824219,
+        29.345
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-9",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        143.97084045410156,
+        117.71929931640625,
+        31.095
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-lower-flight-10",
+      "component": "336-east-L3-lower-flight",
+      "xyz": [
+        142.7142333984375,
+        120.45085144042969,
+        29.52
+      ]
+    },
+    {
+      "kind": "tread",
+      "id": "336-east-L3-upper-flight-10",
+      "component": "336-east-L3-upper-flight",
+      "xyz": [
+        143.91847229003906,
+        117.41375732421875,
+        31.27
+      ]
+    }
+  ],
+  "physical_support_checks": [
+    {
+      "id": "footing-000",
+      "xyz": [
+        103.01412963867188,
+        110.56244659423828,
+        18.40674591064453
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-012",
+      "xyz": [
+        108.67294311523438,
+        109.59253692626953,
+        18.365921020507812
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-024",
+      "xyz": [
+        114.33174896240234,
+        108.62263488769531,
+        18.482921600341797
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-036",
+      "xyz": [
+        119.99055480957031,
+        107.65272521972656,
+        18.878009796142578
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-048",
+      "xyz": [
+        125.50677490234375,
+        106.70726013183594,
+        19.928333282470703
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-060",
+      "xyz": [
+        130.3650360107422,
+        105.87456512451172,
+        19.944278717041016
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-072",
+      "xyz": [
+        136.0238494873047,
+        104.90465545654297,
+        20.37999725341797
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-084",
+      "xyz": [
+        141.68264770507812,
+        103.93474578857422,
+        20.380001068115234
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-096",
+      "xyz": [
+        147.34146118164062,
+        102.96484375,
+        20.380001068115234
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-108",
+      "xyz": [
+        151.43429565429688,
+        104.1869888305664,
+        20.37999725341797
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-120",
+      "xyz": [
+        152.3951873779297,
+        109.79322814941406,
+        20.37999725341797
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-132",
+      "xyz": [
+        153.35609436035156,
+        115.39946746826172,
+        20.37999725341797
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-144",
+      "xyz": [
+        154.31698608398438,
+        121.00570678710938,
+        20.37999725341797
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-156",
+      "xyz": [
+        150.86474609375,
+        123.52106475830078,
+        20.380001068115234
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-168",
+      "xyz": [
+        145.2059326171875,
+        124.490966796875,
+        20.295066833496094
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-180",
+      "xyz": [
+        139.54713439941406,
+        125.46087646484375,
+        19.877212524414062
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-192",
+      "xyz": [
+        133.88832092285156,
+        126.4307861328125,
+        19.446075439453125
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-204",
+      "xyz": [
+        129.03005981445312,
+        127.26348114013672,
+        19.087127685546875
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-216",
+      "xyz": [
+        123.51384735107422,
+        128.2089385986328,
+        18.663524627685547
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-228",
+      "xyz": [
+        117.85504150390625,
+        129.17884826660156,
+        18.388809204101562
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-240",
+      "xyz": [
+        112.19623565673828,
+        130.1487579345703,
+        18.277446746826172
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-252",
+      "xyz": [
+        106.53742218017578,
+        131.11866760253906,
+        18.22692108154297
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-264",
+      "xyz": [
+        105.57652282714844,
+        125.5124282836914,
+        18.24734115600586
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-276",
+      "xyz": [
+        104.6156234741211,
+        119.90618133544922,
+        18.28766632080078
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "footing-288",
+      "xyz": [
+        103.65472412109375,
+        114.29994201660156,
+        18.354915618896484
+      ],
+      "support": "336-site-display",
+      "borne": "336-plinth-and-footing",
+      "base_embed_m": 0.12
+    },
+    {
+      "id": "portico-post-1",
+      "xyz": [
+        124.4333267211914,
+        105.65345764160156,
+        20.73
+      ],
+      "support": "336-entry-upper-landing",
+      "borne": "336-south-portico-and-canopy",
+      "base_embed_m": 0
+    },
+    {
+      "id": "portico-post-2",
+      "xyz": [
+        129.28260803222656,
+        104.82230377197266,
+        20.73
+      ],
+      "support": "336-entry-upper-landing",
+      "borne": "336-south-portico-and-canopy",
+      "base_embed_m": 0
+    }
+  ]
+}

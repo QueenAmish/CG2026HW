@@ -1,0 +1,843 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000001",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000001",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000001-R001",
+  "proposal_geometry_revision": "302-EGYM-R02",
+  "checkpoint": "主审批准302开工，后续保存版等待独立主审",
+  "scope": "302栋2024维修后沿用状态，资料读取至2026-12-04",
+  "state_scheme": [
+    "measured",
+    "documented",
+    "photo_estimated",
+    "inferred"
+  ],
+  "public_artifact_policy": "只分发原创图与模型和可访问出处。外部原图帧保留于工作站。",
+  "records": [
+    {
+      "id": "ID-302",
+      "title": "中山大学网络中心无线校园网覆盖范围与总务部停电通知",
+      "state": "documented",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "locator": "广州校区南校园列表。总务部通知第五项再次列 301、302",
+      "observed": "南校园302栋为英东体育馆。220栋为英东体育场看台，307为体育部，369由另一专变供电。",
+      "crosscheck_url": "https://zwc.sysu.edu.cn/node/660"
+    },
+    {
+      "id": "ID-MAP",
+      "title": "中大考点校园定位图",
+      "state": "documented",
+      "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf",
+      "locator": "PDF第1页F5，302在岭南路与康乐路之间，附本楼南面小照；东侧球场、南侧田径场、西北307、东面隔球场301。",
+      "observed": "身份、邻接与图上方位。小照所见红砖双翼仅作印证。",
+      "working_copies": [
+        {
+          "name": "exammap25.pdf",
+          "url": "https://mkszyxy.sysu.edu.cn/docs/2025-08/20250822104843103331.pdf",
+          "sha256": "76c11ca99b450d4916d754eeef6661a9731bfea96324456f9a197203ac0f1ed9",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ]
+    },
+    {
+      "id": "HIST-1988",
+      "title": "校方英东体育中心沿革及建设参与者口述",
+      "state": "documented",
+      "url": "https://ce.sysu.edu.cn/zh-hans/article/1215",
+      "locator": "校方2005页面首段，校英文网站 Athletics；2006梁兆航采访建设段。",
+      "observed": "体育中心1988年建成并包含本馆，原体育部主任回忆本馆1987年下半年动工、1988年完工，设计阶段有不设观众席要求。报道的10万平方米为设施群口径。",
+      "working_copies": [
+        {
+          "name": "historyenglish.html",
+          "url": "https://www.sysu.edu.cn/sysuen/Campus_Life/Athletics.htm",
+          "sha256": "ed9608d106e29a32cca1ae6426cb1e99c3ff6b00d2d1563bdbf7faa04e5b167f",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "oldphoto06.html",
+          "url": "https://news.sina.com.cn/c/2006-10-30/105511369830.shtml",
+          "sha256": "4144b966a6d43b59fc802859f4cd503b2767aebde00fe30f0ab80b02559cfb80",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ],
+      "related_urls": [
+        "https://www.sysu.edu.cn/sysuen/Campus_Life/Athletics.htm",
+        "https://news.sina.com.cn/c/2006-10-30/105511369830.shtml",
+        "https://www.sysu.edu.cn/sysuenold/LifeSYSU/Arts___Athletics.htm"
+      ]
+    },
+    {
+      "id": "EXCL-2025",
+      "title": "林斌刘向东文体中心奠基说明",
+      "state": "documented",
+      "url": "https://www.sysu.edu.cn/news/info/1881/1395611.htm",
+      "source_date": "2025-12-19",
+      "locator": "正文及最后的项目效果图。",
+      "observed": "英东体育中心东侧草坪的新建项目。其效果图和设计说明归另栋。",
+      "working_copies": [
+        {
+          "name": "press25.html",
+          "url": "https://www.sysu.edu.cn/news/info/1881/1395611.htm",
+          "sha256": "084cf6231a12531bf3974df175dd4640f317adf2de360259fc4842160c92a69d",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ]
+    },
+    {
+      "id": "REPAIR-24",
+      "title": "总务部英东体育馆维修施工公告及中标记录",
+      "state": "documented",
+      "url": "https://zwc.sysu.edu.cn/article/674",
+      "source_date": "2024-08-08",
+      "locator": "公告一、二、三段，采购编号中大招（工）[2024]040号。",
+      "observed": "2024下半年安排主馆屋面拆换、副楼防水、外墙修整、室内装修改造和换设备。2024年11月同楼已举办排球比赛。",
+      "working_copies": [
+        {
+          "name": "repair24.html",
+          "url": "https://zwc.sysu.edu.cn/article/674",
+          "sha256": "0986158a5beec76334f4ed0e80fc9c8a8afd031051c057179931b5567471c139",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "award24.html",
+          "url": "https://bidding.sysu.edu.cn/node/16359",
+          "sha256": "f7dda7df42aa5fb6e74e2ef23b382db553e35acb5ac65ae0d447f0f2faa04d2f",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ],
+      "related_urls": [
+        "https://bidding.sysu.edu.cn/node/16359",
+        "https://www.zhizhengyun.com/cms/document/view?id=e0a362a8-2ceb-421b-846e-9af2910d99bd"
+      ],
+      "limit": "采购结果外链要求登录。尚缺完整工程量清单、竣工图和外装修详图。"
+    },
+    {
+      "id": "CAD-24",
+      "title": "2024维修施工范围示意图",
+      "state": "documented",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2024-08/%E6%96%BD%E5%B7%A5%E8%8C%83%E5%9B%B4%E7%A4%BA%E6%84%8F%E5%9B%BE.pdf",
+      "source_date": "2024-08-08",
+      "locator": "PDF第1页。图上绿线302 A/A2/A2/B，左右灰色外折梯，南侧圆草坪12907标注，西北307 B2。",
+      "observed": "中央A高跨与东西A2翼整体通长；北中B外凸有两阶短肩，东西室外折梯在短立面中偏南。道路岭南路在北、康乐路在南。红线为施工围蔽，非外墙边。",
+      "working_copies": [
+        {
+          "name": "workscope24.pdf",
+          "url": "https://zwc.sysu.edu.cn/sites/default/files/2024-08/%E6%96%BD%E5%B7%A5%E8%8C%83%E5%9B%B4%E7%A4%BA%E6%84%8F%E5%9B%BE.pdf",
+          "sha256": "f42d3bb5d2e9c1f2350db5cd96530b5071e99fe6c7d1a4ed4520d3069f160736",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ],
+      "design_registration": "CAD黑色尺寸12907标的是南侧圆形草坪，按毫米校准图上比例。用原图相对点位，绝对高程基准未注明。"
+    },
+    {
+      "id": "ORTHO-G",
+      "title": "北向正射影像屋缘与场地读取",
+      "state": "photo_estimated",
+      "url": "https://www.google.com/maps/@23.09895,113.29563,160m/data=!3m1!1e3",
+      "locator": "Google卫星图z20/z21。南圆草坪、东网球场组、东西外梯及中间E-W浅脊为识别点。",
+      "observed": "主屋盖浅色、东西翼平顶。北侧长阴影内B区边缘部分遮挡，平面采用施工图。拍摄日期未显示，瓦片版权年为服务显示。",
+      "service_timestamp": "2026-12-04读取，拍摄年待考",
+      "z20_index": {
+        "name": "sat-google20.jpg",
+        "zoom": 20,
+        "xmin": 854283,
+        "ymin": 455105,
+        "center_px": [
+          618.590634226799,
+          550.1855289638042
+        ],
+        "tiles": [
+          {
+            "x": 854283,
+            "y": 455105,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854283&y=455105&z=20",
+            "sha256": "7f874045fe6e88214e630c7afe5bd2ba2b3d775b1bc3fc084fcf919b843d60ac"
+          },
+          {
+            "x": 854283,
+            "y": 455106,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854283&y=455106&z=20",
+            "sha256": "4017355f62479e0bae011e0a8269feabc1ebf3b581006e959decd144ae45efe1"
+          },
+          {
+            "x": 854283,
+            "y": 455107,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854283&y=455107&z=20",
+            "sha256": "964e9b1234d23ca1d33cc6fdb75673f871b54b14955addefd0a2d523c80650d1"
+          },
+          {
+            "x": 854283,
+            "y": 455108,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854283&y=455108&z=20",
+            "sha256": "74538b5c8e737f094e959b6d622c64d1c777b1419df2070dcc94de6d81bb4653"
+          },
+          {
+            "x": 854283,
+            "y": 455109,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854283&y=455109&z=20",
+            "sha256": "b5b4cf459fd298637ece3796bfdaa023893b06b270cd346f6fc2a01aa4e5bb93"
+          },
+          {
+            "x": 854284,
+            "y": 455105,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854284&y=455105&z=20",
+            "sha256": "5c6641585f27b573ead18f4799be34fe0924040dcdb884cac67fc3ca11b24807"
+          },
+          {
+            "x": 854284,
+            "y": 455106,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854284&y=455106&z=20",
+            "sha256": "0b32b567fb703aa65dcf8f99e477be7906f3e31921fc1e55a967c641b54449c6"
+          },
+          {
+            "x": 854284,
+            "y": 455107,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854284&y=455107&z=20",
+            "sha256": "976c35daf1025036678109f4ebc10274793eea68627963702466d1762d6ea145"
+          },
+          {
+            "x": 854284,
+            "y": 455108,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854284&y=455108&z=20",
+            "sha256": "193e01f7d771faaf41349a5a63ecd0a190a1f802958e3c4cdb61e9b7022a75e1"
+          },
+          {
+            "x": 854284,
+            "y": 455109,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854284&y=455109&z=20",
+            "sha256": "62278aa0218057ebc928b9f053abfbf0e2dca2a931df9bcf6aab9c21aed0b8f5"
+          },
+          {
+            "x": 854285,
+            "y": 455105,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854285&y=455105&z=20",
+            "sha256": "013cdd35cda757597b280b195fd1b922184f6da8c55200b83583001cb71d9d09"
+          },
+          {
+            "x": 854285,
+            "y": 455106,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854285&y=455106&z=20",
+            "sha256": "7d230288ae2bfe7de7351af830c3b4eecc210234e5c0f02d8eee86af190d0af8"
+          },
+          {
+            "x": 854285,
+            "y": 455107,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854285&y=455107&z=20",
+            "sha256": "be6568c788d0554a5baf4a1cdcc228a3a5ab5bdeea52123e0896b5eb5d1c39ee"
+          },
+          {
+            "x": 854285,
+            "y": 455108,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854285&y=455108&z=20",
+            "sha256": "4c424d64918dd20c3aef9308c89a7bda5d673101e6092282145ec253c13dbe43"
+          },
+          {
+            "x": 854285,
+            "y": 455109,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854285&y=455109&z=20",
+            "sha256": "410842ffae7868a79ea233909b847043587bb1d3358cf6a08b71875d0642d9bd"
+          },
+          {
+            "x": 854286,
+            "y": 455105,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854286&y=455105&z=20",
+            "sha256": "483024777533896ee430cc98a029ad6758ea26835b907c42a8ee217f0e9c531f"
+          },
+          {
+            "x": 854286,
+            "y": 455106,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854286&y=455106&z=20",
+            "sha256": "3e8e8cf21a88279c859987033d808bb3eedfe8358170c7dbe2f94b4c114290a6"
+          },
+          {
+            "x": 854286,
+            "y": 455107,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854286&y=455107&z=20",
+            "sha256": "051074cc066bf76079f4fec788ae8de1f57d7eb426a7dd8bd69838dfa0a46bb3"
+          },
+          {
+            "x": 854286,
+            "y": 455108,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854286&y=455108&z=20",
+            "sha256": "2a0983b02351a30de4f5bc1e2b10f278f8144fa4e3f147ffde368ac32342f2c5"
+          },
+          {
+            "x": 854286,
+            "y": 455109,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854286&y=455109&z=20",
+            "sha256": "a854b9d1dea07b4aa6dbd7d440d120990547b5fb2a7c04102d2d49943132817a"
+          },
+          {
+            "x": 854287,
+            "y": 455105,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854287&y=455105&z=20",
+            "sha256": "7241cda4ee3e58f76eb41a7797ef30104262489f1c71f3070e562c4c2cec7eca"
+          },
+          {
+            "x": 854287,
+            "y": 455106,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854287&y=455106&z=20",
+            "sha256": "6296f6d38f5b2e9e116086c4dccf72d6603d6083d651e02bd8c6001d4f7060e7"
+          },
+          {
+            "x": 854287,
+            "y": 455107,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854287&y=455107&z=20",
+            "sha256": "3db7871a0c6f0710982aff2b804de2ed51b557aaf77c62a9168a666ad2aa6e32"
+          },
+          {
+            "x": 854287,
+            "y": 455108,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854287&y=455108&z=20",
+            "sha256": "27f6e04c6ad955e3f7f3d7b10c428712a496a213ec624cca059e27a18690051b"
+          },
+          {
+            "x": 854287,
+            "y": 455109,
+            "url": "https://mt1.google.com/vt/lyrs=s&x=854287&y=455109&z=20",
+            "sha256": "ea51d30ceddbb68d0aaf5e8d4389e56aa59f782c40449dbd9a9ab89f073eb570"
+          }
+        ]
+      },
+      "frames_used": "仅在工作站私有资料中读图",
+      "fallbacks": "Esri与Bing测试该区20级未给实际影像，未进入比对。"
+    },
+    {
+      "id": "AIR-21",
+      "title": "666花下客666南校园全景航拍",
+      "state": "photo_estimated",
+      "url": "https://www.bilibili.com/video/BV1Y3411i7wY/",
+      "locator": "03:48和04:36。由中轴、图书馆、南侧局部红跑道和东相邻球场反定位。",
+      "observed": "03:48俯斜确认本馆低翼、中央浅色屋面及东场地；04:36近俯确认带圆草坪正脸方向和屋盖，外梯可辨轮廓。两时段处于2024大修以前。",
+      "frames": [
+        {
+          "t_s": 228,
+          "sha256": "f1ce1bd7c340e0b65d6a638d1db6c233e9ba7687051172e26eda3ba6509d7726"
+        },
+        {
+          "t_s": 276,
+          "sha256": "b896f4997f1f31f4157ed5b1a286365197b5fab52537a79de445cd9f62b68950"
+        }
+      ],
+      "excluded_t_s": [
+        369,
+        373,
+        455
+      ]
+    },
+    {
+      "id": "AIR-24",
+      "title": "飞翔xmfly南校园全景航拍",
+      "state": "photo_estimated",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/",
+      "locator": "03:50–03:52，画面右侧文字标注馆名，可见浅屋面，西侧下部受树遮挡。",
+      "observed": "用于馆顶和所在片区交叉定位。视频2024年上传，无法仅由发布日期确定该段处于维修前后。",
+      "frame_s": 232,
+      "frame_sha256": "1f0076492a0c32b5783fa745118803665ad48a7573b66469c2c9eb3c6d968e02"
+    },
+    {
+      "id": "FAC-S24",
+      "title": "广州商学院排球队参赛图，南正面",
+      "state": "photo_estimated",
+      "url": "https://tyxy.gcc.edu.cn/jsxl1/jxdt1/03fe1274509541fd981b6346145bb99e.htm",
+      "source_date": "2024-11",
+      "locator": "正文末张广场集体照，南中部题匾在照片中央、东门罩露右缘。",
+      "observed": "中央六栏低高侧窗节奏、可数5处竖壁柱及上端斜收、银灰竖缝深檐帽、下口暗沟、石质题匾。匾仍按传统从右向左。",
+      "working_copies": [
+        {
+          "name": "volley24-img04.jpg",
+          "url": "https://tyxy.gcc.edu.cn/images/2024-12/d4402a41db5143e494d4d47c319e172d.jpg",
+          "sha256": "9e65e3810ce78fadfd0cd22af5900cfe637029a71ca4f06e3562bfc9c5c9150f",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ]
+    },
+    {
+      "id": "FAC-PORT24",
+      "title": "中山大学统一战线趣味运动会照片",
+      "state": "photo_estimated",
+      "url": "https://www.sysu.edu.cn/xq/info/1009/4231.htm",
+      "source_date": "2024-07-19",
+      "locator": "图1南侧门罩近景，图2拼版及图4馆内。",
+      "observed": "南侧偏心入口有石材矩形门罩、方柱、内缩玻璃门和少级宽步。馆内实有墙顶梁、窗、门、活动椅、篮架与运动地面。此稿早于2024大修。",
+      "working_copies": [
+        {
+          "name": "sportsday24-img01.png",
+          "url": "https://www.sysu.edu.cn/__local/6/92/44/CAF517A2BE252EFC57A063C59D5_0ECC8ECF_CB4B6.png",
+          "sha256": "c2c2486e2c7e6dd7e81b412ac92be47e8f34c4d7f72807da01da8bd569af0007",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "sportsday24-img02.png",
+          "url": "https://www.sysu.edu.cn/__local/3/05/76/122A3CB9F0B99A6614136D88E52_CB52A63B_105C9E.png",
+          "sha256": "dd2c4cf4fdc60a6418c3ea35f8f064daec3a48630f0cee31c03ec26bc480ef2d",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "sportsday24-img04.png",
+          "url": "https://www.sysu.edu.cn/__local/9/97/7B/F1013CA52502D564CFAE208DF28_178D4DA2_83842.png",
+          "sha256": "ab425b37905c92b5cebcfb4b743df2bc5f762740d6d03553b1c78a914b2d0bc0",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ]
+    },
+    {
+      "id": "FAC-HIST",
+      "title": "体育部沿革馆照及2006在场摄影",
+      "state": "photo_estimated",
+      "url": "https://tiyu.sysu.edu.cn/node/5",
+      "locator": "广州南校区四分图左上，附2006采访的邵照与开阔南广场另一照片比对。",
+      "observed": "由同栋题匾与圆草坪比对南东斜视。可见两处偏心低门罩、主楼五壁柱、高窗带、东西低翼两级窗感、檐边及东返角。早期檐板色有变化，构造按2024年11月图。",
+      "working_copies": [
+        {
+          "name": "history-img04.jpg",
+          "url": "https://tiyu.sysu.edu.cn/sites/default/files/u7/si_xiao_qu_yun_dong_chang_.jpg",
+          "sha256": "ff816c73aab60b39f315151ddf1feecaf395f3b1c4744825476aa213b01cc663",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "oldphoto06-img05.jpg",
+          "url": "http://image2.sina.com.cn/dy/c/2006-10-30/U868P1T1D11369830F21DT20061030112641.jpg",
+          "sha256": "3004e1865926a60b1242d3642ace5c874e42895fe5907caae916650183a3c7f7",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "wikifrontpic.jpg",
+          "url": "https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/2aa32c63496a47f0b0e3e9d60edae3f0~tplv-xv4ileqgde-resize-w%3A750.image",
+          "sha256": "0e9c336daffb2a4011395769e03a1f889c0b58951284d30673f26341ee866aa8",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ],
+      "related_urls": [
+        "https://news.sina.com.cn/c/2006-10-30/105511369830.shtml",
+        "https://m.baike.com/wikiid/7018058853579262055"
+      ],
+      "object_note": "南广场外侧群像在旧斜照可见。未获同物多面和最新落位，因此仅记待考，建模范围止于馆体接地和通行。"
+    },
+    {
+      "id": "INT-25-V",
+      "title": "中大承办2025广东省大运会排球赛",
+      "state": "photo_estimated",
+      "url": "https://www.sysu.edu.cn/news/info/2161/1387671.htm",
+      "source_date": "2025-05-08",
+      "locator": "赛场精彩回顾2幅与冠军合影2幅。",
+      "observed": "主厅排球场及保护垫、深色立柱护垫、网、活动球席、分隔帘、上部高窗。可见体育部比赛用法。",
+      "working_copies": [
+        {
+          "name": "volley25-img05.jpg",
+          "url": "https://www.sysu.edu.cn/__local/0/A7/C3/B6D1FF70D64A54AF43F41B1FC57_A82B08BF_190C4.jpg",
+          "sha256": "9e220386bed513e0cefcc9d4f5f221304f8509f84ec52fa88872672c116ec375",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "volley25-img06.jpg",
+          "url": "https://www.sysu.edu.cn/__local/B/03/E6/A45A35F8AAF737C60FD403A4254_28F69015_1F4C7.jpg",
+          "sha256": "2dd53378a79e2334d7b4160ac6f94bfd4df4d08e15542ae8935d84e3aaa569a1",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "volley25-img07.jpg",
+          "url": "https://www.sysu.edu.cn/__local/E/A0/C0/5F7703679793A381551045C5BC5_9D591592_5C84F.jpg",
+          "sha256": "85bf5992bc4806687e806c4beb9bca34b187ad1797db4bfac0e00684f6566ecb",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "volley25-img08.jpg",
+          "url": "https://www.sysu.edu.cn/__local/9/06/E5/EF18140E6721EEDAC36FC950381_9BEF5716_5DDE1.jpg",
+          "sha256": "c4952daa4cd909477870f333f9e1d05ab96847811691ffb9b8420da70e4fff74",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ]
+    },
+    {
+      "id": "INT-25-W",
+      "title": "2025粤港澳高校联盟武术交流赛",
+      "state": "photo_estimated",
+      "url": "https://tiyu.sysu.edu.cn/node/1990",
+      "source_date": "2025-09",
+      "locator": "同场合照、器械和集体比赛连续图1–5。",
+      "observed": "馆内可布武术地垫，临时活动椅与训练篮架同时可见；白墙下有厚护墙带、入场玻璃门、上部大横带窗与灯。主厅较宽一墙边未见固定看台。",
+      "working_copies": [
+        {
+          "name": "martial25-img01.jpg",
+          "url": "https://tiyu.sysu.edu.cn/tiyu-prod/sites/default/files/u28/lang2420-opq3981220847.jpg",
+          "sha256": "88a004fe148bf3f19b89a38eb0c4047036a61a72dce2d09508c6391f9ce40e68",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "martial25-img03.png",
+          "url": "https://tiyu.sysu.edu.cn/tiyu-prod/sites/default/files/u28/wei_xin_tu_pian_20250928151724_157_82.png",
+          "sha256": "b6b969971ee050d4f31c6ea07eceabbfbb4c4bb3980068e1e78c530d458d8c13",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "martial25-img04.jpg",
+          "url": "https://tiyu.sysu.edu.cn/tiyu-prod/sites/default/files/u28/wei_xin_tu_pian_20260122163325_648_82.jpg",
+          "sha256": "0a4e9334fb20ccbd0118ca273e8d23acaec0cd82241170ab0f43b43283e0a47d",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "martial25-img05.png",
+          "url": "https://tiyu.sysu.edu.cn/tiyu-prod/sites/default/files/u28/wei_xin_tu_pian_20250928151802_159_82.png",
+          "sha256": "5a3ef9b0e2a9ae8a375869f79b21d862487c0d17d8cdd8cfc55629467c1308f6",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ]
+    },
+    {
+      "id": "INT-26-V",
+      "title": "2026中大校报训练原片与校新闻网调研",
+      "state": "photo_estimated",
+      "url": "https://xiaobao.sysu.edu.cn/index.aspx?conid=5878",
+      "source_date": "2026-02/03",
+      "locator": "校报第505期第六版图4、5、6；校新闻网3月调研英东馆内图。",
+      "observed": "排球和蓝色管杆空间网架仍在。划线场地两侧贴护垫，帘下为实布、上为透光防球网，吊杆与灯架在下弦。端部有三组高狭窗、空调风口、下部进出口及固定上挂标识，场边有球车或活动架。",
+      "working_copies": [
+        {
+          "name": "coach26.jpg",
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2026-2-28/88902555739.JPG",
+          "sha256": "639c607cb77c4f637334dda5c917f8b385650f5245cc031c54017a9851eaa78f",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "friendly26.jpg",
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2026-2-28/88902555740.JPG",
+          "sha256": "d1e7155218ea0937560934a2fa2ae9181d10420005aa867eb4153618c771b18f",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "inspection26.png",
+          "url": "https://www.sysu.edu.cn/__local/9/0F/69/D71DA102E1D0C8301D4F497E332_8ACAD8F6_231DEB.png",
+          "sha256": "d0681e37caa21bfe351d7abec89bf40a76d380050b780207683edb1cf421325d",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "winter-qr.jpg",
+          "url": "https://xiaobao.sysu.edu.cn/digidata/2026-2-28/88902555741.JPG",
+          "sha256": "c736fb0b5d6a6703f221c9e0760ba06bd79adf6e44466f378fa4f128515c88a7",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ],
+      "related_urls": [
+        "https://www.sysu.edu.cn/news/info/1881/1398751.htm",
+        "https://weixin.qq.com/sph/AiEXrbeAW"
+      ],
+      "video_locator": "校报第六张图中的二维码解码为中大视频号。发布于2026-01-26。网页可辨作者标题，播放按钮提示用微信打开。用同报道两张同馆现场图片及独立公开比赛影片复核。"
+    },
+    {
+      "id": "INT-26-PP",
+      "title": "马克思主义学院2026年师生乒乓联谊赛",
+      "state": "documented",
+      "url": "https://mkszyxy.sysu.edu.cn/syxyyw/xyyw/1422316.htm",
+      "source_date": "2026-11-08",
+      "locator": "正文明确二楼。图7沿球桌成列轴线；图6、8、9示靠墙设备与桌腿。",
+      "observed": "二楼乒乓室仍在。可见多张蓝/绿色双鱼折叠比赛桌、网柱、X形支腿、挡板、器材柜叠放、立式空调、横带窗与窗帘。",
+      "working_copies": [
+        {
+          "name": "pingpong26-img06.jpg",
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2026-11/20261129223615525789.jpg",
+          "sha256": "d706fd44dc2d001217578a5901eba39aaaaeb9dd8b3fd78868296ed23145f380",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "pingpong26-img07.jpg",
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2026-11/20261129224153465890.jpg",
+          "sha256": "3b7aa87940778da2b15664e17f687f6334c0edd0907678a09178ed336e84a308",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "pingpong26-img08.jpg",
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2026-11/20261129224215145905.jpg",
+          "sha256": "8422aa226472380b429a05b6ddd993be6ac68461b400a1e600e245ca9980bac0",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "pingpong26-img09.jpg",
+          "url": "https://mkszyxy.sysu.edu.cn/images/content/2026-11/20261129224347842078.jpg",
+          "sha256": "dd7545e52bc9e27fddcf88b62a6d0c260b4d93453da02d29f601cb9eaa95bbd4",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ]
+    },
+    {
+      "id": "INT-16-PP",
+      "title": "体育部2016趣味乒乓赛",
+      "state": "photo_estimated",
+      "url": "https://tiyu.sysu.edu.cn/node/249",
+      "source_date": "2016-12-04",
+      "locator": "图1–4对照2026年窗际柱、窗帘和顶梁。",
+      "observed": "同样高跨乒乓室，矩形柱间长窗、对墙高侧窗、下方门组与排灯持续可辨。房间哪一翼仍待查。",
+      "working_copies": [
+        {
+          "name": "pingpong16-img01.jpg",
+          "url": "https://tiyu.sysu.edu.cn/sites/default/files/u11/1_15.jpg",
+          "sha256": "4b297bee4d11bb13248a60665a24e1447bdaab0d2afb256c945d02d79699558a",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "pingpong16-img02.jpg",
+          "url": "https://tiyu.sysu.edu.cn/sites/default/files/u11/2_6.jpg",
+          "sha256": "1221a6b2104f31c111f72c21aafa4104df3e1ab79594d38430d83898b86b41d4",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "pingpong16-img04.jpg",
+          "url": "https://tiyu.sysu.edu.cn/sites/default/files/u11/7.jpg",
+          "sha256": "e26bbe58c87387359330cd7a529e95a512f304b3dc9c2bf2c10e2ab8956527cf",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ]
+    },
+    {
+      "id": "USE-SPORT",
+      "title": "英东二层历史课程与场馆用途",
+      "state": "documented",
+      "url": "https://jwb.sysu.edu.cn/article/657",
+      "locator": "2016通识表第43，2017/18年度英文报告第18页，体育部2019年羽毛球培训。",
+      "observed": "既往有二层礼仪训练、击剑、乒乓和馆内羽毛球。房间位置及2026年固定用途尚无平面资料。西翼二层画训练室以复用地面与移动器械表达。",
+      "working_copies": [
+        {
+          "name": "fence18.pdf",
+          "url": "https://lingnan.sysu.edu.cn/sites/default/files/2018-09/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%B2%AD%E5%8D%97%EF%BC%88%E5%A4%A7%E5%AD%A6%EF%BC%89%E5%AD%A6%E9%99%A22017-2018%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_0.pdf",
+          "sha256": "6a9eae6014d26c13f08b9467d0329d1914f3bb96a1961f64056cf1f2620705ca",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ],
+      "related_urls": [
+        "https://lingnan.sysu.edu.cn/sites/default/files/2018-09/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%B2%AD%E5%8D%97%EF%BC%88%E5%A4%A7%E5%AD%A6%EF%BC%89%E5%AD%A6%E9%99%A22017-2018%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A_0.pdf",
+        "https://zdgh.sysu.edu.cn/article/509",
+        "https://www.sysu.edu.cn/sysuenold/LifeSYSU/Arts___Athletics.htm"
+      ]
+    },
+    {
+      "id": "USE-DESK",
+      "title": "中大场馆订场启用与后续操作说明",
+      "state": "documented",
+      "url": "https://www.sysu.edu.cn/news/info/2161/570281.htm",
+      "locator": "启用正文及体育部FAQ场馆管理员段。",
+      "observed": "馆可订场与现场刷卡并有馆务服务。307体育部办公室独栋，场馆服务台的位置与数量仍按推定。",
+      "related_urls": [
+        "https://tiyu.sysu.edu.cn/node/1355",
+        "https://inc.sysu.edu.cn/article/481"
+      ]
+    },
+    {
+      "id": "MIX-23",
+      "title": "中山大学2023排球联赛跨校园图文排查",
+      "state": "documented",
+      "url": "https://www.sysu.edu.cn/news/info/2161/1075121.htm",
+      "locator": "正文分地点。比赛图第1–2与第3–4的地面和观众席不同。",
+      "observed": "乙B在南校园英东，其它组在东校园。蓝色高阶看台照片与维修后英东图片和器材不匹配，只择同场特征吻合的橙色场垫与蓝帘连续照片。",
+      "working_copies": [
+        {
+          "name": "volley23-img05.jpg",
+          "url": "https://www.sysu.edu.cn/__local/4/EC/05/41957ADB080B25A0E84D3BFCE0A_22A53776_2A93C.jpg",
+          "sha256": "2ac1510791de8f6c57521ae8a0db7df5aa1ed47f2898fba5e6c19e7e3d9dc6f2",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        },
+        {
+          "name": "volley23-img07.jpg",
+          "url": "https://www.sysu.edu.cn/__local/E/40/2F/DCAF70E763B7D1C02AE0F46A422_A7066FDC_1C669.jpg",
+          "sha256": "43ecb318aabb3ee08a76344d15d628befc175a3e20bc004da2044149c44fc63b",
+          "distribution": "参考工作副本，原图许可未核，交付只附出处和指纹"
+        }
+      ],
+      "excluded_from_structure": [
+        "照片中的蓝色大型连续固定席"
+      ]
+    },
+    {
+      "id": "R26-LEAD",
+      "title": "2026年排球木地板维修公开目录线索",
+      "state": "documented",
+      "url": "https://m.bidcenter.com.cn/enterprise/gdjhdjzgcyxgs/",
+      "locator": "2026-09页面中的本馆排球场木地板维修结果摘要。仅有聚合目录。",
+      "observed": "证明有招采条目，施工详图、运动地板铺层和是否已完成待官方或验收资料。可见使用配置取同栋照片。",
+      "use_in_design": false
+    },
+    {
+      "id": "RULE-COURTS",
+      "title": "比赛器材规范尺寸",
+      "state": "documented",
+      "url": "https://www.fivb.com/volleyball/the-game/official-volleyball-rules/",
+      "locator": "FIVB Rules 1至3，ITTF Handbook Laws 2.1至2.3，FIBA Official Basketball Rules器材附件。",
+      "observed": "排球线界18×9 m，乒乓桌2.74×1.525 m、台面0.76 m、网高0.1525 m，篮圈设计高度3.05 m。规范作为已知物件尺度来源。",
+      "related_urls": [
+        "https://www.ittf.com/handbook/",
+        "https://www.fiba.basketball/en/landing/official-basketball-rules"
+      ]
+    },
+    {
+      "id": "FZ-V01",
+      "title": "第19批冻结轮廓及显示地形切片",
+      "state": "documented",
+      "locator": "只读分配目录中的 campus_input.json 与 terrain_input.json.gz。",
+      "observed": "四点冻结轮廓源于2014年OSM节点，楼名和锚定；旧平顶高度是校园总体试显先验。",
+      "files": {
+        "campus_input.json": "7438565055a98b097ea7ca18f6e1e4b37bd192cd661fdeb4d2dbf8c37eef70c7",
+        "terrain_input.json.gz": "7847c4ae83d39ec4eb0b3c41a6562018ea61f8811a6cd0ee9bdbd208031a598c"
+      },
+      "source_ids": [
+        "SRC/osm_v01/way/262345161",
+        "SYSU-SC-DRAFT-GEOM-000001-R001",
+        "V01/校园显示地形"
+      ],
+      "related_urls": [
+        "https://www.openstreetmap.org/api/0.6/way/262345161/full.json"
+      ]
+    },
+    {
+      "id": "NEW-PLAN",
+      "title": "302栋房间与未见构造预审方案",
+      "state": "inferred",
+      "locator": "预审骨架.json及预审图。明确拆分房间功能事实和室内落位设计。",
+      "observed": "大跨场馆日常用途、意见中的动线、对应同栋构造和可用尺度支持保守设计。待四向近照或竣工平面更新。"
+    },
+    {
+      "id": "FAC-S21",
+      "title": "中山大学女排寒训，大修前南墙与低门罩",
+      "state": "photo_estimated",
+      "url": "https://www.sysu.edu.cn/news/info/2161/496421.htm",
+      "source_date": "2021-02-05",
+      "observed": "第1图，女排队员于英东体育馆南广场。中央5砖肋、6组窄横带窗，两回转角边柱，双石门罩之一露角，旧绿色檐帽。",
+      "working_copies": [
+        {
+          "name": "women21-venue-01.jpg",
+          "sha256": "09ad4cdbd66fcabfb7051230f2cc9fa9aea1b94260e898357968420796436ee6",
+          "distribution": "原片只用于本地复核"
+        }
+      ]
+    },
+    {
+      "id": "HALL-21",
+      "title": "中山大学女排寒训，与馆内正交视角",
+      "state": "photo_estimated",
+      "url": "https://www.sysu.edu.cn/news/info/2161/496421.htm",
+      "source_date": "2021-02-05",
+      "observed": "集训场景1–2组图。东西内立面有上部观察窗和下部通达门。场边移动球车、篮架、体能器械可辨，部分是大修前用具。",
+      "working_copies": [
+        {
+          "name": "women21-venue-02.jpg",
+          "sha256": "024afbe5c221bf77d001b1e18b569cefddfc19fea47070fd4cd831b06913f0f6",
+          "distribution": "原片只用于本地复核"
+        },
+        {
+          "name": "women21-venue-03.jpg",
+          "sha256": "d01aab1d67f4f4cbbc7033d01c8350551d137d2819e944a51f0b13957228a79a",
+          "distribution": "原片只用于本地复核"
+        }
+      ]
+    },
+    {
+      "id": "VID-25",
+      "title": "逸仙杯五校园排球决赛同馆运动影像",
+      "state": "photo_estimated",
+      "url": "https://www.bilibili.com/video/BV1r32QBfEMe/",
+      "source_date": "2025-12-09",
+      "observed": "00:07对面看运动厅深墙及帘端；00:12、00:25和00:47另一半场全视野。由两层内窗、圆喷口、校名帘网、实漏光门和同色运动地面对照校方2025/2026原图。",
+      "working_copies": [
+        {
+          "name": "campus25-volley-007.jpg",
+          "sha256": "4701e6ce36b621ca6d0f3e596d4fc6ba448aa0c3dd0e273e5de458380c43f8c5",
+          "distribution": "原片只用于本地复核"
+        },
+        {
+          "name": "campus25-volley-012.jpg",
+          "sha256": "96424d616a609899be9c6068f5d4843cf2fc583de0a664e1190bb0b0c70583ee",
+          "distribution": "原片只用于本地复核"
+        },
+        {
+          "name": "campus25-volley-025.jpg",
+          "sha256": "c55ca24ddceb9c850d32c7cfab831c45f935e074c1bbbf089682f00bf1a380df",
+          "distribution": "原片只用于本地复核"
+        },
+        {
+          "name": "campus25-volley-047.jpg",
+          "sha256": "583761b10a24124b95360a748c6b206b9fe27f64ad838be16a9de2dcf0de107d",
+          "distribution": "原片只用于本地复核"
+        }
+      ]
+    },
+    {
+      "id": "VID-23",
+      "title": "中大英东体育馆南风天里的排球局",
+      "state": "photo_estimated",
+      "url": "https://www.bilibili.com/video/BV1U3411o7H9/",
+      "source_date": "2023-01-11",
+      "observed": "00:25、00:42可见帘网两边同时训练、篮架及出口的正交关系。摄于2023-01-11，大修前的构造交叉证据。",
+      "working_copies": [
+        {
+          "name": "gym23-practice-025.jpg",
+          "sha256": "e72373b29df1c4cb84c0c3bee7eadc433a14fb157f99b53e97e5016af33dd8a9",
+          "distribution": "原片只用于本地复核"
+        },
+        {
+          "name": "gym23-practice-042.jpg",
+          "sha256": "4c5f8bf077cdbf65246aad1a8d63adc43b6f7aa77e53b80a62cb4e27d6189c46",
+          "distribution": "原片只用于本地复核"
+        }
+      ]
+    },
+    {
+      "id": "HALL-25-B",
+      "title": "中日韩四校排球合训",
+      "state": "photo_estimated",
+      "url": "https://tiyu.sysu.edu.cn/node/1907",
+      "source_date": "2025-02-20/21",
+      "observed": "图1、2、6、13、15。顶部空间网架、圆喷口、成组的横带观察窗、门斗、日光和可挪计分器。较2024南面施工计划晚。",
+      "working_copies": [
+        {
+          "name": "volleyjoint25-fig01.png",
+          "sha256": "a1248ed07cf27881e7b67b43bb0ffa2c8975ee29ec9b8794d77a46425685ab08",
+          "distribution": "原片只用于本地复核"
+        },
+        {
+          "name": "volleyjoint25-fig02.png",
+          "sha256": "a51cea9838a5708c8e3bcd8f8b3ba2f7c2dc622074b0fd90d90b0ede5cfde011",
+          "distribution": "原片只用于本地复核"
+        },
+        {
+          "name": "volleyjoint25-fig06.png",
+          "sha256": "6214048b96491762fa4e0ec5317d9cbb26284d8cb1fb0f982511287bb8c7b163",
+          "distribution": "原片只用于本地复核"
+        },
+        {
+          "name": "volleyjoint25-fig13.png",
+          "sha256": "69a36c9112b861b1ae9e3acf62a65c18a2a35dc187b4ec16f0a0b2e1a6e08f52",
+          "distribution": "原片只用于本地复核"
+        },
+        {
+          "name": "volleyjoint25-fig15.png",
+          "sha256": "0e1cafcd50b53dd8d14757fea0b90a6a533b251345b351f4fe28793ed4a41b4a",
+          "distribution": "原片只用于本地复核"
+        }
+      ]
+    },
+    {
+      "id": "TEAM-21",
+      "title": "体育部转载南都访谈所记英东馆女排之家",
+      "state": "documented",
+      "url": "https://tiyu.sysu.edu.cn/node/1498",
+      "source_date": "2021-04-06",
+      "observed": "走进中大女排之家一节记本馆2021年初翻新队务会议室，观察窗看训练场地。会议桌、配套储藏、更衣、淋浴和队医使用可证。位置和2024后续存按推定。",
+      "working_copies": [
+        {
+          "name": "teamroom20.html",
+          "sha256": "4c5ea16d82124ecc05176b793c03a11fbd437efef1d54b31badd4a08220091b2",
+          "distribution": "原片只用于本地复核"
+        }
+      ]
+    }
+  ],
+  "exclusions_at_review": [
+    {
+      "url": "https://www.bilibili.com/video/BV1rUEMz4E2H/",
+      "locator": "00:15、00:35",
+      "reason": "长段高阶红席、木色场地和外墙高采光三项与同馆302影像不符，排除场馆方案。"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1UEdVYYExc/",
+      "locator": "00:01–01:36",
+      "reason": "2025学校影片的主体为220田径场维修，未见302室内。"
+    }
+  ]
+}

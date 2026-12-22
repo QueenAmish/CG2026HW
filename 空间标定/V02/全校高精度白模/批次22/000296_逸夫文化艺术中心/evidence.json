@@ -1,0 +1,422 @@
+{
+  "schema": "campus-white-model-evidence/1",
+  "status": "saved_model_with_source_specific_and_inferred_geometry",
+  "part_id": "SYSU-SC-DRAFT-PART-000296",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000296",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000296-R001",
+  "display_revision_candidate": "000296-white-R03",
+  "building_number": "494",
+  "building": "中山大学广州校区南校园逸夫文化艺术中心（第五教学楼）",
+  "period_target": "2026 年秋使用状态。围护建筑按可核的 2014–2024 同栋资料复原。",
+  "decisions": [
+    {
+      "id": "D-ENTRY",
+      "state": "photo_estimated",
+      "source_ids": [
+        "S-MAP24",
+        "S-ENTRY23",
+        "S-ENTRY14",
+        "S-ARCH14",
+        "S-EXAM",
+        "S-CAMPUS24"
+      ],
+      "statement": "东前场经偏北起步的扇形大梯往西南上行，再经双弧边引桥进入L2东北厅。两块立拱位于外梯北侧外墙，现场贴附的浮雕图样无确证。"
+    },
+    {
+      "id": "D-ROOF",
+      "state": "photo_estimated",
+      "source_ids": [
+        "S-GOOGLE",
+        "S-ESRI",
+        "S-ENTRY23",
+        "S-BASE"
+      ],
+      "statement": "北南长四坡、西短四坡、东08凸间四坡、低圆弧体与露天天井形成独立候选，不沿冻结整层平顶。各屋脊和檐口Z保留推定。"
+    },
+    {
+      "id": "D-COURT",
+      "state": "photo_estimated",
+      "source_ids": [
+        "S-EXAM",
+        "S-MAP24",
+        "S-GOOGLE",
+        "S-ESRI",
+        "S-GARDEN14"
+      ],
+      "statement": "屋面露空、中庭绕廊和院底园地是三个相关但不同的边界。底层带弧缺的庭地线保留于同坐标叠图，环廊和外北翼与南翼按不等进深设计。"
+    },
+    {
+      "id": "D-LEVELS",
+      "state": "inferred",
+      "source_ids": [
+        "S-BASE",
+        "S-DONOR14",
+        "S-ARCH14",
+        "S-EXAM101",
+        "S-EXAM",
+        "S-STUDY26"
+      ],
+      "statement": "公开教学主层建模L1–L5；六层报道与OSM标签另记。屋顶下是否另有编号层未证，先呈实际屋面体而不设置候选房号；各标高由冻结地形与入口层差约束。"
+    },
+    {
+      "id": "D-TEACH",
+      "state": "inferred",
+      "source_ids": [
+        "S-WORK26",
+        "S-BID25",
+        "S-204",
+        "S-ROOMS17",
+        "S-CAPACITY",
+        "S-STUDY26"
+      ],
+      "statement": "403/503按专属图和设备说明建；204用同房现场照片。普通教室保持各自平面、朝向和通道，参考同栋204当年设备。对2026家具款式与房号未公开的配置逐室标推定。"
+    },
+    {
+      "id": "D-PAVILION",
+      "state": "inferred",
+      "source_ids": [
+        "S-AIR24",
+        "S-ORTHO23",
+        "S-DONOR14",
+        "S-BASE",
+        "S-EXAM"
+      ],
+      "statement": "将实拍所见的西中梯顶部白柱小阁建成独立局部层位 L6，并由西中梯连续到达。其可走地坪、开敞边柱间、家具和维护用途为保守推定。L1–L5 仍承接已见的公教用途。"
+    },
+    {
+      "id": "D-R02-SEMINAR-ROOMS",
+      "state": "photo_estimated",
+      "source_ids": ["S-ROOMS17", "S-STUDY26"],
+      "statement": "按2017年附件六张室内照片精修逸403和逸503。403照片中的三幅侧幕和成组触控终端分别落位，503采用托盘吊顶、边槽、横向线槽及并排三台侧终端和连续台柜。两间各40席，圆角椅背、下背托、铰接腿架、脚轮和连续桌前挡板用实体表达。槽深、柜高、家具和设备点位按同栋照片估计。"
+    },
+    {
+      "id": "D-R03-ROUND-HALL",
+      "state": "photo_estimated",
+      "source_ids": ["S-MAP24", "S-BASE", "S-ENTRY23", "S-ENTRY14"],
+      "statement": "CAD 实线支持连续椭圆。主楼四角相似复配的控制残差RMS 0.932 m，圆厅中心差仍有9.092 m。原始CAD和冻结线、7个标注控制点及复配误差均留同坐标叠图。沿冻结轮廓及R02原圆厅门位置采用连续弧墙、径向玻璃和分层弧檐，保留梯口和引桥。弧墙相对旧折线最大差0.349 m，室外实际中心和标高为未实测推定。"
+    },
+    {
+      "id": "D-R03-DEEP-EAVES",
+      "state": "photo_estimated",
+      "source_ids": ["S-ENTRY23", "S-ENTRY14", "S-AIR24", "S-ORTHO23"],
+      "statement": "入口原照与西南航拍按窗格、拐角和檐底读挑出比例。R02四座主体坡面、屋脊及主墙位置保留，原边缘外接实体檐板、水平板底、分层滴水和斜接封边。南翼外檐约1.450 m，东入口牌墙约1.330 m，东08约1.382 m，西凸塔约1.065至1.105 m的三边转角。圆厅弧檐自墙面挑约0.877 m。数值为该显示方案，照片未校准。"
+    }
+  ],
+  "open_items": [
+    {
+      "id": "OPEN-ATTACHMENTS",
+      "state": "inferred",
+      "note": "2026总务公告无配图、房号和工程量，2025采购跳转平台尚未读到附件。"
+    },
+    {
+      "id": "OPEN-FACADES",
+      "state": "inferred",
+      "note": "东面有两期实照，北面近东端有斜视。完整北、西、南立面的窗列、台基和出口未见可定向近景，航影可定屋面和体量。"
+    },
+    {
+      "id": "OPEN-EL",
+      "state": "inferred",
+      "note": "地坪、屋脊标高、六层口径、入口后分流净宽、北侧双拱现状及院内树木数量待再勘。"
+    },
+    {
+      "id": "OPEN-OTHER-USES",
+      "state": "inferred",
+      "note": "未取得固定剧场、礼堂、艺术排演室或运动室的同楼证据。L2历史展厅位置无图，作为候厅临时展示候选。"
+    }
+  ],
+  "records": [
+    {
+      "id": "S-BASE",
+      "state": "documented",
+      "type": "frozen_project_source",
+      "title": "V01、B1.1、校园冻结体量 000296",
+      "url": "https://www.openstreetmap.org/relation/4005809",
+      "locator": "campus_input.json 与 terrain_input.json.gz；OSM outer 301319377／inner 301319396，relation v5（2021-12-03）",
+      "license": "OSM ODbL 1.0；项目源分别登记",
+      "what": "OSM 有明确楼名及带内孔多边形；层数标签写6，来源口径未注明。冻结真高度与真基底为空。"
+    },
+    {
+      "id": "S-WORK26",
+      "state": "documented",
+      "type": "primary_notice",
+      "title": "总务部 494栋逸夫楼（第五教学楼）10间公共课室装修工程施工公告",
+      "url": "https://zwc.sysu.edu.cn/article/920",
+      "date": "2026-07-09",
+      "sha256": "8d925f635aa52881e9d60ae4130ac1465fd8015285035b599c3a1b235ff62811",
+      "locator": "公告正文一和三；经本地 HTML 核附件节点和正文链接",
+      "what": "学校现行正式编号与别名。7月15日至8月13日施工计划，10间换家具、配合增电位。原页无课室编号、附件或方案图。",
+      "reuse": "原页留本地"
+    },
+    {
+      "id": "S-BID25",
+      "state": "documented",
+      "type": "primary_procurement",
+      "title": "校采购 中大招（工）[2025]036号",
+      "url": "https://bidding.sysu.edu.cn/node/17599",
+      "related_urls": [
+        "https://bidding.sysu.edu.cn/node/18037",
+        "http://gc.wisdombidding.com/company/portal/zbggDetail?id=94BC7E0F-CAEF-086F-FE2B-83F621D175D1"
+      ],
+      "date": "2025-07",
+      "sha256": "9b20317636bfaa4af4130b00db2baf755b33dc4dcb3aaf13546b134f1895da59",
+      "locator": "校采购公告和结果原页；公开供应商工程详情访问超时",
+      "what": "校采购项目名几乎相同且中标方和2026公告施工方相同。项目年份仍按原页分别登记，资金与是否同一批合同暂不外推。未获得平面、清单或施工组织附件。",
+      "reuse": "原页留本地"
+    },
+    {
+      "id": "S-ID18",
+      "state": "documented",
+      "type": "primary_notice",
+      "title": "2019年研招考试考点公告（一）与校无线覆盖",
+      "url": "https://graduate.sysu.edu.cn/article/153",
+      "related_urls": [
+        "https://inc.sysu.edu.cn/article/481",
+        "https://zwc.sysu.edu.cn/article/629"
+      ],
+      "locator": "南校园考点列表、无线覆盖范围与停电分栋",
+      "what": "2018发布考点当年分列逸夫中心和园东104旧五教。无线清单区分494课室、487梁銶琚堂、492小礼堂。"
+    },
+    {
+      "id": "S-DONOR14",
+      "state": "documented",
+      "type": "archive_interview_in_school_press",
+      "title": "深圳特区报采访中大学校捐建存档",
+      "url": "https://www.sysu.edu.cn/news/info/2171/606011.htm",
+      "date": "2014-01-08",
+      "locator": "采访《广东省华侨港澳同胞捐赠兴办公益事业项目确认呈报表》的段落",
+      "what": "记 2002 开工、2003 竣工、8577 m²、六层，主要科研教学。引用的原呈报表未取得。"
+    },
+    {
+      "id": "S-ARCH14",
+      "state": "documented",
+      "type": "primary_notice",
+      "title": "校团委室外浮雕设计方案征集",
+      "url": "https://zdtw.sysu.edu.cn/article/5197",
+      "date": "2014-04-01",
+      "sha256": "c661500059a26bab74542120816b58f27cd4803ebca4a66673a8e7ae8c282e90",
+      "locator": "背景简介与设计要求第1条",
+      "what": "介绍五层教学；楼梯北侧外墙两拱，每拱宽3.72 m、高2.9 m、拱半径约1.86 m。文内另报面积16.22 m²，与外接宽高的乘积口径不同，面积不用于定面。征集说明不证明获奖设计已砌装。"
+    },
+    {
+      "id": "S-MAP24",
+      "state": "documented",
+      "type": "primary_campus_drawing",
+      "title": "2024年南校园西区道路维修工程施工范围示意图",
+      "url": "https://zwc.sysu.edu.cn/sites/default/files/2024-07/%E6%96%BD%E5%B7%A5%E8%8C%83%E5%9B%B4%E7%A4%BA%E6%84%8F%E5%9B%BE.pdf",
+      "date": "2024-07",
+      "sha256": "d9ae88b6708816734ce991ade94107c692da560b41a352a80e4b38dfd805e9d5",
+      "locator": "A2第1页图幅东侧 X≈1400–1580 pt、Y≈492–605 pt，标号 494、488、493、487；有校方绘图比例标签",
+      "what": "固定康乐路和近邻，图中北侧近东口两条弧边引桥，向东偏北的扇形斜梯、低圆弧台体、中央含两处圆缺的院地线。截图配准为几何候选，图上点高程未换算。",
+      "reuse": "原图留本地"
+    },
+    {
+      "id": "S-GOOGLE",
+      "state": "photo_estimated",
+      "type": "orthophoto",
+      "title": "Google Maps 卫星层 20级",
+      "url": "https://www.google.com/maps/@23.0983647,113.2910248,20z/data=!3m1!1e3",
+      "locator": "https://mt1.google.com/vt/lyrs=s&x=854272&y=455109&z=20 及相邻格",
+      "what": "确认屋面北南长、东西短区、四坡边线、中庭开口与北侧细构件阴影。实际拍摄日未明；成像视差推进到建筑高处，墙脚保留校图和冻结地形口径。",
+      "reuse": "版权未授权再发布，影像及叠图留本地"
+    },
+    {
+      "id": "S-ESRI",
+      "state": "photo_estimated",
+      "type": "orthophoto",
+      "title": "Esri World Imagery 卫星层 19级",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/19/227554/427136",
+      "locator": "中央瓦片及邻格；19级显示有效，20级为空白瓦片",
+      "what": "确认西侧学一、南侧488与北侧两楼的相对位置；东北梯、圆形东体、中庭植被及围合构造可见。绝对地物位置受视差和影像时期影响。",
+      "reuse": "版权未授权再发布，影像及叠图留本地"
+    },
+    {
+      "id": "S-ENTRY23",
+      "state": "documented",
+      "type": "primary_photo",
+      "title": "中山大学 2023 新生报到交通攻略，图注 逸夫楼",
+      "url": "https://fgw.sysu.edu.cn/zhuhai/article/2667",
+      "image_url": "https://fgw.sysu.edu.cn/zhuhai/sites/default/files/inline-images/be84ef4253615e7063adb3461216b8e9.jpg",
+      "sha256": "691f44f0004a744238b3401d1427d7be7a1584a13f8686201bfb097dacdebf22",
+      "locator": "从东入口广场看西偏南、近景圆弧翼和大梯，右侧可见北向道路环境",
+      "what": "楼名竖列高墙、弧翼层间连续凸线脚、圆柱、上层高窗、阶梯弧廊栏杆及封实块面北墙、层间线脚、窗组压条、深檐板底。",
+      "reuse": "校方照片原件不随模型配发"
+    },
+    {
+      "id": "S-ENTRY14",
+      "state": "documented",
+      "type": "press_photo",
+      "title": "人民网图片报道，广东中山大学逸夫文化艺术中心",
+      "url": "https://house.people.com.cn/n/2014/0108/c164220-24057059-10.html",
+      "image_url": "http://house.people.com.cn/NMediaFile/2014/0107/MAIN201401071042000013068014242.jpg",
+      "sha256": "c67c1dc30184aa49c8621f16845a275b422e007f229cad1d7f65b13d9fbab64d",
+      "locator": "同栋同朝向，从梯脚偏正面对红色实墙",
+      "what": "与2023确认相同入口、圆弧左翼、北挡墙转向、标名和窗套檐口。2014人物与广告均不进入模型。",
+      "reuse": "新闻原照留本地"
+    },
+    {
+      "id": "S-EXAM",
+      "state": "documented",
+      "type": "primary_schematic_pdf",
+      "title": "南校园逸夫文化艺术中心考场公布图",
+      "url": "https://graduate.sysu.edu.cn/sites/default/files/2019-01/4%EF%BC%9A%E5%8D%97%E6%A0%A1%E5%9B%AD%E9%80%B8%E5%A4%AB%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF%E4%B8%AD%E5%BF%83%E6%95%99%E5%AD%A6%E6%A5%BC%E8%80%83%E5%9C%BA%E5%88%86%E5%B8%83%E5%9B%BE.pdf",
+      "date": "2017-12-19 PDF元数据；校方2019资料目录",
+      "sha256": "1f95a8cdec31832b3d8c68fc9f70d548be6a1cd65ddf72c9af69794d81f4274b",
+      "locator": "两页完整阅图，p1二／三层、p2四／五层。纸面上端地理东，左地理北。",
+      "what": "2楼入口，2–5层绕真天井、两处东梯和一处西梯。二层201–207，三至五层再加东侧308/408/508。教师室在西北，洗手间西南。图形用于拓扑与次序。",
+      "reuse": "原图留本地；交付另绘的分层通行图"
+    },
+    {
+      "id": "S-CAMPUS24",
+      "state": "documented",
+      "type": "primary_route_map",
+      "title": "2024年校方研究生招生进考场路线图",
+      "url": "https://www.sysu5.cn/sites/default/files/import_files/uploadfiles/2024/01/20240105165846439.pdf",
+      "sha256": "ba49bb6982f634923ba4cd4f254ba893866f38206357e81919f4b19013d501e9",
+      "locator": "一页图中从主轴西转，标注多个相邻建筑及学一",
+      "what": "验证从怀士堂西行抵达楼东侧一带；作为方向交叉核对，不视为建筑实测。"
+    },
+    {
+      "id": "S-TEACH",
+      "state": "documented",
+      "type": "primary_service_guide",
+      "title": "教务部临时借用公共课室办理指南",
+      "url": "https://jwb.sysu.edu.cn/article/236",
+      "locator": "南校逸夫楼 vs 园东区104的值班室地址",
+      "what": "494 二楼走廊西侧物业、三楼北侧西端多媒体；104 二层大厅右侧、308 物业或多媒体点与本栋不同。"
+    },
+    {
+      "id": "S-STUDY26",
+      "state": "documented",
+      "type": "primary_notice",
+      "title": "2026秋季公共教学楼自习室、有声研讨室开放安排",
+      "url": "https://jwb.sysu.edu.cn/node/4194",
+      "sha256": "e791a68c363aa56fba6af221e8343c0f98169ba4b03777be3f96a2c950a501c6",
+      "locator": "表1、表2与南校园物业段",
+      "what": "逸夫楼工作日1–4层空闲课室，节假日北面2–3层小课室，403及503各40席仍为有声研讨室。表1只是开放范围。"
+    },
+    {
+      "id": "S-EXAM101",
+      "state": "documented",
+      "type": "primary_exam_room_pdf",
+      "title": "电信学院 2024-1 期末考试公共教室安排",
+      "url": "https://seit.sysu.edu.cn/sites/default/files/2024-12/%E7%94%B5%E4%BF%A1%E5%AD%A6%E9%99%A22024-1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%AE%89%E6%8E%92.pdf#page=1",
+      "locator": "p1 逸101、逸102；2025-01-13 场次",
+      "what": "本栋一层确有101、102，所列76、72为考生人数，不等同固定座数。位置无原图。"
+    },
+    {
+      "id": "S-204",
+      "state": "documented",
+      "type": "primary_room_photo",
+      "title": "公共卫生学院：2024级迎新活动在逸204",
+      "url": "https://sph.sysu.edu.cn/article/2597",
+      "related_urls": [
+        "https://sph.sysu.edu.cn/sites/default/files/inline-images/image003_14.jpg",
+        "https://sph.sysu.edu.cn/sites/default/files/inline-images/image011_12.jpg",
+        "https://sph.sysu.edu.cn/sites/default/files/inline-images/image023_3.jpg"
+      ],
+      "date": "2024-08-29 活动，2024-09-12报道",
+      "locator": "正前、靠窗和后向三组照片，在校方正文中明示房号",
+      "what": "平地教室，长桌带面板，浅色独椅、讲台、移板/幕、投影、围帘、吊灯、托梁、扬声器与空调风口。课内才艺活动仍在普通教室。",
+      "reuse": "含人物照片原件留本地"
+    },
+    {
+      "id": "S-ROOMS17",
+      "state": "documented",
+      "type": "primary_room_specification_with_photos",
+      "title": "逸夫楼403、503多功能课室功能简介",
+      "url": "https://jwb.sysu.edu.cn/article/406",
+      "attachment_url": "https://jwb.sysu.edu.cn/sites/default/files/2021-07/%E9%99%84%E4%BB%B61%EF%BC%9A%E9%80%B8%E5%A4%AB%E6%A5%BC403%E3%80%81503%E5%A4%9A%E5%8A%9F%E8%83%BD%E8%AF%BE%E5%AE%A4%E5%8A%9F%E8%83%BD%E7%AE%80%E4%BB%8B.doc",
+      "date": "2017 教务通知；当前网站于2021归档",
+      "sha256": "e2e6d62fb813647fc8e409dbeebe4bfd94a27363608eb86e7d5b704da27cbf39",
+      "locator": "附件1原 Word 二进制静态解析，正文五条及 Data 流六图。嵌图1、2、5对应403，3、4、6对应503；按主屏、幕面和侧端设备辨房。",
+      "what": "403 前98吋屏、后86吋交互屏，侧3×55吋屏、3×80吋幕。503 前幕6×2 m、双4K投影，侧3×55吋、后2×80吋屏。两室含终端、录播和视频会议设备，实拍家具是可移动拼组桌椅。2026文件再次确认两室用途和40席。",
+      "reuse": "原件与图片留本地"
+    },
+    {
+      "id": "S-CAPACITY",
+      "state": "documented",
+      "type": "primary_schedule_pdf",
+      "title": "政治与公共事务管理学院 2024-2 本科课表",
+      "url": "https://sog.sysu.edu.cn/sites/default/files/2025-01/2024-2%E6%9C%AC%E7%A7%91%E8%AF%BE%E8%A1%A8%EF%BC%88%E5%8F%91%E5%B8%83%EF%BC%89.pdf#page=2",
+      "locator": "发布表 p2 两项明确标注逸405、406各72座",
+      "what": "405与406座数明确，其余仅有排布估计。"
+    },
+    {
+      "id": "S-308",
+      "state": "documented",
+      "type": "primary_room_use",
+      "title": "校方公共教学 308 与研招活动房号",
+      "url": "https://mse.sysu.edu.cn/article/1049",
+      "related_urls": [
+        "https://cse.sysu.edu.cn/sites/default/files/2026-01/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AD%A6%E9%99%A225-2%E5%AD%A6%E6%9C%9F%E6%9C%AC%E7%A7%91%E7%94%9F%E8%AF%BE%E7%A8%8B%E5%AE%89%E6%8E%92%E8%A1%A8.pdf#page=8"
+      ],
+      "locator": "2017年毕业信息采集地点；2026校方课表 p8 见逸308",
+      "what": "证实308可作公共教学活动，运动训练专业在普通课室上课不支持独立体育用房。"
+    },
+    {
+      "id": "S-EXHIB05",
+      "state": "documented",
+      "type": "primary_event_record",
+      "title": "中山大学校工会 2005 教师节摄影大赛展讯",
+      "url": "https://zdgh.sysu.edu.cn/search?page=67",
+      "locator": "校工会历史新闻，2005年9月8日摄影展",
+      "what": "二楼展厅曾作摄影展，房间边界、固定家具和当前用途均无同栋明确对应。"
+    },
+    {
+      "id": "S-BANK18",
+      "state": "documented",
+      "type": "primary_notice",
+      "title": "生科院转发的2018南校园中区停电名单",
+      "url": "https://lifesciences.sysu.edu.cn/zh-hans/article/2828",
+      "locator": "艺术教育专变分项",
+      "what": "494当时包含银行与移动网点，并列附近487、492、493。2023入口左侧弧翼有银行业务画幅。营业及房号现况仍待核。"
+    },
+    {
+      "id": "S-GARDEN14",
+      "state": "documented",
+      "type": "press_site_report",
+      "title": "南校园中庭树木与南北不对称的广州日报报道",
+      "url": "https://www.sysu.edu.cn/news/info/2171/606031.htm",
+      "date": "2014-01-08",
+      "locator": "中大段",
+      "what": "记者报道为保留院内三棵树，南北不完全对称。树数与精确位置现况另待重拍。"
+    },
+    {
+      "id": "S-NO-THEATRE",
+      "state": "documented",
+      "type": "primary_cross_check",
+      "title": "校内活动记录：小礼堂、梁銶琚堂与逸夫的地址和用途",
+      "url": "https://inc.sysu.edu.cn/article/481",
+      "related_urls": [
+        "https://sog.sysu.edu.cn/node/827",
+        "https://www.sysu.edu.cn/info/1171/1611.htm"
+      ],
+      "locator": "无线分栋、活动路线、饮食定位",
+      "what": "西侧学一食堂、独立小礼堂和梁銶琚堂均有别栋证据。公开资料所见教室活动、展厅与研讨用途，缺少本栋固定剧院、舞台或运动训练房的资料。"
+    },
+    {
+      "id": "S-AIR24",
+      "state": "photo_estimated",
+      "type": "first_person_drone_recording",
+      "title": "航拍985校园之中山大学南校园完整版",
+      "author": "飞翔xmfly",
+      "date": "2024-10-23 发布",
+      "url": "https://www.bilibili.com/video/BV12mydYWE2o/",
+      "locator": "03:33 名称与学一食堂同框，03:36–03:40 大楼西/西南侧近斜视，03:38 屋面与南立面上体。",
+      "what": "确认南翼中心多道浅色竖线脚和上层拱顶，相邻教学窗排区别于拱段。西面两侧大红净墙、白色窄脚凸梯塔与层层小平台。西中梯亭高出长翼屋面，上部有通风或开敞边带与独立薄四坡帽。北侧院廊上缘有一列浅色斜撑。公开播放720/1080待更清素材，实际抽查480p，推定窗数和毫米级位置仍列近似。",
+      "reuse": "视频帧留工作站"
+    },
+    {
+      "id": "S-ORTHO23",
+      "state": "photo_estimated",
+      "type": "first_person_drone_recording",
+      "title": "飞越中山大学本校一镜到底·中大三部曲",
+      "author": "旅拍者园子",
+      "date": "2023-08-22 发布",
+      "url": "https://www.bilibili.com/video/BV1Mj411q77W/",
+      "locator": "02:57 画面右侧，沿西大球场和学一食堂定向；视频顶部为南侧。",
+      "what": "俯视同时显示分段的南北长屋面、西端凸起、开放天井和独立东凸。视图核对入口落向及主体布局，不直接用于墙脚绝对定位。",
+      "reuse": "视频帧留工作站"
+    }
+  ]
+}

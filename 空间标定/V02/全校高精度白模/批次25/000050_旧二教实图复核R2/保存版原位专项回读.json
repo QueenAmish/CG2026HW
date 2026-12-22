@@ -1,0 +1,661 @@
+{
+  "source_sha256": "c4b94579b9784eac37472f2b892675225e6c5847e12c434da4463656b55af8cd",
+  "revision": "B25-050-LH-R2",
+  "white": {
+    "sha256": "9f7f85fd10f83709345b9fc32028d995e40d61824e0f6556947f9c7cb4edebaa",
+    "mesh_digest": "026cacf361a4c2ed0758d470f5960fc98c49a0bc6633108a8ebf02eb40c527ed",
+    "instances": 576,
+    "materials": 49,
+    "external_files": [],
+    "names": [
+      "Campus_Model",
+      "R171_original_context",
+      "R172_In_000050",
+      "R172_Out_000050"
+    ],
+    "triangles": 999748,
+    "vertices": 578822
+  },
+  "openings": [
+    {
+      "id": "sash.N.01.lights",
+      "n_clear": 32,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.N.02.lights",
+      "n_clear": 32,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.E.01.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.E.02.lights",
+      "n_clear": 96,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.E.03.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.E.04.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.E.05.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.E.06.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.W.01.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.W.02.lights",
+      "n_clear": 96,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.W.03.lights",
+      "n_clear": 96,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.W.04.lights",
+      "n_clear": 96,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.W.05.lights",
+      "n_clear": 96,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.W.06.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.S.01.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.S.02.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.S.03.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    },
+    {
+      "id": "sash.S.04.lights",
+      "n_clear": 64,
+      "state": "inferred"
+    }
+  ],
+  "doors": [
+    {
+      "face": "W",
+      "sample_rays": 56,
+      "rough_width_m": 1.678011691747789
+    },
+    {
+      "face": "E",
+      "sample_rays": 56,
+      "rough_width_m": 1.6340016219261981
+    },
+    {
+      "face": "S",
+      "sample_rays": 56,
+      "rough_width_m": 1.796003971410911
+    }
+  ],
+  "seat_grid": {
+    "count": 240,
+    "rows": {
+      "01": 16,
+      "02": 20,
+      "03": 20,
+      "04": 20,
+      "05": 20,
+      "06": 20,
+      "07": 20,
+      "08": 20,
+      "09": 21,
+      "10": 21,
+      "11": 21,
+      "12": 21
+    },
+    "state": "inferred",
+    "footpads": 960,
+    "sole_minus_floor_m": [
+      -9.685756197086448e-09,
+      8.940695295223122e-09
+    ],
+    "seatback_height_m": [
+      0.8890003204345689,
+      0.8890003204345689
+    ],
+    "dais_lectern_support_m": [
+      -5.960465898624534e-09,
+      -5.960465898624534e-09
+    ]
+  },
+  "visual_sweep": {
+    "seats": 240,
+    "exit_road_failures": 0,
+    "clearance_strip_min_m": 0.30078,
+    "front_clear_m": 0.797,
+    "row_gap_m": 1.73578,
+    "to_aisle_edge_max_m": 3.05901,
+    "to_aisle_center_max_m": 3.764,
+    "first_row_obstructed_seats": 0,
+    "all_rows_seats_with_obstruction": 0,
+    "screen_obstructions": {},
+    "front_row_vision_samples": 240,
+    "projector_blockage": 0,
+    "front_max_offaxis_deg": 59.396,
+    "front_max_vertical_deg": 37.95
+  },
+  "surface": {
+    "slab_rays": 31608,
+    "floor_to_surface_m": [
+      0.35336795449256897,
+      1.1739283949136734
+    ],
+    "toe_samples": 424,
+    "upstand_m": [
+      0.012299442291258345,
+      0.019375228881834516
+    ],
+    "steps": [
+      {
+        "id": "W",
+        "samples": 77,
+        "first_cardinal_grade_rise_m": [
+          0.1298748254776001,
+          0.1433650255203247
+        ],
+        "bed_embed_m": [
+          0.012970447540283203,
+          0.013370513916015625
+        ],
+        "top_delta_m": 1.4577593141495981e-06,
+        "actual_tread_top_m": [
+          -0.7792545557022095,
+          -0.6493793725967407,
+          -0.5195022821426392,
+          -0.3896270990371704,
+          -0.25975000858306885,
+          -0.1298767328262329,
+          3.5762786865234375e-07
+        ],
+        "n_approach": 220,
+        "approach_delta": 6.706788440169476e-07
+      },
+      {
+        "id": "E",
+        "samples": 66,
+        "first_cardinal_grade_rise_m": [
+          0.15152132511138916,
+          0.15342164039611816
+        ],
+        "bed_embed_m": [
+          0.012998461723327637,
+          0.013001084327697754
+        ],
+        "top_delta_m": 0.0019000132878623788,
+        "actual_tread_top_m": [
+          -0.7576080560684204,
+          -0.6060863733291626,
+          -0.45456480979919434,
+          -0.303043007850647,
+          -0.15152132511138916,
+          3.5762786865234375e-07
+        ],
+        "n_approach": 234,
+        "approach_delta": 7.572378990516881e-07
+      },
+      {
+        "id": "S-W",
+        "samples": 66,
+        "first_cardinal_grade_rise_m": [
+          0.08138549327850342,
+          0.18136966228485107
+        ],
+        "bed_embed_m": [
+          0.012998223304748535,
+          0.013001322746276855
+        ],
+        "top_delta_m": 1.1977413336694553e-06,
+        "actual_tread_top_m": [
+          -0.6830976009368896,
+          -0.5464779138565063,
+          -0.40986013412475586,
+          -0.27323877811431885,
+          -0.1366192102432251,
+          4.172325134277344e-07
+        ],
+        "n_approach": 266,
+        "approach_delta": 6.706788440169476e-07
+      },
+      {
+        "id": "S-E",
+        "samples": 44,
+        "first_cardinal_grade_rise_m": [
+          0.06582224369049072,
+          0.16476058959960938
+        ],
+        "bed_embed_m": [
+          0.012832283973693848,
+          0.013034701347351074
+        ],
+        "top_delta_m": 0.0016009729612527224,
+        "actual_tread_top_m": [
+          -0.31533968448638916,
+          -0.21022570133209229,
+          -0.10511171817779541,
+          3.5762786865234375e-07
+        ],
+        "n_approach": 217,
+        "approach_delta": 4.651243727948895e-07
+      }
+    ],
+    "column_contacts": [
+      {
+        "local_xy": [
+          -1.25,
+          -10.902
+        ],
+        "foot_gap_m": -3.725290298461914e-08,
+        "cap_gap_m": 0.0,
+        "canopy_gap_m": 0.0
+      },
+      {
+        "local_xy": [
+          -1.25,
+          -13.112
+        ],
+        "foot_gap_m": -1.4901161193847656e-08,
+        "cap_gap_m": 0.0,
+        "canopy_gap_m": 0.0
+      },
+      {
+        "local_xy": [
+          1.25,
+          -10.902
+        ],
+        "foot_gap_m": -1.4901161193847656e-08,
+        "cap_gap_m": 0.0,
+        "canopy_gap_m": 0.0
+      },
+      {
+        "local_xy": [
+          1.25,
+          -13.112
+        ],
+        "foot_gap_m": -7.450580596923828e-09,
+        "cap_gap_m": 0.0,
+        "canopy_gap_m": 0.0
+      }
+    ]
+  },
+  "fans": [
+    {
+      "id": "ceiling.fan.0.0",
+      "radius_m": 0.6648389236189423,
+      "blade_low_m": 3.5149997711181626,
+      "blade_high_m": 3.5520004272460923,
+      "below_to_nearest_obstruction_m": 2.6259994506835938,
+      "minimum_clearance_lower_bound_m": 0.6589984893798828,
+      "nearest_other": "L1.suspended.grid",
+      "stem_to_slab_m": 9.536743306171047e-08,
+      "centre_world": [
+        127.3960189819336,
+        135.3407745361328,
+        23.364999771118164
+      ]
+    },
+    {
+      "id": "ceiling.fan.0.1",
+      "radius_m": 0.6648295351838659,
+      "blade_low_m": 3.5149997711181626,
+      "blade_high_m": 3.5520004272460923,
+      "below_to_nearest_obstruction_m": 2.6259994506835938,
+      "minimum_clearance_lower_bound_m": 0.6522277195428204,
+      "nearest_other": "ceiling.lamp.0.4",
+      "stem_to_slab_m": 9.536743306171047e-08,
+      "centre_world": [
+        128.95372009277344,
+        144.44041442871094,
+        23.364999771118164
+      ]
+    },
+    {
+      "id": "ceiling.fan.1.0",
+      "radius_m": 0.6648318840451698,
+      "blade_low_m": 3.5149997711181626,
+      "blade_high_m": 3.5520004272460923,
+      "below_to_nearest_obstruction_m": 2.6259994506835938,
+      "minimum_clearance_lower_bound_m": 0.6589984893798828,
+      "nearest_other": "L1.suspended.grid",
+      "stem_to_slab_m": 9.536743306171047e-08,
+      "centre_world": [
+        131.0597381591797,
+        134.71360778808594,
+        23.364999771118164
+      ]
+    },
+    {
+      "id": "ceiling.fan.1.1",
+      "radius_m": 0.6648340809076392,
+      "blade_low_m": 3.5149997711181626,
+      "blade_high_m": 3.5520004272460923,
+      "below_to_nearest_obstruction_m": 2.6259994506835938,
+      "minimum_clearance_lower_bound_m": 0.6589984893798828,
+      "nearest_other": "L1.suspended.grid",
+      "stem_to_slab_m": 9.536743306171047e-08,
+      "centre_world": [
+        132.61741638183594,
+        143.81324768066406,
+        23.364999771118164
+      ]
+    },
+    {
+      "id": "ceiling.fan.2.0",
+      "radius_m": 0.6648363555089072,
+      "blade_low_m": 3.5149997711181626,
+      "blade_high_m": 3.5520004272460923,
+      "below_to_nearest_obstruction_m": 2.6259994506835938,
+      "minimum_clearance_lower_bound_m": 0.6589984893798828,
+      "nearest_other": "L1.suspended.grid",
+      "stem_to_slab_m": 9.536743306171047e-08,
+      "centre_world": [
+        136.72137451171875,
+        133.74444580078125,
+        23.364999771118164
+      ]
+    },
+    {
+      "id": "ceiling.fan.2.1",
+      "radius_m": 0.664831497413434,
+      "blade_low_m": 3.5149997711181626,
+      "blade_high_m": 3.5520004272460923,
+      "below_to_nearest_obstruction_m": 2.6259994506835938,
+      "minimum_clearance_lower_bound_m": 0.6589984893798828,
+      "nearest_other": "L1.suspended.grid",
+      "stem_to_slab_m": 9.536743306171047e-08,
+      "centre_world": [
+        138.27906799316406,
+        142.84408569335938,
+        23.364999771118164
+      ]
+    },
+    {
+      "id": "ceiling.fan.3.0",
+      "radius_m": 0.6648322113161503,
+      "blade_low_m": 3.5149997711181626,
+      "blade_high_m": 3.5520004272460923,
+      "below_to_nearest_obstruction_m": 2.6259994506835938,
+      "minimum_clearance_lower_bound_m": 0.6589984893798828,
+      "nearest_other": "L1.suspended.grid",
+      "stem_to_slab_m": 9.536743306171047e-08,
+      "centre_world": [
+        140.3850860595703,
+        133.11727905273438,
+        23.364999771118164
+      ]
+    },
+    {
+      "id": "ceiling.fan.3.1",
+      "radius_m": 0.6648369918355368,
+      "blade_low_m": 3.5149997711181626,
+      "blade_high_m": 3.5520004272460923,
+      "below_to_nearest_obstruction_m": 2.6259994506835938,
+      "minimum_clearance_lower_bound_m": 0.6522228249798043,
+      "nearest_other": "ceiling.lamp.5.4",
+      "stem_to_slab_m": 9.536743306171047e-08,
+      "centre_world": [
+        141.94277954101562,
+        142.2169189453125,
+        23.364999771118164
+      ]
+    }
+  ],
+  "roof": {
+    "surface_rays": 50932,
+    "bed_thickness_m": [
+      0.1719975471496582,
+      0.17200374603271484
+    ],
+    "slope_panels": 4,
+    "courses_and_pans": 9258,
+    "truss_supports": 16,
+    "truss_seat_clearance_m": [
+      -2.0027160658742105e-06,
+      -2.0027160658742105e-06
+    ],
+    "ridge_z_m": 27.57451629638672,
+    "ridge_delta_to_frozen_m": 0.35364360905354886
+  },
+  "walk": {
+    "path_count": 13,
+    "routes": [
+      {
+        "id": "road_landing.W",
+        "samples": 333,
+        "half_width_m": 0.294,
+        "max_rise_m": 0.12987706065177917,
+        "min_headroom_lower_bound_m": 2.510000079870224
+      },
+      {
+        "id": "road_landing.E",
+        "samples": 369,
+        "half_width_m": 0.294,
+        "max_rise_m": 0.1515216827392578,
+        "min_headroom_lower_bound_m": 2.510000064969063
+      },
+      {
+        "id": "road_landing.S-W",
+        "samples": 417,
+        "half_width_m": 0.294,
+        "max_rise_m": 0.13662147521972656,
+        "min_headroom_lower_bound_m": 2.510000079870224
+      },
+      {
+        "id": "road_landing.S-E",
+        "samples": 390,
+        "half_width_m": 0.294,
+        "max_rise_m": 0.10511399060487747,
+        "min_headroom_lower_bound_m": 2.510000079870224
+      },
+      {
+        "id": "west_to_east_cross",
+        "samples": 924,
+        "half_width_m": 0.345,
+        "max_rise_m": 0.0039997398853302,
+        "min_headroom_lower_bound_m": 3.074
+      },
+      {
+        "id": "aisle.W",
+        "samples": 1089,
+        "half_width_m": 0.351,
+        "max_rise_m": 0.0039997100830078125,
+        "min_headroom_lower_bound_m": 3.074
+      },
+      {
+        "id": "side.W",
+        "samples": 1551,
+        "half_width_m": 0.301,
+        "max_rise_m": 0.0039997100830078125,
+        "min_headroom_lower_bound_m": 3.074
+      },
+      {
+        "id": "stage.W",
+        "samples": 135,
+        "half_width_m": 0.262,
+        "max_rise_m": 0.15000149607658386,
+        "min_headroom_lower_bound_m": 3.074
+      },
+      {
+        "id": "aisle.E",
+        "samples": 1089,
+        "half_width_m": 0.351,
+        "max_rise_m": 0.0039997398853302,
+        "min_headroom_lower_bound_m": 3.074
+      },
+      {
+        "id": "side.E",
+        "samples": 1551,
+        "half_width_m": 0.301,
+        "max_rise_m": 0.0039997100830078125,
+        "min_headroom_lower_bound_m": 3.074
+      },
+      {
+        "id": "stage.E",
+        "samples": 135,
+        "half_width_m": 0.262,
+        "max_rise_m": 0.15000152587890625,
+        "min_headroom_lower_bound_m": 3.074
+      },
+      {
+        "id": "behind_lectern",
+        "samples": 432,
+        "half_width_m": 0.281,
+        "max_rise_m": 5.960464477539063e-08,
+        "min_headroom_lower_bound_m": 3.074
+      },
+      {
+        "id": "front_cross",
+        "samples": 426,
+        "half_width_m": 0.301,
+        "max_rise_m": 0.0039997100830078125,
+        "min_headroom_lower_bound_m": 3.074
+      }
+    ],
+    "transverses": [
+      {
+        "zone": "central",
+        "minimum_cross_clear_m": 1.400767,
+        "samples": 249
+      },
+      {
+        "zone": "west.aisle",
+        "minimum_cross_clear_m": 1.410005,
+        "samples": 215
+      },
+      {
+        "zone": "east.aisle",
+        "minimum_cross_clear_m": 1.409988,
+        "samples": 215
+      },
+      {
+        "zone": "west.wall",
+        "minimum_cross_clear_m": 0.907771,
+        "samples": 210
+      },
+      {
+        "zone": "east.wall",
+        "minimum_cross_clear_m": 1.470791,
+        "samples": 210
+      },
+      {
+        "zone": "front",
+        "minimum_cross_clear_m": 0.799311,
+        "samples": 215
+      },
+      {
+        "zone": "back",
+        "minimum_cross_clear_m": 2.256174,
+        "samples": 231
+      },
+      {
+        "zone": "lectern.service",
+        "minimum_cross_clear_m": 0.860974,
+        "samples": 75
+      },
+      {
+        "zone": "threshold.W",
+        "minimum_cross_clear_m": 1.397179,
+        "samples": 34
+      },
+      {
+        "zone": "threshold.E",
+        "minimum_cross_clear_m": 1.371996,
+        "samples": 46
+      },
+      {
+        "zone": "threshold.S",
+        "minimum_cross_clear_m": 1.533997,
+        "samples": 35
+      }
+    ]
+  },
+  "junction": {
+    "check_method": "R17_Out_000043",
+    "mesh_sha256": "69b4ea43cc1ea13e44544c64a0628a8e57c94144230ffd4fa774df221ce2428c",
+    "triangle_overlaps": 0,
+    "northern_wall_y": -13.618538235294118,
+    "upper_joint_gap_m": [
+      0.00223771522367322,
+      0.0028375763686927513
+    ],
+    "nose_y_m": -13.616000733873006,
+    "window_edges_x_m": [
+      -1.0121316986083984,
+      1.007857955932617
+    ],
+    "rear_post_inner_x": [
+      -1.0684862931016168,
+      1.0685053807919116
+    ],
+    "horizontal_margins_to_window_m": [
+      0.056354594493218446,
+      0.06064742485929453
+    ],
+    "sill_head_trim_above_floor": [
+      1.8620000000000003,
+      3.7180000000000017
+    ],
+    "window_clear_z_m": [
+      1.9500000000000004,
+      3.6380000000000017
+    ],
+    "cover_underside_m": 3.8209995269775376,
+    "clearance_above_head_m": 0.1029995269775359,
+    "clearance_below_sill_m": 0.9055005187988299,
+    "screened_window_rays": 0,
+    "note": "真实336北墙中轴窗已确认，四柱外移，后缘高于窗头。无改动或贯穿邻栋。",
+    "window_test_rays": 968
+  },
+  "appearance": {
+    "sha256": "439dface90cb7376dfca52ced1775efd6857a30fc6d19003c61318d4982bd2b8",
+    "mesh_digest": "026cacf361a4c2ed0758d470f5960fc98c49a0bc6633108a8ebf02eb40c527ed",
+    "instances": 576,
+    "materials": 49,
+    "external_files": [],
+    "names": [
+      "R172_In_000050",
+      "R172_Out_000050"
+    ],
+    "triangles": 999748,
+    "vertices": 578822
+  },
+  "same_geometry": true,
+  "passed": true
+}

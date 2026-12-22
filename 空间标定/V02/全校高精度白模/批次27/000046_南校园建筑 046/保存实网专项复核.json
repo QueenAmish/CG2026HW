@@ -1,0 +1,307 @@
+{
+  "sha256": "6c5ec4bff6bbd89c639455ac96d2cc385d1b23060d2bd8b5bf4d935132f1b97d",
+  "scene_sha256": "c420848e725486ad01ca1923ceb2b8391fbb711495f651762a78d65750599a70",
+  "geometry_sha256": "ea69c45db40080c9b012d64d6b27fc6395b53acb16fc23755b526a9667548296",
+  "geometry_method": "Sorted (component_id, SHA256(world float64 xyz rounded to 5 places || polygon loop vertex indices int32)) JSON; excludes site. Equality also checked per object.",
+  "scope": "Reopened mesh geometry in V01 metres. No scripts enabled. Headroom limit of probe 4.12 m. Wall opening probes ignore frames and hinged leaves.",
+  "joints": [
+    {
+      "component": "entry.edge.0",
+      "post_count": 10,
+      "thin_ends": 60,
+      "max_axis_gap_m": 1.4294335477044543e-06,
+      "max_post_to_step_m": 2.86102294921875e-06
+    },
+    {
+      "component": "entry.edge.1",
+      "post_count": 10,
+      "thin_ends": 60,
+      "max_axis_gap_m": 1.425997024897381e-06,
+      "max_post_to_step_m": 1.9669532775878906e-06
+    },
+    {
+      "component": "flight.B1.A.rails",
+      "post_count": 22,
+      "thin_ends": 80,
+      "max_axis_gap_m": 1.0797566475545925e-06,
+      "max_post_to_step_m": 9.5367431640625e-07
+    },
+    {
+      "component": "flight.B1.B.rails",
+      "post_count": 22,
+      "thin_ends": 80,
+      "max_axis_gap_m": 1.0077349007440207e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "guard.top",
+      "post_count": 2,
+      "thin_ends": 16,
+      "max_axis_gap_m": 2.842170943040401e-14,
+      "max_post_to_step_m": 5.960464477539063e-08
+    },
+    {
+      "component": "guard.bottom",
+      "post_count": 2,
+      "thin_ends": 16,
+      "max_axis_gap_m": 2.842170943040401e-14,
+      "max_post_to_step_m": 1.7881393432617188e-07
+    }
+  ],
+  "routes": [
+    {
+      "id": "court_to_basement",
+      "vertical_tests": 846,
+      "headroom_m": 2.232996816635132,
+      "max_ramp_to_step_delta_m": 0.08846003214518205,
+      "missing_support": []
+    },
+    {
+      "id": "east_to_hall",
+      "vertical_tests": 618,
+      "headroom_m": 2.1049984645843507,
+      "max_ramp_to_step_delta_m": 0.14344190223799202,
+      "missing_support": []
+    },
+    {
+      "id": "hall_to_court",
+      "vertical_tests": 345,
+      "headroom_m": 2.7309979152679444,
+      "max_ramp_to_step_delta_m": 0.1340007324218746,
+      "missing_support": []
+    },
+    {
+      "id": "north_court_0",
+      "vertical_tests": 288,
+      "headroom_m": 2.232996816635132,
+      "max_ramp_to_step_delta_m": 0.06350004577636525,
+      "missing_support": []
+    },
+    {
+      "id": "north_court_1",
+      "vertical_tests": 288,
+      "headroom_m": 2.232996816635132,
+      "max_ramp_to_step_delta_m": 0.06350004577636525,
+      "missing_support": []
+    },
+    {
+      "id": "utility_0",
+      "vertical_tests": 420,
+      "headroom_m": 2.1249989223480226,
+      "max_ramp_to_step_delta_m": 0.06350004577636525,
+      "missing_support": []
+    },
+    {
+      "id": "utility_1",
+      "vertical_tests": 420,
+      "headroom_m": 2.1249989223480226,
+      "max_ramp_to_step_delta_m": 0.06350004577636525,
+      "missing_support": []
+    },
+    {
+      "id": "basement.to_files",
+      "vertical_tests": 189,
+      "headroom_m": 2.1060000610351564,
+      "max_ramp_to_step_delta_m": 4.730224603122224e-07,
+      "missing_support": []
+    },
+    {
+      "id": "east.office.north",
+      "vertical_tests": 141,
+      "headroom_m": 2.105998034477234,
+      "max_ramp_to_step_delta_m": 7.629394538355427e-07,
+      "missing_support": []
+    },
+    {
+      "id": "east.office.south",
+      "vertical_tests": 147,
+      "headroom_m": 2.105998034477234,
+      "max_ramp_to_step_delta_m": 7.629394538355427e-07,
+      "missing_support": []
+    },
+    {
+      "id": "north.records",
+      "vertical_tests": 156,
+      "headroom_m": 2.1059979152679444,
+      "max_ramp_to_step_delta_m": 7.629394538355427e-07,
+      "missing_support": []
+    },
+    {
+      "id": "meeting.entry.-1",
+      "vertical_tests": 312,
+      "headroom_m": 3.2009972286224366,
+      "max_ramp_to_step_delta_m": 0.011000823974608664,
+      "missing_support": []
+    },
+    {
+      "id": "meeting.entry.1",
+      "vertical_tests": 312,
+      "headroom_m": 3.2009972286224366,
+      "max_ramp_to_step_delta_m": 0.011000823974608664,
+      "missing_support": []
+    },
+    {
+      "id": "meeting.side",
+      "vertical_tests": 360,
+      "headroom_m": 3.2009969902038575,
+      "max_ramp_to_step_delta_m": 7.629394538355427e-07,
+      "missing_support": []
+    },
+    {
+      "id": "to_west_desk",
+      "vertical_tests": 84,
+      "headroom_m": 3.231997365951538,
+      "max_ramp_to_step_delta_m": 7.629394538355427e-07,
+      "missing_support": []
+    }
+  ],
+  "connections": {
+    "perimeter": [
+      {
+        "samples": 130,
+        "wall_surface_gap": 0.018023081123828888
+      },
+      {
+        "samples": 31,
+        "wall_surface_gap": 0.01800226792693138
+      },
+      {
+        "samples": 21,
+        "wall_surface_gap": 0.01802021451294422
+      },
+      {
+        "samples": 22,
+        "wall_surface_gap": 0.017992904409766197
+      },
+      {
+        "samples": 60,
+        "wall_surface_gap": 0.01801714114844799
+      },
+      {
+        "samples": 111,
+        "wall_surface_gap": 0.0180016178637743
+      },
+      {
+        "samples": 60,
+        "wall_surface_gap": 0.018025066703557968
+      },
+      {
+        "samples": 22,
+        "wall_surface_gap": 0.017992135137319565
+      },
+      {
+        "samples": 21,
+        "wall_surface_gap": 0.01802181825041771
+      },
+      {
+        "samples": 31,
+        "wall_surface_gap": 0.01799609884619713
+      },
+      {
+        "samples": 130,
+        "wall_surface_gap": 0.018015287816524506
+      },
+      {
+        "samples": 212,
+        "wall_surface_gap": 0.018020858988165855
+      }
+    ],
+    "vent_clearances": [
+      [
+        "basement.w0",
+        1.9453247785568237
+      ],
+      [
+        "basement.w1",
+        1.948006510734558
+      ],
+      [
+        "basement.w2",
+        1.9653671979904175
+      ],
+      [
+        "basement.w3",
+        1.9723538160324097
+      ],
+      [
+        "basement.n0",
+        1.2918623089790344
+      ],
+      [
+        "basement.n1",
+        1.6636694073677063
+      ],
+      [
+        "basement.n2",
+        1.9083974957466125
+      ]
+    ],
+    "entry": [
+      {
+        "component": "outdoor.step.1",
+        "contacts": 4,
+        "embedment_bound_m": 0.002002432942390442
+      },
+      {
+        "component": "outdoor.step.2",
+        "contacts": 4,
+        "embedment_bound_m": 0.00199928879737854
+      },
+      {
+        "component": "outdoor.step.3",
+        "contacts": 6,
+        "embedment_bound_m": 0.002001553773880005
+      },
+      {
+        "component": "outdoor.step.4",
+        "contacts": 6,
+        "embedment_bound_m": 0.00200093537569046
+      },
+      {
+        "component": "outdoor.step.5",
+        "contacts": 6,
+        "embedment_bound_m": 0.0020016133785247803
+      },
+      {
+        "component": "entry.paved_approach",
+        "contacts": 12,
+        "embedment_bound_m": 0.0020016133785247803
+      }
+    ],
+    "entry_foot_stations": 38
+  },
+  "clear": {
+    "fixture_pairs": 227,
+    "actual_intersections": [],
+    "flush_mounted_contacts": [
+      [
+        "L1.pass.notice",
+        "L1.wall.party",
+        -3.933683956347522e-06
+      ],
+      [
+        "L1.water.basin",
+        "body.west.gable",
+        -2.8211424307755806e-06
+      ]
+    ],
+    "door_sweep_stations": 209,
+    "swing_hits": []
+  },
+  "holes": {
+    "traces": 150,
+    "wall_hits": []
+  },
+  "import": {
+    "counts": {
+      "R172_Out_000046": 321,
+      "R172_In_000046": 165
+    },
+    "clean": true,
+    "local_pbr": true,
+    "geometry_exact": true,
+    "meshes": 486,
+    "vertices": 754296
+  },
+  "passed": true
+}

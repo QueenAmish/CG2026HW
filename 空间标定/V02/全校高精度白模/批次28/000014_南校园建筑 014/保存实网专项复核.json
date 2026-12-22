@@ -1,0 +1,954 @@
+{
+  "sha256": "cbd7cd598bbe92713492b6834fc054fbf94325f65fcb0a8b69c286193386966c",
+  "scene_sha256": "4587ffd43c7ac2ca6c61144f1f60d055994b3f93393db8bb1fb18b6a5c5f7d74",
+  "geometry_sha256": "12a757586e4fcbb1250d5f36e2d69b20191cf8a1dfad3fec3f6dc3626e337aea",
+  "geometry_method": "Sorted (component_id, SHA256(world float64 xyz rounded to 5 places || polygon loop vertex indices int32)) JSON; excludes site. Equality also checked per object.",
+  "scope": "Reopened mesh geometry in V01 metres. No scripts enabled. Headroom limit of probe 4.12 m. Wall opening probes ignore frames and hinged leaves.",
+  "joints": [
+    {
+      "component": "entry.east.rails.0",
+      "post_count": 10,
+      "thin_ends": 48,
+      "max_axis_gap_m": 1.6170951715422884e-06,
+      "max_post_to_step_m": 2.730637788772583e-06
+    },
+    {
+      "component": "entry.east.rails.1",
+      "post_count": 10,
+      "thin_ends": 48,
+      "max_axis_gap_m": 1.617095171960543e-06,
+      "max_post_to_step_m": 2.730637788772583e-06
+    },
+    {
+      "component": "West.flight.B1.A.rails",
+      "post_count": 26,
+      "thin_ends": 48,
+      "max_axis_gap_m": 8.604857065403589e-07,
+      "max_post_to_step_m": 2.384185791015625e-06
+    },
+    {
+      "component": "West.flight.B1.B.rails",
+      "post_count": 10,
+      "thin_ends": 16,
+      "max_axis_gap_m": 8.537712406306408e-07,
+      "max_post_to_step_m": 9.5367431640625e-07
+    },
+    {
+      "component": "West.guard.bottom",
+      "post_count": 2,
+      "thin_ends": 22,
+      "max_axis_gap_m": 7.105427357601002e-15,
+      "max_post_to_step_m": 4.470348358154297e-07
+    },
+    {
+      "component": "West.flight.L1.A.rails",
+      "post_count": 20,
+      "thin_ends": 72,
+      "max_axis_gap_m": 1.0497175239182494e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "West.flight.L1.B.rails",
+      "post_count": 20,
+      "thin_ends": 72,
+      "max_axis_gap_m": 1.0497175162912484e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "West.flight.L2.A.rails",
+      "post_count": 18,
+      "thin_ends": 64,
+      "max_axis_gap_m": 1.2137562339092309e-06,
+      "max_post_to_step_m": 9.5367431640625e-07
+    },
+    {
+      "component": "West.flight.L2.B.rails",
+      "post_count": 18,
+      "thin_ends": 64,
+      "max_axis_gap_m": 1.2071789883896467e-06,
+      "max_post_to_step_m": 9.5367431640625e-07
+    },
+    {
+      "component": "West.flight.L3.A.rails",
+      "post_count": 18,
+      "thin_ends": 64,
+      "max_axis_gap_m": 1.1342349518497419e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "West.flight.L3.B.rails",
+      "post_count": 18,
+      "thin_ends": 64,
+      "max_axis_gap_m": 1.134234956700192e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "West.guard.top",
+      "post_count": 2,
+      "thin_ends": 22,
+      "max_axis_gap_m": 0.0,
+      "max_post_to_step_m": 2.652406692504883e-06
+    },
+    {
+      "component": "East.flight.B1.A.rails",
+      "post_count": 26,
+      "thin_ends": 48,
+      "max_axis_gap_m": 8.604857166927709e-07,
+      "max_post_to_step_m": 2.384185791015625e-06
+    },
+    {
+      "component": "East.flight.B1.B.rails",
+      "post_count": 10,
+      "thin_ends": 16,
+      "max_axis_gap_m": 8.537712381430284e-07,
+      "max_post_to_step_m": 9.5367431640625e-07
+    },
+    {
+      "component": "East.guard.bottom",
+      "post_count": 2,
+      "thin_ends": 22,
+      "max_axis_gap_m": 7.105427357601002e-15,
+      "max_post_to_step_m": 4.470348358154297e-07
+    },
+    {
+      "component": "East.flight.L1.A.rails",
+      "post_count": 20,
+      "thin_ends": 72,
+      "max_axis_gap_m": 1.0497175178093281e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "East.flight.L1.B.rails",
+      "post_count": 20,
+      "thin_ends": 72,
+      "max_axis_gap_m": 1.049717521116802e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "East.flight.L2.A.rails",
+      "post_count": 18,
+      "thin_ends": 64,
+      "max_axis_gap_m": 1.213756240598083e-06,
+      "max_post_to_step_m": 9.5367431640625e-07
+    },
+    {
+      "component": "East.flight.L2.B.rails",
+      "post_count": 18,
+      "thin_ends": 64,
+      "max_axis_gap_m": 1.207178987441345e-06,
+      "max_post_to_step_m": 9.5367431640625e-07
+    },
+    {
+      "component": "East.flight.L3.A.rails",
+      "post_count": 18,
+      "thin_ends": 64,
+      "max_axis_gap_m": 1.1342349504638541e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "East.flight.L3.B.rails",
+      "post_count": 18,
+      "thin_ends": 64,
+      "max_axis_gap_m": 1.1342349542749666e-06,
+      "max_post_to_step_m": 1.9073486328125e-06
+    },
+    {
+      "component": "East.guard.top",
+      "post_count": 2,
+      "thin_ends": 22,
+      "max_axis_gap_m": 7.105427357601002e-15,
+      "max_post_to_step_m": 2.652406692504883e-06
+    }
+  ],
+  "routes": [
+    {
+      "id": "B1-L1.-1",
+      "vertical_tests": 606,
+      "headroom_m": 2.397719259262085,
+      "max_ramp_to_step_delta_m": 0.08407309831891752,
+      "missing_support": []
+    },
+    {
+      "id": "L1-L2.-1",
+      "vertical_tests": 609,
+      "headroom_m": 3.1142185878753663,
+      "max_ramp_to_step_delta_m": 0.08272788169167455,
+      "missing_support": []
+    },
+    {
+      "id": "L2-L3.-1",
+      "vertical_tests": 633,
+      "headroom_m": 2.958998556137085,
+      "max_ramp_to_step_delta_m": 0.10080088500976458,
+      "missing_support": []
+    },
+    {
+      "id": "L3-ATT.-1",
+      "vertical_tests": 633,
+      "headroom_m": 2.474640245437622,
+      "max_ramp_to_step_delta_m": 0.09840018310546839,
+      "missing_support": []
+    },
+    {
+      "id": "B1-L1.1",
+      "vertical_tests": 606,
+      "headroom_m": 2.3977202129364015,
+      "max_ramp_to_step_delta_m": 0.08407309831891752,
+      "missing_support": []
+    },
+    {
+      "id": "L1-L2.1",
+      "vertical_tests": 609,
+      "headroom_m": 3.1142190647125245,
+      "max_ramp_to_step_delta_m": 0.08272788169167455,
+      "missing_support": []
+    },
+    {
+      "id": "L2-L3.1",
+      "vertical_tests": 633,
+      "headroom_m": 2.958998794555664,
+      "max_ramp_to_step_delta_m": 0.10080088500976458,
+      "missing_support": []
+    },
+    {
+      "id": "L3-ATT.1",
+      "vertical_tests": 633,
+      "headroom_m": 2.474625701904297,
+      "max_ramp_to_step_delta_m": 0.09840018310546839,
+      "missing_support": []
+    },
+    {
+      "id": "road.N",
+      "vertical_tests": 534,
+      "headroom_m": 2.2400006008148194,
+      "max_ramp_to_step_delta_m": 0.0826655324300134,
+      "missing_support": []
+    },
+    {
+      "id": "road.E",
+      "vertical_tests": 1260,
+      "headroom_m": 2.2400006008148194,
+      "max_ramp_to_step_delta_m": 0.08768522164480785,
+      "missing_support": []
+    },
+    {
+      "id": "B1.corridor",
+      "vertical_tests": 1434,
+      "headroom_m": 2.955000514984131,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.coils.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060000610351564,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.plant.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.archives.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.dark.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.tools.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.store.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.register.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.old.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.reserve.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.boards.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.paper.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.service.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.stock.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "B1.facilities.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.6021728477255692e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L1.corridor",
+      "vertical_tests": 1434,
+      "headroom_m": 3.2370003414154054,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.101.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060018491744996,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.stamp.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060018491744996,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.student.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060018491744996,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.109.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060018491744996,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.records.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.10600172996521,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.reception.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.10600172996521,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.career.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060018491744996,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.wash.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060018491744996,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.107.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060000610351564,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.staff.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060018491744996,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.printing.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.10600172996521,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.news.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060018491744996,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L1.exchange.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060018491744996,
+      "max_ramp_to_step_delta_m": 1.3122558577549626e-06,
+      "missing_support": []
+    },
+    {
+      "id": "L2.corridor",
+      "vertical_tests": 1434,
+      "headroom_m": 2.9569994163513185,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.physics.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.photon.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.library.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.matter.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.file.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.graduate.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.prep.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.optical.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.electronics.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.theory.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060000610351564,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.wash.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L2.calibration.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 1.525878801089675e-08,
+      "missing_support": []
+    },
+    {
+      "id": "L3.corridor",
+      "vertical_tests": 1434,
+      "headroom_m": 2.876997585296631,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.speaker.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.AV.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.small.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.seminar.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.visiting.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.institute.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.library.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.quiet.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.1059998226165773,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.300.to-stage",
+      "vertical_tests": 591,
+      "headroom_m": 2.724999303817749,
+      "max_ramp_to_step_delta_m": 0.051000473022462245,
+      "missing_support": []
+    },
+    {
+      "id": "L3.300.aisle.-1",
+      "vertical_tests": 552,
+      "headroom_m": 3.1159981441497804,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.300.aisle.1",
+      "vertical_tests": 552,
+      "headroom_m": 3.1159981441497804,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.300.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.300.access.1",
+      "vertical_tests": 96,
+      "headroom_m": 2.1060000610351564,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.seminar2.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "L3.class.access.0",
+      "vertical_tests": 96,
+      "headroom_m": 2.105999941825867,
+      "max_ramp_to_step_delta_m": 5.950927750575374e-07,
+      "missing_support": []
+    },
+    {
+      "id": "ATT.walk",
+      "vertical_tests": 798,
+      "headroom_m": 2.107996816635132,
+      "max_ramp_to_step_delta_m": 1.281738281733169e-06,
+      "missing_support": []
+    },
+    {
+      "id": "attic.store.-1",
+      "vertical_tests": 177,
+      "headroom_m": 2.0939969968795777,
+      "max_ramp_to_step_delta_m": 1.281738281733169e-06,
+      "missing_support": []
+    },
+    {
+      "id": "attic.store.1",
+      "vertical_tests": 177,
+      "headroom_m": 2.0939969968795777,
+      "max_ramp_to_step_delta_m": 1.281738281733169e-06,
+      "missing_support": []
+    }
+  ],
+  "connections": {
+    "perimeter": [
+      {
+        "samples": 79,
+        "wall_surface_gap": 0.018000289797782898
+      },
+      {
+        "samples": 13,
+        "wall_surface_gap": 0.01800629310309887
+      },
+      {
+        "samples": 245,
+        "wall_surface_gap": 0.01800406351685524
+      },
+      {
+        "samples": 13,
+        "wall_surface_gap": 0.01800597831606865
+      },
+      {
+        "samples": 79,
+        "wall_surface_gap": 0.018003147095441818
+      },
+      {
+        "samples": 114,
+        "wall_surface_gap": 0.018001656979322433
+      },
+      {
+        "samples": 79,
+        "wall_surface_gap": 0.018003853037953377
+      },
+      {
+        "samples": 13,
+        "wall_surface_gap": 0.018002942204475403
+      },
+      {
+        "samples": 245,
+        "wall_surface_gap": 0.018009237945079803
+      },
+      {
+        "samples": 13,
+        "wall_surface_gap": 0.018001673743128777
+      },
+      {
+        "samples": 79,
+        "wall_surface_gap": 0.01800691895186901
+      },
+      {
+        "samples": 114,
+        "wall_surface_gap": 0.018004437908530235
+      }
+    ],
+    "vent_clearances": [
+      [
+        "basement.north.west.B1.light.0",
+        0.3633154630661011
+      ],
+      [
+        "basement.north.west.B1.light.1",
+        0.3147944211959839
+      ],
+      [
+        "basement.north.west.B1.light.2",
+        0.2832297086715698
+      ],
+      [
+        "basement.north.core.B1.light.4",
+        0.20801150798797607
+      ],
+      [
+        "basement.north.core.B1.light.5",
+        0.18177402019500732
+      ],
+      [
+        "basement.north.core.B1.light.9",
+        0.10481631755828857
+      ],
+      [
+        "basement.north.core.B1.light.10",
+        0.09079539775848389
+      ],
+      [
+        "basement.north.east.B1.light.12",
+        0.07592380046844482
+      ],
+      [
+        "basement.north.east.B1.light.13",
+        0.06960475444793701
+      ],
+      [
+        "basement.north.east.B1.light.14",
+        0.0717543363571167
+      ],
+      [
+        "basement.south.west.B1.light.0",
+        0.422418475151062
+      ],
+      [
+        "basement.south.west.B1.light.1",
+        0.3893851041793823
+      ],
+      [
+        "basement.south.west.B1.light.2",
+        0.3661097288131714
+      ],
+      [
+        "basement.south.body.B1.light.3",
+        0.352197527885437
+      ],
+      [
+        "basement.south.body.B1.light.4",
+        0.3340109586715698
+      ],
+      [
+        "basement.south.body.B1.light.5",
+        0.29524219036102295
+      ],
+      [
+        "basement.south.body.B1.light.6",
+        0.2658194303512573
+      ],
+      [
+        "basement.south.body.B1.light.7",
+        0.22882258892059326
+      ],
+      [
+        "basement.south.body.B1.light.8",
+        0.19612491130828857
+      ],
+      [
+        "basement.south.body.B1.light.9",
+        0.17338550090789795
+      ],
+      [
+        "basement.south.body.B1.light.10",
+        0.15727031230926514
+      ],
+      [
+        "basement.south.body.B1.light.11",
+        0.1465853452682495
+      ],
+      [
+        "basement.south.east.B1.light.12",
+        0.14610087871551514
+      ],
+      [
+        "basement.south.east.B1.light.13",
+        0.15003764629364014
+      ],
+      [
+        "basement.south.east.B1.light.14",
+        0.15624988079071045
+      ],
+      [
+        "basement.east.B1.light.0",
+        0.15761935710906982
+      ],
+      [
+        "basement.east.B1.light.2",
+        0.08623301982879639
+      ],
+      [
+        "basement.west.B1.light.0",
+        0.412713885307312
+      ],
+      [
+        "basement.west.B1.light.2",
+        0.44137561321258545
+      ]
+    ],
+    "entry": [
+      {
+        "component": "West.landing.stone",
+        "contacts": 6,
+        "embedment_bound_m": 0.0020015276968479156
+      },
+      {
+        "component": "East.landing.stone",
+        "contacts": 8,
+        "embedment_bound_m": 0.0020007342100143433
+      },
+      {
+        "component": "entry.N.step0",
+        "contacts": 8,
+        "embedment_bound_m": 0.0020017512142658234
+      },
+      {
+        "component": "entry.N.step1",
+        "contacts": 8,
+        "embedment_bound_m": 0.0020014196634292603
+      },
+      {
+        "component": "entry.N.step2",
+        "contacts": 12,
+        "embedment_bound_m": 0.0020014941692352295
+      },
+      {
+        "component": "entry.N.step3",
+        "contacts": 12,
+        "embedment_bound_m": 0.0020016729831695557
+      },
+      {
+        "component": "entry.N.step4",
+        "contacts": 14,
+        "embedment_bound_m": 0.002001464366912842
+      },
+      {
+        "component": "entry.N.step5",
+        "contacts": 14,
+        "embedment_bound_m": 0.0020007193088531494
+      },
+      {
+        "component": "entry.N.landing",
+        "contacts": 20,
+        "embedment_bound_m": 0.0020011067390441895
+      },
+      {
+        "component": "entry.E.step0",
+        "contacts": 4,
+        "embedment_bound_m": 0.002000868320465088
+      },
+      {
+        "component": "entry.E.step1",
+        "contacts": 4,
+        "embedment_bound_m": 0.0020009130239486694
+      },
+      {
+        "component": "entry.E.step2",
+        "contacts": 4,
+        "embedment_bound_m": 0.002000764012336731
+      },
+      {
+        "component": "entry.E.step3",
+        "contacts": 4,
+        "embedment_bound_m": 0.0020006299018859863
+      },
+      {
+        "component": "entry.E.step4",
+        "contacts": 6,
+        "embedment_bound_m": 0.002000480890274048
+      },
+      {
+        "component": "entry.E.step5",
+        "contacts": 6,
+        "embedment_bound_m": 0.0020006299018859863
+      },
+      {
+        "component": "entry.E.step6",
+        "contacts": 4,
+        "embedment_bound_m": 0.001999109983444214
+      },
+      {
+        "component": "entry.E.landing",
+        "contacts": 8,
+        "embedment_bound_m": 0.002001464366912842
+      }
+    ],
+    "entry_foot_stations": 142
+  },
+  "clear": {
+    "fixture_pairs": 588,
+    "actual_intersections": [],
+    "flush_mounted_contacts": [
+      [
+        "L1.107.presentation",
+        "L1.wall.107.divider",
+        1.2727809206580787e-06
+      ],
+      [
+        "L3.300.projection",
+        "L3.wall.quiet.divider",
+        4.173071829427499e-06
+      ]
+    ],
+    "door_sweep_stations": 1178,
+    "swing_hits": []
+  },
+  "holes": {
+    "traces": 567,
+    "wall_hits": []
+  },
+  "import": {
+    "counts": {
+      "R172_Out_000014": 725,
+      "R172_In_000014": 847
+    },
+    "clean": true,
+    "local_pbr": true,
+    "geometry_exact": true,
+    "meshes": 1572,
+    "vertices": 2034552
+  },
+  "passed": true
+}

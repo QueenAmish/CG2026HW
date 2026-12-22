@@ -1,0 +1,103 @@
+{
+  "first": "3044086616002e3a9de1017cddfc13538a7af476353292118f11098fea048ef9",
+  "first_library": "d466186625df17b157af7c210e32e44b612ede6062edf040e72395ca7b29bb15",
+  "final": "19de397cd622a15a61fd6cb16ed5ef3ff7cb7fe80b30409cddea4d3420997686",
+  "final_library": "d7d9cbdcc9e5bec69689104aa2db3709318184b3374765458b970b99238193f2",
+  "changed_components": [
+    "eaves.bearings"
+  ],
+  "unchanged_components": 1218,
+  "identical_world_vertex_and_triangle_sha256": "185755659eae0b03726ed70dc9364beb715e2b315d4a0995746ef9a47453ba4f",
+  "controls_unchanged": {
+    "contacts_R172.json": "5734c15cd75b85406b5414feecd45c0fed9b23f5da907142a16ab45f1068e1ae",
+    "contacts_R172_east.json": "947afda560a0c983e8debb858eab759a17b5c82c55045c3e19e7ea3644804045",
+    "contacts_R172_west.json": "6ec3bc7ec139fbf5c32b8061d7bb17456d7587a0e284f2a78023a9cba978c5a1",
+    "建筑与入口外廓.geojson": "fd3f092d74d779d403909ffb3cb7d50440e1efcfcf8de44610915343b1d94b57",
+    "地下层墙芯裁地.geojson": "be7b247f705339312d407f69fee8c0238c02a7f9d340738c18a6d998568ad178",
+    "宣传片机位与对焦.json": "8adeeea289f679c033393b166be2c8570389aa3f4db420cab3704e6dce9d463f",
+    "杆件接点索引.json": "1302f7e2c5c856f1f01a223a42730e5de81dcb7a7b25773780daaba63a1c06a1"
+  },
+  "before": {
+    "lower_support_probes": 1632,
+    "support_to_bed_mm": [
+      -81.25877380371094,
+      374.3743896484375
+    ],
+    "lower_protrusions": 864,
+    "peak_above_sheathing_m": 0.2383747100830078,
+    "ceiling_closure": {
+      "SW": {
+        "covered": 0,
+        "samples": 90
+      },
+      "SE": {
+        "covered": 0,
+        "samples": 90
+      },
+      "NW": {
+        "covered": 0,
+        "samples": 90
+      },
+      "NE": {
+        "covered": 0,
+        "samples": 90
+      }
+    },
+    "sample_protrusions": [
+      [
+        -25.783,
+        -8.822,
+        0.018987655639648438
+      ],
+      [
+        -25.783,
+        -8.8945,
+        0.04641151428222656
+      ],
+      [
+        -25.783,
+        -8.967,
+        0.07383346557617188
+      ],
+      [
+        -25.783,
+        -9.0395,
+        0.10125732421875
+      ],
+      [
+        -25.783,
+        -9.112,
+        0.12868118286132812
+      ]
+    ]
+  },
+  "after": {
+    "lower_support_probes": 1632,
+    "support_to_bed_mm": [
+      -0.003814697265625,
+      0.0
+    ],
+    "lower_protrusions": 0,
+    "peak_above_sheathing_m": -0.1359996795654297,
+    "ceiling_closure": {
+      "SW": {
+        "covered": 90,
+        "samples": 90
+      },
+      "SE": {
+        "covered": 90,
+        "samples": 90
+      },
+      "NW": {
+        "covered": 90,
+        "samples": 90
+      },
+      "NE": {
+        "covered": 90,
+        "samples": 90
+      }
+    },
+    "sample_protrusions": []
+  },
+  "note": "在 V01 坐标变换后按构件 ID 比对顶点数组和三角面索引。接触复验以保存网格相向射线检查下檐托条与屋底、外罩，四端收口以侧向射线复查。"
+}

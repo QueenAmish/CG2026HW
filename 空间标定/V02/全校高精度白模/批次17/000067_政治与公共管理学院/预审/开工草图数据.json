@@ -1,0 +1,758 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000067",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000067",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000067-R001",
+  "status": "sketch_pending_review",
+  "display_option": "507-2026-显示方案",
+  "source_ids": [
+    "507-GIS",
+    "507-ENCLOSURE",
+    "507-S26",
+    "507-N26",
+    "507-1916",
+    "507-1919",
+    "507-ROOF",
+    "507-105",
+    "507-HIST-PLAN",
+    "507-TERRAIN"
+  ],
+  "survey_axes": {
+    "v01_point_sw_xy": [
+      -63.314118193578906,
+      -10.655198758933693
+    ],
+    "u_axis_xy": [
+      0.9851394974725687,
+      -0.17175613677390053
+    ],
+    "v_axis_xy": [
+      0.17175613677390053,
+      0.9851394974725687
+    ],
+    "main_axis_azimuth_degrees": 99.88994,
+    "units": "m"
+  },
+  "frozen_summary": {
+    "length_m": 41.362993841467016,
+    "width_m": 10.604931539149224,
+    "area_m2": 438.6505338946148,
+    "display_site_z_m": 17.502585960048275,
+    "display_flat_roof_z_m": 30.810585960048275
+  },
+  "main_wall": {
+    "u_m": [
+      0.42,
+      40.96
+    ],
+    "v_m": [
+      0.43,
+      10.23
+    ],
+    "state": "photo_estimated",
+    "sources": [
+      "507-GIS",
+      "507-ROOF"
+    ]
+  },
+  "rear_projection": {
+    "u_m": [
+      14.28,
+      26.68
+    ],
+    "v_m": [
+      10.23,
+      11.73
+    ],
+    "parapet_base_z_m": 25.3,
+    "parapet_crown_z_m": 25.65,
+    "state": "photo_estimated",
+    "sources": [
+      "507-ENCLOSURE",
+      "507-N26",
+      "507-N16"
+    ]
+  },
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 17.96,
+      "state": "inferred"
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 21.46,
+      "state": "inferred"
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 24.86,
+      "state": "inferred"
+    }
+  ],
+  "south_entry": {
+    "u_m": 20.69,
+    "inside_v_m": 0.43,
+    "step_toe_v_m": -1.65,
+    "steps": 3,
+    "stair_foot_frozen_z_m": 17.4979,
+    "state": "photo_estimated",
+    "sources": [
+      "507-S26",
+      "507-ENCLOSURE",
+      "507-TERRAIN"
+    ]
+  },
+  "north_entry": {
+    "u_m": 20.54,
+    "inside_v_m": 11.73,
+    "step_toe_v_m": 12.52,
+    "steps": 2,
+    "state": "photo_estimated",
+    "sources": [
+      "507-N26",
+      "507-ENCLOSURE"
+    ]
+  },
+  "facade": {
+    "south": {
+      "description": "西五开间、中央门洞、东五开间。三层骑廊。",
+      "count": 11,
+      "state": "photo_estimated",
+      "bays_boundaries_u_m": [
+        0.42,
+        3.98,
+        7.64,
+        11.35,
+        15.07,
+        18.83,
+        22.54,
+        26.3,
+        30.02,
+        33.73,
+        37.39,
+        40.96
+      ],
+      "sources": [
+        "507-S26",
+        "507-1916"
+      ]
+    },
+    "north_wing": {
+      "wing_windows_u_m": [
+        2.7,
+        5.91,
+        9.48,
+        12.99,
+        28.3,
+        31.68,
+        35.13,
+        38.7
+      ],
+      "central_axes_u_m": [
+        16.73,
+        20.54,
+        24.57
+      ],
+      "state": "photo_estimated",
+      "sources": [
+        "507-N26",
+        "507-N16",
+        "507-ENCLOSURE"
+      ]
+    },
+    "east": {
+      "main_window_v_m": [
+        5.05,
+        8.36
+      ],
+      "narrow_south_axis_v_m": 2.35,
+      "state": "inferred",
+      "sources": [
+        "507-1919",
+        "507-N26"
+      ]
+    },
+    "west": {
+      "main_window_v_m": [
+        5.86,
+        8.5
+      ],
+      "narrow_gallery_axis_v_m": 1.59,
+      "state": "inferred",
+      "sources": [
+        "507-ENCLOSURE",
+        "507-N26"
+      ]
+    }
+  },
+  "roof": {
+    "eaves_u_m": [
+      -0.1,
+      41.48
+    ],
+    "eaves_v_m": [
+      -0.15,
+      10.65
+    ],
+    "ridge_u_m": [
+      2.8,
+      38.6
+    ],
+    "ridge_v_m": 5.25,
+    "eaves_z_m": 28.42,
+    "ridge_z_m": 30.65,
+    "segments": [
+      "south main slope",
+      "north main slope",
+      "east hip",
+      "west hip",
+      "low north-entry crown"
+    ],
+    "slope_plane_state": "photo_estimated",
+    "height_state": "inferred",
+    "sources": [
+      "507-ROOF",
+      "507-S26",
+      "507-1916"
+    ]
+  },
+  "site_samples": [
+    {
+      "id": "SW",
+      "u": 0,
+      "v": 0,
+      "z": 17.502586
+    },
+    {
+      "id": "SE",
+      "u": 41.362994,
+      "v": 0,
+      "z": 17.502586
+    },
+    {
+      "id": "NE",
+      "u": 41.362994,
+      "v": 10.604932,
+      "z": 17.502586
+    },
+    {
+      "id": "NW",
+      "u": 0,
+      "v": 10.604932,
+      "z": 17.502586
+    },
+    {
+      "id": "south_road",
+      "u": 20.681497,
+      "v": -8.2,
+      "z": 17.333928
+    },
+    {
+      "id": "south_step_foot",
+      "u": 20.681497,
+      "v": -1.65,
+      "z": 17.497901
+    },
+    {
+      "id": "north_rear_corner",
+      "u": 20.681497,
+      "v": 12.105,
+      "z": 17.500212
+    },
+    {
+      "id": "north_path",
+      "u": 20.681497,
+      "v": 14.605,
+      "z": 17.463652
+    }
+  ],
+  "circulation": {
+    "gallery_back_wall_v_m": 3.08,
+    "stair_core_u_m": [
+      16.9,
+      23.7
+    ],
+    "flight_u_m": [
+      [
+        18.5,
+        20.03
+      ],
+      [
+        20.33,
+        21.86
+      ]
+    ],
+    "lower_tread_v_m": 4.39,
+    "upper_tread_v_m": 7.05,
+    "midlanding_back_v_m": 8.65,
+    "clear_side_passage_u_m": [
+      22.45,
+      23.65
+    ],
+    "backdoor_cross_v_m": 9.35,
+    "levels_travel_source_ids": [
+      "507-HIST-PLAN",
+      "507-S26",
+      "507-N26"
+    ],
+    "stair_type_state": "inferred",
+    "steps_between_floors": 20,
+    "minimum_target_flight_clear_width_m": 1.4,
+    "min_gallery_clear_width_m": 2.15
+  },
+  "rooms": {
+    "L1": [
+      {
+        "id": "L1-WC",
+        "name": "西盥洗",
+        "use": "sanitary",
+        "u_m": [
+          0.65,
+          4.23
+        ],
+        "door_u_m": 2.46,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "washbasin",
+          "toilet booth",
+          "vent cover"
+        ]
+      },
+      {
+        "id": "L1-W-GROUP",
+        "name": "小组讨论",
+        "use": "seminar",
+        "u_m": [
+          4.23,
+          8.32
+        ],
+        "door_u_m": 6.62,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "table",
+          "chair",
+          "writing_surface"
+        ]
+      },
+      {
+        "id": "L1-W-READ",
+        "name": "等候阅览",
+        "use": "waiting_reading",
+        "u_m": [
+          8.32,
+          12.45
+        ],
+        "door_u_m": 10.77,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "bench",
+          "low bookshelf",
+          "side_table"
+        ]
+      },
+      {
+        "id": "L1-W-ADMIN",
+        "name": "接待行政",
+        "use": "office",
+        "u_m": [
+          12.45,
+          16.9
+        ],
+        "door_u_m": 15.13,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "reception_desk",
+          "office_chair",
+          "casework"
+        ]
+      },
+      {
+        "id": "L1-105",
+        "name": "105 研讨室",
+        "use": "assembly",
+        "u_m": [
+          23.7,
+          31.9
+        ],
+        "door_u_m": 27.55,
+        "evidence_state": "documented",
+        "fixture_types": [
+          "conference_table",
+          "movable_seats",
+          "display",
+          "camera",
+          "microphone",
+          "media_cabinet"
+        ]
+      },
+      {
+        "id": "L1-E-WORK",
+        "name": "工作间",
+        "use": "office",
+        "u_m": [
+          31.9,
+          35.75
+        ],
+        "door_u_m": 33.8,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "desk",
+          "visitor_chairs",
+          "bookcase"
+        ]
+      },
+      {
+        "id": "L1-E-SUPPORT",
+        "name": "活动支持",
+        "use": "service",
+        "u_m": [
+          35.75,
+          40.74
+        ],
+        "door_u_m": 38.55,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "counter",
+          "equipment cabinet",
+          "utility sink"
+        ]
+      }
+    ],
+    "L2": [
+      {
+        "id": "L2-WC",
+        "name": "西盥洗",
+        "use": "sanitary",
+        "u_m": [
+          0.65,
+          4.23
+        ],
+        "door_u_m": 2.46,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "washbasin",
+          "toilet booths",
+          "vent cover"
+        ]
+      },
+      {
+        "id": "L2-W-VISIT1",
+        "name": "驻访办公室",
+        "use": "office",
+        "u_m": [
+          4.23,
+          8.25
+        ],
+        "door_u_m": 6.6,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "desk",
+          "chair",
+          "bookshelf"
+        ]
+      },
+      {
+        "id": "L2-W-GROUP",
+        "name": "学术小组室",
+        "use": "seminar",
+        "u_m": [
+          8.25,
+          12.45
+        ],
+        "door_u_m": 10.59,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "group_table",
+          "chair",
+          "whiteboard"
+        ]
+      },
+      {
+        "id": "L2-W-VISIT2",
+        "name": "驻访办公室",
+        "use": "office",
+        "u_m": [
+          12.45,
+          16.9
+        ],
+        "door_u_m": 15.13,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "desk",
+          "chair",
+          "storage"
+        ]
+      },
+      {
+        "id": "L2-E-ADMIN",
+        "name": "研究助理",
+        "use": "office",
+        "u_m": [
+          23.7,
+          27.9
+        ],
+        "door_u_m": 25.79,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "shared_desks",
+          "office_chairs",
+          "drawers"
+        ]
+      },
+      {
+        "id": "L2-E-GROUP",
+        "name": "研究组讨论",
+        "use": "seminar",
+        "u_m": [
+          27.9,
+          32.15
+        ],
+        "door_u_m": 29.94,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "meeting_desk",
+          "chairs",
+          "screen"
+        ]
+      },
+      {
+        "id": "L2-E-ARCHIVE",
+        "name": "资料整理",
+        "use": "archive",
+        "u_m": [
+          32.15,
+          36.35
+        ],
+        "door_u_m": 34.12,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "flat_file",
+          "workbench",
+          "bookcase"
+        ]
+      },
+      {
+        "id": "L2-E-VISIT",
+        "name": "驻访工作间",
+        "use": "office",
+        "u_m": [
+          36.35,
+          40.74
+        ],
+        "door_u_m": 38.56,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "desk",
+          "chair",
+          "bookcase"
+        ]
+      }
+    ],
+    "L3": [
+      {
+        "id": "L3-WC",
+        "name": "西盥洗",
+        "use": "sanitary",
+        "u_m": [
+          0.65,
+          4.2
+        ],
+        "door_u_m": 2.46,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "washbasin",
+          "toilet booths",
+          "cleaning cabinet"
+        ]
+      },
+      {
+        "id": "L3-W-FORUM",
+        "name": "研究讨论",
+        "use": "seminar",
+        "u_m": [
+          4.2,
+          10.3
+        ],
+        "door_u_m": 6.67,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "discussion_table",
+          "chairs",
+          "display"
+        ]
+      },
+      {
+        "id": "L3-W-READ",
+        "name": "寂静阅览",
+        "use": "reading",
+        "u_m": [
+          10.3,
+          16.9
+        ],
+        "door_u_m": 14.58,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "reading desks",
+          "chairs",
+          "scanner",
+          "bookcase"
+        ]
+      },
+      {
+        "id": "L3-E-RESEARCH",
+        "name": "专题研究",
+        "use": "office",
+        "u_m": [
+          23.7,
+          29.2
+        ],
+        "door_u_m": 25.79,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "work desks",
+          "office chairs",
+          "bookcase"
+        ]
+      },
+      {
+        "id": "L3-E-COLLAB",
+        "name": "合用研究室",
+        "use": "office",
+        "u_m": [
+          29.2,
+          35.05
+        ],
+        "door_u_m": 31.59,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "shared working tables",
+          "chairs",
+          "board"
+        ]
+      },
+      {
+        "id": "L3-E-BOOKS",
+        "name": "图书资料间",
+        "use": "archive",
+        "u_m": [
+          35.05,
+          40.74
+        ],
+        "door_u_m": 38.56,
+        "evidence_state": "inferred",
+        "fixture_types": [
+          "paired book stacks",
+          "sorting_table",
+          "reading lamps"
+        ]
+      }
+    ]
+  },
+  "room_y_limits_m": [
+    3.08,
+    10.23
+  ],
+  "room_outline_state": "inferred",
+  "north_revision": {
+    "revision": "507-2026-白模R02",
+    "state": "photo_estimated",
+    "eave_and_pier_basis_ids": [
+      "507-N26",
+      "507-N16",
+      "507-N26-DETAIL-REVIEW"
+    ],
+    "bay_face_offset_from_north_m": -0.038,
+    "north_leaf_setback_m": 0.521,
+    "entrance_outer_step_reach_m": 0.79,
+    "continuous_piers_u_m": [
+      {
+        "wing": "W",
+        "span_m": [
+          0.42,
+          1.65
+        ],
+        "depth_outside_bay_plane_m": 0.129
+      },
+      {
+        "wing": "W",
+        "span_m": [
+          3.808,
+          4.72
+        ],
+        "depth_outside_bay_plane_m": 0.112
+      },
+      {
+        "wing": "W",
+        "span_m": [
+          7.113,
+          8.228
+        ],
+        "depth_outside_bay_plane_m": 0.12
+      },
+      {
+        "wing": "W",
+        "span_m": [
+          10.663,
+          11.747
+        ],
+        "depth_outside_bay_plane_m": 0.115
+      },
+      {
+        "wing": "W",
+        "span_m": [
+          14.092,
+          15.161
+        ],
+        "depth_outside_bay_plane_m": 0.11
+      },
+      {
+        "wing": "E",
+        "span_m": [
+          26.326,
+          27.219
+        ],
+        "depth_outside_bay_plane_m": 0.11
+      },
+      {
+        "wing": "E",
+        "span_m": [
+          29.548,
+          30.499
+        ],
+        "depth_outside_bay_plane_m": 0.116
+      },
+      {
+        "wing": "E",
+        "span_m": [
+          32.87,
+          33.919
+        ],
+        "depth_outside_bay_plane_m": 0.122
+      },
+      {
+        "wing": "E",
+        "span_m": [
+          36.341,
+          37.459
+        ],
+        "depth_outside_bay_plane_m": 0.115
+      },
+      {
+        "wing": "E",
+        "span_m": [
+          39.752,
+          40.96
+        ],
+        "depth_outside_bay_plane_m": 0.134
+      }
+    ],
+    "notes": [
+      "各翼砖墩贯通石基至檐下，局部槛不跨越砖墩。",
+      "砖拱券贴合外墙平面，仅保留石端块、嵌入刻石和后掩细木门。",
+      "北门两道外踏步和门槛共三道显示高差。",
+      "北门短平顶与券后填接连续。二层中拱窗保留嵌入式方石、深窗顶和独立上下横档。"
+    ],
+    "central_upper_frame_setback_from_arch_m": 0.247,
+    "north_entrance_hood_height_m": 2.313
+  }
+}

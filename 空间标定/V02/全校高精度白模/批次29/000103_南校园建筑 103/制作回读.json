@@ -1,0 +1,412 @@
+{
+  "passed": true,
+  "scope": "pre-integration author readback",
+  "shared": {
+    "passed": true,
+    "part_id": "SYSU-SC-DRAFT-PART-000103",
+    "blender_version": "5.2.3 LTS",
+    "components": 87,
+    "geometry_roles": {
+      "site": 1,
+      "stair": 2,
+      "wall": 9,
+      "window": 12,
+      "glazing": 6,
+      "pier": 2,
+      "trim": 5,
+      "door": 5,
+      "roof": 4,
+      "drain": 1,
+      "floor": 9,
+      "equipment": 22,
+      "structure": 4,
+      "furniture": 5
+    },
+    "levels": 1,
+    "rooms": 4,
+    "physical_room_fixtures": 27,
+    "control_point_count": 5,
+    "maximum_world_roundtrip_m": 6.823937919616058e-05,
+    "site_contact_checks": 19,
+    "path_stations": 239,
+    "path_segments": 235,
+    "path_clearance_rays": 1410,
+    "max_support_difference_m": 9.5367431640625e-06,
+    "required_views_verified": 9
+  },
+  "apertures": {
+    "side_window_openings": {
+      "north": 63,
+      "south": 60
+    },
+    "wall_below_window_max_xy_error_m": 3.2129616730713906e-05,
+    "door_rays": 36
+  },
+  "pool": {
+    "length_m": 203.99999480153994,
+    "deep_to_shallow_station_m": 105.19998999506404,
+    "water_and_depth_checks": [
+      {
+        "station_m": 7.5,
+        "depth_m": 3.3000011444091797,
+        "inside_width_m": 5.999989934567612
+      },
+      {
+        "station_m": 29,
+        "depth_m": 3.3000030517578125,
+        "inside_width_m": 5.999989934567612
+      },
+      {
+        "station_m": 65,
+        "depth_m": 3.3000011444091797,
+        "inside_width_m": 5.999989934567612
+      },
+      {
+        "station_m": 103.9,
+        "depth_m": 3.3000011444091797,
+        "inside_width_m": 5.999989934567612
+      },
+      {
+        "station_m": 105.4,
+        "depth_m": 0.8000030517578125,
+        "inside_width_m": 5.999989934567612
+      },
+      {
+        "station_m": 147,
+        "depth_m": 0.8000011444091797,
+        "inside_width_m": 5.999989934567612
+      },
+      {
+        "station_m": 181.7,
+        "depth_m": 0.8000030517578125,
+        "inside_width_m": 5.999989934567612
+      },
+      {
+        "station_m": 207.4,
+        "depth_m": 0.7999992370605469,
+        "inside_width_m": 5.999987414714409
+      }
+    ],
+    "walkway_width_min_m": 1.6199730365769827,
+    "rail_above_water_m_range": [
+      0.2969970703125,
+      0.29700279235839844
+    ],
+    "wheel_to_track_samples": 12,
+    "wheel_track_worst_difference_m": 5.7220458984375e-06,
+    "wheel_track_worst_station_offset": [
+      179.67999999999998,
+      3.189
+    ],
+    "track_plate_contact_checks": 8,
+    "track_plate_max_difference_m": 1.9073486328125e-06
+  },
+  "terrain": {
+    "boundary_pair_count": 200,
+    "max_world_seam_m": 0.00017547607421875,
+    "worst_station_offset": [
+      82,
+      -7.418
+    ],
+    "supported_wall_toe_samples": 161,
+    "minimum_wall_embedment_below_grade_m": 0.32932567596435547,
+    "interior_terrain_intrusions": 0
+  },
+  "roof": {
+    "roof_elevation_at_stations": [
+      [
+        8.2,
+        -5.57,
+        20.597335815429688
+      ],
+      [
+        8.2,
+        -3.06,
+        21.283493041992188
+      ],
+      [
+        8.2,
+        0,
+        22.119998931884766
+      ],
+      [
+        8.2,
+        3.06,
+        21.283489227294922
+      ],
+      [
+        8.2,
+        5.57,
+        20.597339630126953
+      ],
+      [
+        31.2,
+        -5.57,
+        20.597335815429688
+      ],
+      [
+        31.2,
+        -3.06,
+        21.28349494934082
+      ],
+      [
+        31.2,
+        0,
+        22.1199951171875
+      ],
+      [
+        31.2,
+        3.06,
+        21.283493041992188
+      ],
+      [
+        31.2,
+        5.57,
+        20.597332000732422
+      ],
+      [
+        87.0,
+        -5.57,
+        20.597335815429688
+      ],
+      [
+        87.0,
+        -3.06,
+        21.283496856689453
+      ],
+      [
+        87.0,
+        0,
+        22.1200008392334
+      ],
+      [
+        87.0,
+        3.06,
+        21.283489227294922
+      ],
+      [
+        87.0,
+        5.57,
+        20.597339630126953
+      ],
+      [
+        135.65,
+        -5.57,
+        20.597339630126953
+      ],
+      [
+        135.65,
+        -3.06,
+        21.283493041992188
+      ],
+      [
+        135.65,
+        0,
+        22.119998931884766
+      ],
+      [
+        135.65,
+        3.06,
+        21.283493041992188
+      ],
+      [
+        135.65,
+        5.57,
+        20.597332000732422
+      ],
+      [
+        170.0,
+        -5.57,
+        20.597339630126953
+      ],
+      [
+        170.0,
+        -3.06,
+        21.283493041992188
+      ],
+      [
+        170.0,
+        0,
+        22.119997024536133
+      ],
+      [
+        170.0,
+        3.06,
+        21.28349494934082
+      ],
+      [
+        170.0,
+        5.57,
+        20.597335815429688
+      ],
+      [
+        210.2,
+        -5.57,
+        20.59733772277832
+      ],
+      [
+        210.2,
+        -3.06,
+        21.283496856689453
+      ],
+      [
+        210.2,
+        0,
+        22.1199951171875
+      ],
+      [
+        210.2,
+        3.06,
+        21.283489227294922
+      ],
+      [
+        210.2,
+        5.57,
+        20.597328186035156
+      ]
+    ],
+    "roof_wall_bearing_count": 14,
+    "roof_wall_max_bearing_gap_m": 5.7220458984375e-06
+  },
+  "closed_components": {
+    "roof.hall.sheet": {
+      "edges": 15666,
+      "nonmanifold_edges": 0
+    },
+    "roof.hall.gutters": {
+      "edges": 72,
+      "nonmanifold_edges": 0
+    },
+    "roof.hall.drainage": {
+      "edges": 3960,
+      "nonmanifold_edges": 0
+    },
+    "hall.trusses": {
+      "edges": 1596,
+      "nonmanifold_edges": 0
+    },
+    "hall.ties": {
+      "edges": 6992,
+      "nonmanifold_edges": 0
+    },
+    "pool.carriage-guard": {
+      "edges": 2124,
+      "nonmanifold_edges": 0
+    },
+    "pool.basin-floor": {
+      "edges": 18,
+      "nonmanifold_edges": 0
+    },
+    "pool.rail-south-head": {
+      "edges": 42,
+      "nonmanifold_edges": 0
+    },
+    "pool.rail-north-head": {
+      "edges": 42,
+      "nonmanifold_edges": 0
+    },
+    "room.service-pump": {
+      "edges": 1184,
+      "nonmanifold_edges": 0
+    }
+  },
+  "joints": {
+    "threshold_checks": 12,
+    "threshold_recess_max_difference_m": 8.392333984419409e-07,
+    "truss_purlin_contacts": 30,
+    "min_seating_depth_m": 0.01099395751953125,
+    "bend_sections": 15,
+    "min_bend_diameter_m": 0.06599044799804688,
+    "min_bend_diameter_station_offset": [
+      179.0144296425824,
+      2.743646475863328
+    ]
+  },
+  "scene_library": {
+    "collections": {
+      "R172_Out_000103": 43,
+      "R172_In_000103": 44
+    },
+    "mesh_geometry_equal": 87,
+    "procedural_materials_only": true
+  },
+  "append_to_v01": {
+    "passed": true,
+    "append_test_in_blender": "5.2.3 LTS",
+    "part_count": 2,
+    "parts": [
+      {
+        "part_id": "SYSU-SC-DRAFT-PART-000103",
+        "mesh_count": 87,
+        "control_points": 5,
+        "max_error_m": 6.823937919616058e-05,
+        "source_blend": "000103_南校园建筑 103/model.blend"
+      },
+      {
+        "part_id": "SYSU-SC-DRAFT-PART-000286",
+        "mesh_count": 1210,
+        "control_points": 76,
+        "max_error_m": 0.0,
+        "source_blend": "000286_北门东侧围合院楼/model.blend"
+      }
+    ],
+    "scope": "collection_link_and_coordinate_repeatability"
+  },
+  "sha256": {
+    "model.blend": "ccba2aecc430d6996db31030d2bea9b408c38850ee802c9f6bf77f532da521f3",
+    "scene.blend": "4532196f9ebabe112df7f1fd2a014c2b2da0180502cfd203523e7b4db3c6cfa4",
+    "model.json": "b7719edaa1e8cf05baeeaa2f6d6017ba6f22669e7347d935ea5dfc1db6485212",
+    "evidence.json": "69ff5bd392b7f4b75d382646122dbbc1750c438a2d85709f841b20c0e2723b39",
+    "campus_input.json": "61645fed96adf02a3ea7beccc73000583e18b8a2b08f478d44bc97406ed24ccf",
+    "terrain_input.json.gz": "6bc2e6f964759b2cb96af808c943a09d6332d5f7139f638c62fa4f2930d2624d"
+  },
+  "frozen_inputs_sha256": {
+    "空间标定/V02/M2-全校园体量/校内空间数据.json": "c139e9b79a892e76b98ff579430db40c4d589ebb754d5189f21005cc3f067947",
+    "空间标定/V02/M2-全校园体量/体量来源与接地.json": "da54bf8e7df377b7c590b3cdeac011bdd49590bc28e64b82897e6832ab2c5415",
+    "空间标定/V02/M2-全校园体量/校园场景数据.json.gz": "f7b387b6360950aa311e2fb961c7c57610c5cbb7a3a2fb26024a7b09198f57f7",
+    "空间标定/V02/M2-全校园体量/输入输出哈希清单.json": "4ae1e580620336cd77340c59faf5829f66e32c58b8d4ed18f912ad3a411fb713",
+    "空间标定/V02/M2-B3-B1/terrain_surface.py": "e8b4536290568c45d28ec28420fe7622c5e9201adcf52365c16d3cf0eaad66b0",
+    "空间标定/V02/M2-B1/building_registry_b1_1_draft.sqlite": "6f995f546840affc4418d0faef3d54d9fb704fcd388469d01e07a129e083e49b",
+    "空间标定/V01/中大南校园_坐标标定_V01.blend": "0fbb86652e36823180f700113a203f6d7e5b02b12854a827bd030c40cc95562d",
+    "空间标定/V01/坐标基准与校验_V01.json": "62d604f0548581ae75761d6bdefd5359b93f730d7512a96b6fb71dd08a54e6a2",
+    "空间标定/V01/坐标标定预览_V01.png": "12215588d3f677a206d5b7e6d226e42f20bb57f774ebec1e591d4e97041ac233",
+    "空间标定/V02/M2审查/osm_gba_matches_v01.json": "9c77822053899f3626dbf9c296481c9081318f50645e2cea5320f3c1212df354",
+    "资料/南校园_OSM快照_2026-11-30.json.gz": "e7b7cb874daa715261d132af3e2f6da3801f61e20bfc803f4b4276d81183faa9"
+  },
+  "visual_sha256": {
+    "before_exterior.png": "36af7f1dd97c3d846627f30439f70b65b54659ca8b68f518d7b9aea9bb819944",
+    "before_threshold.png": "9c055c5d0ba9d4b41d20ab1adcc5eb22cc02d678c7bb1123fe21a48ea78d594d",
+    "carriage.png": "2f19ef80292a13724675152c826f4cbec844206d3d597402e7c362ad4b6617d4",
+    "carriage_guard.png": "1d1aad439b0a4ff2c9bf02e9556402d75f75f64369256faffd5e76e2340dfe60",
+    "carriage_guard_back.png": "46949b91235fe6c80aea65182e7e7e904866c0de19780ccbce5386e20274da9c",
+    "control_room.png": "22a5c4be35c7a4ebcdea3e63a2ea27c0b519b7c95556f057f7559a88c7d9ca57",
+    "corner_NW.png": "9837add3423749f3c63f8bdc76ea986017c37727e633b22342c41d2df61a1068",
+    "corner_SE.png": "64b8ce0556bebdbb17f8ce1857bc290e40ac23d820797f4c333ab834bdab1401",
+    "drain_joint.png": "1528bf5839e62227f2b1617279a5cc1f5a1c1fa5b8708b8a43a45a5737fad174",
+    "east.png": "0bd26fa86fb63940882df2ca85c11ef321a0a8fc525fcd7ea543a87556e44e8b",
+    "entry_east.png": "03e1bed9aa8a8d7c171b1c2de42875d010f7195705d42a058d4baf6497382307",
+    "exterior.png": "02e437e3ba4644eedc812d71509e782edbd17080c48023cd6c3aaef1dc6b2b02",
+    "floor_L1.png": "e70d88d15cbf0b6352118a208eae470ab3eff905e36d614ea9f1cc9f9d5c77b4",
+    "floor_L1_east.png": "ec72641e65dd27cf4580945444bf7a106093fec40c4d67c0ebe5c2a46a4728bf",
+    "floor_L1_west.png": "6154f96518e88f00f83c62442a6e14e6974825251ae2d334eaa09a2dcd4027d0",
+    "interior.png": "2fa0f62c9fbd3a90b7af806bee8a1ebdee1591ca7aea55bf5fdfd934d6e3c17d",
+    "maintenance_room.png": "034e32c352c9fdbf286e3d68c5ae768fd4c40b57e6f5aaeb7eab882f0ec0c834",
+    "north.png": "b66fccd9b73a61daebea44d041f4af3fcf63281b42f29f1eb216a03b3e5cd346",
+    "north_detail.png": "42376e2d3f6a0c800485a0e76f876a1340bd38e714fccd22912fd97096606e92",
+    "pool_end.png": "52d0e8fb1888d7a73051fed52cf6440c9100e58f28c73d74e963ec672bd60a4f",
+    "roof.png": "7069981f51e29532a4bb044b311ce6e75730787e2c05ed9cf1a4b374c74062b9",
+    "roof_top.png": "c8ab4947c6fc12c48e79badaaf17e5a6b293484bb0f696f0fa59661b79acdcf3",
+    "scene_entry.png": "4c49715813e877cb6489fedcee5223860c77e4caac5c39f112638d13db23b282",
+    "scene_low_air.png": "02317abe8ba69e0ce8a2f6ac6590420b6b76535fa26a91db05543c856fd03b6a",
+    "scene_tank.png": "5a3d94c81300b8cadbf3f3a57e42f085a5716f8dddc4685fac91243208e0a0bc",
+    "section.png": "c6069c01ca7585d75e43c61d730347138c683221c64e9b276a2c9ab5e92910b8",
+    "section_deep.png": "31b3cfb96edbb406ef810c7b41c6887622abe62323c852732350e73c915c0b51",
+    "section_entry.png": "56e42d22e39601939e6855fda41792a3c809db31b26ed40352512e2435f25c06",
+    "section_transition.png": "26837c0adc7c17d372a5da8fe568d6c67bc38ecc0a11b340b00ea68b6756d8d5",
+    "south.png": "5be0e8bfe827b8b2af9397b8a1d8ce51527efeb98efe624530d08ea3196001aa",
+    "south_detail.png": "6cd0df0b2e57401b9e4014220151abec4ad221cc78653d453a7d68a0664b43e1",
+    "track_joint.png": "cb2c660f07be795bdebbaf07832b8a58632504c6b57193a7ba07075a85595155",
+    "wall_site.png": "46adc4d0d70d1fc151ea7380719768761f86ea16b5ad0af1bf9a8d2dbc575fc9",
+    "west.png": "444c136bc7f3088ed41ca63f7523b5e24392399e8e1f0d86a6cdaa60df3bbedc"
+  }
+}

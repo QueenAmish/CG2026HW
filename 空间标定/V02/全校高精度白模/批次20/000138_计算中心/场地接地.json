@@ -1,0 +1,61 @@
+{
+  "frozen_source": "terrain_input.json.gz",
+  "method": "Frozen triangular mesh sampling. At the approach a taper up to 0.027 m creates an independently displayed paved band; an exterior stair bridges to the inferred Z 15.86 m floor.",
+  "display_patch_changes": {
+    "estimated_fill_m3": 0.46172859841171515,
+    "estimated_cut_m3": 0.0,
+    "largest_sample_absolute_m": 0.026999999999999247
+  },
+  "outer_boundary": "no Z displacement at the full-region and taper edges",
+  "section_at_v_m": 7.8,
+  "section_stations": [
+    {
+      "u": 49.64,
+      "frozen_z_m": 15.524293268389137,
+      "candidate_z_m": 15.524708653004522
+    },
+    {
+      "u": 51.08,
+      "frozen_z_m": 15.46654184980403,
+      "candidate_z_m": 15.493541849804028
+    },
+    {
+      "u": 51.64,
+      "frozen_z_m": 15.347895008665303,
+      "candidate_z_m": 15.374895008665302
+    },
+    {
+      "u": 52.12,
+      "frozen_z_m": 15.207023457908814,
+      "candidate_z_m": 15.234023457908814
+    },
+    {
+      "u": 52.9,
+      "frozen_z_m": 15.036747997895626,
+      "candidate_z_m": 15.063747997895625
+    },
+    {
+      "u": 53.18,
+      "frozen_z_m": 15.018265159715071,
+      "candidate_z_m": 15.04526515971507
+    },
+    {
+      "u": 54.25,
+      "frozen_z_m": 14.982965728245972,
+      "candidate_z_m": 15.009965728245971
+    },
+    {
+      "u": 55.34,
+      "frozen_z_m": 14.96139395643948,
+      "candidate_z_m": 14.971703047348571
+    }
+  ],
+  "entry_steps": {
+    "steps": 6,
+    "riser_m": 0.13270866701739573,
+    "walk_surface_tread_m": 0.3033333333333334,
+    "foot_z": 15.063747997895625,
+    "threshold_z": 15.86,
+    "status": "inferred"
+  }
+}

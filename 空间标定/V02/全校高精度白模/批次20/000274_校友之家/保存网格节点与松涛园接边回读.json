@@ -1,0 +1,763 @@
+{
+  "passed": true,
+  "part_id": "SYSU-SC-DRAFT-PART-000274",
+  "display_revision": "SYSU-371-SITE-01",
+  "building_sha256": "cbbd3cac158e15c3c6cc69b5a12013755bad42922212291295c5ab6b0b18e6d0",
+  "frozen_input_sha256": "b75aa286db3f1ced772a2ff931c0f8b30dfd706c4d28daa7b5b4be6fdb4c2524",
+  "open_wall_apertures": [
+    {
+      "id": "W-S",
+      "wall": "WEST",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 0.89
+    },
+    {
+      "id": "W-MS",
+      "wall": "WEST",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 0.91
+    },
+    {
+      "id": "W-M",
+      "wall": "WEST",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.03
+    },
+    {
+      "id": "W-MAIN",
+      "wall": "WEST",
+      "opening_type": "door",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.12
+    },
+    {
+      "id": "W-N",
+      "wall": "WEST",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1
+    },
+    {
+      "id": "N-W",
+      "wall": "NORTH",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.04
+    },
+    {
+      "id": "N-MW",
+      "wall": "NORTH",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 0.59
+    },
+    {
+      "id": "N-M",
+      "wall": "NORTH",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.02
+    },
+    {
+      "id": "N-ME",
+      "wall": "NORTH",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1
+    },
+    {
+      "id": "N-E",
+      "wall": "NORTH",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1
+    },
+    {
+      "id": "N-DOOR",
+      "wall": "NORTH",
+      "opening_type": "door",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 0.91
+    },
+    {
+      "id": "E-S",
+      "wall": "EAST",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1
+    },
+    {
+      "id": "E-N",
+      "wall": "EAST",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.04
+    },
+    {
+      "id": "S-W",
+      "wall": "SOUTH-W",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.03
+    },
+    {
+      "id": "S-MW",
+      "wall": "SOUTH-W",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.02
+    },
+    {
+      "id": "S-PW",
+      "wall": "SOUTH-RECESSED",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.02
+    },
+    {
+      "id": "S-PDOOR",
+      "wall": "SOUTH-RECESSED",
+      "opening_type": "door",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.03
+    },
+    {
+      "id": "S-PE",
+      "wall": "SOUTH-RECESSED",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 0.94
+    },
+    {
+      "id": "S-PE2",
+      "wall": "SOUTH-RECESSED",
+      "opening_type": "window",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.6
+    },
+    {
+      "id": "GALLERY-IN",
+      "wall": "INT-GALLERY",
+      "opening_type": "door",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.05
+    },
+    {
+      "id": "HALL-IN",
+      "wall": "INT-HALL",
+      "opening_type": "door",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 1.23
+    },
+    {
+      "id": "LOUNGE-IN",
+      "wall": "INT-LOUNGE-PANTRY",
+      "opening_type": "door",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 0.92
+    },
+    {
+      "id": "PANTRY-IN",
+      "wall": "INT-LOUNGE-PANTRY",
+      "opening_type": "door",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 0.88
+    },
+    {
+      "id": "WC-IN",
+      "wall": "INT-WC-W",
+      "opening_type": "door",
+      "void_rays": 3,
+      "wall_solid_probe": 1,
+      "nominal_width_m": 0.88
+    }
+  ],
+  "west_main_entry_void_probes": 3,
+  "east_footing_vents": {
+    "gaps": 3,
+    "open_and_masonry_probes": 6
+  },
+  "porch_pier_actual_bearings": [
+    {
+      "pier": "south-pier-1",
+      "grade_m": 9.359638214111328,
+      "foot_z_m": 9.34000015258789,
+      "embedment_m": 0.0196380615234375,
+      "pier_top_m": 12.864999771118164,
+      "actual_beam_soffit_m": 12.87600040435791,
+      "beam_bearing_clearance_m": 0.011000633239746094
+    },
+    {
+      "pier": "south-pier-2",
+      "grade_m": 9.359640121459961,
+      "foot_z_m": 9.34000015258789,
+      "embedment_m": 0.019639968872070312,
+      "pier_top_m": 12.864999771118164,
+      "actual_beam_soffit_m": 12.87600040435791,
+      "beam_bearing_clearance_m": 0.011000633239746094
+    },
+    {
+      "pier": "south-pier-3",
+      "grade_m": 9.359638214111328,
+      "foot_z_m": 9.34000015258789,
+      "embedment_m": 0.0196380615234375,
+      "pier_top_m": 12.864999771118164,
+      "actual_beam_soffit_m": 12.87600040435791,
+      "beam_bearing_clearance_m": 0.011000633239746094
+    }
+  ],
+  "fixture_seating": [
+    {
+      "room": "gal",
+      "id": "gallery-display-1-support",
+      "room_floor_z_m": 9.579999923706055,
+      "fixture_mesh_lowest_z_m": 9.579999923706055,
+      "vertical_clearance_m": 0.0
+    },
+    {
+      "room": "foyer",
+      "id": "reception-main-desk",
+      "room_floor_z_m": 9.579999923706055,
+      "fixture_mesh_lowest_z_m": 9.579999923706055,
+      "vertical_clearance_m": 0.0
+    },
+    {
+      "room": "hall",
+      "id": "salon-chair-01-01-frame",
+      "room_floor_z_m": 9.579999923706055,
+      "fixture_mesh_lowest_z_m": 9.579357147216797,
+      "vertical_clearance_m": -0.0006427764892578125
+    },
+    {
+      "room": "lounge",
+      "id": "lounge-sofa-west-frame",
+      "room_floor_z_m": 9.579999923706055,
+      "fixture_mesh_lowest_z_m": 9.579999923706055,
+      "vertical_clearance_m": 0.0
+    },
+    {
+      "room": "pantry",
+      "id": "pantry-cabinet",
+      "room_floor_z_m": 9.579999923706055,
+      "fixture_mesh_lowest_z_m": 9.642000198364258,
+      "vertical_clearance_m": 0.062000274658203125
+    },
+    {
+      "room": "wc",
+      "id": "wc-pedestal-and-cistern",
+      "room_floor_z_m": 9.579999923706055,
+      "fixture_mesh_lowest_z_m": 9.579999923706055,
+      "vertical_clearance_m": 0.0
+    },
+    {
+      "room": "porch",
+      "id": "porch-bench",
+      "room_floor_z_m": 9.510000228881836,
+      "fixture_mesh_lowest_z_m": 9.510000228881836,
+      "vertical_clearance_m": 0.0
+    }
+  ],
+  "saved_roof_height_m": {
+    "roof-south-deck": 15.345000267028809,
+    "roof-main-ridge-cap": 15.557764053344727,
+    "roof-stack-1-cap": 16.56863021850586,
+    "roof-stack-2-cap": 16.168630599975586
+  },
+  "frozen_site_edge_count": 416,
+  "frozen_to_display_edge_max_difference_m": 3.814697265625e-06,
+  "songtao_saved_terrain": {
+    "songtao_saved_sha256": "5999512354a76b794c1e616829fbf85140525662b1a50ffc189d92238d3eb359",
+    "site_meshes": [
+      "site-local-adjustment",
+      "site-north-plaza-bollards"
+    ],
+    "songtao_site_xyz_extent": [
+      [
+        329.20001220703125,
+        282.20001220703125,
+        7.785694122314453
+      ],
+      [
+        472.0,
+        391.5,
+        17.500106811523438
+      ]
+    ],
+    "alumni_site_xyz_extent": [
+      [
+        318.1324462890625,
+        349.48046875,
+        7.913904190063477
+      ],
+      [
+        366.85394287109375,
+        392.5670166015625,
+        11.18033218383789
+      ]
+    ],
+    "overlaps": true,
+    "overlap_saved_vertex_probes": 9105,
+    "edge_overlap_saved_vertex_probes": 279,
+    "max_overlap_difference_m": 0.9946165084838867,
+    "max_edge_overlap_difference_m": 0.016328811645507812,
+    "highest_differences": [
+      {
+        "index": 8179,
+        "x": 343.46527099609375,
+        "y": 380.0027770996094,
+        "calibrated_z": 9.30728816986084,
+        "frozen_z": 8.30789566040039,
+        "songtao_z": 8.312671661376953,
+        "current_vs_songtao_m": 0.9946165084838867
+      },
+      {
+        "index": 8178,
+        "x": 343.1492004394531,
+        "y": 379.8849182128906,
+        "calibrated_z": 9.307308197021484,
+        "frozen_z": 8.30854606628418,
+        "songtao_z": 8.315624237060547,
+        "current_vs_songtao_m": 0.9916839599609375
+      },
+      {
+        "index": 8180,
+        "x": 343.7813415527344,
+        "y": 380.1206359863281,
+        "calibrated_z": 9.307378768920898,
+        "frozen_z": 8.310775756835938,
+        "songtao_z": 8.317829132080078,
+        "current_vs_songtao_m": 0.9895496368408203
+      },
+      {
+        "index": 8177,
+        "x": 342.8331298828125,
+        "y": 379.7670593261719,
+        "calibrated_z": 9.307422637939453,
+        "frozen_z": 8.312156677246094,
+        "songtao_z": 8.318906784057617,
+        "current_vs_songtao_m": 0.9885158538818359
+      },
+      {
+        "index": 8176,
+        "x": 342.5170593261719,
+        "y": 379.6492004394531,
+        "calibrated_z": 9.307621955871582,
+        "frozen_z": 8.31845474243164,
+        "songtao_z": 8.321605682373047,
+        "current_vs_songtao_m": 0.9860162734985352
+      },
+      {
+        "index": 8300,
+        "x": 343.3426208496094,
+        "y": 380.3316955566406,
+        "calibrated_z": 9.271305084228516,
+        "frozen_z": 8.273584365844727,
+        "songtao_z": 8.285791397094727,
+        "current_vs_songtao_m": 0.9855136871337891
+      },
+      {
+        "index": 8058,
+        "x": 343.5879211425781,
+        "y": 379.67388916015625,
+        "calibrated_z": 9.330135345458984,
+        "frozen_z": 8.34221076965332,
+        "songtao_z": 8.344968795776367,
+        "current_vs_songtao_m": 0.9851665496826172
+      },
+      {
+        "index": 8299,
+        "x": 343.02655029296875,
+        "y": 380.2138366699219,
+        "calibrated_z": 9.271160125732422,
+        "frozen_z": 8.271331787109375,
+        "songtao_z": 8.286375045776367,
+        "current_vs_songtao_m": 0.9847850799560547
+      },
+      {
+        "index": 8175,
+        "x": 342.20098876953125,
+        "y": 379.5313415527344,
+        "calibrated_z": 9.307842254638672,
+        "frozen_z": 8.325386047363281,
+        "songtao_z": 8.325386047363281,
+        "current_vs_songtao_m": 0.9824562072753906
+      },
+      {
+        "index": 8059,
+        "x": 343.90399169921875,
+        "y": 379.791748046875,
+        "calibrated_z": 9.330163955688477,
+        "frozen_z": 8.345090866088867,
+        "songtao_z": 8.34808349609375,
+        "current_vs_songtao_m": 0.9820804595947266
+      },
+      {
+        "index": 8298,
+        "x": 342.7104797363281,
+        "y": 380.0959777832031,
+        "calibrated_z": 9.271430969238281,
+        "frozen_z": 8.275537490844727,
+        "songtao_z": 8.289663314819336,
+        "current_vs_songtao_m": 0.9817676544189453
+      },
+      {
+        "index": 8181,
+        "x": 344.097412109375,
+        "y": 380.2384948730469,
+        "calibrated_z": 9.307470321655273,
+        "frozen_z": 8.31365966796875,
+        "songtao_z": 8.325864791870117,
+        "current_vs_songtao_m": 0.9816055297851562
+      }
+    ],
+    "nearest_disjoint_vertices": null,
+    "south_facing_cross_profiles": [
+      {
+        "local_u": -10,
+        "local_v": -9.3,
+        "world_x": 333.04779052734375,
+        "world_y": 351.0177917480469,
+        "frozen_z": 11.128175735473633,
+        "alumni_site_z": 11.128175735473633,
+        "songtao_site_z": 11.128173828125,
+        "delta_m": 1.9073486328125e-06
+      },
+      {
+        "local_u": -10,
+        "local_v": -13.0,
+        "world_x": 334.3405456542969,
+        "world_y": 347.5509948730469,
+        "frozen_z": 11.420560836791992,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.420562744140625,
+        "delta_m": null
+      },
+      {
+        "local_u": -10,
+        "local_v": -17.0,
+        "world_x": 335.73809814453125,
+        "world_y": 343.8030700683594,
+        "frozen_z": 11.722963333129883,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.718387603759766,
+        "delta_m": null
+      },
+      {
+        "local_u": -10,
+        "local_v": -21.0,
+        "world_x": 337.1356506347656,
+        "world_y": 340.05517578125,
+        "frozen_z": 11.979673385620117,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.978460311889648,
+        "delta_m": null
+      },
+      {
+        "local_u": -5,
+        "local_v": -9.3,
+        "world_x": 337.7326965332031,
+        "world_y": 352.7647399902344,
+        "frozen_z": 11.127021789550781,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.127023696899414,
+        "delta_m": null
+      },
+      {
+        "local_u": -5,
+        "local_v": -13.0,
+        "world_x": 339.0254211425781,
+        "world_y": 349.2979431152344,
+        "frozen_z": 11.369861602783203,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.36985969543457,
+        "delta_m": null
+      },
+      {
+        "local_u": -5,
+        "local_v": -17.0,
+        "world_x": 340.4229736328125,
+        "world_y": 345.5500183105469,
+        "frozen_z": 11.594789505004883,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.595193862915039,
+        "delta_m": null
+      },
+      {
+        "local_u": -5,
+        "local_v": -21.0,
+        "world_x": 341.820556640625,
+        "world_y": 341.8021240234375,
+        "frozen_z": 11.822944641113281,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.822818756103516,
+        "delta_m": null
+      },
+      {
+        "local_u": 0,
+        "local_v": -9.3,
+        "world_x": 342.4175720214844,
+        "world_y": 354.5116882324219,
+        "frozen_z": 10.975433349609375,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.973882675170898,
+        "delta_m": null
+      },
+      {
+        "local_u": 0,
+        "local_v": -13.0,
+        "world_x": 343.7102966308594,
+        "world_y": 351.0448913574219,
+        "frozen_z": 11.210147857666016,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.210147857666016,
+        "delta_m": null
+      },
+      {
+        "local_u": 0,
+        "local_v": -17.0,
+        "world_x": 345.1078796386719,
+        "world_y": 347.2969665527344,
+        "frozen_z": 11.420534133911133,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.42081069946289,
+        "delta_m": null
+      },
+      {
+        "local_u": 0,
+        "local_v": -21.0,
+        "world_x": 346.50543212890625,
+        "world_y": 343.549072265625,
+        "frozen_z": 11.62291145324707,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.62291145324707,
+        "delta_m": null
+      },
+      {
+        "local_u": 5,
+        "local_v": -9.3,
+        "world_x": 347.1024475097656,
+        "world_y": 356.2586364746094,
+        "frozen_z": 10.797582626342773,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.79758071899414,
+        "delta_m": null
+      },
+      {
+        "local_u": 5,
+        "local_v": -13.0,
+        "world_x": 348.39520263671875,
+        "world_y": 352.7918395996094,
+        "frozen_z": 11.006536483764648,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.006538391113281,
+        "delta_m": null
+      },
+      {
+        "local_u": 5,
+        "local_v": -17.0,
+        "world_x": 349.7927551269531,
+        "world_y": 349.0439147949219,
+        "frozen_z": 11.23122787475586,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.23122787475586,
+        "delta_m": null
+      },
+      {
+        "local_u": 5,
+        "local_v": -21.0,
+        "world_x": 351.1903076171875,
+        "world_y": 345.2960205078125,
+        "frozen_z": 11.413846969604492,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.413846969604492,
+        "delta_m": null
+      },
+      {
+        "local_u": 10,
+        "local_v": -9.3,
+        "world_x": 351.787353515625,
+        "world_y": 358.0055847167969,
+        "frozen_z": 10.626079559326172,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.622081756591797,
+        "delta_m": null
+      },
+      {
+        "local_u": 10,
+        "local_v": -13.0,
+        "world_x": 353.080078125,
+        "world_y": 354.5387878417969,
+        "frozen_z": 10.818855285644531,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.820444107055664,
+        "delta_m": null
+      },
+      {
+        "local_u": 10,
+        "local_v": -17.0,
+        "world_x": 354.4776611328125,
+        "world_y": 350.7908630371094,
+        "frozen_z": 11.032341003417969,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.031320571899414,
+        "delta_m": null
+      },
+      {
+        "local_u": 10,
+        "local_v": -21.0,
+        "world_x": 355.8752136230469,
+        "world_y": 347.04296875,
+        "frozen_z": 11.20431900024414,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.204322814941406,
+        "delta_m": null
+      },
+      {
+        "local_u": 15,
+        "local_v": -9.3,
+        "world_x": 356.47222900390625,
+        "world_y": 359.7525329589844,
+        "frozen_z": 10.444185256958008,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.443960189819336,
+        "delta_m": null
+      },
+      {
+        "local_u": 15,
+        "local_v": -13.0,
+        "world_x": 357.7649841308594,
+        "world_y": 356.2857360839844,
+        "frozen_z": 10.670356750488281,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.670602798461914,
+        "delta_m": null
+      },
+      {
+        "local_u": 15,
+        "local_v": -17.0,
+        "world_x": 359.16253662109375,
+        "world_y": 352.5378112792969,
+        "frozen_z": 10.861949920654297,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.86195182800293,
+        "delta_m": null
+      },
+      {
+        "local_u": 15,
+        "local_v": -21.0,
+        "world_x": 360.5600891113281,
+        "world_y": 348.7899169921875,
+        "frozen_z": 11.03691291809082,
+        "alumni_site_z": null,
+        "songtao_site_z": 11.036916732788086,
+        "delta_m": null
+      },
+      {
+        "local_u": 20,
+        "local_v": -9.3,
+        "world_x": 361.1571044921875,
+        "world_y": 361.4994812011719,
+        "frozen_z": 10.312875747680664,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.315225601196289,
+        "delta_m": null
+      },
+      {
+        "local_u": 20,
+        "local_v": -13.0,
+        "world_x": 362.4498596191406,
+        "world_y": 358.0326843261719,
+        "frozen_z": 10.55162239074707,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.546554565429688,
+        "delta_m": null
+      },
+      {
+        "local_u": 20,
+        "local_v": -17.0,
+        "world_x": 363.847412109375,
+        "world_y": 354.2847595214844,
+        "frozen_z": 10.7325439453125,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.732542037963867,
+        "delta_m": null
+      },
+      {
+        "local_u": 20,
+        "local_v": -21.0,
+        "world_x": 365.2449951171875,
+        "world_y": 350.536865234375,
+        "frozen_z": 10.911823272705078,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.91733169555664,
+        "delta_m": null
+      },
+      {
+        "local_u": 24,
+        "local_v": -9.3,
+        "world_x": 364.905029296875,
+        "world_y": 362.8970642089844,
+        "frozen_z": 10.246267318725586,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.246492385864258,
+        "delta_m": null
+      },
+      {
+        "local_u": 24,
+        "local_v": -13.0,
+        "world_x": 366.1977844238281,
+        "world_y": 359.43023681640625,
+        "frozen_z": 10.47607421875,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.47607421875,
+        "delta_m": null
+      },
+      {
+        "local_u": 24,
+        "local_v": -17.0,
+        "world_x": 367.5953369140625,
+        "world_y": 355.68231201171875,
+        "frozen_z": 10.677556991577148,
+        "alumni_site_z": null,
+        "songtao_site_z": 10.677743911743164,
+        "delta_m": null
+      },
+      {
+        "local_u": 24,
+        "local_v": -21.0,
+        "world_x": 368.9928894042969,
+        "world_y": 351.9344177246094,
+        "frozen_z": 10.852636337280273,
+        "alumni_site_z": null,
+        "songtao_site_z": null,
+        "delta_m": null
+      }
+    ]
+  }
+}

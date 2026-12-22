@@ -1,0 +1,7546 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000071",
+  "entity_id": "SYSU-SC-DRAFT-BLDG-000071",
+  "geometry_revision": "SYSU-SC-DRAFT-GEOM-000071-R001",
+  "coordinates": {
+    "crs": "EPSG:32649",
+    "vertical_datum": "EGM2008",
+    "vertical_crs": "EPSG:3855",
+    "origin_v01": {
+      "longitude": 113.2925,
+      "latitude": 23.0996,
+      "easting_m": 734809.8384190148,
+      "northing_m": 2556389.1946327644,
+      "reference_height_m": 0.0,
+      "kind": "固定计算原点"
+    },
+    "h0_display_m": 0.0,
+    "v01_plan_status": "校园体量为独立试显"
+  },
+  "rooms": [
+    {
+      "id": "L1-foyer",
+      "level": "L1",
+      "name": "锡昌堂大堂",
+      "use": "reception",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "entry-service-bench-and-stone-inscription"
+      ],
+      "local_limits_xy_m": [
+        28.9,
+        0.53,
+        44.1,
+        9.34
+      ]
+    },
+    {
+      "id": "103-hall",
+      "level": "L1",
+      "name": "103 讲学厅",
+      "use": "auditorium",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "103-hall-seating-tables-and-multimedia"
+      ],
+      "local_limits_xy_m": [
+        1.11,
+        1.1,
+        14.62,
+        17.98
+      ],
+      "source_id": "XC-103"
+    },
+    {
+      "id": "L1-multifunction",
+      "level": "L1",
+      "name": "首层多功能厅",
+      "use": "meeting",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "L1-multifunction-seating-tables-and-multimedia"
+      ],
+      "local_limits_xy_m": [
+        22.71,
+        10.65,
+        34.66,
+        17.83
+      ],
+      "source_id": "XC-ROOMS"
+    },
+    {
+      "id": "L1-service",
+      "level": "L1",
+      "name": "访客服务与资料领取",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L1-service-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        35.11,
+        10.65,
+        46.04,
+        17.83
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "202-class",
+      "level": "L2",
+      "name": "202 研讨课室",
+      "use": "classroom",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "202-class-seating-tables-and-multimedia"
+      ],
+      "local_limits_xy_m": [
+        1.21,
+        10.79,
+        8.21,
+        17.92
+      ],
+      "source_id": "XC-ROOMS"
+    },
+    {
+      "id": "203-class",
+      "level": "L2",
+      "name": "203 研讨课室",
+      "use": "classroom",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "203-class-seating-tables-and-multimedia"
+      ],
+      "local_limits_xy_m": [
+        8.51,
+        10.79,
+        15.51,
+        17.92
+      ],
+      "source_id": "XC-ROOMS"
+    },
+    {
+      "id": "204-class",
+      "level": "L2",
+      "name": "204 研讨课室",
+      "use": "classroom",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "204-class-seating-tables-and-multimedia"
+      ],
+      "local_limits_xy_m": [
+        15.82,
+        10.79,
+        22.82,
+        17.92
+      ],
+      "source_id": "XC-ROOMS"
+    },
+    {
+      "id": "208-class",
+      "level": "L2",
+      "name": "208 研讨课室",
+      "use": "classroom",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "208-class-seating-tables-and-multimedia"
+      ],
+      "local_limits_xy_m": [
+        23.12,
+        10.79,
+        30.12,
+        17.92
+      ],
+      "source_id": "XC-ROOMS"
+    },
+    {
+      "id": "209-class",
+      "level": "L2",
+      "name": "209 研讨课室",
+      "use": "classroom",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "209-class-seating-tables-and-multimedia"
+      ],
+      "local_limits_xy_m": [
+        30.46,
+        10.79,
+        37.46,
+        17.92
+      ],
+      "source_id": "XC-ROOMS"
+    },
+    {
+      "id": "210-class",
+      "level": "L2",
+      "name": "210 研讨课室",
+      "use": "classroom",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "210-class-seating-tables-and-multimedia"
+      ],
+      "local_limits_xy_m": [
+        37.82,
+        10.79,
+        44.82,
+        17.92
+      ],
+      "source_id": "XC-ROOMS"
+    },
+    {
+      "id": "L3-work-01",
+      "level": "L3",
+      "name": "哲学期刊与资料",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-work-01-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.13,
+        10.82,
+        8.84,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L3-work-02",
+      "level": "L3",
+      "name": "图书整理",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-work-02-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        9.2,
+        10.82,
+        16.91,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L3-work-03",
+      "level": "L3",
+      "name": "学术研究",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-work-03-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        17.27,
+        10.82,
+        24.98,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L3-work-04",
+      "level": "L3",
+      "name": "学务办公室",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-work-04-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        25.34,
+        10.82,
+        33.05,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L3-work-05",
+      "level": "L3",
+      "name": "小组讨论",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-work-05-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        33.410000000000004,
+        10.82,
+        41.120000000000005,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L3-work-06",
+      "level": "L3",
+      "name": "典籍阅览",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-work-06-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        41.480000000000004,
+        10.82,
+        49.190000000000005,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L4-work-01",
+      "level": "L4",
+      "name": "马克思主义哲学研究",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-work-01-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.13,
+        10.82,
+        8.84,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L4-work-02",
+      "level": "L4",
+      "name": "编辑与教研办公室",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-work-02-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        9.2,
+        10.82,
+        16.91,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L4-work-03",
+      "level": "L4",
+      "name": "逻辑与认知研讨",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-work-03-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        17.27,
+        10.82,
+        24.98,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L4-work-04",
+      "level": "L4",
+      "name": "古代哲学资料",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-work-04-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        25.34,
+        10.82,
+        33.05,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L4-work-05",
+      "level": "L4",
+      "name": "教学备课",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-work-05-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        33.410000000000004,
+        10.82,
+        41.120000000000005,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L4-work-06",
+      "level": "L4",
+      "name": "哲学阅读",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-work-06-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        41.480000000000004,
+        10.82,
+        49.190000000000005,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L6-work-01",
+      "level": "L6",
+      "name": "西学东渐资料服务",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-work-01-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.13,
+        10.82,
+        8.84,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L6-work-02",
+      "level": "L6",
+      "name": "近代哲学研究",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-work-02-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        9.2,
+        10.82,
+        16.91,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L6-work-03",
+      "level": "L6",
+      "name": "公共档案阅览",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-work-03-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        17.27,
+        10.82,
+        24.98,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L6-work-04",
+      "level": "L6",
+      "name": "博士研究工作",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-work-04-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        25.34,
+        10.82,
+        33.05,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L6-work-05",
+      "level": "L6",
+      "name": "学术行政与咨询",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-work-05-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        33.410000000000004,
+        10.82,
+        41.120000000000005,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L6-work-06",
+      "level": "L6",
+      "name": "计算与设备",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-work-06-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        41.480000000000004,
+        10.82,
+        49.190000000000005,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L7-work-01",
+      "level": "L7",
+      "name": "伦理学研究",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-work-01-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.13,
+        10.82,
+        8.84,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L7-work-02",
+      "level": "L7",
+      "name": "国际合作洽谈",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-work-02-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        9.2,
+        10.82,
+        16.91,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L7-work-03",
+      "level": "L7",
+      "name": "哲学系教研与资料",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-work-03-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        17.27,
+        10.82,
+        24.98,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L7-work-04",
+      "level": "L7",
+      "name": "综合办公室",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-work-04-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        25.34,
+        10.82,
+        33.05,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L7-work-05",
+      "level": "L7",
+      "name": "理论研究小组",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-work-05-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        33.410000000000004,
+        10.82,
+        41.120000000000005,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L7-work-06",
+      "level": "L7",
+      "name": "会议准备",
+      "use": "research",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-work-06-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        41.480000000000004,
+        10.82,
+        49.190000000000005,
+        17.78
+      ],
+      "source_id": "XC-OPEN"
+    },
+    {
+      "id": "L2-south-space-1",
+      "level": "L2",
+      "name": "课前备课与候课",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-south-space-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.28,
+        0.83,
+        7.28,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L2-south-space-2",
+      "level": "L2",
+      "name": "教学设备与保洁",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-south-space-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        7.68,
+        0.83,
+        14.38,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L2-south-space-3",
+      "level": "L2",
+      "name": "小型讨论课室",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-south-space-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        22.81,
+        0.83,
+        28.91,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L2-south-space-4",
+      "level": "L2",
+      "name": "课室器材与受理",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-south-space-4-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        29.25,
+        0.83,
+        35.29,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L2-south-space-5",
+      "level": "L2",
+      "name": "阅读讨论",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-south-space-5-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        35.72,
+        0.83,
+        40.42,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-south-space-1",
+      "level": "L3",
+      "name": "古籍整理",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-south-space-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.28,
+        0.83,
+        7.28,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-south-space-2",
+      "level": "L3",
+      "name": "工作间",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-south-space-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        7.68,
+        0.83,
+        14.38,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-south-space-3",
+      "level": "L3",
+      "name": "教学案例整理",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-south-space-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        22.81,
+        0.83,
+        28.91,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-south-space-4",
+      "level": "L3",
+      "name": "逻辑和认知讨论",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-south-space-4-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        29.25,
+        0.83,
+        35.29,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-south-space-5",
+      "level": "L3",
+      "name": "资料阅览",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-south-space-5-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        35.72,
+        0.83,
+        40.42,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-south-space-1",
+      "level": "L4",
+      "name": "中国哲学办公",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-south-space-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.28,
+        0.83,
+        7.28,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-south-space-2",
+      "level": "L4",
+      "name": "典籍复印服务",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-south-space-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        7.68,
+        0.83,
+        14.38,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-south-space-3",
+      "level": "L4",
+      "name": "伦理讨论",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-south-space-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        22.81,
+        0.83,
+        28.91,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-south-space-4",
+      "level": "L4",
+      "name": "西学东渐文献服务",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-south-space-4-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        29.25,
+        0.83,
+        35.29,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-south-space-5",
+      "level": "L4",
+      "name": "来访研修",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-south-space-5-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        35.72,
+        0.83,
+        40.42,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L5-south-space-1",
+      "level": "L5",
+      "name": "系期资料",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L5-south-space-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.28,
+        0.83,
+        7.28,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L5-south-space-2",
+      "level": "L5",
+      "name": "展品暂存",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L5-south-space-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        7.68,
+        0.83,
+        14.38,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-south-space-1",
+      "level": "L6",
+      "name": "学术答疑",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-south-space-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.28,
+        0.83,
+        7.28,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-south-space-2",
+      "level": "L6",
+      "name": "学科资料",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-south-space-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        7.68,
+        0.83,
+        14.38,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-south-space-3",
+      "level": "L6",
+      "name": "学生讨论",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-south-space-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        22.81,
+        0.83,
+        28.91,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-south-space-4",
+      "level": "L6",
+      "name": "会议准备",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-south-space-4-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        29.25,
+        0.83,
+        35.29,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-south-space-5",
+      "level": "L6",
+      "name": "书籍展示",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-south-space-5-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        35.72,
+        0.83,
+        40.42,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L7-south-space-1",
+      "level": "L7",
+      "name": "文件存放",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-south-space-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.28,
+        0.83,
+        7.28,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L7-south-space-2",
+      "level": "L7",
+      "name": "教师办公室",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-south-space-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        7.68,
+        0.83,
+        14.38,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L7-south-space-3",
+      "level": "L7",
+      "name": "学生研究工位",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-south-space-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        22.81,
+        0.83,
+        28.91,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L7-south-space-4",
+      "level": "L7",
+      "name": "哲学读书小组",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-south-space-4-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        29.25,
+        0.83,
+        35.29,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L7-south-space-5",
+      "level": "L7",
+      "name": "国际事务",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-south-space-5-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        35.72,
+        0.83,
+        40.42,
+        7.61
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "504-meeting",
+      "level": "L5",
+      "name": "504 会议室",
+      "use": "seminar",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "504-meeting-meeting-suite"
+      ],
+      "local_limits_xy_m": [
+        2.0,
+        10.74,
+        12.92,
+        17.86
+      ],
+      "source_id": "XC-ROOMS",
+      "documented_event_capacity": 20
+    },
+    {
+      "id": "513-meeting",
+      "level": "L5",
+      "name": "513 会议室",
+      "use": "seminar",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "513-meeting-meeting-suite"
+      ],
+      "local_limits_xy_m": [
+        13.29,
+        10.74,
+        23.88,
+        17.86
+      ],
+      "source_id": "XC-ROOMS",
+      "documented_event_capacity": 12
+    },
+    {
+      "id": "515-meeting",
+      "level": "L5",
+      "name": "515 会议室",
+      "use": "seminar",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "515-meeting-meeting-suite"
+      ],
+      "local_limits_xy_m": [
+        24.24,
+        10.74,
+        43.81,
+        17.86
+      ],
+      "source_id": "XC-ROOMS",
+      "documented_event_capacity": 35
+    },
+    {
+      "id": "history-5",
+      "level": "L5",
+      "name": "哲学系系史馆",
+      "use": "exhibition",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "history-museum-built-cases-and-perforated-screen"
+      ],
+      "local_limits_xy_m": [
+        22.65,
+        0.85,
+        42.85,
+        7.83
+      ],
+      "source_id": "XC-MUSEUM"
+    },
+    {
+      "id": "727-meeting",
+      "level": "L7",
+      "name": "727 会议室",
+      "use": "seminar",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "727-meeting-meeting-suite"
+      ],
+      "local_limits_xy_m": [
+        54.1,
+        -3.75,
+        61.01,
+        1.22
+      ],
+      "source_id": "XC-ROOMS",
+      "documented_event_capacity": 25
+    },
+    {
+      "id": "L1-wing-west-1",
+      "level": "L1",
+      "name": "盥洗与保洁",
+      "use": "sanitary",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L1-wing-west-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -16.89,
+        51.89,
+        -11.6
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L1-wing-west-2",
+      "level": "L1",
+      "name": "会务设备",
+      "use": "equipment",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L1-wing-west-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -9.66,
+        51.89,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L1-wing-west-3",
+      "level": "L1",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L1-wing-west-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -4.73,
+        51.89,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L1-wing-east-2",
+      "level": "L1",
+      "name": "会务设备",
+      "use": "equipment",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L1-wing-east-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -9.66,
+        60.62,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L1-wing-east-3",
+      "level": "L1",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L1-wing-east-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -4.73,
+        60.62,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L2-wing-west-1",
+      "level": "L2",
+      "name": "盥洗与保洁",
+      "use": "sanitary",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-wing-west-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -16.89,
+        51.89,
+        -11.6
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L2-wing-west-2",
+      "level": "L2",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-wing-west-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -9.66,
+        51.89,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L2-wing-west-3",
+      "level": "L2",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-wing-west-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -4.73,
+        51.89,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L2-wing-east-2",
+      "level": "L2",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-wing-east-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -9.66,
+        60.62,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L2-wing-east-3",
+      "level": "L2",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L2-wing-east-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -4.73,
+        60.62,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-wing-west-1",
+      "level": "L3",
+      "name": "盥洗与保洁",
+      "use": "sanitary",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-wing-west-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -16.89,
+        51.89,
+        -11.6
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-wing-west-2",
+      "level": "L3",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-wing-west-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -9.66,
+        51.89,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-wing-west-3",
+      "level": "L3",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-wing-west-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -4.73,
+        51.89,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-wing-east-2",
+      "level": "L3",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-wing-east-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -9.66,
+        60.62,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L3-wing-east-3",
+      "level": "L3",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L3-wing-east-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -4.73,
+        60.62,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-wing-west-1",
+      "level": "L4",
+      "name": "盥洗与保洁",
+      "use": "sanitary",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-wing-west-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -16.89,
+        51.89,
+        -11.6
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-wing-west-2",
+      "level": "L4",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-wing-west-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -9.66,
+        51.89,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-wing-west-3",
+      "level": "L4",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-wing-west-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -4.73,
+        51.89,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-wing-east-2",
+      "level": "L4",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-wing-east-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -9.66,
+        60.62,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L4-wing-east-3",
+      "level": "L4",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L4-wing-east-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -4.73,
+        60.62,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L5-wing-west-1",
+      "level": "L5",
+      "name": "盥洗与保洁",
+      "use": "sanitary",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L5-wing-west-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -16.89,
+        51.89,
+        -11.6
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L5-wing-west-2",
+      "level": "L5",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L5-wing-west-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -9.66,
+        51.89,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L5-wing-west-3",
+      "level": "L5",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L5-wing-west-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -4.73,
+        51.89,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L5-wing-east-2",
+      "level": "L5",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L5-wing-east-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -9.66,
+        60.62,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L5-wing-east-3",
+      "level": "L5",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L5-wing-east-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -4.73,
+        60.62,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-wing-west-1",
+      "level": "L6",
+      "name": "盥洗与保洁",
+      "use": "sanitary",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-wing-west-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -16.89,
+        51.89,
+        -11.6
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-wing-west-2",
+      "level": "L6",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-wing-west-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -9.66,
+        51.89,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-wing-west-3",
+      "level": "L6",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-wing-west-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -4.73,
+        51.89,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-wing-east-2",
+      "level": "L6",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-wing-east-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -9.66,
+        60.62,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L6-wing-east-3",
+      "level": "L6",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L6-wing-east-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -4.73,
+        60.62,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L7-wing-west-1",
+      "level": "L7",
+      "name": "盥洗与保洁",
+      "use": "sanitary",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-wing-west-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -16.89,
+        51.89,
+        -11.6
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L7-wing-west-2",
+      "level": "L7",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-wing-west-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -9.66,
+        51.89,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L7-wing-west-3",
+      "level": "L7",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-wing-west-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        47.1,
+        -4.73,
+        51.89,
+        0.15
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L7-wing-east-2",
+      "level": "L7",
+      "name": "小组办公与研读",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L7-wing-east-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        54.05,
+        -9.66,
+        60.62,
+        -5.12
+      ],
+      "source_id": "XC-INF"
+    },
+    {
+      "id": "L8-auditorium-support-1",
+      "level": "L8",
+      "name": "讲学厅候场和茶歇",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L8-auditorium-support-1-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        1.28,
+        10.82,
+        8.58,
+        17.78
+      ],
+      "source_id": "XC-801-STAGE"
+    },
+    {
+      "id": "L8-auditorium-support-2",
+      "level": "L8",
+      "name": "讲学活动设备准备",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L8-auditorium-support-2-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        9.01,
+        10.82,
+        14.17,
+        17.78
+      ],
+      "source_id": "XC-801-STAGE"
+    },
+    {
+      "id": "L8-auditorium-support-3",
+      "level": "L8",
+      "name": "讲学会务与转播控制",
+      "use": "office",
+      "state": "inferred",
+      "evidence_detail": "inferred",
+      "fixture_ids": [
+        "L8-auditorium-support-3-use-fittings"
+      ],
+      "local_limits_xy_m": [
+        15.01,
+        10.82,
+        21.49,
+        17.78
+      ],
+      "source_id": "XC-801-STAGE"
+    },
+    {
+      "id": "801-hall",
+      "level": "L8",
+      "name": "801 讲学厅",
+      "use": "auditorium",
+      "state": "documented",
+      "evidence_detail": "documented_use_approximate_location",
+      "fixture_ids": [
+        "801-all-240-supported-folding-seats",
+        "801-stage-and-shaped-front-panels",
+        "801-side-curtains-coved-light-and-beam"
+      ],
+      "local_limits_xy_m": [
+        23.13,
+        1.02,
+        57.02,
+        17.32
+      ],
+      "source_id": "XC-801"
+    }
+  ],
+  "paths": [
+    {
+      "id": "103-hall doorway",
+      "level": "L1",
+      "points": [
+        [
+          139.66396501725424,
+          -321.8062170012744,
+          16.05
+        ],
+        [
+          138.1897256758134,
+          -321.9366714536632,
+          16.05
+        ],
+        [
+          137.45260600509297,
+          -322.0018986798577,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L1-multifunction doorway",
+      "level": "L1",
+      "points": [
+        [
+          149.69529946023567,
+          -320.6976912717332,
+          16.05
+        ],
+        [
+          149.5771852938836,
+          -319.3629070031314,
+          16.05
+        ],
+        [
+          149.5110766186865,
+          -318.6158262557796,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L1-service doorway",
+      "level": "L1",
+      "points": [
+        [
+          161.62866926460137,
+          -319.64171536658534,
+          16.05
+        ],
+        [
+          161.51055509824928,
+          -318.3069310979835,
+          16.05
+        ],
+        [
+          161.4444464230522,
+          -317.55985035063173,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "202-class doorway",
+      "level": "L2",
+      "points": [
+        [
+          126.46368954650568,
+          -322.6128938240192,
+          20.53
+        ],
+        [
+          126.34557538015358,
+          -321.27810955541736,
+          20.53
+        ],
+        [
+          126.2794667049565,
+          -320.53102880806557,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "203-class doorway",
+      "level": "L2",
+      "points": [
+        [
+          133.7352754873963,
+          -321.969436052101,
+          20.53
+        ],
+        [
+          133.61716132104422,
+          -320.6346517834992,
+          20.53
+        ],
+        [
+          133.55105264584714,
+          -319.8875710361474,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "204-class doorway",
+      "level": "L2",
+      "points": [
+        [
+          141.01682250491828,
+          -321.32509683118025,
+          20.53
+        ],
+        [
+          140.8987083385662,
+          -319.9903125625784,
+          20.53
+        ],
+        [
+          140.8325996633691,
+          -319.24323181522664,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "208-class doorway",
+      "level": "L2",
+      "points": [
+        [
+          148.2884084458089,
+          -320.68163905926207,
+          20.53
+        ],
+        [
+          148.1702942794568,
+          -319.34685479066025,
+          20.53
+        ],
+        [
+          148.10418560425973,
+          -318.59977404330846,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "209-class doorway",
+      "level": "L2",
+      "points": [
+        [
+          155.59983869322494,
+          -320.0346554913334,
+          20.53
+        ],
+        [
+          155.48172452687285,
+          -318.6998712227316,
+          20.53
+        ],
+        [
+          155.41561585167577,
+          -317.9527904753798,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "210-class doorway",
+      "level": "L2",
+      "points": [
+        [
+          162.93119109390372,
+          -319.38590902539954,
+          20.53
+        ],
+        [
+          162.81307692755163,
+          -318.0511247567977,
+          20.53
+        ],
+        [
+          162.74696825235455,
+          -317.30404400944593,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-work-01 doorway",
+      "level": "L3",
+      "points": [
+        [
+          126.26182366687065,
+          -322.60063957417765,
+          23.91
+        ],
+        [
+          126.14370950051857,
+          -321.2658553055758,
+          23.91
+        ],
+        [
+          126.0776008253215,
+          -320.51877455822404,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-work-02 doorway",
+      "level": "L3",
+      "points": [
+        [
+          134.30041250837579,
+          -321.8893102290572,
+          23.91
+        ],
+        [
+          134.18229834202367,
+          -320.55452596045535,
+          23.91
+        ],
+        [
+          134.1161896668266,
+          -319.80744521310356,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-work-03 doorway",
+      "level": "L3",
+      "points": [
+        [
+          142.3390013498809,
+          -321.1779808839367,
+          23.91
+        ],
+        [
+          142.2208871835288,
+          -319.8431966153349,
+          23.91
+        ],
+        [
+          142.15477850833173,
+          -319.0961158679831,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-work-04 doorway",
+      "level": "L3",
+      "points": [
+        [
+          150.377590191386,
+          -320.4666515388162,
+          23.91
+        ],
+        [
+          150.25947602503388,
+          -319.1318672702144,
+          23.91
+        ],
+        [
+          150.19336734983682,
+          -318.3847865228626,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-work-05 doorway",
+      "level": "L3",
+      "points": [
+        [
+          158.4161790328911,
+          -319.75532219369575,
+          23.91
+        ],
+        [
+          158.298064866539,
+          -318.4205379250939,
+          23.91
+        ],
+        [
+          158.23195619134194,
+          -317.67345717774214,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-work-06 doorway",
+      "level": "L3",
+      "points": [
+        [
+          166.45476787439623,
+          -319.0439928485753,
+          23.91
+        ],
+        [
+          166.3366537080441,
+          -317.70920857997345,
+          23.91
+        ],
+        [
+          166.27054503284705,
+          -316.96212783262166,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-work-01 doorway",
+      "level": "L4",
+      "points": [
+        [
+          126.26182366687065,
+          -322.60063957417765,
+          27.29
+        ],
+        [
+          126.14370950051857,
+          -321.2658553055758,
+          27.29
+        ],
+        [
+          126.0776008253215,
+          -320.51877455822404,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-work-02 doorway",
+      "level": "L4",
+      "points": [
+        [
+          134.30041250837579,
+          -321.8893102290572,
+          27.29
+        ],
+        [
+          134.18229834202367,
+          -320.55452596045535,
+          27.29
+        ],
+        [
+          134.1161896668266,
+          -319.80744521310356,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-work-03 doorway",
+      "level": "L4",
+      "points": [
+        [
+          142.3390013498809,
+          -321.1779808839367,
+          27.29
+        ],
+        [
+          142.2208871835288,
+          -319.8431966153349,
+          27.29
+        ],
+        [
+          142.15477850833173,
+          -319.0961158679831,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-work-04 doorway",
+      "level": "L4",
+      "points": [
+        [
+          150.377590191386,
+          -320.4666515388162,
+          27.29
+        ],
+        [
+          150.25947602503388,
+          -319.1318672702144,
+          27.29
+        ],
+        [
+          150.19336734983682,
+          -318.3847865228626,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-work-05 doorway",
+      "level": "L4",
+      "points": [
+        [
+          158.4161790328911,
+          -319.75532219369575,
+          27.29
+        ],
+        [
+          158.298064866539,
+          -318.4205379250939,
+          27.29
+        ],
+        [
+          158.23195619134194,
+          -317.67345717774214,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-work-06 doorway",
+      "level": "L4",
+      "points": [
+        [
+          166.45476787439623,
+          -319.0439928485753,
+          27.29
+        ],
+        [
+          166.3366537080441,
+          -317.70920857997345,
+          27.29
+        ],
+        [
+          166.27054503284705,
+          -316.96212783262166,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-work-01 doorway",
+      "level": "L6",
+      "points": [
+        [
+          126.26182366687065,
+          -322.60063957417765,
+          34.05
+        ],
+        [
+          126.14370950051857,
+          -321.2658553055758,
+          34.05
+        ],
+        [
+          126.0776008253215,
+          -320.51877455822404,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-work-02 doorway",
+      "level": "L6",
+      "points": [
+        [
+          134.30041250837579,
+          -321.8893102290572,
+          34.05
+        ],
+        [
+          134.18229834202367,
+          -320.55452596045535,
+          34.05
+        ],
+        [
+          134.1161896668266,
+          -319.80744521310356,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-work-03 doorway",
+      "level": "L6",
+      "points": [
+        [
+          142.3390013498809,
+          -321.1779808839367,
+          34.05
+        ],
+        [
+          142.2208871835288,
+          -319.8431966153349,
+          34.05
+        ],
+        [
+          142.15477850833173,
+          -319.0961158679831,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-work-04 doorway",
+      "level": "L6",
+      "points": [
+        [
+          150.377590191386,
+          -320.4666515388162,
+          34.05
+        ],
+        [
+          150.25947602503388,
+          -319.1318672702144,
+          34.05
+        ],
+        [
+          150.19336734983682,
+          -318.3847865228626,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-work-05 doorway",
+      "level": "L6",
+      "points": [
+        [
+          158.4161790328911,
+          -319.75532219369575,
+          34.05
+        ],
+        [
+          158.298064866539,
+          -318.4205379250939,
+          34.05
+        ],
+        [
+          158.23195619134194,
+          -317.67345717774214,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-work-06 doorway",
+      "level": "L6",
+      "points": [
+        [
+          166.45476787439623,
+          -319.0439928485753,
+          34.05
+        ],
+        [
+          166.3366537080441,
+          -317.70920857997345,
+          34.05
+        ],
+        [
+          166.27054503284705,
+          -316.96212783262166,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-work-01 doorway",
+      "level": "L7",
+      "points": [
+        [
+          126.26182366687065,
+          -322.60063957417765,
+          37.43
+        ],
+        [
+          126.14370950051857,
+          -321.2658553055758,
+          37.43
+        ],
+        [
+          126.0776008253215,
+          -320.51877455822404,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-work-02 doorway",
+      "level": "L7",
+      "points": [
+        [
+          134.30041250837579,
+          -321.8893102290572,
+          37.43
+        ],
+        [
+          134.18229834202367,
+          -320.55452596045535,
+          37.43
+        ],
+        [
+          134.1161896668266,
+          -319.80744521310356,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-work-03 doorway",
+      "level": "L7",
+      "points": [
+        [
+          142.3390013498809,
+          -321.1779808839367,
+          37.43
+        ],
+        [
+          142.2208871835288,
+          -319.8431966153349,
+          37.43
+        ],
+        [
+          142.15477850833173,
+          -319.0961158679831,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-work-04 doorway",
+      "level": "L7",
+      "points": [
+        [
+          150.377590191386,
+          -320.4666515388162,
+          37.43
+        ],
+        [
+          150.25947602503388,
+          -319.1318672702144,
+          37.43
+        ],
+        [
+          150.19336734983682,
+          -318.3847865228626,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-work-05 doorway",
+      "level": "L7",
+      "points": [
+        [
+          158.4161790328911,
+          -319.75532219369575,
+          37.43
+        ],
+        [
+          158.298064866539,
+          -318.4205379250939,
+          37.43
+        ],
+        [
+          158.23195619134194,
+          -317.67345717774214,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-work-06 doorway",
+      "level": "L7",
+      "points": [
+        [
+          166.45476787439623,
+          -319.0439928485753,
+          37.43
+        ],
+        [
+          166.3366537080441,
+          -317.70920857997345,
+          37.43
+        ],
+        [
+          166.27054503284705,
+          -316.96212783262166,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-south-space-1 doorway",
+      "level": "L2",
+      "points": [
+        [
+          127.6110552642956,
+          -324.00718644382334,
+          20.53
+        ],
+        [
+          127.71154045059515,
+          -325.14274917979805,
+          20.53
+        ],
+        [
+          127.78205637080536,
+          -325.9396353103066,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-south-space-2 doorway",
+      "level": "L2",
+      "points": [
+        [
+          133.9861443083641,
+          -323.4430590821417,
+          20.53
+        ],
+        [
+          134.08662949466364,
+          -324.5786218181164,
+          20.53
+        ],
+        [
+          134.15714541487384,
+          -325.37550794862494,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-south-space-3 doorway",
+      "level": "L2",
+      "points": [
+        [
+          149.05725325160725,
+          -322.10942674116615,
+          20.53
+        ],
+        [
+          149.1577384379068,
+          -323.24498947714085,
+          20.53
+        ],
+        [
+          149.228254358117,
+          -324.0418756076494,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-south-space-4 doorway",
+      "level": "L2",
+      "points": [
+        [
+          155.47218660220116,
+          -321.54177358347397,
+          20.53
+        ],
+        [
+          155.5726717885007,
+          -322.67733631944867,
+          20.53
+        ],
+        [
+          155.6431877087109,
+          -323.4742224499572,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-south-space-5 doorway",
+      "level": "L2",
+      "points": [
+        [
+          161.91700318268914,
+          -320.9714760787739,
+          20.53
+        ],
+        [
+          162.0174883689887,
+          -322.1070388147486,
+          20.53
+        ],
+        [
+          162.0880042891989,
+          -322.90392494525713,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-south-space-1 doorway",
+      "level": "L3",
+      "points": [
+        [
+          127.6110552642956,
+          -324.00718644382334,
+          23.91
+        ],
+        [
+          127.71154045059515,
+          -325.14274917979805,
+          23.91
+        ],
+        [
+          127.78205637080536,
+          -325.9396353103066,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-south-space-2 doorway",
+      "level": "L3",
+      "points": [
+        [
+          133.9861443083641,
+          -323.4430590821417,
+          23.91
+        ],
+        [
+          134.08662949466364,
+          -324.5786218181164,
+          23.91
+        ],
+        [
+          134.15714541487384,
+          -325.37550794862494,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-south-space-3 doorway",
+      "level": "L3",
+      "points": [
+        [
+          149.05725325160725,
+          -322.10942674116615,
+          23.91
+        ],
+        [
+          149.1577384379068,
+          -323.24498947714085,
+          23.91
+        ],
+        [
+          149.228254358117,
+          -324.0418756076494,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-south-space-4 doorway",
+      "level": "L3",
+      "points": [
+        [
+          155.47218660220116,
+          -321.54177358347397,
+          23.91
+        ],
+        [
+          155.5726717885007,
+          -322.67733631944867,
+          23.91
+        ],
+        [
+          155.6431877087109,
+          -323.4742224499572,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-south-space-5 doorway",
+      "level": "L3",
+      "points": [
+        [
+          161.91700318268914,
+          -320.9714760787739,
+          23.91
+        ],
+        [
+          162.0174883689887,
+          -322.1070388147486,
+          23.91
+        ],
+        [
+          162.0880042891989,
+          -322.90392494525713,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-south-space-1 doorway",
+      "level": "L4",
+      "points": [
+        [
+          127.6110552642956,
+          -324.00718644382334,
+          27.29
+        ],
+        [
+          127.71154045059515,
+          -325.14274917979805,
+          27.29
+        ],
+        [
+          127.78205637080536,
+          -325.9396353103066,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-south-space-2 doorway",
+      "level": "L4",
+      "points": [
+        [
+          133.9861443083641,
+          -323.4430590821417,
+          27.29
+        ],
+        [
+          134.08662949466364,
+          -324.5786218181164,
+          27.29
+        ],
+        [
+          134.15714541487384,
+          -325.37550794862494,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-south-space-3 doorway",
+      "level": "L4",
+      "points": [
+        [
+          149.05725325160725,
+          -322.10942674116615,
+          27.29
+        ],
+        [
+          149.1577384379068,
+          -323.24498947714085,
+          27.29
+        ],
+        [
+          149.228254358117,
+          -324.0418756076494,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-south-space-4 doorway",
+      "level": "L4",
+      "points": [
+        [
+          155.47218660220116,
+          -321.54177358347397,
+          27.29
+        ],
+        [
+          155.5726717885007,
+          -322.67733631944867,
+          27.29
+        ],
+        [
+          155.6431877087109,
+          -323.4742224499572,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-south-space-5 doorway",
+      "level": "L4",
+      "points": [
+        [
+          161.91700318268914,
+          -320.9714760787739,
+          27.29
+        ],
+        [
+          162.0174883689887,
+          -322.1070388147486,
+          27.29
+        ],
+        [
+          162.0880042891989,
+          -322.90392494525713,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L5-south-space-1 doorway",
+      "level": "L5",
+      "points": [
+        [
+          127.6110552642956,
+          -324.00718644382334,
+          30.67
+        ],
+        [
+          127.71154045059515,
+          -325.14274917979805,
+          30.67
+        ],
+        [
+          127.78205637080536,
+          -325.9396353103066,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L5-south-space-2 doorway",
+      "level": "L5",
+      "points": [
+        [
+          133.9861443083641,
+          -323.4430590821417,
+          30.67
+        ],
+        [
+          134.08662949466364,
+          -324.5786218181164,
+          30.67
+        ],
+        [
+          134.15714541487384,
+          -325.37550794862494,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-south-space-1 doorway",
+      "level": "L6",
+      "points": [
+        [
+          127.6110552642956,
+          -324.00718644382334,
+          34.05
+        ],
+        [
+          127.71154045059515,
+          -325.14274917979805,
+          34.05
+        ],
+        [
+          127.78205637080536,
+          -325.9396353103066,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-south-space-2 doorway",
+      "level": "L6",
+      "points": [
+        [
+          133.9861443083641,
+          -323.4430590821417,
+          34.05
+        ],
+        [
+          134.08662949466364,
+          -324.5786218181164,
+          34.05
+        ],
+        [
+          134.15714541487384,
+          -325.37550794862494,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-south-space-3 doorway",
+      "level": "L6",
+      "points": [
+        [
+          149.05725325160725,
+          -322.10942674116615,
+          34.05
+        ],
+        [
+          149.1577384379068,
+          -323.24498947714085,
+          34.05
+        ],
+        [
+          149.228254358117,
+          -324.0418756076494,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-south-space-4 doorway",
+      "level": "L6",
+      "points": [
+        [
+          155.47218660220116,
+          -321.54177358347397,
+          34.05
+        ],
+        [
+          155.5726717885007,
+          -322.67733631944867,
+          34.05
+        ],
+        [
+          155.6431877087109,
+          -323.4742224499572,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-south-space-5 doorway",
+      "level": "L6",
+      "points": [
+        [
+          161.91700318268914,
+          -320.9714760787739,
+          34.05
+        ],
+        [
+          162.0174883689887,
+          -322.1070388147486,
+          34.05
+        ],
+        [
+          162.0880042891989,
+          -322.90392494525713,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-south-space-1 doorway",
+      "level": "L7",
+      "points": [
+        [
+          127.6110552642956,
+          -324.00718644382334,
+          37.43
+        ],
+        [
+          127.71154045059515,
+          -325.14274917979805,
+          37.43
+        ],
+        [
+          127.78205637080536,
+          -325.9396353103066,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-south-space-2 doorway",
+      "level": "L7",
+      "points": [
+        [
+          133.9861443083641,
+          -323.4430590821417,
+          37.43
+        ],
+        [
+          134.08662949466364,
+          -324.5786218181164,
+          37.43
+        ],
+        [
+          134.15714541487384,
+          -325.37550794862494,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-south-space-3 doorway",
+      "level": "L7",
+      "points": [
+        [
+          149.05725325160725,
+          -322.10942674116615,
+          37.43
+        ],
+        [
+          149.1577384379068,
+          -323.24498947714085,
+          37.43
+        ],
+        [
+          149.228254358117,
+          -324.0418756076494,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-south-space-4 doorway",
+      "level": "L7",
+      "points": [
+        [
+          155.47218660220116,
+          -321.54177358347397,
+          37.43
+        ],
+        [
+          155.5726717885007,
+          -322.67733631944867,
+          37.43
+        ],
+        [
+          155.6431877087109,
+          -323.4742224499572,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-south-space-5 doorway",
+      "level": "L7",
+      "points": [
+        [
+          161.91700318268914,
+          -320.9714760787739,
+          37.43
+        ],
+        [
+          162.0174883689887,
+          -322.1070388147486,
+          37.43
+        ],
+        [
+          162.0880042891989,
+          -322.90392494525713,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "504-meeting doorway",
+      "level": "L5",
+      "points": [
+        [
+          127.4243601481291,
+          -322.5780801029237,
+          30.67
+        ],
+        [
+          127.306245981777,
+          -321.2432958343218,
+          30.67
+        ],
+        [
+          127.24013730657992,
+          -320.4962150869701,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "513-meeting doorway",
+      "level": "L5",
+      "points": [
+        [
+          138.67041566493117,
+          -321.58292417895717,
+          30.67
+        ],
+        [
+          138.55230149857908,
+          -320.2481399103553,
+          30.67
+        ],
+        [
+          138.486192823382,
+          -319.50105916300356,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "515-meeting doorway",
+      "level": "L5",
+      "points": [
+        [
+          149.57779457626708,
+          -320.61773752107996,
+          30.67
+        ],
+        [
+          149.459680409915,
+          -319.2829532524781,
+          30.67
+        ],
+        [
+          149.3935717347179,
+          -318.53587250512635,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "history-5 doorway",
+      "level": "L5",
+      "points": [
+        [
+          149.7450978143758,
+          -321.8277001760897,
+          30.67
+        ],
+        [
+          149.84558300067536,
+          -322.9632629120644,
+          30.67
+        ],
+        [
+          149.91609892088556,
+          -323.76014904257295,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "727-meeting doorway",
+      "level": "L7",
+      "points": [
+        [
+          177.7277268463155,
+          -329.4709241333505,
+          37.43
+        ],
+        [
+          179.20196618775637,
+          -329.34046968096163,
+          37.43
+        ],
+        [
+          179.94904693510813,
+          -329.27436100576455,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L1-wing-west-1 doorway",
+      "level": "L1",
+      "points": [
+        [
+          179.0075047619355,
+          -343.5930864496069,
+          16.05
+        ],
+        [
+          177.53326542049467,
+          -343.72354090199576,
+          16.05
+        ],
+        [
+          176.79614574977427,
+          -343.7887681281902,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L1-wing-west-2 doorway",
+      "level": "L1",
+      "points": [
+        [
+          178.37021713303574,
+          -336.3912280451358,
+          16.05
+        ],
+        [
+          176.8959777915949,
+          -336.52168249752464,
+          16.05
+        ],
+        [
+          176.1588581208745,
+          -336.5869097237191,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L1-wing-west-3 doorway",
+      "level": "L1",
+      "points": [
+        [
+          177.93566277474034,
+          -331.4804172658768,
+          16.05
+        ],
+        [
+          176.4614234332995,
+          -331.6108717182656,
+          16.05
+        ],
+        [
+          175.7243037625791,
+          -331.6760989444601,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L1-wing-east-2 doorway",
+      "level": "L1",
+      "points": [
+        [
+          178.2905285199849,
+          -336.3982796371568,
+          16.05
+        ],
+        [
+          179.76476786142572,
+          -336.2678251847679,
+          16.05
+        ],
+        [
+          180.5118486087775,
+          -336.2017165095708,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L1-wing-east-3 doorway",
+      "level": "L1",
+      "points": [
+        [
+          177.8559741616895,
+          -331.4874688578978,
+          16.05
+        ],
+        [
+          179.33021350313032,
+          -331.3570144055089,
+          16.05
+        ],
+        [
+          180.0772942504821,
+          -331.2909057303118,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-wing-west-1 doorway",
+      "level": "L2",
+      "points": [
+        [
+          179.0075047619355,
+          -343.5930864496069,
+          20.53
+        ],
+        [
+          177.53326542049467,
+          -343.72354090199576,
+          20.53
+        ],
+        [
+          176.79614574977427,
+          -343.7887681281902,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-wing-west-2 doorway",
+      "level": "L2",
+      "points": [
+        [
+          178.37021713303574,
+          -336.3912280451358,
+          20.53
+        ],
+        [
+          176.8959777915949,
+          -336.52168249752464,
+          20.53
+        ],
+        [
+          176.1588581208745,
+          -336.5869097237191,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-wing-west-3 doorway",
+      "level": "L2",
+      "points": [
+        [
+          177.93566277474034,
+          -331.4804172658768,
+          20.53
+        ],
+        [
+          176.4614234332995,
+          -331.6108717182656,
+          20.53
+        ],
+        [
+          175.7243037625791,
+          -331.6760989444601,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-wing-east-2 doorway",
+      "level": "L2",
+      "points": [
+        [
+          178.2905285199849,
+          -336.3982796371568,
+          20.53
+        ],
+        [
+          179.76476786142572,
+          -336.2678251847679,
+          20.53
+        ],
+        [
+          180.5118486087775,
+          -336.2017165095708,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L2-wing-east-3 doorway",
+      "level": "L2",
+      "points": [
+        [
+          177.8559741616895,
+          -331.4874688578978,
+          20.53
+        ],
+        [
+          179.33021350313032,
+          -331.3570144055089,
+          20.53
+        ],
+        [
+          180.0772942504821,
+          -331.2909057303118,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-wing-west-1 doorway",
+      "level": "L3",
+      "points": [
+        [
+          179.0075047619355,
+          -343.5930864496069,
+          23.91
+        ],
+        [
+          177.53326542049467,
+          -343.72354090199576,
+          23.91
+        ],
+        [
+          176.79614574977427,
+          -343.7887681281902,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-wing-west-2 doorway",
+      "level": "L3",
+      "points": [
+        [
+          178.37021713303574,
+          -336.3912280451358,
+          23.91
+        ],
+        [
+          176.8959777915949,
+          -336.52168249752464,
+          23.91
+        ],
+        [
+          176.1588581208745,
+          -336.5869097237191,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-wing-west-3 doorway",
+      "level": "L3",
+      "points": [
+        [
+          177.93566277474034,
+          -331.4804172658768,
+          23.91
+        ],
+        [
+          176.4614234332995,
+          -331.6108717182656,
+          23.91
+        ],
+        [
+          175.7243037625791,
+          -331.6760989444601,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-wing-east-2 doorway",
+      "level": "L3",
+      "points": [
+        [
+          178.2905285199849,
+          -336.3982796371568,
+          23.91
+        ],
+        [
+          179.76476786142572,
+          -336.2678251847679,
+          23.91
+        ],
+        [
+          180.5118486087775,
+          -336.2017165095708,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L3-wing-east-3 doorway",
+      "level": "L3",
+      "points": [
+        [
+          177.8559741616895,
+          -331.4874688578978,
+          23.91
+        ],
+        [
+          179.33021350313032,
+          -331.3570144055089,
+          23.91
+        ],
+        [
+          180.0772942504821,
+          -331.2909057303118,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-wing-west-1 doorway",
+      "level": "L4",
+      "points": [
+        [
+          179.0075047619355,
+          -343.5930864496069,
+          27.29
+        ],
+        [
+          177.53326542049467,
+          -343.72354090199576,
+          27.29
+        ],
+        [
+          176.79614574977427,
+          -343.7887681281902,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-wing-west-2 doorway",
+      "level": "L4",
+      "points": [
+        [
+          178.37021713303574,
+          -336.3912280451358,
+          27.29
+        ],
+        [
+          176.8959777915949,
+          -336.52168249752464,
+          27.29
+        ],
+        [
+          176.1588581208745,
+          -336.5869097237191,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-wing-west-3 doorway",
+      "level": "L4",
+      "points": [
+        [
+          177.93566277474034,
+          -331.4804172658768,
+          27.29
+        ],
+        [
+          176.4614234332995,
+          -331.6108717182656,
+          27.29
+        ],
+        [
+          175.7243037625791,
+          -331.6760989444601,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-wing-east-2 doorway",
+      "level": "L4",
+      "points": [
+        [
+          178.2905285199849,
+          -336.3982796371568,
+          27.29
+        ],
+        [
+          179.76476786142572,
+          -336.2678251847679,
+          27.29
+        ],
+        [
+          180.5118486087775,
+          -336.2017165095708,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L4-wing-east-3 doorway",
+      "level": "L4",
+      "points": [
+        [
+          177.8559741616895,
+          -331.4874688578978,
+          27.29
+        ],
+        [
+          179.33021350313032,
+          -331.3570144055089,
+          27.29
+        ],
+        [
+          180.0772942504821,
+          -331.2909057303118,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L5-wing-west-1 doorway",
+      "level": "L5",
+      "points": [
+        [
+          179.0075047619355,
+          -343.5930864496069,
+          30.67
+        ],
+        [
+          177.53326542049467,
+          -343.72354090199576,
+          30.67
+        ],
+        [
+          176.79614574977427,
+          -343.7887681281902,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L5-wing-west-2 doorway",
+      "level": "L5",
+      "points": [
+        [
+          178.37021713303574,
+          -336.3912280451358,
+          30.67
+        ],
+        [
+          176.8959777915949,
+          -336.52168249752464,
+          30.67
+        ],
+        [
+          176.1588581208745,
+          -336.5869097237191,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L5-wing-west-3 doorway",
+      "level": "L5",
+      "points": [
+        [
+          177.93566277474034,
+          -331.4804172658768,
+          30.67
+        ],
+        [
+          176.4614234332995,
+          -331.6108717182656,
+          30.67
+        ],
+        [
+          175.7243037625791,
+          -331.6760989444601,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L5-wing-east-2 doorway",
+      "level": "L5",
+      "points": [
+        [
+          178.2905285199849,
+          -336.3982796371568,
+          30.67
+        ],
+        [
+          179.76476786142572,
+          -336.2678251847679,
+          30.67
+        ],
+        [
+          180.5118486087775,
+          -336.2017165095708,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L5-wing-east-3 doorway",
+      "level": "L5",
+      "points": [
+        [
+          177.8559741616895,
+          -331.4874688578978,
+          30.67
+        ],
+        [
+          179.33021350313032,
+          -331.3570144055089,
+          30.67
+        ],
+        [
+          180.0772942504821,
+          -331.2909057303118,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-wing-west-1 doorway",
+      "level": "L6",
+      "points": [
+        [
+          179.0075047619355,
+          -343.5930864496069,
+          34.05
+        ],
+        [
+          177.53326542049467,
+          -343.72354090199576,
+          34.05
+        ],
+        [
+          176.79614574977427,
+          -343.7887681281902,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-wing-west-2 doorway",
+      "level": "L6",
+      "points": [
+        [
+          178.37021713303574,
+          -336.3912280451358,
+          34.05
+        ],
+        [
+          176.8959777915949,
+          -336.52168249752464,
+          34.05
+        ],
+        [
+          176.1588581208745,
+          -336.5869097237191,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-wing-west-3 doorway",
+      "level": "L6",
+      "points": [
+        [
+          177.93566277474034,
+          -331.4804172658768,
+          34.05
+        ],
+        [
+          176.4614234332995,
+          -331.6108717182656,
+          34.05
+        ],
+        [
+          175.7243037625791,
+          -331.6760989444601,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-wing-east-2 doorway",
+      "level": "L6",
+      "points": [
+        [
+          178.2905285199849,
+          -336.3982796371568,
+          34.05
+        ],
+        [
+          179.76476786142572,
+          -336.2678251847679,
+          34.05
+        ],
+        [
+          180.5118486087775,
+          -336.2017165095708,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L6-wing-east-3 doorway",
+      "level": "L6",
+      "points": [
+        [
+          177.8559741616895,
+          -331.4874688578978,
+          34.05
+        ],
+        [
+          179.33021350313032,
+          -331.3570144055089,
+          34.05
+        ],
+        [
+          180.0772942504821,
+          -331.2909057303118,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-wing-west-1 doorway",
+      "level": "L7",
+      "points": [
+        [
+          179.0075047619355,
+          -343.5930864496069,
+          37.43
+        ],
+        [
+          177.53326542049467,
+          -343.72354090199576,
+          37.43
+        ],
+        [
+          176.79614574977427,
+          -343.7887681281902,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-wing-west-2 doorway",
+      "level": "L7",
+      "points": [
+        [
+          178.37021713303574,
+          -336.3912280451358,
+          37.43
+        ],
+        [
+          176.8959777915949,
+          -336.52168249752464,
+          37.43
+        ],
+        [
+          176.1588581208745,
+          -336.5869097237191,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-wing-west-3 doorway",
+      "level": "L7",
+      "points": [
+        [
+          177.93566277474034,
+          -331.4804172658768,
+          37.43
+        ],
+        [
+          176.4614234332995,
+          -331.6108717182656,
+          37.43
+        ],
+        [
+          175.7243037625791,
+          -331.6760989444601,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L7-wing-east-2 doorway",
+      "level": "L7",
+      "points": [
+        [
+          178.2905285199849,
+          -336.3982796371568,
+          37.43
+        ],
+        [
+          179.76476786142572,
+          -336.2678251847679,
+          37.43
+        ],
+        [
+          180.5118486087775,
+          -336.2017165095708,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L8-auditorium-support-1 doorway",
+      "level": "L8",
+      "points": [
+        [
+          126.5307727359173,
+          -322.5768404511067,
+          40.81
+        ],
+        [
+          126.41265856956521,
+          -321.2420561825049,
+          40.81
+        ],
+        [
+          126.34654989436814,
+          -320.4949754351531,
+          40.81
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L8-auditorium-support-2 doorway",
+      "level": "L8",
+      "points": [
+        [
+          134.2306849719563,
+          -321.89548037207555,
+          40.81
+        ],
+        [
+          134.11257080560418,
+          -320.56069610347373,
+          40.81
+        ],
+        [
+          134.04646213040712,
+          -319.81361535612194,
+          40.81
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "L8-auditorium-support-3 doorway",
+      "level": "L8",
+      "points": [
+        [
+          140.20733095077048,
+          -321.366610970499,
+          40.81
+        ],
+        [
+          140.08921678441837,
+          -320.03182670189716,
+          40.81
+        ],
+        [
+          140.0231081092213,
+          -319.2847459545454,
+          40.81
+        ]
+      ],
+      "clearance_m": 0.115
+    },
+    {
+      "id": "801 rear door and central aisle",
+      "level": "L8",
+      "points": [
+        [
+          182.03847104324228,
+          -318.3978538965705,
+          40.81
+        ],
+        [
+          180.51442631864464,
+          -318.53271559397257,
+          40.81
+        ],
+        [
+          174.92626232845336,
+          -319.02720848444665,
+          40.81
+        ],
+        [
+          170.06525693235113,
+          -319.4573555977289,
+          40.81
+        ],
+        [
+          163.979039110592,
+          -319.99592093833434,
+          40.81
+        ],
+        [
+          156.32893225770982,
+          -320.6728737723524,
+          40.81
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "road to south main lobby",
+      "level": "L1",
+      "points": [
+        [
+          162.97050850121514,
+          -347.511919303103,
+          15.502997863769531
+        ],
+        [
+          162.91762156105747,
+          -346.9142547052216,
+          15.502997863769531
+        ],
+        [
+          162.8647346208998,
+          -346.3165901073402,
+          15.502990234375
+        ],
+        [
+          162.81184768074218,
+          -345.71892550945876,
+          15.503005493164062
+        ],
+        [
+          162.7589607405845,
+          -345.12126091157734,
+          15.503005493164062
+        ],
+        [
+          162.70607380042685,
+          -344.5235963136959,
+          15.503005493164062
+        ],
+        [
+          162.6531868602692,
+          -343.9259317158145,
+          15.502997863769531
+        ],
+        [
+          162.60029992011155,
+          -343.3282671179331,
+          15.503005493164062
+        ],
+        [
+          162.5474129799539,
+          -342.73060252005166,
+          15.502990234375
+        ],
+        [
+          162.49452603979623,
+          -342.13293792217024,
+          15.502997863769531
+        ],
+        [
+          162.44163909963856,
+          -341.5352733242888,
+          15.502997863769531
+        ],
+        [
+          162.38875215948093,
+          -340.9376087264074,
+          15.503005493164062
+        ],
+        [
+          162.33586521932327,
+          -340.339944128526,
+          15.503005493164062
+        ],
+        [
+          162.2829782791656,
+          -339.74227953064457,
+          15.502997863769531
+        ],
+        [
+          162.23009133900794,
+          -339.14461493276315,
+          15.502997863769531
+        ],
+        [
+          162.1772043988503,
+          -338.5469503348817,
+          15.502997863769531
+        ],
+        [
+          162.12431745869264,
+          -337.9492857370003,
+          15.502997863769531
+        ],
+        [
+          162.07143051853498,
+          -337.3516211391189,
+          15.502997863769531
+        ],
+        [
+          162.01854357837732,
+          -336.75395654123747,
+          15.503005493164062
+        ],
+        [
+          161.96565663821966,
+          -336.15629194335605,
+          15.502997863769531
+        ],
+        [
+          161.91276969806202,
+          -335.55862734547463,
+          15.502997863769531
+        ],
+        [
+          161.85988275790436,
+          -334.9609627475932,
+          15.503005493164062
+        ],
+        [
+          161.8069958177467,
+          -334.3632981497118,
+          15.502997863769531
+        ],
+        [
+          161.75410887758903,
+          -333.7656335518304,
+          15.503005493164062
+        ],
+        [
+          161.7012219374314,
+          -333.16796895394896,
+          15.502990234375
+        ],
+        [
+          161.6703712223394,
+          -332.8193312718514,
+          15.63
+        ],
+        [
+          161.62365442520016,
+          -332.2913942103895,
+          15.770000000000001
+        ],
+        [
+          161.57825980156483,
+          -331.77839876387463,
+          15.91
+        ],
+        [
+          161.42929492012078,
+          -330.09497681317526,
+          16.05
+        ],
+        [
+          161.2604974361176,
+          -328.1874306382704,
+          16.05
+        ],
+        [
+          161.04454243047383,
+          -325.74696686358794,
+          16.05
+        ],
+        [
+          160.53682780496032,
+          -320.0093867239263,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.22
+    },
+    {
+      "id": "L1 long-wing passage",
+      "level": "L1",
+      "points": [
+        [
+          140.22619255362338,
+          -321.806661240284,
+          16.05
+        ],
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L1 wing return passage",
+      "level": "L1",
+      "points": [
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          16.05
+        ],
+        [
+          178.96024363155806,
+          -345.55488827077926,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "west-L1-L2 stair-route",
+      "level": "L2",
+      "points": [
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          16.05
+        ],
+        [
+          141.30636682303242,
+          -328.75850831769486,
+          16.222307692307695
+        ],
+        [
+          141.59983546532547,
+          -328.73253947400207,
+          16.394615384615385
+        ],
+        [
+          141.89330410761852,
+          -328.7065706303093,
+          16.56692307692308
+        ],
+        [
+          142.18677274991157,
+          -328.6806017866165,
+          16.73923076923077
+        ],
+        [
+          142.48024139220465,
+          -328.6546329429237,
+          16.911538461538463
+        ],
+        [
+          142.7737100344977,
+          -328.6286640992309,
+          17.083846153846153
+        ],
+        [
+          143.06717867679075,
+          -328.6026952555381,
+          17.256153846153847
+        ],
+        [
+          143.36064731908382,
+          -328.5767264118453,
+          17.42846153846154
+        ],
+        [
+          143.65411596137687,
+          -328.5507575681525,
+          17.60076923076923
+        ],
+        [
+          143.94758460366992,
+          -328.5247887244597,
+          17.773076923076925
+        ],
+        [
+          144.24105324596297,
+          -328.4988198807669,
+          17.945384615384615
+        ],
+        [
+          144.53452188825602,
+          -328.47285103707407,
+          18.11769230769231
+        ],
+        [
+          144.8279905305491,
+          -328.44688219338127,
+          18.29
+        ],
+        [
+          145.4469871571549,
+          -328.39210759628264,
+          18.29
+        ],
+        [
+          145.226624906498,
+          -325.9018384384434,
+          18.29
+        ],
+        [
+          144.57828141566287,
+          -325.95920991991136,
+          18.462307692307693
+        ],
+        [
+          144.28481277336982,
+          -325.98517876360415,
+          18.634615384615383
+        ],
+        [
+          143.99134413107677,
+          -326.01114760729695,
+          18.806923076923077
+        ],
+        [
+          143.69787548878372,
+          -326.03711645098974,
+          18.979230769230767
+        ],
+        [
+          143.40440684649064,
+          -326.06308529468254,
+          19.15153846153846
+        ],
+        [
+          143.1109382041976,
+          -326.08905413837533,
+          19.323846153846155
+        ],
+        [
+          142.81746956190455,
+          -326.1150229820681,
+          19.496153846153845
+        ],
+        [
+          142.5240009196115,
+          -326.1409918257609,
+          19.66846153846154
+        ],
+        [
+          142.23053227731842,
+          -326.1669606694537,
+          19.84076923076923
+        ],
+        [
+          141.93706363502537,
+          -326.1929295131465,
+          20.013076923076923
+        ],
+        [
+          141.64359499273232,
+          -326.2188983568393,
+          20.185384615384613
+        ],
+        [
+          141.35012635043927,
+          -326.2448672005321,
+          20.357692307692307
+        ],
+        [
+          141.0566577081462,
+          -326.2708360442249,
+          20.53
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L1 west core apron",
+      "level": "L1",
+      "points": [
+        [
+          140.28097847509585,
+          -321.8018132707695,
+          16.05
+        ],
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          16.05
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "south-L1-L2 stair-route",
+      "level": "L2",
+      "points": [
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          16.05
+        ],
+        [
+          181.48813817232264,
+          -343.2229907278387,
+          16.222307692307695
+        ],
+        [
+          181.80152896787843,
+          -343.19525898614063,
+          16.394615384615385
+        ],
+        [
+          182.1149197634342,
+          -343.16752724444257,
+          16.56692307692308
+        ],
+        [
+          182.42831055898995,
+          -343.1397955027445,
+          16.73923076923077
+        ],
+        [
+          182.7417013545457,
+          -343.11206376104644,
+          16.911538461538463
+        ],
+        [
+          183.0550921501015,
+          -343.08433201934844,
+          17.083846153846153
+        ],
+        [
+          183.36848294565726,
+          -343.0566002776504,
+          17.256153846153847
+        ],
+        [
+          183.68187374121302,
+          -343.0288685359523,
+          17.42846153846154
+        ],
+        [
+          183.99526453676881,
+          -343.00113679425425,
+          17.60076923076923
+        ],
+        [
+          184.30865533232458,
+          -342.9734050525562,
+          17.773076923076925
+        ],
+        [
+          184.62204612788034,
+          -342.9456733108581,
+          17.945384615384615
+        ],
+        [
+          184.93543692343613,
+          -342.9179415691601,
+          18.11769230769231
+        ],
+        [
+          185.2488277189919,
+          -342.89020982746206,
+          18.29
+        ],
+        [
+          185.8773869791638,
+          -342.83458903932086,
+          18.29
+        ],
+        [
+          185.65702472850688,
+          -340.34431988148157,
+          18.29
+        ],
+        [
+          184.9971263887794,
+          -340.4027138437926,
+          18.462307692307693
+        ],
+        [
+          184.68373559322364,
+          -340.4304455854906,
+          18.634615384615383
+        ],
+        [
+          184.37034479766788,
+          -340.45817732718865,
+          18.806923076923077
+        ],
+        [
+          184.0569540021121,
+          -340.4859090688867,
+          18.979230769230767
+        ],
+        [
+          183.74356320655633,
+          -340.5136408105848,
+          19.15153846153846
+        ],
+        [
+          183.43017241100054,
+          -340.54137255228284,
+          19.323846153846155
+        ],
+        [
+          183.11678161544478,
+          -340.5691042939809,
+          19.496153846153845
+        ],
+        [
+          182.80339081988902,
+          -340.5968360356789,
+          19.66846153846154
+        ],
+        [
+          182.49000002433326,
+          -340.62456777737697,
+          19.84076923076923
+        ],
+        [
+          182.17660922877747,
+          -340.65229951907503,
+          20.013076923076923
+        ],
+        [
+          181.8632184332217,
+          -340.6800312607731,
+          20.185384615384613
+        ],
+        [
+          181.54982763766594,
+          -340.70776300247115,
+          20.357692307692307
+        ],
+        [
+          181.23643684211015,
+          -340.7354947441692,
+          20.53
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L1 south core apron",
+      "level": "L1",
+      "points": [
+        [
+          181.25627179508584,
+          -345.3517142756736,
+          16.05
+        ],
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          16.05
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          16.05
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L2 long-wing passage",
+      "level": "L2",
+      "points": [
+        [
+          126.59943972192698,
+          -323.0124834758785,
+          20.53
+        ],
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L2 wing return passage",
+      "level": "L2",
+      "points": [
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          20.53
+        ],
+        [
+          178.96024363155806,
+          -345.55488827077926,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "L2 route to corner gallery",
+      "level": "L2",
+      "points": [
+        [
+          167.52950360017297,
+          -319.3906095240817,
+          20.53
+        ],
+        [
+          167.95348057043685,
+          -324.18188738376443,
+          20.53
+        ],
+        [
+          168.23466280227507,
+          -327.3594708291673,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "west-L2-L3 stair-route",
+      "level": "L3",
+      "points": [
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          20.53
+        ],
+        [
+          141.35214793123012,
+          -328.7544571780788,
+          20.699
+        ],
+        [
+          141.7336571662111,
+          -328.7206976812782,
+          20.868000000000002
+        ],
+        [
+          142.11516640119208,
+          -328.6869381844775,
+          21.037000000000003
+        ],
+        [
+          142.49667563617305,
+          -328.65317868767687,
+          21.206
+        ],
+        [
+          142.87818487115402,
+          -328.6194191908762,
+          21.375
+        ],
+        [
+          143.259694106135,
+          -328.5856596940756,
+          21.544
+        ],
+        [
+          143.64120334111598,
+          -328.55190019727496,
+          21.713
+        ],
+        [
+          144.02271257609695,
+          -328.5181407004743,
+          21.882
+        ],
+        [
+          144.40422181107792,
+          -328.4843812036737,
+          22.051000000000002
+        ],
+        [
+          144.78573104605888,
+          -328.45062170687305,
+          22.22
+        ],
+        [
+          145.4469871571549,
+          -328.39210759628264,
+          22.22
+        ],
+        [
+          145.226624906498,
+          -325.9018384384434,
+          22.22
+        ],
+        [
+          144.5272178719039,
+          -325.96372849871386,
+          22.389
+        ],
+        [
+          144.1457086369229,
+          -325.9974879955145,
+          22.558
+        ],
+        [
+          143.76419940194194,
+          -326.0312474923152,
+          22.727
+        ],
+        [
+          143.38269016696097,
+          -326.0650069891158,
+          22.895999999999997
+        ],
+        [
+          143.00118093198,
+          -326.0987664859164,
+          23.064999999999998
+        ],
+        [
+          142.619671696999,
+          -326.1325259827171,
+          23.233999999999998
+        ],
+        [
+          142.23816246201804,
+          -326.1662854795177,
+          23.403
+        ],
+        [
+          141.85665322703707,
+          -326.20004497631834,
+          23.572
+        ],
+        [
+          141.4751439920561,
+          -326.233804473119,
+          23.741
+        ],
+        [
+          141.0936347570751,
+          -326.2675639699196,
+          23.909999999999997
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L2 west core apron",
+      "level": "L2",
+      "points": [
+        [
+          140.28097847509585,
+          -321.8018132707695,
+          20.53
+        ],
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          20.53
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "south-L2-L3 stair-route",
+      "level": "L3",
+      "points": [
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          20.53
+        ],
+        [
+          181.53702713642934,
+          -343.2186645761338,
+          20.699
+        ],
+        [
+          181.94443517065184,
+          -343.18261331192633,
+          20.868000000000002
+        ],
+        [
+          182.35184320487434,
+          -343.1465620477188,
+          21.037000000000003
+        ],
+        [
+          182.75925123909684,
+          -343.11051078351136,
+          21.206
+        ],
+        [
+          183.16665927331934,
+          -343.0744595193039,
+          21.375
+        ],
+        [
+          183.57406730754187,
+          -343.03840825509644,
+          21.544
+        ],
+        [
+          183.98147534176437,
+          -343.002356990889,
+          21.713
+        ],
+        [
+          184.38888337598686,
+          -342.9663057266815,
+          21.882
+        ],
+        [
+          184.79629141020936,
+          -342.930254462474,
+          22.051000000000002
+        ],
+        [
+          185.20369944443186,
+          -342.89420319826655,
+          22.22
+        ],
+        [
+          185.8773869791638,
+          -342.83458903932086,
+          22.22
+        ],
+        [
+          185.65702472850688,
+          -340.34431988148157,
+          22.22
+        ],
+        [
+          184.94259639035272,
+          -340.40753916684804,
+          22.389
+        ],
+        [
+          184.53518835613022,
+          -340.4435904310555,
+          22.558
+        ],
+        [
+          184.1277803219077,
+          -340.47964169526296,
+          22.727
+        ],
+        [
+          183.7203722876852,
+          -340.5156929594704,
+          22.895999999999997
+        ],
+        [
+          183.3129642534627,
+          -340.5517442236779,
+          23.064999999999998
+        ],
+        [
+          182.9055562192402,
+          -340.5877954878854,
+          23.233999999999998
+        ],
+        [
+          182.4981481850177,
+          -340.62384675209285,
+          23.403
+        ],
+        [
+          182.09074015079517,
+          -340.6598980163003,
+          23.572
+        ],
+        [
+          181.68333211657267,
+          -340.69594928050776,
+          23.741
+        ],
+        [
+          181.27592408235017,
+          -340.7320005447152,
+          23.909999999999997
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L2 south core apron",
+      "level": "L2",
+      "points": [
+        [
+          181.25627179508584,
+          -345.3517142756736,
+          20.53
+        ],
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          20.53
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          20.53
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L3 long-wing passage",
+      "level": "L3",
+      "points": [
+        [
+          126.59943972192698,
+          -323.0124834758785,
+          23.91
+        ],
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L3 wing return passage",
+      "level": "L3",
+      "points": [
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          23.91
+        ],
+        [
+          178.96024363155806,
+          -345.55488827077926,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "L3 route to corner gallery",
+      "level": "L3",
+      "points": [
+        [
+          167.52950360017297,
+          -319.3906095240817,
+          23.91
+        ],
+        [
+          167.95348057043685,
+          -324.18188738376443,
+          23.91
+        ],
+        [
+          168.23466280227507,
+          -327.3594708291673,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "west-L3-L4 stair-route",
+      "level": "L4",
+      "points": [
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          23.91
+        ],
+        [
+          141.35214793123012,
+          -328.7544571780788,
+          24.079
+        ],
+        [
+          141.7336571662111,
+          -328.7206976812782,
+          24.248
+        ],
+        [
+          142.11516640119208,
+          -328.6869381844775,
+          24.417
+        ],
+        [
+          142.49667563617305,
+          -328.65317868767687,
+          24.586
+        ],
+        [
+          142.87818487115402,
+          -328.6194191908762,
+          24.755
+        ],
+        [
+          143.259694106135,
+          -328.5856596940756,
+          24.924
+        ],
+        [
+          143.64120334111598,
+          -328.55190019727496,
+          25.093
+        ],
+        [
+          144.02271257609695,
+          -328.5181407004743,
+          25.262
+        ],
+        [
+          144.40422181107792,
+          -328.4843812036737,
+          25.431
+        ],
+        [
+          144.78573104605888,
+          -328.45062170687305,
+          25.6
+        ],
+        [
+          145.4469871571549,
+          -328.39210759628264,
+          25.6
+        ],
+        [
+          145.226624906498,
+          -325.9018384384434,
+          25.6
+        ],
+        [
+          144.5272178719039,
+          -325.96372849871386,
+          25.769000000000002
+        ],
+        [
+          144.1457086369229,
+          -325.9974879955145,
+          25.938000000000002
+        ],
+        [
+          143.76419940194194,
+          -326.0312474923152,
+          26.107000000000003
+        ],
+        [
+          143.38269016696097,
+          -326.0650069891158,
+          26.276
+        ],
+        [
+          143.00118093198,
+          -326.0987664859164,
+          26.445
+        ],
+        [
+          142.619671696999,
+          -326.1325259827171,
+          26.614
+        ],
+        [
+          142.23816246201804,
+          -326.1662854795177,
+          26.783
+        ],
+        [
+          141.85665322703707,
+          -326.20004497631834,
+          26.952
+        ],
+        [
+          141.4751439920561,
+          -326.233804473119,
+          27.121000000000002
+        ],
+        [
+          141.0936347570751,
+          -326.2675639699196,
+          27.29
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L3 west core apron",
+      "level": "L3",
+      "points": [
+        [
+          140.28097847509585,
+          -321.8018132707695,
+          23.91
+        ],
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          23.91
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "south-L3-L4 stair-route",
+      "level": "L4",
+      "points": [
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          23.91
+        ],
+        [
+          181.53702713642934,
+          -343.2186645761338,
+          24.079
+        ],
+        [
+          181.94443517065184,
+          -343.18261331192633,
+          24.248
+        ],
+        [
+          182.35184320487434,
+          -343.1465620477188,
+          24.417
+        ],
+        [
+          182.75925123909684,
+          -343.11051078351136,
+          24.586
+        ],
+        [
+          183.16665927331934,
+          -343.0744595193039,
+          24.755
+        ],
+        [
+          183.57406730754187,
+          -343.03840825509644,
+          24.924
+        ],
+        [
+          183.98147534176437,
+          -343.002356990889,
+          25.093
+        ],
+        [
+          184.38888337598686,
+          -342.9663057266815,
+          25.262
+        ],
+        [
+          184.79629141020936,
+          -342.930254462474,
+          25.431
+        ],
+        [
+          185.20369944443186,
+          -342.89420319826655,
+          25.6
+        ],
+        [
+          185.8773869791638,
+          -342.83458903932086,
+          25.6
+        ],
+        [
+          185.65702472850688,
+          -340.34431988148157,
+          25.6
+        ],
+        [
+          184.94259639035272,
+          -340.40753916684804,
+          25.769000000000002
+        ],
+        [
+          184.53518835613022,
+          -340.4435904310555,
+          25.938000000000002
+        ],
+        [
+          184.1277803219077,
+          -340.47964169526296,
+          26.107000000000003
+        ],
+        [
+          183.7203722876852,
+          -340.5156929594704,
+          26.276
+        ],
+        [
+          183.3129642534627,
+          -340.5517442236779,
+          26.445
+        ],
+        [
+          182.9055562192402,
+          -340.5877954878854,
+          26.614
+        ],
+        [
+          182.4981481850177,
+          -340.62384675209285,
+          26.783
+        ],
+        [
+          182.09074015079517,
+          -340.6598980163003,
+          26.952
+        ],
+        [
+          181.68333211657267,
+          -340.69594928050776,
+          27.121000000000002
+        ],
+        [
+          181.27592408235017,
+          -340.7320005447152,
+          27.29
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L3 south core apron",
+      "level": "L3",
+      "points": [
+        [
+          181.25627179508584,
+          -345.3517142756736,
+          23.91
+        ],
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          23.91
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          23.91
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L4 long-wing passage",
+      "level": "L4",
+      "points": [
+        [
+          126.59943972192698,
+          -323.0124834758785,
+          27.29
+        ],
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L4 wing return passage",
+      "level": "L4",
+      "points": [
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          27.29
+        ],
+        [
+          178.96024363155806,
+          -345.55488827077926,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "L4 route to corner gallery",
+      "level": "L4",
+      "points": [
+        [
+          167.52950360017297,
+          -319.3906095240817,
+          27.29
+        ],
+        [
+          167.95348057043685,
+          -324.18188738376443,
+          27.29
+        ],
+        [
+          168.23466280227507,
+          -327.3594708291673,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "west-L4-L5 stair-route",
+      "level": "L5",
+      "points": [
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          27.29
+        ],
+        [
+          141.35214793123012,
+          -328.7544571780788,
+          27.459
+        ],
+        [
+          141.7336571662111,
+          -328.7206976812782,
+          27.628
+        ],
+        [
+          142.11516640119208,
+          -328.6869381844775,
+          27.797
+        ],
+        [
+          142.49667563617305,
+          -328.65317868767687,
+          27.966
+        ],
+        [
+          142.87818487115402,
+          -328.6194191908762,
+          28.134999999999998
+        ],
+        [
+          143.259694106135,
+          -328.5856596940756,
+          28.304
+        ],
+        [
+          143.64120334111598,
+          -328.55190019727496,
+          28.473
+        ],
+        [
+          144.02271257609695,
+          -328.5181407004743,
+          28.642
+        ],
+        [
+          144.40422181107792,
+          -328.4843812036737,
+          28.811
+        ],
+        [
+          144.78573104605888,
+          -328.45062170687305,
+          28.98
+        ],
+        [
+          145.4469871571549,
+          -328.39210759628264,
+          28.98
+        ],
+        [
+          145.226624906498,
+          -325.9018384384434,
+          28.98
+        ],
+        [
+          144.5272178719039,
+          -325.96372849871386,
+          29.149
+        ],
+        [
+          144.1457086369229,
+          -325.9974879955145,
+          29.318
+        ],
+        [
+          143.76419940194194,
+          -326.0312474923152,
+          29.487000000000002
+        ],
+        [
+          143.38269016696097,
+          -326.0650069891158,
+          29.656000000000002
+        ],
+        [
+          143.00118093198,
+          -326.0987664859164,
+          29.825000000000003
+        ],
+        [
+          142.619671696999,
+          -326.1325259827171,
+          29.994
+        ],
+        [
+          142.23816246201804,
+          -326.1662854795177,
+          30.163
+        ],
+        [
+          141.85665322703707,
+          -326.20004497631834,
+          30.332
+        ],
+        [
+          141.4751439920561,
+          -326.233804473119,
+          30.501
+        ],
+        [
+          141.0936347570751,
+          -326.2675639699196,
+          30.67
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L4 west core apron",
+      "level": "L4",
+      "points": [
+        [
+          140.28097847509585,
+          -321.8018132707695,
+          27.29
+        ],
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          27.29
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "south-L4-L5 stair-route",
+      "level": "L5",
+      "points": [
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          27.29
+        ],
+        [
+          181.53702713642934,
+          -343.2186645761338,
+          27.459
+        ],
+        [
+          181.94443517065184,
+          -343.18261331192633,
+          27.628
+        ],
+        [
+          182.35184320487434,
+          -343.1465620477188,
+          27.797
+        ],
+        [
+          182.75925123909684,
+          -343.11051078351136,
+          27.966
+        ],
+        [
+          183.16665927331934,
+          -343.0744595193039,
+          28.134999999999998
+        ],
+        [
+          183.57406730754187,
+          -343.03840825509644,
+          28.304
+        ],
+        [
+          183.98147534176437,
+          -343.002356990889,
+          28.473
+        ],
+        [
+          184.38888337598686,
+          -342.9663057266815,
+          28.642
+        ],
+        [
+          184.79629141020936,
+          -342.930254462474,
+          28.811
+        ],
+        [
+          185.20369944443186,
+          -342.89420319826655,
+          28.98
+        ],
+        [
+          185.8773869791638,
+          -342.83458903932086,
+          28.98
+        ],
+        [
+          185.65702472850688,
+          -340.34431988148157,
+          28.98
+        ],
+        [
+          184.94259639035272,
+          -340.40753916684804,
+          29.149
+        ],
+        [
+          184.53518835613022,
+          -340.4435904310555,
+          29.318
+        ],
+        [
+          184.1277803219077,
+          -340.47964169526296,
+          29.487000000000002
+        ],
+        [
+          183.7203722876852,
+          -340.5156929594704,
+          29.656000000000002
+        ],
+        [
+          183.3129642534627,
+          -340.5517442236779,
+          29.825000000000003
+        ],
+        [
+          182.9055562192402,
+          -340.5877954878854,
+          29.994
+        ],
+        [
+          182.4981481850177,
+          -340.62384675209285,
+          30.163
+        ],
+        [
+          182.09074015079517,
+          -340.6598980163003,
+          30.332
+        ],
+        [
+          181.68333211657267,
+          -340.69594928050776,
+          30.501
+        ],
+        [
+          181.27592408235017,
+          -340.7320005447152,
+          30.67
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L4 south core apron",
+      "level": "L4",
+      "points": [
+        [
+          181.25627179508584,
+          -345.3517142756736,
+          27.29
+        ],
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          27.29
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          27.29
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L5 long-wing passage",
+      "level": "L5",
+      "points": [
+        [
+          126.59943972192698,
+          -323.0124834758785,
+          30.67
+        ],
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L5 wing return passage",
+      "level": "L5",
+      "points": [
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          30.67
+        ],
+        [
+          178.96024363155806,
+          -345.55488827077926,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "L5 route to corner gallery",
+      "level": "L5",
+      "points": [
+        [
+          167.52950360017297,
+          -319.3906095240817,
+          30.67
+        ],
+        [
+          167.95348057043685,
+          -324.18188738376443,
+          30.67
+        ],
+        [
+          168.23466280227507,
+          -327.3594708291673,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "west-L5-L6 stair-route",
+      "level": "L6",
+      "points": [
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          30.67
+        ],
+        [
+          141.35214793123012,
+          -328.7544571780788,
+          30.839000000000002
+        ],
+        [
+          141.7336571662111,
+          -328.7206976812782,
+          31.008000000000003
+        ],
+        [
+          142.11516640119208,
+          -328.6869381844775,
+          31.177
+        ],
+        [
+          142.49667563617305,
+          -328.65317868767687,
+          31.346
+        ],
+        [
+          142.87818487115402,
+          -328.6194191908762,
+          31.515
+        ],
+        [
+          143.259694106135,
+          -328.5856596940756,
+          31.684
+        ],
+        [
+          143.64120334111598,
+          -328.55190019727496,
+          31.853
+        ],
+        [
+          144.02271257609695,
+          -328.5181407004743,
+          32.022
+        ],
+        [
+          144.40422181107792,
+          -328.4843812036737,
+          32.191
+        ],
+        [
+          144.78573104605888,
+          -328.45062170687305,
+          32.36
+        ],
+        [
+          145.4469871571549,
+          -328.39210759628264,
+          32.36
+        ],
+        [
+          145.226624906498,
+          -325.9018384384434,
+          32.36
+        ],
+        [
+          144.5272178719039,
+          -325.96372849871386,
+          32.528999999999996
+        ],
+        [
+          144.1457086369229,
+          -325.9974879955145,
+          32.698
+        ],
+        [
+          143.76419940194194,
+          -326.0312474923152,
+          32.867
+        ],
+        [
+          143.38269016696097,
+          -326.0650069891158,
+          33.036
+        ],
+        [
+          143.00118093198,
+          -326.0987664859164,
+          33.205
+        ],
+        [
+          142.619671696999,
+          -326.1325259827171,
+          33.373999999999995
+        ],
+        [
+          142.23816246201804,
+          -326.1662854795177,
+          33.543
+        ],
+        [
+          141.85665322703707,
+          -326.20004497631834,
+          33.711999999999996
+        ],
+        [
+          141.4751439920561,
+          -326.233804473119,
+          33.881
+        ],
+        [
+          141.0936347570751,
+          -326.2675639699196,
+          34.05
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L5 west core apron",
+      "level": "L5",
+      "points": [
+        [
+          140.28097847509585,
+          -321.8018132707695,
+          30.67
+        ],
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          30.67
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "south-L5-L6 stair-route",
+      "level": "L6",
+      "points": [
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          30.67
+        ],
+        [
+          181.53702713642934,
+          -343.2186645761338,
+          30.839000000000002
+        ],
+        [
+          181.94443517065184,
+          -343.18261331192633,
+          31.008000000000003
+        ],
+        [
+          182.35184320487434,
+          -343.1465620477188,
+          31.177
+        ],
+        [
+          182.75925123909684,
+          -343.11051078351136,
+          31.346
+        ],
+        [
+          183.16665927331934,
+          -343.0744595193039,
+          31.515
+        ],
+        [
+          183.57406730754187,
+          -343.03840825509644,
+          31.684
+        ],
+        [
+          183.98147534176437,
+          -343.002356990889,
+          31.853
+        ],
+        [
+          184.38888337598686,
+          -342.9663057266815,
+          32.022
+        ],
+        [
+          184.79629141020936,
+          -342.930254462474,
+          32.191
+        ],
+        [
+          185.20369944443186,
+          -342.89420319826655,
+          32.36
+        ],
+        [
+          185.8773869791638,
+          -342.83458903932086,
+          32.36
+        ],
+        [
+          185.65702472850688,
+          -340.34431988148157,
+          32.36
+        ],
+        [
+          184.94259639035272,
+          -340.40753916684804,
+          32.528999999999996
+        ],
+        [
+          184.53518835613022,
+          -340.4435904310555,
+          32.698
+        ],
+        [
+          184.1277803219077,
+          -340.47964169526296,
+          32.867
+        ],
+        [
+          183.7203722876852,
+          -340.5156929594704,
+          33.036
+        ],
+        [
+          183.3129642534627,
+          -340.5517442236779,
+          33.205
+        ],
+        [
+          182.9055562192402,
+          -340.5877954878854,
+          33.373999999999995
+        ],
+        [
+          182.4981481850177,
+          -340.62384675209285,
+          33.543
+        ],
+        [
+          182.09074015079517,
+          -340.6598980163003,
+          33.711999999999996
+        ],
+        [
+          181.68333211657267,
+          -340.69594928050776,
+          33.881
+        ],
+        [
+          181.27592408235017,
+          -340.7320005447152,
+          34.05
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L5 south core apron",
+      "level": "L5",
+      "points": [
+        [
+          181.25627179508584,
+          -345.3517142756736,
+          30.67
+        ],
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          30.67
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          30.67
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L6 long-wing passage",
+      "level": "L6",
+      "points": [
+        [
+          126.59943972192698,
+          -323.0124834758785,
+          34.05
+        ],
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L6 wing return passage",
+      "level": "L6",
+      "points": [
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          34.05
+        ],
+        [
+          178.96024363155806,
+          -345.55488827077926,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "L6 route to corner gallery",
+      "level": "L6",
+      "points": [
+        [
+          167.52950360017297,
+          -319.3906095240817,
+          34.05
+        ],
+        [
+          167.95348057043685,
+          -324.18188738376443,
+          34.05
+        ],
+        [
+          168.23466280227507,
+          -327.3594708291673,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "west-L6-L7 stair-route",
+      "level": "L7",
+      "points": [
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          34.05
+        ],
+        [
+          141.35214793123012,
+          -328.7544571780788,
+          34.218999999999994
+        ],
+        [
+          141.7336571662111,
+          -328.7206976812782,
+          34.388
+        ],
+        [
+          142.11516640119208,
+          -328.6869381844775,
+          34.556999999999995
+        ],
+        [
+          142.49667563617305,
+          -328.65317868767687,
+          34.726
+        ],
+        [
+          142.87818487115402,
+          -328.6194191908762,
+          34.894999999999996
+        ],
+        [
+          143.259694106135,
+          -328.5856596940756,
+          35.064
+        ],
+        [
+          143.64120334111598,
+          -328.55190019727496,
+          35.233
+        ],
+        [
+          144.02271257609695,
+          -328.5181407004743,
+          35.402
+        ],
+        [
+          144.40422181107792,
+          -328.4843812036737,
+          35.571
+        ],
+        [
+          144.78573104605888,
+          -328.45062170687305,
+          35.739999999999995
+        ],
+        [
+          145.4469871571549,
+          -328.39210759628264,
+          35.739999999999995
+        ],
+        [
+          145.226624906498,
+          -325.9018384384434,
+          35.739999999999995
+        ],
+        [
+          144.5272178719039,
+          -325.96372849871386,
+          35.90899999999999
+        ],
+        [
+          144.1457086369229,
+          -325.9974879955145,
+          36.077999999999996
+        ],
+        [
+          143.76419940194194,
+          -326.0312474923152,
+          36.24699999999999
+        ],
+        [
+          143.38269016696097,
+          -326.0650069891158,
+          36.416
+        ],
+        [
+          143.00118093198,
+          -326.0987664859164,
+          36.584999999999994
+        ],
+        [
+          142.619671696999,
+          -326.1325259827171,
+          36.754
+        ],
+        [
+          142.23816246201804,
+          -326.1662854795177,
+          36.922999999999995
+        ],
+        [
+          141.85665322703707,
+          -326.20004497631834,
+          37.092
+        ],
+        [
+          141.4751439920561,
+          -326.233804473119,
+          37.260999999999996
+        ],
+        [
+          141.0936347570751,
+          -326.2675639699196,
+          37.42999999999999
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L6 west core apron",
+      "level": "L6",
+      "points": [
+        [
+          140.28097847509585,
+          -321.8018132707695,
+          34.05
+        ],
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          34.05
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "south-L6-L7 stair-route",
+      "level": "L7",
+      "points": [
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          34.05
+        ],
+        [
+          181.53702713642934,
+          -343.2186645761338,
+          34.218999999999994
+        ],
+        [
+          181.94443517065184,
+          -343.18261331192633,
+          34.388
+        ],
+        [
+          182.35184320487434,
+          -343.1465620477188,
+          34.556999999999995
+        ],
+        [
+          182.75925123909684,
+          -343.11051078351136,
+          34.726
+        ],
+        [
+          183.16665927331934,
+          -343.0744595193039,
+          34.894999999999996
+        ],
+        [
+          183.57406730754187,
+          -343.03840825509644,
+          35.064
+        ],
+        [
+          183.98147534176437,
+          -343.002356990889,
+          35.233
+        ],
+        [
+          184.38888337598686,
+          -342.9663057266815,
+          35.402
+        ],
+        [
+          184.79629141020936,
+          -342.930254462474,
+          35.571
+        ],
+        [
+          185.20369944443186,
+          -342.89420319826655,
+          35.739999999999995
+        ],
+        [
+          185.8773869791638,
+          -342.83458903932086,
+          35.739999999999995
+        ],
+        [
+          185.65702472850688,
+          -340.34431988148157,
+          35.739999999999995
+        ],
+        [
+          184.94259639035272,
+          -340.40753916684804,
+          35.90899999999999
+        ],
+        [
+          184.53518835613022,
+          -340.4435904310555,
+          36.077999999999996
+        ],
+        [
+          184.1277803219077,
+          -340.47964169526296,
+          36.24699999999999
+        ],
+        [
+          183.7203722876852,
+          -340.5156929594704,
+          36.416
+        ],
+        [
+          183.3129642534627,
+          -340.5517442236779,
+          36.584999999999994
+        ],
+        [
+          182.9055562192402,
+          -340.5877954878854,
+          36.754
+        ],
+        [
+          182.4981481850177,
+          -340.62384675209285,
+          36.922999999999995
+        ],
+        [
+          182.09074015079517,
+          -340.6598980163003,
+          37.092
+        ],
+        [
+          181.68333211657267,
+          -340.69594928050776,
+          37.260999999999996
+        ],
+        [
+          181.27592408235017,
+          -340.7320005447152,
+          37.42999999999999
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L6 south core apron",
+      "level": "L6",
+      "points": [
+        [
+          181.25627179508584,
+          -345.3517142756736,
+          34.05
+        ],
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          34.05
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          34.05
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L7 long-wing passage",
+      "level": "L7",
+      "points": [
+        [
+          126.59943972192698,
+          -323.0124834758785,
+          37.43
+        ],
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L7 wing return passage",
+      "level": "L7",
+      "points": [
+        [
+          176.57416118144513,
+          -318.5902538296958,
+          37.43
+        ],
+        [
+          178.96024363155806,
+          -345.55488827077926,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.18
+    },
+    {
+      "id": "L7 route to corner gallery",
+      "level": "L7",
+      "points": [
+        [
+          167.52950360017297,
+          -319.3906095240817,
+          37.43
+        ],
+        [
+          167.95348057043685,
+          -324.18188738376443,
+          37.43
+        ],
+        [
+          168.23466280227507,
+          -327.3594708291673,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.15
+    },
+    {
+      "id": "west-L7-L8 stair-route",
+      "level": "L8",
+      "points": [
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          37.43
+        ],
+        [
+          141.35214793123012,
+          -328.7544571780788,
+          37.599
+        ],
+        [
+          141.7336571662111,
+          -328.7206976812782,
+          37.768
+        ],
+        [
+          142.11516640119208,
+          -328.6869381844775,
+          37.937
+        ],
+        [
+          142.49667563617305,
+          -328.65317868767687,
+          38.106
+        ],
+        [
+          142.87818487115402,
+          -328.6194191908762,
+          38.275
+        ],
+        [
+          143.259694106135,
+          -328.5856596940756,
+          38.444
+        ],
+        [
+          143.64120334111598,
+          -328.55190019727496,
+          38.613
+        ],
+        [
+          144.02271257609695,
+          -328.5181407004743,
+          38.782000000000004
+        ],
+        [
+          144.40422181107792,
+          -328.4843812036737,
+          38.951
+        ],
+        [
+          144.78573104605888,
+          -328.45062170687305,
+          39.120000000000005
+        ],
+        [
+          145.4469871571549,
+          -328.39210759628264,
+          39.120000000000005
+        ],
+        [
+          145.226624906498,
+          -325.9018384384434,
+          39.120000000000005
+        ],
+        [
+          144.5272178719039,
+          -325.96372849871386,
+          39.289
+        ],
+        [
+          144.1457086369229,
+          -325.9974879955145,
+          39.458000000000006
+        ],
+        [
+          143.76419940194194,
+          -326.0312474923152,
+          39.627
+        ],
+        [
+          143.38269016696097,
+          -326.0650069891158,
+          39.79600000000001
+        ],
+        [
+          143.00118093198,
+          -326.0987664859164,
+          39.965
+        ],
+        [
+          142.619671696999,
+          -326.1325259827171,
+          40.13400000000001
+        ],
+        [
+          142.23816246201804,
+          -326.1662854795177,
+          40.303000000000004
+        ],
+        [
+          141.85665322703707,
+          -326.20004497631834,
+          40.47200000000001
+        ],
+        [
+          141.4751439920561,
+          -326.233804473119,
+          40.641000000000005
+        ],
+        [
+          141.0936347570751,
+          -326.2675639699196,
+          40.81
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          40.81
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L7 west core apron",
+      "level": "L7",
+      "points": [
+        [
+          140.28097847509585,
+          -321.8018132707695,
+          37.43
+        ],
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          37.43
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "south-L7-L8 stair-route",
+      "level": "L8",
+      "points": [
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          37.43
+        ],
+        [
+          181.53702713642934,
+          -343.2186645761338,
+          37.599
+        ],
+        [
+          181.94443517065184,
+          -343.18261331192633,
+          37.768
+        ],
+        [
+          182.35184320487434,
+          -343.1465620477188,
+          37.937
+        ],
+        [
+          182.75925123909684,
+          -343.11051078351136,
+          38.106
+        ],
+        [
+          183.16665927331934,
+          -343.0744595193039,
+          38.275
+        ],
+        [
+          183.57406730754187,
+          -343.03840825509644,
+          38.444
+        ],
+        [
+          183.98147534176437,
+          -343.002356990889,
+          38.613
+        ],
+        [
+          184.38888337598686,
+          -342.9663057266815,
+          38.782000000000004
+        ],
+        [
+          184.79629141020936,
+          -342.930254462474,
+          38.951
+        ],
+        [
+          185.20369944443186,
+          -342.89420319826655,
+          39.120000000000005
+        ],
+        [
+          185.8773869791638,
+          -342.83458903932086,
+          39.120000000000005
+        ],
+        [
+          185.65702472850688,
+          -340.34431988148157,
+          39.120000000000005
+        ],
+        [
+          184.94259639035272,
+          -340.40753916684804,
+          39.289
+        ],
+        [
+          184.53518835613022,
+          -340.4435904310555,
+          39.458000000000006
+        ],
+        [
+          184.1277803219077,
+          -340.47964169526296,
+          39.627
+        ],
+        [
+          183.7203722876852,
+          -340.5156929594704,
+          39.79600000000001
+        ],
+        [
+          183.3129642534627,
+          -340.5517442236779,
+          39.965
+        ],
+        [
+          182.9055562192402,
+          -340.5877954878854,
+          40.13400000000001
+        ],
+        [
+          182.4981481850177,
+          -340.62384675209285,
+          40.303000000000004
+        ],
+        [
+          182.09074015079517,
+          -340.6598980163003,
+          40.47200000000001
+        ],
+        [
+          181.68333211657267,
+          -340.69594928050776,
+          40.641000000000005
+        ],
+        [
+          181.27592408235017,
+          -340.7320005447152,
+          40.81
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          40.81
+        ]
+      ],
+      "clearance_m": 0.171
+    },
+    {
+      "id": "L7 south core apron",
+      "level": "L7",
+      "points": [
+        [
+          181.25627179508584,
+          -345.3517142756736,
+          37.43
+        ],
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          37.43
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          37.43
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L8 long-wing passage",
+      "level": "L8",
+      "points": [
+        [
+          126.59943972192698,
+          -323.0124834758785,
+          40.81
+        ],
+        [
+          146.0833056128613,
+          -321.28836922673895,
+          40.81
+        ]
+      ],
+      "clearance_m": 0.2
+    },
+    {
+      "id": "L8 west core apron",
+      "level": "L8",
+      "points": [
+        [
+          140.28097847509585,
+          -321.8018132707695,
+          40.81
+        ],
+        [
+          140.89975567494042,
+          -328.79448906598213,
+          40.81
+        ],
+        [
+          140.67939342428352,
+          -326.3042199081429,
+          40.81
+        ]
+      ],
+      "clearance_m": 0.13
+    },
+    {
+      "id": "L8 south core apron",
+      "level": "L8",
+      "points": [
+        [
+          181.25627179508584,
+          -345.3517142756736,
+          40.81
+        ],
+        [
+          181.07116750453403,
+          -343.25988818308866,
+          40.81
+        ],
+        [
+          180.85080525387713,
+          -340.76961902524937,
+          40.81
+        ]
+      ],
+      "clearance_m": 0.13
+    }
+  ],
+  "levels": [
+    {
+      "id": "L1",
+      "floor_z_m": 16.05,
+      "state": "inferred"
+    },
+    {
+      "id": "L2",
+      "floor_z_m": 20.53,
+      "state": "inferred"
+    },
+    {
+      "id": "L3",
+      "floor_z_m": 23.91,
+      "state": "inferred"
+    },
+    {
+      "id": "L4",
+      "floor_z_m": 27.29,
+      "state": "inferred"
+    },
+    {
+      "id": "L5",
+      "floor_z_m": 30.67,
+      "state": "inferred"
+    },
+    {
+      "id": "L6",
+      "floor_z_m": 34.05,
+      "state": "inferred"
+    },
+    {
+      "id": "L7",
+      "floor_z_m": 37.43,
+      "state": "inferred"
+    },
+    {
+      "id": "L8",
+      "floor_z_m": 40.81,
+      "state": "inferred"
+    }
+  ],
+  "control_points": [
+    {
+      "component_id": "foundation-below-xichang-main-wings",
+      "vertex_index": 0,
+      "expected_xyz": [
+        169.23368741953647,
+        -328.29382070839785,
+        15.84
+      ]
+    },
+    {
+      "component_id": "roof-flat-L-plan-deck",
+      "vertex_index": 2,
+      "expected_xyz": [
+        182.7732075829745,
+        -308.7592077598767,
+        45.3
+      ]
+    },
+    {
+      "component_id": "L2 floor and gallery slab",
+      "vertex_index": 0,
+      "expected_xyz": [
+        189.96922052465666,
+        -345.3509382583904,
+        20.53
+      ]
+    },
+    {
+      "component_id": "portal-stone-piers-and-lintel",
+      "vertex_index": 3,
+      "expected_xyz": [
+        154.91054267845306,
+        -329.7843625640623,
+        16.042
+      ]
+    },
+    {
+      "component_id": "two-roof-cores-and-louvres",
+      "vertex_index": 4,
+      "expected_xyz": [
+        139.6542988822874,
+        -331.11329530576035,
+        48.19
+      ]
+    }
+  ],
+  "collection": "Campus_Model",
+  "scene": "南校园 · 269 栋锡昌堂",
+  "display_name": "269 栋锡昌堂",
+  "site_contacts": [
+    {
+      "id": "site-check-1",
+      "xyz": [
+        162.97050850121514,
+        -347.511919303103,
+        15.502997863769531
+      ]
+    },
+    {
+      "id": "site-check-2",
+      "xyz": [
+        162.2829782791656,
+        -339.74227953064457,
+        15.502997863769531
+      ]
+    },
+    {
+      "id": "site-check-3",
+      "xyz": [
+        161.6703712223394,
+        -332.8193312718514,
+        15.63
+      ]
+    },
+    {
+      "id": "site-check-4",
+      "xyz": [
+        161.57825980156483,
+        -331.77839876387463,
+        15.91
+      ]
+    },
+    {
+      "id": "site-check-5",
+      "xyz": [
+        161.42929492012078,
+        -330.09497681317526,
+        16.05
+      ]
+    },
+    {
+      "id": "site-check-6",
+      "xyz": [
+        129.3138988971148,
+        -333.49401539570016,
+        15.932846069335938
+      ]
+    },
+    {
+      "id": "site-check-7",
+      "xyz": [
+        171.73086011954834,
+        -349.73840521663743,
+        15.347274780273438
+      ]
+    },
+    {
+      "id": "site-check-8",
+      "xyz": [
+        158.45832691763425,
+        -346.32502530750213,
+        15.489997863769531
+      ]
+    }
+  ],
+  "display_revision": "XCT269-2026-WHITE-R01",
+  "model_transform": {
+    "translation": [
+      124.82084405398928,
+      -332.63671837793663
+    ],
+    "u": [
+      0.9961076631357014,
+      0.08814490026276024
+    ],
+    "v": [
+      -0.08814490026276024,
+      0.9961076631357014
+    ]
+  },
+  "frozen_plan": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          123.40082133281976,
+          -314.0130305159837
+        ],
+        [
+          182.7732076306129,
+          -308.75920779956505
+        ],
+        [
+          189.9692205665633,
+          -345.35093821631745
+        ],
+        [
+          173.23249437985942,
+          -348.6163907404989
+        ],
+        [
+          169.23368737346027,
+          -328.29382074298337
+        ],
+        [
+          124.82084405398928,
+          -332.63671837793663
+        ],
+        [
+          123.40082133281976,
+          -314.0130305159837
+        ]
+      ]
+    ]
+  },
+  "building_plan_area_m2": 1455.5886488359354,
+  "display_roof_z_m": 45.3,
+  "site_sections": {
+    "measurements": {
+      "main_gate": [
+        [
+          36.69,
+          -19.0,
+          15.37872314453125,
+          15.485893249511719
+        ],
+        [
+          36.69,
+          -18.365625,
+          15.386505126953125,
+          15.489997863769531
+        ],
+        [
+          36.69,
+          -17.73125,
+          15.394302368164062,
+          15.489990234375
+        ],
+        [
+          36.69,
+          -17.096875,
+          15.402084350585938,
+          15.489997863769531
+        ],
+        [
+          36.69,
+          -16.4625,
+          15.41015625,
+          15.489997863769531
+        ],
+        [
+          36.69,
+          -15.828125,
+          15.41851806640625,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -15.19375,
+          15.427154541015625,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -14.559375,
+          15.435791015625,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -13.925,
+          15.444435119628906,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -13.290624999999999,
+          15.45306396484375,
+          15.489997863769531
+        ],
+        [
+          36.69,
+          -12.65625,
+          15.461708068847656,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -12.021875,
+          15.470344543457031,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -11.3875,
+          15.478973388671875,
+          15.489997863769531
+        ],
+        [
+          36.69,
+          -10.753124999999999,
+          15.48760986328125,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -10.11875,
+          15.496261596679688,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -9.484375,
+          15.5048828125,
+          15.489990234375
+        ],
+        [
+          36.69,
+          -8.85,
+          15.513526916503906,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -8.215625,
+          15.523139953613281,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -7.581249999999999,
+          15.532379150390625,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -6.946875,
+          15.541618347167969,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -6.3125,
+          15.550849914550781,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -5.678125,
+          15.560089111328125,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -5.043749999999999,
+          15.569221496582031,
+          15.489997863769531
+        ],
+        [
+          36.69,
+          -4.409374999999999,
+          15.578262329101562,
+          15.489997863769531
+        ],
+        [
+          36.69,
+          -3.7749999999999986,
+          15.587310791015625,
+          15.489997863769531
+        ],
+        [
+          36.69,
+          -3.140625,
+          15.596343994140625,
+          15.489997863769531
+        ],
+        [
+          36.69,
+          -2.506249999999998,
+          15.605377197265625,
+          15.490005493164062
+        ],
+        [
+          36.69,
+          -1.8718749999999993,
+          15.614418029785156,
+          15.489990234375
+        ],
+        [
+          36.69,
+          -1.2375000000000007,
+          15.623458862304688,
+          15.489990234375
+        ],
+        [
+          36.69,
+          -0.6031249999999986,
+          15.632064819335938,
+          15.489990234375
+        ],
+        [
+          36.69,
+          0.03125,
+          15.640556335449219,
+          15.495132446289062
+        ],
+        [
+          36.69,
+          0.6656250000000021,
+          15.650009155273438,
+          15.51776123046875
+        ],
+        [
+          36.69,
+          1.3000000000000007,
+          15.65948486328125,
+          15.563316345214844
+        ]
+      ],
+      "lower_return": [
+        [
+          44.4,
+          -21.0,
+          15.253280639648438,
+          15.374671936035156
+        ],
+        [
+          44.4,
+          -20.06875,
+          15.264785766601562,
+          15.435920715332031
+        ],
+        [
+          44.4,
+          -19.1375,
+          15.276283264160156,
+          15.451705932617188
+        ],
+        [
+          44.4,
+          -18.20625,
+          15.287734985351562,
+          15.455154418945312
+        ],
+        [
+          44.4,
+          -17.275,
+          15.299026489257812,
+          15.457176208496094
+        ],
+        [
+          44.4,
+          -16.34375,
+          15.311943054199219,
+          15.459251403808594
+        ],
+        [
+          44.4,
+          -15.4125,
+          15.327194213867188,
+          15.461967468261719
+        ],
+        [
+          44.4,
+          -14.48125,
+          15.342453002929688,
+          15.464706420898438
+        ],
+        [
+          44.4,
+          -13.55,
+          15.357711791992188,
+          15.467117309570312
+        ],
+        [
+          44.4,
+          -12.61875,
+          15.372955322265625,
+          15.4698486328125
+        ],
+        [
+          44.4,
+          -11.6875,
+          15.388206481933594,
+          15.472572326660156
+        ],
+        [
+          44.4,
+          -10.75625,
+          15.403465270996094,
+          15.474983215332031
+        ],
+        [
+          44.4,
+          -9.825,
+          15.41888427734375,
+          15.477760314941406
+        ],
+        [
+          44.4,
+          -8.893749999999999,
+          15.435226440429688,
+          15.480720520019531
+        ],
+        [
+          44.4,
+          -7.9625,
+          15.452537536621094,
+          15.483444213867188
+        ],
+        [
+          44.4,
+          -7.03125,
+          15.4698486328125,
+          15.486534118652344
+        ],
+        [
+          44.4,
+          -6.1,
+          15.487167358398438,
+          15.4896240234375
+        ],
+        [
+          44.4,
+          -5.168749999999999,
+          15.504501342773438,
+          15.49237060546875
+        ],
+        [
+          44.4,
+          -4.237500000000001,
+          15.521797180175781,
+          15.495475769042969
+        ],
+        [
+          44.4,
+          -3.3062499999999986,
+          15.53912353515625,
+          15.498558044433594
+        ],
+        [
+          44.4,
+          -2.375,
+          15.556434631347656,
+          15.501296997070312
+        ],
+        [
+          44.4,
+          -1.4437499999999979,
+          15.574089050292969,
+          15.504478454589844
+        ],
+        [
+          44.4,
+          -0.5124999999999993,
+          15.591987609863281,
+          15.5076904296875
+        ],
+        [
+          44.4,
+          0.4187499999999993,
+          15.609710693359375,
+          15.512077331542969
+        ],
+        [
+          44.4,
+          1.3500000000000014,
+          15.627449035644531,
+          15.553047180175781
+        ],
+        [
+          44.4,
+          2.28125,
+          15.645179748535156,
+          15.622001647949219
+        ],
+        [
+          44.4,
+          3.212500000000002,
+          15.662696838378906,
+          15.662521362304688
+        ],
+        [
+          44.4,
+          4.143750000000001,
+          15.680152893066406,
+          15.680145263671875
+        ],
+        [
+          44.4,
+          5.074999999999999,
+          15.697601318359375,
+          15.697593688964844
+        ],
+        [
+          44.4,
+          6.006250000000001,
+          15.715049743652344,
+          15.715042114257812
+        ],
+        [
+          44.4,
+          6.9375,
+          15.731414794921875,
+          15.731666564941406
+        ],
+        [
+          44.4,
+          7.868750000000002,
+          15.74822998046875,
+          15.748268127441406
+        ],
+        [
+          44.4,
+          8.8,
+          15.765029907226562,
+          15.765022277832031
+        ]
+      ]
+    },
+    "estimated_cut_fill": {
+      "cut_m3": 151.0087139102822,
+      "fill_m3": 14.331356786597102,
+      "maximum_cut_m": 0.4193314469717322,
+      "maximum_fill_m": 0.19983290305290602
+    }
+  }
+}
