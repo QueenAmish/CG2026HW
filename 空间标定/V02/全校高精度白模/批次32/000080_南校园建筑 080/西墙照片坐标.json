@@ -1,0 +1,10 @@
+{
+  "projection_scope": "相机位置用于归属判定和同向对照，局部选点在固定焦距与近似姿态下反投。坡道点带条件高程，供查址。",
+  "scene_reference": {"part_id":"SYSU-SC-DRAFT-PART-000080","crs":"EPSG:32649","local_origin_xy":[128.9487923353,-162.2428990738],"local_east_u":[0.9267305387,0.3757266409],"local_north_v":[-0.3757266409,0.9267305387]},
+  "photos": {
+    "02": {"evidence_id":"080-W26","wgs84_lon_lat":[113.2935777778,23.0981416667],"camera_world_xy":[112.9708758,-159.7943751],"camera_local_xy":[-13.8872475,8.2724509],"focal_35_mm":24,"exif_heading_deg":109.4990044,"convergence_deg":0.9002011,"view_estimate_grid_yaw_deg":114.671,"view_estimated_pitch_deg":12,"view_estimated_eye_z_m":20.65,"registration":"以西南角竖带、台基帽石、檐下方向调整视线。模型相机保持同一参数比较前后。"},
+    "01": {"evidence_id":"080-NOT277","wgs84_lon_lat":[113.2933972222,23.0979833333],"camera_world_xy":[94.7458827,-177.6225191],"camera_local_xy":[-37.4754138,-1.4018192],"exif_heading_deg":140.9483603,"registration":"相机在西南接近医疗区，柱廊和板匾对位 277。"}
+  },
+  "southwest_bay": {"southwest_edge_image_x_px":386,"openings_west_local_along_side_m":{"B1":[3.61,4.38],"L1":[3.2,4.31],"L2":[3.14,4.36],"L3":[3.15,4.30]},"southwest_ashlar_width_m":1.172,"state":"photo_estimated"},
+  "ramp": {"observed_position":"279西墙外近前坪向南侧夹道与邻栋过渡。可见前段坡面、折接栏与后上升段，最高落点受材料遮挡。", "conditional_ray_intersections":[{"pixel_xy":[349,814],"assumed_surface_z_m":[19.15,19.45],"local_xy_by_z":[[-4.873,3.173],[-6.676,4.193]]},{"pixel_xy":[690,742],"assumed_surface_z_m":[19.65,20],"local_xy_by_z":[[-5.583,-1.569],[-8.490,1.876]]}],"status":"场地总图保留走向核对，坡道尺寸、最高落点和连门关系待核。"}
+}

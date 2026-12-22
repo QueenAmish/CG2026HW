@@ -1,0 +1,7377 @@
+{
+  "part_id": "SYSU-SC-DRAFT-PART-000124",
+  "baseline": "批次31",
+  "display_revision": "R19.6-277-02",
+  "baseline_model_sha256": "a6349f4c6c7879e47aba4b075dcf2b6722131d8fedd9c336f97f0c05e98d7618",
+  "revised_model_sha256": "7fd7f422656f5c5fa60a471e6cf549e73e68a473885ed51d4a29c4df310393ce",
+  "delete": [
+    "L1-south-long-15-panes",
+    "L1-south-long-15-sash",
+    "L1-south-long-15-sill",
+    "L1-south-long-15-soldier-course",
+    "L2-east-03-panes",
+    "L2-east-03-sash",
+    "L2-east-03-sill",
+    "L2-east-03-soldier-course",
+    "L2-east-balcony-balusters",
+    "L2-east-balcony-caps",
+    "L2-east-balcony-piers",
+    "L2-east-end-panel-26.44",
+    "L2-east-end-panel-43.31",
+    "L2-east-rail-return-26.44",
+    "L2-east-rail-return-43.31",
+    "L2-west-01-panes",
+    "L2-west-01-sash",
+    "L2-west-01-sill",
+    "L2-west-01-soldier-course",
+    "L2-west-balcony-balusters",
+    "L2-west-balcony-caps",
+    "L2-west-balcony-piers",
+    "L2-west-end-panel-17.21",
+    "L2-west-end-panel-4.92",
+    "L2-west-rail-return-17.21",
+    "L2-west-rail-return-4.92",
+    "L3-east-diamond-balcony",
+    "L3-east-diamond-caps",
+    "L3-east-diamond-end-26.44",
+    "L3-east-diamond-end-31.70",
+    "L3-west-diamond-balcony",
+    "L3-west-diamond-caps",
+    "L3-west-diamond-end-12.01",
+    "L3-west-diamond-end-17.21",
+    "court-condenser-1",
+    "court-condenser-1-brackets",
+    "court-condenser-1-grille",
+    "court-condenser-2",
+    "court-condenser-2-brackets",
+    "court-condenser-2-grille",
+    "east-condenser-1",
+    "east-condenser-1-brackets",
+    "east-condenser-1-grille",
+    "east-condenser-2",
+    "east-condenser-2-brackets",
+    "east-condenser-2-grille",
+    "east-condenser-3",
+    "east-condenser-3-brackets",
+    "east-condenser-3-grille",
+    "porch-north-eave-cover",
+    "porch-north-eave-drip-ends",
+    "porch-north-eave-fascia",
+    "porch-north-eave-soffit",
+    "rainwater-north05",
+    "rainwater-north05-clips",
+    "rainwater-north44",
+    "rainwater-north44-clips",
+    "rainwater-s19",
+    "rainwater-s19-clips",
+    "rainwater-s34",
+    "rainwater-s34-clips",
+    "rainwater-s49",
+    "rainwater-s49-clips",
+    "south-condenser-1",
+    "south-condenser-1-brackets",
+    "south-condenser-1-grille",
+    "south-condenser-2",
+    "south-condenser-2-brackets",
+    "south-condenser-2-grille",
+    "south-condenser-3",
+    "south-condenser-3-brackets",
+    "south-condenser-3-grille",
+    "south-condenser-4",
+    "south-condenser-4-brackets",
+    "south-condenser-4-grille",
+    "south-condenser-5",
+    "south-condenser-5-brackets",
+    "south-condenser-5-grille",
+    "south-condenser-6",
+    "south-condenser-6-brackets",
+    "south-condenser-6-grille",
+    "west-balcony-eave-cover",
+    "west-balcony-eave-drip-ends",
+    "west-balcony-eave-fascia",
+    "west-balcony-eave-soffit"
+  ],
+  "add": [
+    "L1-court-return-01-guard-inner",
+    "L1-court-return-01-guard-perimeter",
+    "L1-court-return-02-guard-inner",
+    "L1-court-return-02-guard-perimeter",
+    "L1-court-return-03-guard-inner",
+    "L1-court-return-03-guard-perimeter",
+    "L1-court-return-04-guard-inner",
+    "L1-court-return-04-guard-perimeter",
+    "L1-east-01-guard-inner",
+    "L1-east-01-guard-perimeter",
+    "L1-east-02-guard-inner",
+    "L1-east-02-guard-perimeter",
+    "L1-north-west-04-guard-inner",
+    "L1-north-west-04-guard-perimeter",
+    "L1-north-west-05-guard-inner",
+    "L1-north-west-05-guard-perimeter",
+    "L1-south-end-service-frame",
+    "L1-south-end-service-leaf",
+    "L1-south-end-service-pull",
+    "L1-south-long-16-guard-inner",
+    "L1-south-long-16-guard-perimeter",
+    "L1-wall-east-corner-repair-brick",
+    "L1-wall-north-west-terminal-brick",
+    "L1-wall-south-long-repair-brick",
+    "L1-west-01-guard-inner",
+    "L1-west-01-guard-perimeter",
+    "L1-west-02-guard-inner",
+    "L1-west-02-guard-perimeter",
+    "L2-east-03-frame",
+    "L2-east-03-framed-leaf",
+    "L2-east-03-glazing",
+    "L2-north-west-05-fixed-louver",
+    "L2-wall-east-corner-repair-brick",
+    "L2-wall-north-west-terminal-brick",
+    "L2-wall-south-long-repair-brick",
+    "L2-west-01-frame",
+    "L2-west-01-framed-leaf",
+    "L2-west-01-glazing",
+    "L3-north-run-15-fixed-louver",
+    "L3-wall-east-corner-repair-brick",
+    "L3-wall-north-run-terminal-brick",
+    "L3-wall-south-long-repair-brick",
+    "east-end-aged-trunk",
+    "east-end-aged-trunk-clamps",
+    "east-end-condenser-drain-riser",
+    "east-end-condenser-unit-1-angle-struts",
+    "east-end-condenser-unit-1-base-seats",
+    "east-end-condenser-unit-1-bracket-+0.27",
+    "east-end-condenser-unit-1-bracket--0.27",
+    "east-end-condenser-unit-1-branch",
+    "east-end-condenser-unit-1-case",
+    "east-end-condenser-unit-1-fan-ring",
+    "east-end-condenser-unit-1-vent",
+    "east-end-condenser-unit-2-angle-struts",
+    "east-end-condenser-unit-2-base-seats",
+    "east-end-condenser-unit-2-bracket-+0.27",
+    "east-end-condenser-unit-2-bracket--0.27",
+    "east-end-condenser-unit-2-branch",
+    "east-end-condenser-unit-2-case",
+    "east-end-condenser-unit-2-fan-ring",
+    "east-end-condenser-unit-2-vent",
+    "east-end-condenser-unit-3-angle-struts",
+    "east-end-condenser-unit-3-base-seats",
+    "east-end-condenser-unit-3-bracket-+0.27",
+    "east-end-condenser-unit-3-bracket--0.27",
+    "east-end-condenser-unit-3-branch",
+    "east-end-condenser-unit-3-case",
+    "east-end-condenser-unit-3-fan-ring",
+    "east-end-condenser-unit-3-vent",
+    "east-end-condenser-wall-clips",
+    "east-fret-parapet-bands",
+    "east-rectified-foot",
+    "east-return-horizontal-courses",
+    "east-terrace-aged-trunk",
+    "east-terrace-aged-trunk-clamps",
+    "east-terrace-condenser-drain-riser",
+    "east-terrace-condenser-unit-1-angle-struts",
+    "east-terrace-condenser-unit-1-base-seats",
+    "east-terrace-condenser-unit-1-bracket-+0.27",
+    "east-terrace-condenser-unit-1-bracket--0.27",
+    "east-terrace-condenser-unit-1-branch",
+    "east-terrace-condenser-unit-1-case",
+    "east-terrace-condenser-unit-1-fan-ring",
+    "east-terrace-condenser-unit-1-vent",
+    "east-terrace-condenser-unit-2-angle-struts",
+    "east-terrace-condenser-unit-2-base-seats",
+    "east-terrace-condenser-unit-2-bracket-+0.27",
+    "east-terrace-condenser-unit-2-bracket--0.27",
+    "east-terrace-condenser-unit-2-branch",
+    "east-terrace-condenser-unit-2-case",
+    "east-terrace-condenser-unit-2-fan-ring",
+    "east-terrace-condenser-unit-2-vent",
+    "east-terrace-condenser-unit-3-angle-struts",
+    "east-terrace-condenser-unit-3-base-seats",
+    "east-terrace-condenser-unit-3-bracket-+0.27",
+    "east-terrace-condenser-unit-3-bracket--0.27",
+    "east-terrace-condenser-unit-3-branch",
+    "east-terrace-condenser-unit-3-case",
+    "east-terrace-condenser-unit-3-fan-ring",
+    "east-terrace-condenser-unit-3-vent",
+    "east-terrace-condenser-wall-clips",
+    "east-terrace-corbel-1",
+    "east-terrace-corbel-2",
+    "east-terrace-corbel-3",
+    "east-terrace-deck",
+    "east-terrace-fascia",
+    "east-terrace-overhang-drip",
+    "east-terrace-overhang-slab",
+    "east-terrace-returns",
+    "east-terrace-square-fret",
+    "north-east-balcony-solid-apron",
+    "north-east-balcony-stone-coping",
+    "north-east-diamond-apron-body",
+    "north-east-diamond-apron-caps",
+    "north-east-diamond-apron-returns",
+    "north-east-diamond-apron-solids",
+    "north-east-glazed-flower-1",
+    "north-east-glazed-flower-2",
+    "north-east-glazed-flower-3",
+    "north-east-glazed-flower-4",
+    "north-east-glazed-flower-cross-1",
+    "north-east-glazed-flower-cross-2",
+    "north-east-glazed-flower-cross-3",
+    "north-east-glazed-flower-cross-4",
+    "north-east-short-balusters",
+    "north-east-short-caps",
+    "north-east-small-returns",
+    "north-west-diamond-apron-body",
+    "north-west-diamond-apron-caps",
+    "north-west-diamond-apron-returns",
+    "north-west-diamond-apron-solids",
+    "north-west-glazed-flower-1",
+    "north-west-glazed-flower-2",
+    "north-west-glazed-flower-3",
+    "north-west-glazed-flower-4",
+    "north-west-glazed-flower-cross-1",
+    "north-west-glazed-flower-cross-2",
+    "north-west-glazed-flower-cross-3",
+    "north-west-glazed-flower-cross-4",
+    "north-west-short-balusters",
+    "north-west-short-caps",
+    "north-west-small-returns",
+    "northwest-condenser-drain-riser",
+    "northwest-condenser-unit-1-angle-struts",
+    "northwest-condenser-unit-1-base-seats",
+    "northwest-condenser-unit-1-bracket-+0.27",
+    "northwest-condenser-unit-1-bracket--0.27",
+    "northwest-condenser-unit-1-branch",
+    "northwest-condenser-unit-1-case",
+    "northwest-condenser-unit-1-fan-ring",
+    "northwest-condenser-unit-1-vent",
+    "northwest-condenser-unit-2-angle-struts",
+    "northwest-condenser-unit-2-base-seats",
+    "northwest-condenser-unit-2-bracket-+0.27",
+    "northwest-condenser-unit-2-bracket--0.27",
+    "northwest-condenser-unit-2-branch",
+    "northwest-condenser-unit-2-case",
+    "northwest-condenser-unit-2-fan-ring",
+    "northwest-condenser-unit-2-vent",
+    "northwest-condenser-unit-3-angle-struts",
+    "northwest-condenser-unit-3-base-seats",
+    "northwest-condenser-unit-3-bracket-+0.27",
+    "northwest-condenser-unit-3-bracket--0.27",
+    "northwest-condenser-unit-3-branch",
+    "northwest-condenser-unit-3-case",
+    "northwest-condenser-unit-3-fan-ring",
+    "northwest-condenser-unit-3-vent",
+    "northwest-condenser-unit-4-angle-struts",
+    "northwest-condenser-unit-4-base-seats",
+    "northwest-condenser-unit-4-bracket-+0.27",
+    "northwest-condenser-unit-4-bracket--0.27",
+    "northwest-condenser-unit-4-branch",
+    "northwest-condenser-unit-4-case",
+    "northwest-condenser-unit-4-fan-ring",
+    "northwest-condenser-unit-4-vent",
+    "northwest-condenser-wall-clips",
+    "northwest-cream-trunk",
+    "northwest-cream-trunk-clamps",
+    "northwest-eave-exposed-soffit",
+    "northwest-eave-wood-edge",
+    "northwest-glazed-gallery-1-panes",
+    "northwest-glazed-gallery-1-sash",
+    "northwest-glazed-gallery-1-sill",
+    "northwest-glazed-gallery-1-soldier-course",
+    "northwest-glazed-gallery-2-panes",
+    "northwest-glazed-gallery-2-sash",
+    "northwest-glazed-gallery-2-sill",
+    "northwest-glazed-gallery-2-soldier-course",
+    "northwest-glazed-gallery-3-panes",
+    "northwest-glazed-gallery-3-sash",
+    "northwest-glazed-gallery-3-sill",
+    "northwest-glazed-gallery-3-soldier-course",
+    "northwest-glazed-gallery-brick",
+    "northwest-glazed-gallery-return-1",
+    "northwest-glazed-gallery-return-2",
+    "northwest-glazed-gallery-top-edge",
+    "northwest-green-roof-edge",
+    "northwest-terminal-foot",
+    "porch-hip-ceramic-drips",
+    "porch-hip-east-tiles",
+    "porch-hip-miter-cap-1",
+    "porch-hip-miter-cap-2",
+    "porch-hip-miter-cap-3",
+    "porch-hip-miter-cap-4",
+    "porch-hip-north-tiles",
+    "porch-hip-painted-fascia",
+    "porch-hip-pale-soffit",
+    "porch-hip-rear-tiles",
+    "porch-hip-ridge",
+    "porch-hip-west-tiles",
+    "south-mid-aged-trunk",
+    "south-mid-aged-trunk-clamps",
+    "south-middle-condenser-drain-riser",
+    "south-middle-condenser-unit-1-angle-struts",
+    "south-middle-condenser-unit-1-base-seats",
+    "south-middle-condenser-unit-1-bracket-+0.27",
+    "south-middle-condenser-unit-1-bracket--0.27",
+    "south-middle-condenser-unit-1-branch",
+    "south-middle-condenser-unit-1-case",
+    "south-middle-condenser-unit-1-fan-ring",
+    "south-middle-condenser-unit-1-vent",
+    "south-middle-condenser-unit-2-angle-struts",
+    "south-middle-condenser-unit-2-base-seats",
+    "south-middle-condenser-unit-2-bracket-+0.27",
+    "south-middle-condenser-unit-2-bracket--0.27",
+    "south-middle-condenser-unit-2-branch",
+    "south-middle-condenser-unit-2-case",
+    "south-middle-condenser-unit-2-fan-ring",
+    "south-middle-condenser-unit-2-vent",
+    "south-middle-condenser-unit-3-angle-struts",
+    "south-middle-condenser-unit-3-base-seats",
+    "south-middle-condenser-unit-3-bracket-+0.27",
+    "south-middle-condenser-unit-3-bracket--0.27",
+    "south-middle-condenser-unit-3-branch",
+    "south-middle-condenser-unit-3-case",
+    "south-middle-condenser-unit-3-fan-ring",
+    "south-middle-condenser-unit-3-vent",
+    "south-middle-condenser-wall-clips",
+    "south-rectified-foot",
+    "south-repair-pvc-trunk",
+    "south-repair-pvc-trunk-clamps",
+    "south-service-canopy-seat",
+    "south-service-slim-canopy",
+    "south-service-stone-cill",
+    "southeast-condenser-drain-riser",
+    "southeast-condenser-unit-1-angle-struts",
+    "southeast-condenser-unit-1-base-seats",
+    "southeast-condenser-unit-1-bracket-+0.27",
+    "southeast-condenser-unit-1-bracket--0.27",
+    "southeast-condenser-unit-1-branch",
+    "southeast-condenser-unit-1-case",
+    "southeast-condenser-unit-1-fan-ring",
+    "southeast-condenser-unit-1-vent",
+    "southeast-condenser-unit-2-angle-struts",
+    "southeast-condenser-unit-2-base-seats",
+    "southeast-condenser-unit-2-bracket-+0.27",
+    "southeast-condenser-unit-2-bracket--0.27",
+    "southeast-condenser-unit-2-branch",
+    "southeast-condenser-unit-2-case",
+    "southeast-condenser-unit-2-fan-ring",
+    "southeast-condenser-unit-2-vent",
+    "southeast-condenser-unit-3-angle-struts",
+    "southeast-condenser-unit-3-base-seats",
+    "southeast-condenser-unit-3-bracket-+0.27",
+    "southeast-condenser-unit-3-bracket--0.27",
+    "southeast-condenser-unit-3-branch",
+    "southeast-condenser-unit-3-case",
+    "southeast-condenser-unit-3-fan-ring",
+    "southeast-condenser-unit-3-vent",
+    "southeast-condenser-wall-clips",
+    "west-corner-condenser-drain-riser",
+    "west-corner-condenser-unit-1-angle-struts",
+    "west-corner-condenser-unit-1-base-seats",
+    "west-corner-condenser-unit-1-bracket-+0.27",
+    "west-corner-condenser-unit-1-bracket--0.27",
+    "west-corner-condenser-unit-1-branch",
+    "west-corner-condenser-unit-1-case",
+    "west-corner-condenser-unit-1-fan-ring",
+    "west-corner-condenser-unit-1-vent",
+    "west-corner-condenser-wall-clips",
+    "west-fret-parapet-bands",
+    "west-gallery-green-edge",
+    "west-gallery-green-edge-soffit",
+    "west-return-horizontal-courses",
+    "west-terrace-corbel-1",
+    "west-terrace-corbel-2",
+    "west-terrace-corbel-3",
+    "west-terrace-deck",
+    "west-terrace-fascia",
+    "west-terrace-overhang-drip",
+    "west-terrace-overhang-slab",
+    "west-terrace-returns",
+    "west-terrace-square-fret",
+    "west-wall-aged-trunk",
+    "west-wall-aged-trunk-clamps"
+  ],
+  "replace": [
+    "L1-court-return-01-sash",
+    "L1-court-return-02-sash",
+    "L1-court-return-03-sash",
+    "L1-court-return-04-sash",
+    "L1-east-01-panes",
+    "L1-east-01-sash",
+    "L1-east-01-sill",
+    "L1-east-01-soldier-course",
+    "L1-east-02-panes",
+    "L1-east-02-sash",
+    "L1-east-02-sill",
+    "L1-east-02-soldier-course",
+    "L1-north-west-04-panes",
+    "L1-north-west-04-sash",
+    "L1-north-west-04-sill",
+    "L1-north-west-04-soldier-course",
+    "L1-north-west-05-panes",
+    "L1-north-west-05-sash",
+    "L1-north-west-05-sill",
+    "L1-north-west-05-soldier-course",
+    "L1-south-long-16-panes",
+    "L1-south-long-16-sash",
+    "L1-south-long-16-sill",
+    "L1-south-long-16-soldier-course",
+    "L1-wall-north-west",
+    "L1-wall-south-long",
+    "L1-west-01-sash",
+    "L1-west-02-sash",
+    "L2-court-return-01-sash",
+    "L2-court-return-02-sash",
+    "L2-court-return-03-sash",
+    "L2-court-return-04-sash",
+    "L2-east-01-panes",
+    "L2-east-01-sash",
+    "L2-east-01-sill",
+    "L2-east-01-soldier-course",
+    "L2-east-02-panes",
+    "L2-east-02-sash",
+    "L2-east-02-sill",
+    "L2-east-02-soldier-course",
+    "L2-north-west-04-panes",
+    "L2-north-west-04-sash",
+    "L2-north-west-04-sill",
+    "L2-north-west-04-soldier-course",
+    "L2-north-west-05-panes",
+    "L2-north-west-05-sash",
+    "L2-north-west-05-sill",
+    "L2-north-west-05-soldier-course",
+    "L2-slab",
+    "L2-south-long-15-panes",
+    "L2-south-long-15-sash",
+    "L2-south-long-15-sill",
+    "L2-south-long-15-soldier-course",
+    "L2-south-long-16-panes",
+    "L2-south-long-16-sash",
+    "L2-south-long-16-sill",
+    "L2-south-long-16-soldier-course",
+    "L2-wall-east",
+    "L2-wall-north-west",
+    "L2-wall-west",
+    "L2-west-02-sash",
+    "L3-court-return-01-sash",
+    "L3-court-return-02-sash",
+    "L3-court-return-03-sash",
+    "L3-court-return-04-sash",
+    "L3-east-01-panes",
+    "L3-east-01-sash",
+    "L3-east-01-sill",
+    "L3-east-01-soldier-course",
+    "L3-east-02-panes",
+    "L3-east-02-sash",
+    "L3-east-02-sill",
+    "L3-east-02-soldier-course",
+    "L3-north-run-14-panes",
+    "L3-north-run-14-sash",
+    "L3-north-run-14-sill",
+    "L3-north-run-14-soldier-course",
+    "L3-north-run-15-panes",
+    "L3-north-run-15-sash",
+    "L3-north-run-15-sill",
+    "L3-north-run-15-soldier-course",
+    "L3-south-long-15-panes",
+    "L3-south-long-15-sash",
+    "L3-south-long-15-sill",
+    "L3-south-long-15-soldier-course",
+    "L3-south-long-16-panes",
+    "L3-south-long-16-sash",
+    "L3-south-long-16-sill",
+    "L3-south-long-16-soldier-course",
+    "L3-wall-north-run",
+    "L3-west-01-sash",
+    "L3-west-02-sash",
+    "plinth-east",
+    "plinth-south-long",
+    "plinth-west"
+  ],
+  "counts": {
+    "baseline": 1443,
+    "revised": 1653,
+    "delete": 85,
+    "add": 295,
+    "replace": 95,
+    "unchanged": 1263,
+    "protected_meshes_verified": 715
+  },
+  "manifest_invariants": {
+    "part_id": true,
+    "entity_id": true,
+    "geometry_revision": true,
+    "local_transform": true,
+    "frozen_plan_xy": true,
+    "display_footprint_xy": true,
+    "levels": true,
+    "rooms": true,
+    "room_access": true,
+    "paths": true,
+    "site_contacts": true,
+    "entries": true
+  },
+  "verified_L2_west_exterior_trim_area_m2": 1.6283700000000008,
+  "material_semantics": {
+    "124 brick_aged": "old red brick, soft gray-brown joints and varied faces",
+    "124 brick_repair": "more even warm red-orange brick at the southeast repaired corner",
+    "124 brick_damp": "lower brick with local darker deposits at the ground contact",
+    "124 brick_sill": "soldier brick sill and shallow window return",
+    "124 brick_mortar": "slightly recessed lime/cement pointing",
+    "124 stonewashed": "washed aggregate on shaded base and parapet",
+    "124 stone_light": "old pale concrete or dressed stone fascia and threshold",
+    "124 metal_dark": "dark aged steel grille, support angle or sash hardware",
+    "124 metal_ac": "neutral powder-coated outdoor air-conditioner shell",
+    "124 pvc_aged": "cream-white PVC drainage or cable conduit",
+    "124 copper_aged": "weathered brown cast/metal drainage riser",
+    "124 wood_stained": "brown-black stained timber frame",
+    "124 glass_frosted": "slightly opaque pale lower pane",
+    "124 paint_pale": "pale warm-painted service door",
+    "124 roof_edge_glaze": "deep green glazed edge tiles and balcony flower grilles"
+  },
+  "details": {
+    "L1-south-long-15-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-long-15-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-long-15-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-long-15-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-03-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-03-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-03-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-03-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-balcony-balusters": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-balcony-caps": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-balcony-piers": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-end-panel-26.44": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-end-panel-43.31": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-rail-return-26.44": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-rail-return-43.31": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-01-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-01-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-01-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-01-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-balcony-balusters": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-balcony-caps": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-balcony-piers": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-end-panel-17.21": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-end-panel-4.92": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-rail-return-17.21": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-rail-return-4.92": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-east-diamond-balcony": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-east-diamond-caps": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-east-diamond-end-26.44": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-east-diamond-end-31.70": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-west-diamond-balcony": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-west-diamond-caps": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-west-diamond-end-12.01": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-west-diamond-end-17.21": {
+      "before": {
+        "role": "railing",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "court-condenser-1": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "court-condenser-1-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "court-condenser-1-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "court-condenser-2": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "court-condenser-2-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "court-condenser-2-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-condenser-1": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-condenser-1-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-condenser-1-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-condenser-2": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-condenser-2-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-condenser-2-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-condenser-3": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-condenser-3-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-condenser-3-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-north-eave-cover": {
+      "before": {
+        "role": "roof",
+        "materials": [
+          "124 roof_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-north-eave-drip-ends": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 roof_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-north-eave-fascia": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-north-eave-soffit": {
+      "before": {
+        "role": "soffit",
+        "materials": [
+          "124 render"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-north05": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-north05-clips": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-north44": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-north44-clips": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-s19": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-s19-clips": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-s34": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-s34-clips": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-s49": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "rainwater-s49-clips": {
+      "before": {
+        "role": "drain",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-1": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-1-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-1-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-2": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-2-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-2-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-3": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-3-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-3-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-4": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-4-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-4-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-5": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-5-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-5-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-6": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 equipment"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-6-brackets": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-condenser-6-grille": {
+      "before": {
+        "role": "equipment",
+        "materials": [
+          "124 metal"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-balcony-eave-cover": {
+      "before": {
+        "role": "roof",
+        "materials": [
+          "124 roof_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-balcony-eave-drip-ends": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 roof_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-balcony-eave-fascia": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-balcony-eave-soffit": {
+      "before": {
+        "role": "soffit",
+        "materials": [
+          "124 render"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": null,
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-court-return-01-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-court-return-01-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-court-return-02-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-court-return-02-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-court-return-03-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-court-return-03-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-court-return-04-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-court-return-04-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-east-01-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-east-01-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-east-02-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-east-02-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-04-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-04-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-05-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-05-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-end-service-frame": {
+      "before": null,
+      "after": {
+        "role": "door",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-end-service-leaf": {
+      "before": null,
+      "after": {
+        "role": "door",
+        "materials": [
+          "124 paint_pale"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-end-service-pull": {
+      "before": null,
+      "after": {
+        "role": "door",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-long-16-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-long-16-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-wall-east-corner-repair-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_repair"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-wall-north-west-terminal-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-wall-south-long-repair-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_repair"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-west-01-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-west-01-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-west-02-guard-inner": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-west-02-guard-perimeter": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-03-frame": {
+      "before": null,
+      "after": {
+        "role": "door",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-03-framed-leaf": {
+      "before": null,
+      "after": {
+        "role": "door",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-03-glazing": {
+      "before": null,
+      "after": {
+        "role": "door",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-north-west-05-fixed-louver": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-wall-east-corner-repair-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_repair"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-wall-north-west-terminal-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-wall-south-long-repair-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_repair"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-01-frame": {
+      "before": null,
+      "after": {
+        "role": "door",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-01-framed-leaf": {
+      "before": null,
+      "after": {
+        "role": "door",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-01-glazing": {
+      "before": null,
+      "after": {
+        "role": "door",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-north-run-15-fixed-louver": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-wall-east-corner-repair-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_repair"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-wall-north-run-terminal-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-wall-south-long-repair-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_repair"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-aged-trunk": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-aged-trunk-clamps": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-drain-riser": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-1-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-1-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-1-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-1-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-1-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-1-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-1-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-1-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-2-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-2-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-2-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-2-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-2-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-2-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-2-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-2-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-3-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-3-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-3-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-3-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-3-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-3-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-3-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-unit-3-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-end-condenser-wall-clips": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-fret-parapet-bands": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-rectified-foot": {
+      "before": null,
+      "after": {
+        "role": "foundation",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-return-horizontal-courses": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_sill"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-aged-trunk": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 copper_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-aged-trunk-clamps": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-drain-riser": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-1-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-1-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-1-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-1-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-1-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-1-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-1-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-1-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-2-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-2-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-2-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-2-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-2-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-2-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-2-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-2-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-3-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-3-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-3-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-3-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-3-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-3-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-3-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-unit-3-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-condenser-wall-clips": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-corbel-1": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-corbel-2": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-corbel-3": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-deck": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "support",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-fascia": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-overhang-drip": {
+      "before": null,
+      "after": {
+        "role": "soffit",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-overhang-slab": {
+      "before": null,
+      "after": {
+        "role": "soffit",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-returns": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "east-terrace-square-fret": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-balcony-solid-apron": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-balcony-stone-coping": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-diamond-apron-body": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-diamond-apron-caps": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-diamond-apron-returns": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-diamond-apron-solids": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-glazed-flower-1": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-glazed-flower-2": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-glazed-flower-3": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-glazed-flower-4": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-glazed-flower-cross-1": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-glazed-flower-cross-2": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-glazed-flower-cross-3": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-glazed-flower-cross-4": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-short-balusters": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-short-caps": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-east-small-returns": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-diamond-apron-body": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-diamond-apron-caps": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-diamond-apron-returns": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-diamond-apron-solids": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-glazed-flower-1": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-glazed-flower-2": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-glazed-flower-3": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-glazed-flower-4": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-glazed-flower-cross-1": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-glazed-flower-cross-2": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-glazed-flower-cross-3": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-glazed-flower-cross-4": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-short-balusters": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-short-caps": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "north-west-small-returns": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-drain-riser": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-1-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-1-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-1-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-1-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-1-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-1-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-1-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-1-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-2-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-2-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-2-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-2-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-2-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-2-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-2-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-2-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-3-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-3-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-3-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-3-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-3-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-3-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-3-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-3-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-4-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-4-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-4-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-4-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-4-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-4-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-4-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-unit-4-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-condenser-wall-clips": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-cream-trunk": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-cream-trunk-clamps": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-eave-exposed-soffit": {
+      "before": null,
+      "after": {
+        "role": "soffit",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-eave-wood-edge": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-1-panes": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-1-sash": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-1-sill": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-1-soldier-course": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-2-panes": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-2-sash": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-2-sill": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-2-soldier-course": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-3-panes": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-3-sash": {
+      "before": null,
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-3-sill": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-3-soldier-course": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-brick": {
+      "before": null,
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-return-1": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-return-2": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-glazed-gallery-top-edge": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-green-roof-edge": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "northwest-terminal-foot": {
+      "before": null,
+      "after": {
+        "role": "foundation",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-ceramic-drips": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-east-tiles": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-miter-cap-1": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-miter-cap-2": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-miter-cap-3": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-miter-cap-4": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-north-tiles": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-painted-fascia": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-pale-soffit": {
+      "before": null,
+      "after": {
+        "role": "soffit",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-rear-tiles": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-ridge": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "porch-hip-west-tiles": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-mid-aged-trunk": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 copper_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-mid-aged-trunk-clamps": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-drain-riser": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-1-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-1-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-1-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-1-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-1-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-1-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-1-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-1-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-2-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-2-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-2-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-2-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-2-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-2-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-2-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-2-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-3-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-3-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-3-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-3-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-3-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-3-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-3-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-unit-3-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-middle-condenser-wall-clips": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-rectified-foot": {
+      "before": null,
+      "after": {
+        "role": "foundation",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-repair-pvc-trunk": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-repair-pvc-trunk-clamps": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-service-canopy-seat": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-service-slim-canopy": {
+      "before": null,
+      "after": {
+        "role": "soffit",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "south-service-stone-cill": {
+      "before": null,
+      "after": {
+        "role": "threshold",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "support",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-drain-riser": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-1-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-1-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-1-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-1-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-1-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-1-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-1-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-1-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-2-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-2-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-2-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-2-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-2-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-2-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-2-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-2-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-3-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-3-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-3-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-3-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-3-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-3-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-3-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-unit-3-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "southeast-condenser-wall-clips": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-drain-riser": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-unit-1-angle-struts": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-unit-1-base-seats": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-unit-1-bracket-+0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-unit-1-bracket--0.27": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-unit-1-branch": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 pvc_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-unit-1-case": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_ac"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-unit-1-fan-ring": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-unit-1-vent": {
+      "before": null,
+      "after": {
+        "role": "equipment",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-corner-condenser-wall-clips": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-fret-parapet-bands": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-gallery-green-edge": {
+      "before": null,
+      "after": {
+        "role": "roof",
+        "materials": [
+          "124 roof_edge_glaze"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-gallery-green-edge-soffit": {
+      "before": null,
+      "after": {
+        "role": "soffit",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-return-horizontal-courses": {
+      "before": null,
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_sill"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-terrace-corbel-1": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-terrace-corbel-2": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-terrace-corbel-3": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-terrace-deck": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "support",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-terrace-fascia": {
+      "before": null,
+      "after": {
+        "role": "balcony",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-terrace-overhang-drip": {
+      "before": null,
+      "after": {
+        "role": "soffit",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-terrace-overhang-slab": {
+      "before": null,
+      "after": {
+        "role": "soffit",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-terrace-returns": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 brick_aged"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-terrace-square-fret": {
+      "before": null,
+      "after": {
+        "role": "railing",
+        "materials": [
+          "124 stone_light"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-wall-aged-trunk": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 copper_aged"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "west-wall-aged-trunk-clamps": {
+      "before": null,
+      "after": {
+        "role": "drain",
+        "materials": [
+          "124 metal_dark"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-court-return-01-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L1-court-return-02-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L1-court-return-03-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L1-court-return-04-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L1-east-01-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L1-east-01-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-east-01-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L1-east-01-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L1-east-02-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L1-east-02-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-east-02-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L1-east-02-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L1-north-west-04-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass",
+          "124 glass_frosted"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-04-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-04-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_sill"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-04-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-05-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass",
+          "124 glass_frosted"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-05-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-05-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_sill"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-north-west-05-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-long-16-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L1-south-long-16-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-south-long-16-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L1-south-long-16-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L1-wall-north-west": {
+      "before": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-wall-south-long": {
+      "before": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L1-west-01-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L1-west-02-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L2-court-return-01-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L2-court-return-02-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L2-court-return-03-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L2-court-return-04-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L2-east-01-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-east-01-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-01-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-east-01-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-east-02-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-east-02-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-east-02-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-east-02-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-north-west-04-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass",
+          "124 glass_frosted"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-north-west-04-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-north-west-04-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_sill"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-north-west-04-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-north-west-05-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass",
+          "124 glass_frosted"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-north-west-05-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-north-west-05-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_sill"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-north-west-05-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-slab": {
+      "before": {
+        "role": "floor",
+        "materials": [
+          "124 interior_floor"
+        ],
+        "walk_role": "support",
+        "room_id": null
+      },
+      "after": {
+        "role": "floor",
+        "materials": [
+          "124 interior_floor"
+        ],
+        "walk_role": "support",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-south-long-15-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-south-long-15-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-south-long-15-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-south-long-15-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-south-long-16-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-south-long-16-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-south-long-16-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-south-long-16-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L2-wall-east": {
+      "before": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-wall-north-west": {
+      "before": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-wall-west": {
+      "before": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L2-west-02-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L3-court-return-01-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L3-court-return-02-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L3-court-return-03-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L3-court-return-04-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L3-east-01-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-east-01-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-east-01-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-east-01-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-east-02-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-east-02-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-east-02-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-east-02-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-north-run-14-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass",
+          "124 glass_frosted"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-north-run-14-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-north-run-14-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_sill"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-north-run-14-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-north-run-15-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass",
+          "124 glass_frosted"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-north-run-15-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-north-run-15-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_sill"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-north-run-15-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-south-long-15-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-south-long-15-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-south-long-15-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-south-long-15-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-south-long-16-panes": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 glass"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-south-long-16-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-south-long-16-sill": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-south-long-16-soldier-course": {
+      "before": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "trim",
+        "materials": [
+          "124 brick_detail"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": false
+    },
+    "L3-wall-north-run": {
+      "before": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "after": {
+        "role": "wall",
+        "materials": [
+          "124 brick"
+        ],
+        "walk_role": "obstacle",
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "L3-west-01-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "L3-west-02-sash": {
+      "before": {
+        "role": "window",
+        "materials": [
+          "124 wood"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "window",
+        "materials": [
+          "124 wood_stained"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "plinth-east": {
+      "before": {
+        "role": "foundation",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "foundation",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    },
+    "plinth-south-long": {
+      "before": {
+        "role": "foundation",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "foundation",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": true,
+      "material_changed": true
+    },
+    "plinth-west": {
+      "before": {
+        "role": "foundation",
+        "materials": [
+          "124 stone"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "after": {
+        "role": "foundation",
+        "materials": [
+          "124 stonewashed"
+        ],
+        "walk_role": null,
+        "room_id": null
+      },
+      "geometry_changed": false,
+      "material_changed": true
+    }
+  }
+}

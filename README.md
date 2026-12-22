@@ -2,9 +2,17 @@
 
 用 Blender 从街道、建筑和植物重建南校园。可以在北湖边沿岸走到北门，也可以从中轴进入教学楼，或者切换到低空，从树冠上方看校园。
 
-**[下载 R18.9 校园工程](https://github.com/QueenAmish/CG2026HW/releases/tag/campus-south-r18.9)** · [浏览模型画面与前后对照](docs/campus-r18.9/) · [按楼号找单栋](docs/campus-r18.9/white-models.csv) · [建筑台账](空间标定/V02/全校高精度白模/全校建筑推进台账.json)
+**[中轴草坪 R19.10](https://github.com/QueenAmish/CG2026HW/releases/tag/campus-axis-r19.10)** · [本轮画面与下载指南](docs/campus-axis-r19.10/) · [全校场景 R18.9](https://github.com/QueenAmish/CG2026HW/releases/tag/campus-south-r18.9) · [建筑台账](空间标定/V02/全校高精度白模/全校建筑推进台账.json)
 
-![惺亭南面，Blender 场景取景](docs/campus-r18.9/views/pavilion.png)
+![从逸仙路树下望向中轴，R19.10 保存工程取景](docs/campus-axis-r19.10/views/P06.png)
+
+### 中轴草坪精修版
+
+R19.10 聚焦 14 个中轴分区，包含 108 个巡检机位和 29 条校道与入楼路线。可先下载 [15 组离线对照](https://github.com/QueenAmish/CG2026HW/releases/download/campus-axis-r19.10/SYSU-Axis-R19.10-review.zip)，或按 [5 卷合并和打开步骤](docs/campus-axis-r19.10/) 获取完整片区工程。第 31、32 批白模及中间版本归档见同一发布页。
+
+### 全校版本
+
+R18.9 保留全校总图和八个分区的组合。下表中的 17 卷和路线数量适用于这个版本。
 
 ## 从这里开始
 
@@ -37,7 +45,7 @@ python -m zipfile -e SYSU-South-R18.9.zip SYSU-South-R18.9
 
 第 7 至 27 批按仓库相对路径保存单栋、脚本和主要验收图。第 28 至 30 批保留原交付包。请将各批次解压到独立目录，再按索引打开 `model.blend`，可通过 `Campus_Model` 集合对齐其他建筑。[批次校验表](docs/campus-r18.9/SHA256-WHITE.txt) · [全部发布附件清单](docs/campus-r18.9/assets.tsv)
 
-## 当前范围和局限
+## 全校 R18.9 的范围和局限
 
 296 个登记部件中，121 项采用独立模型，16 项在体量上补了沿街构件，156 项保留背景体量，3 项并入运动场。部件数和实际楼栋数口径不同。实景未覆盖的室内、植物、地形和部分设施按比例推定。检查图为局部取景，远景可能经过裁剪。**春晖园一至三层及其外墙色彩、春晖园与松涛园之间的松园路仍在复查**，R18.9 保留本次归档时的状态。
 

@@ -18,7 +18,7 @@ GEOMETRY_DEPENDENCIES = (
     "格兰堂高精度白模/sculpt_sun.py", "格兰堂白模试制/model_geometry.py",
     "M2-B3-B1/terrain_surface.py",
 )
-LOCAL_REFERENCE_FOLDERS = {"__pycache__", "私有取证", "私有参考图", "取证暂存"}
+LOCAL_REFERENCE_FOLDERS = {"__pycache__", "私有取证", "私有参考图", "取证暂存", "工作_私有"}
 
 
 def run_blender(exe, script, arguments, cwd):
@@ -34,7 +34,7 @@ def archive_files(batch, entries):
     for source in (HERE, batch/"分片共享", *[PROGRAM/part["directory"] for part in entries]):
         for item in source.rglob("*"):
             private = set(item.relative_to(source).parts) & LOCAL_REFERENCE_FOLDERS
-            if item.is_file() and not private and not item.name.endswith((".blend1",".tmp",".pending",".pyc","_快速.png")):
+            if item.is_file() and not private and not item.name.endswith((".blend1",".tmp",".pending",".pyc",".log","_快速.png")):
                 paths[item]=None
     for item in batch.iterdir():
         if item.is_file():
@@ -80,6 +80,19 @@ def verify_building_outputs(entries):
 def bundle(batch_id, target, blender):
     data=read(PROGRAM/"全校建筑推进台账.json")
     entries=[row for row in data["parts"] if row.get("batch")==batch_id]
+    # Keep the originally accepted batch reproducible when a regional display
+    # revision uses the same frozen footprint with a corrected identity.
+    for original in data["parts"]:
+        for revision in original.get("regional_variants", []):
+            if revision.get("batch") != batch_id:
+                continue
+            root = (PROGRAM/("批次"+batch_id)).resolve()
+            directory = (PROGRAM/revision["directory"]).resolve()
+            if (directory.parent != root or revision["part_id"] != original["part_id"]
+                    or read(directory/"model.json")["part_id"] != original["part_id"]
+                    or any(r["part_id"] == original["part_id"] for r in entries)):
+                raise ValueError("片区替代方案的路径或部件归属不一致")
+            entries.append(revision)
     if not entries or any(row["state"]!="accepted_white_model" for row in entries):
         raise ValueError("只能打包已逐栋通过独立验收的一批")
     verify_building_outputs(entries)
